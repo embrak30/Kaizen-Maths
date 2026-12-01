@@ -954,36 +954,36 @@
           "number": 4
         },
         {
-          "question": "Find c so that $f(x)=\\begin{cases}x^2+5,&x\\ne 5\\\\c,&x=5\\end{cases}$ is continuous at $5$.",
-          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+5,&x\\ne 5\\\\c,&x=5\\end{cases}$ is continuous at $5$.",
+          "question": "Find c so that $f(x)=\\begin{cases}x^2+5,&x<5\\\\c,&x=5\\\\5x+5,&x>5\\end{cases}$ is continuous at $5$.",
+          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+5,&x<5\\\\c,&x=5\\\\5x+5,&x>5\\end{cases}$ is continuous at $5$.",
           "answer": "$c=30$",
           "steps": [
-            "<p><b>Step 1.</b> The polynomial has limit $30$ at the target.</p>",
-            "<p><b>Step 2.</b> Continuity requires the point value c to equal that limit.</p>",
-            "<p><b>Step 3.</b> Therefore $c=30$.</p>"
+            "<p><b>Step 1.</b> $\\lim_{x\\to5^-}f(x)=30$ using the left-hand rule.</p>",
+            "<p><b>Step 2.</b> $\\lim_{x\\to5^+}f(x)=30$ using the right-hand rule.</p>",
+            "<p><b>Step 3.</b> Both one-sided limits agree. Set $f(5)=c=30$.</p>"
           ],
           "criteria": [
-            "Correct setup or interpretation [1].",
-            "Correct mathematical process [1].",
-            "Correct result and justification [1]."
+            "Correct left-hand limit [1].",
+            "Correct right-hand limit [1].",
+            "Sets the point value equal to the common limit [1]."
           ],
           "marks": 3,
           "origin": "authored-completion",
           "number": 5
         },
         {
-          "question": "Find c so that $f(x)=\\begin{cases}x^2+6,&x\\ne 6\\\\c,&x=6\\end{cases}$ is continuous at $6$.",
-          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+6,&x\\ne 6\\\\c,&x=6\\end{cases}$ is continuous at $6$.",
-          "answer": "$c=42$",
+          "question": "Find c so that $f(x)=\\begin{cases}2x+3,&x<6\\\\c,&x=6\\\\x^2-21,&x>6\\end{cases}$ is continuous at $6$.",
+          "questionText": "Find c so that $f(x)=\\begin{cases}2x+3,&x<6\\\\c,&x=6\\\\x^2-21,&x>6\\end{cases}$ is continuous at $6$.",
+          "answer": "$c=15$",
           "steps": [
-            "<p><b>Step 1.</b> The polynomial has limit $42$ at the target.</p>",
-            "<p><b>Step 2.</b> Continuity requires the point value c to equal that limit.</p>",
-            "<p><b>Step 3.</b> Therefore $c=42$.</p>"
+            "<p><b>Step 1.</b> $\\lim_{x\\to6^-}f(x)=15$ using the left-hand rule.</p>",
+            "<p><b>Step 2.</b> $\\lim_{x\\to6^+}f(x)=15$ using the right-hand rule.</p>",
+            "<p><b>Step 3.</b> Both one-sided limits agree. Set $f(6)=c=15$.</p>"
           ],
           "criteria": [
-            "Correct setup or interpretation [1].",
-            "Correct mathematical process [1].",
-            "Correct result and justification [1]."
+            "Correct left-hand limit [1].",
+            "Correct right-hand limit [1].",
+            "Sets the point value equal to the common limit [1]."
           ],
           "marks": 3,
           "origin": "authored-completion",
@@ -1178,8 +1178,8 @@
       "scope": "AB + BC",
       "questions": [
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{1}{(x-(-2))^1}$ at $-2$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{1}{(x-(-2))^1}$ at $-2$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{1}{(x+2)^3}$ at $-2$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{1}{(x+2)^3}$ at $-2$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=-2$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1196,8 +1196,8 @@
           "number": 1
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{2}{(x-(-1))^2}$ at $-1$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{2}{(x-(-1))^2}$ at $-1$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{2}{(x+1)^2}$ at $-1$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{2}{(x+1)^2}$ at $-1$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=-1$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1214,8 +1214,8 @@
           "number": 2
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{3}{(x-(0))^1}$ at $0$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{3}{(x-(0))^1}$ at $0$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{3}{(x)^5}$ at $0$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{3}{(x)^5}$ at $0$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=0$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1232,8 +1232,8 @@
           "number": 3
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{4}{(x-(1))^2}$ at $1$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{4}{(x-(1))^2}$ at $1$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{4}{(x-1)^4}$ at $1$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{4}{(x-1)^4}$ at $1$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=1$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1250,8 +1250,8 @@
           "number": 4
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{5}{(x-(2))^1}$ at $2$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{5}{(x-(2))^1}$ at $2$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{5}{(x-2)^3}$ at $2$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{5}{(x-2)^3}$ at $2$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=2$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1268,8 +1268,8 @@
           "number": 5
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{6}{(x-(3))^2}$ at $3$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{6}{(x-(3))^2}$ at $3$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{6}{(x-3)^6}$ at $3$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{6}{(x-3)^6}$ at $3$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=3$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -1286,7 +1286,7 @@
           "number": 6
         },
         {
-          "question": "For $f(x)=\\frac{x-2}{x^2-4}$, is x = 2 a vertical asymptote? Justify.",
+          "question": "For $f(x)=(x-2)/(x^2-4)$, is x = 2 a vertical asymptote? Justify.",
           "questionText": "For $f(x)=(x-2)/(x^2-4)$, is x = 2 a vertical asymptote? Justify.",
           "answer": "No; it is a hole.",
           "steps": [

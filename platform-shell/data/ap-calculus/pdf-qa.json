@@ -79,8 +79,8 @@
     {
       "pdf": "ap-1-11-answers.pdf",
       "page": 3,
-      "characters": 728,
-      "images": 6
+      "characters": 688,
+      "images": 8
     },
     {
       "pdf": "ap-1-11-answers.pdf",
@@ -133,25 +133,25 @@
     {
       "pdf": "ap-1-13-answers.pdf",
       "page": 2,
-      "characters": 685,
-      "images": 8
+      "characters": 669,
+      "images": 10
     },
     {
       "pdf": "ap-1-13-answers.pdf",
       "page": 3,
-      "characters": 687,
-      "images": 8
+      "characters": 671,
+      "images": 10
     },
     {
       "pdf": "ap-1-13-answers.pdf",
       "page": 4,
-      "characters": 638,
-      "images": 9
+      "characters": 649,
+      "images": 10
     },
     {
       "pdf": "ap-1-13-questions.pdf",
       "page": 1,
-      "characters": 1382,
+      "characters": 1370,
       "images": 25
     },
     {
@@ -3616,5 +3616,14 @@
       "characters": 1241,
       "images": 12
     }
-  ]
+  ],
+  "targetedReview": {
+    "revision": "2026-12-01.1",
+    "topics": [
+      "1.11",
+      "1.13",
+      "1.14"
+    ],
+    "checks": "All revised pages rendered; text/image bounds, notation, page counts and hashes checked. Question sheets and teacher-page contact sheets visually reviewed."
+  }
 }

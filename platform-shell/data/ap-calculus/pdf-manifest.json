@@ -46,10 +46,10 @@
     "marks": 23,
     "questionCount": 8,
     "calculator": "Calculator optional",
-    "revision": "2026-11-18.5",
+    "revision": "2026-12-01.1",
     "preview": "assets/ap-calculus/previews/ap-1-13.png",
-    "questionHash": "1a150da19c171907dda3b4f37909a15d3c4f92068193656753d260e1cbce1681",
-    "answerHash": "4e971e0ffffa6b9582cb62d481f3c411af94da3073a925a5151d82ff603d4550"
+    "questionHash": "93402571e699874388669c5028503d6e3e82fada243032d7e6f2bcb4efa7e6b9",
+    "answerHash": "f8d8722be746f28eba3689757d883b9dd92469a8a4bdf1d875e3feb9a8e5bb50"
   },
   "1.15": {
     "questions": "assets/ap-calculus/ap-1-15-questions.pdf",
@@ -579,10 +579,10 @@
     "marks": 22,
     "questionCount": 8,
     "calculator": "Calculator optional",
-    "revision": "2026-11-18.5",
+    "revision": "2026-12-01.1",
     "preview": "assets/ap-calculus/previews/ap-1-11.png",
-    "questionHash": "47f8d2abd7de7d620f999f7b0e63bc4ba4aca271ebd3a365be408d3c33d48526",
-    "answerHash": "5306988668091eea39b71f53bfed87da7864d1f653ff1091e313a0b2700611dc"
+    "questionHash": "a04ce03d9808b7e165db8b4f4d426150522e7ae41347153893e73d197e296344",
+    "answerHash": "2c627a1ce4f35897835477e90503b1c8d47cfee1250df306ffbd2d75fc914af3"
   },
   "1.12": {
     "questions": "assets/ap-calculus/ap-1-12-questions.pdf",
@@ -605,9 +605,9 @@
     "marks": 22,
     "questionCount": 8,
     "calculator": "Calculator optional",
-    "revision": "2026-11-18.5",
+    "revision": "2026-12-01.1",
     "preview": "assets/ap-calculus/previews/ap-1-14.png",
-    "questionHash": "d205d67de2afc2f0d26a945755f1a97d153e8ae32cbd42f060c96f8f4d565528",
+    "questionHash": "11496da89b75cca86c9228c3dcd90af17f16ebaadad5500b8879ca10c1507bdc",
     "answerHash": "c7f9025e44103f0db8340707bb4a56ef8918a25758e3c2759e3175586185576e"
   },
   "1.16": {

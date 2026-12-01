@@ -1127,12 +1127,12 @@
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(3)=6$",
+          "question": "Define $f(x)=\\dfrac{x^2+x-6}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(2)=5$",
           "steps": [
-            "$x^2-9=(x-3)(x+3)$",
-            "For $x\\ne3$, the quotient equals $x+3$.",
-            "The limit is 6, so assigning that point value gives continuity."
+            "$x^2+x-6=(x-2)(x+3)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x+3$.",
+            "The limit is 5. Set $f(2)=5$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1143,21 +1143,21 @@
           ],
           "origin": "authored",
           "number": 3,
-          "questionText": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(3)=6$",
+          "questionText": "Define $f(x)=\\dfrac{x^2+x-6}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(2)=5$",
           "stepText": [
-            "$x^2-9=(x-3)(x+3)$",
-            "For $x\\ne3$, the quotient equals $x+3$.",
-            "The limit is 6, so assigning that point value gives continuity."
+            "$x^2+x-6=(x-2)(x+3)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x+3$.",
+            "The limit is 5. Set $f(2)=5$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(4)=8$",
+          "question": "Define $f(x)=\\dfrac{2x^2-5x-3}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(3)=7$",
           "steps": [
-            "$x^2-16=(x-4)(x+4)$",
-            "For $x\\ne4$, the quotient equals $x+4$.",
-            "The limit is 8, so assigning that point value gives continuity."
+            "$2x^2-5x-3=(x-3)(2x+1)$",
+            "For $x\\ne3$, cancel the common factor to obtain $f(x)=2x+1$.",
+            "The limit is 7. Set $f(3)=7$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1168,21 +1168,21 @@
           ],
           "origin": "authored",
           "number": 4,
-          "questionText": "Define $f(x)=\\dfrac{x^2-16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(4)=8$",
+          "questionText": "Define $f(x)=\\dfrac{2x^2-5x-3}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(3)=7$",
           "stepText": [
-            "$x^2-16=(x-4)(x+4)$",
-            "For $x\\ne4$, the quotient equals $x+4$.",
-            "The limit is 8, so assigning that point value gives continuity."
+            "$2x^2-5x-3=(x-3)(2x+1)$",
+            "For $x\\ne3$, cancel the common factor to obtain $f(x)=2x+1$.",
+            "The limit is 7. Set $f(3)=7$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-25}{x-5}$ for $x\\ne5$. Find the value that must be assigned to $f(5)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(5)=10$",
+          "question": "Define $f(x)=\\dfrac{x^3-8}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(2)=12$",
           "steps": [
-            "$x^2-25=(x-5)(x+5)$",
-            "For $x\\ne5$, the quotient equals $x+5$.",
-            "The limit is 10, so assigning that point value gives continuity."
+            "$x^3-8=(x-2)(x^2+2x+4)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x^2+2x+4$.",
+            "The limit is 12. Set $f(2)=12$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1193,21 +1193,21 @@
           ],
           "origin": "authored",
           "number": 5,
-          "questionText": "Define $f(x)=\\dfrac{x^2-25}{x-5}$ for $x\\ne5$. Find the value that must be assigned to $f(5)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(5)=10$",
+          "questionText": "Define $f(x)=\\dfrac{x^3-8}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(2)=12$",
           "stepText": [
-            "$x^2-25=(x-5)(x+5)$",
-            "For $x\\ne5$, the quotient equals $x+5$.",
-            "The limit is 10, so assigning that point value gives continuity."
+            "$x^3-8=(x-2)(x^2+2x+4)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x^2+2x+4$.",
+            "The limit is 12. Set $f(2)=12$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-36}{x-6}$ for $x\\ne6$. Find the value that must be assigned to $f(6)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(6)=12$",
+          "question": "Define $f(x)=\\dfrac{x^3+27}{x+3}$ for $x\\ne-3$. Find the value that must be assigned to $f(-3)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(-3)=27$",
           "steps": [
-            "$x^2-36=(x-6)(x+6)$",
-            "For $x\\ne6$, the quotient equals $x+6$.",
-            "The limit is 12, so assigning that point value gives continuity."
+            "$x^3+27=(x+3)(x^2-3x+9)$",
+            "For $x\\ne-3$, cancel the common factor to obtain $f(x)=x^2-3x+9$.",
+            "The limit is 27. Set $f(-3)=27$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1218,21 +1218,21 @@
           ],
           "origin": "authored",
           "number": 6,
-          "questionText": "Define $f(x)=\\dfrac{x^2-36}{x-6}$ for $x\\ne6$. Find the value that must be assigned to $f(6)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(6)=12$",
+          "questionText": "Define $f(x)=\\dfrac{x^3+27}{x+3}$ for $x\\ne-3$. Find the value that must be assigned to $f(-3)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(-3)=27$",
           "stepText": [
-            "$x^2-36=(x-6)(x+6)$",
-            "For $x\\ne6$, the quotient equals $x+6$.",
-            "The limit is 12, so assigning that point value gives continuity."
+            "$x^3+27=(x+3)(x^2-3x+9)$",
+            "For $x\\ne-3$, cancel the common factor to obtain $f(x)=x^2-3x+9$.",
+            "The limit is 27. Set $f(-3)=27$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-49}{x-7}$ for $x\\ne7$. Find the value that must be assigned to $f(7)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(7)=14$",
+          "question": "Define $f(x)=\\dfrac{x^2-8x+16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(4)=0$",
           "steps": [
-            "$x^2-49=(x-7)(x+7)$",
-            "For $x\\ne7$, the quotient equals $x+7$.",
-            "The limit is 14, so assigning that point value gives continuity."
+            "$x^2-8x+16=(x-4)^2$",
+            "For $x\\ne4$, cancel the common factor to obtain $f(x)=x-4$.",
+            "The limit is 0. Set $f(4)=0$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1243,21 +1243,21 @@
           ],
           "origin": "authored",
           "number": 7,
-          "questionText": "Define $f(x)=\\dfrac{x^2-49}{x-7}$ for $x\\ne7$. Find the value that must be assigned to $f(7)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(7)=14$",
+          "questionText": "Define $f(x)=\\dfrac{x^2-8x+16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(4)=0$",
           "stepText": [
-            "$x^2-49=(x-7)(x+7)$",
-            "For $x\\ne7$, the quotient equals $x+7$.",
-            "The limit is 14, so assigning that point value gives continuity."
+            "$x^2-8x+16=(x-4)^2$",
+            "For $x\\ne4$, cancel the common factor to obtain $f(x)=x-4$.",
+            "The limit is 0. Set $f(4)=0$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-64}{x-8}$ for $x\\ne8$. Find the value that must be assigned to $f(8)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(8)=16$",
+          "question": "Define $f(x)=\\dfrac{3x^2-6x}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(2)=6$",
           "steps": [
-            "$x^2-64=(x-8)(x+8)$",
-            "For $x\\ne8$, the quotient equals $x+8$.",
-            "The limit is 16, so assigning that point value gives continuity."
+            "$3x^2-6x=3x(x-2)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=3x$.",
+            "The limit is 6. Set $f(2)=6$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -1268,20 +1268,21 @@
           ],
           "origin": "authored",
           "number": 8,
-          "questionText": "Define $f(x)=\\dfrac{x^2-64}{x-8}$ for $x\\ne8$. Find the value that must be assigned to $f(8)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(8)=16$",
+          "questionText": "Define $f(x)=\\dfrac{3x^2-6x}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(2)=6$",
           "stepText": [
-            "$x^2-64=(x-8)(x+8)$",
-            "For $x\\ne8$, the quotient equals $x+8$.",
-            "The limit is 16, so assigning that point value gives continuity."
+            "$3x^2-6x=3x(x-2)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=3x$.",
+            "The limit is 6. Set $f(2)=6$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. What value of $f(3)$ makes the extended function continuous? Justify.",
-          "answer": "$f(3)=6$",
+          "question": "Define $f(x)=\\dfrac{x^2-6x+9}{x-3}$ for $x\\ne3$. Find the value of $f(3)$ that removes the hole. Explain.",
+          "answer": "$f(3)=0$",
           "steps": [
-            "For $x\\ne3$, $f(x)=x+3$.",
-            "$\\lim_{x\\to3}f(x)=6$. Set $f(3)$ equal to this limit."
+            "Factor: $x^2-6x+9=(x-3)^2$.",
+            "For $x\\ne3$, $f(x)=x-3$, so $\\lim_{x\\to3}f(x)=0$.",
+            "Set $f(3)=0$ to equal the limit."
           ],
           "instruction": "",
           "marks": 3,
@@ -1292,18 +1293,19 @@
           ],
           "origin": "authored",
           "number": 9,
-          "questionText": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. What value of $f(3)$ makes the extended function continuous? Justify.",
-          "answerText": "$f(3)=6$",
+          "questionText": "Define $f(x)=\\dfrac{x^2-6x+9}{x-3}$ for $x\\ne3$. Find the value of $f(3)$ that removes the hole. Explain.",
+          "answerText": "$f(3)=0$",
           "stepText": [
-            "For $x\\ne3$, $f(x)=x+3$.",
-            "$\\lim_{x\\to3}f(x)=6$. Set $f(3)$ equal to this limit."
+            "Factor: $x^2-6x+9=(x-3)^2$.",
+            "For $x\\ne3$, $f(x)=x-3$, so $\\lim_{x\\to3}f(x)=0$.",
+            "Set $f(3)=0$ to equal the limit."
           ]
         },
         {
           "question": "Let $g(x)=\\dfrac{|x|}{x}$ for $x\\ne0$. Can any choice of $g(0)$ make $g$ continuous at 0? Explain.",
           "answer": "No. The one-sided limits are -1 and 1.",
           "steps": [
-            "For $x\\lt 0$, $|x|/x=-1$; for $x\\gt 0$, $|x|/x=1$.",
+            "For $x<0$, $|x|/x=-1$; for $x>0$, $|x|/x=1$.",
             "The two-sided limit does not exist, so a point redefinition cannot repair continuity."
           ],
           "instruction": "",
@@ -1317,7 +1319,7 @@
           "questionText": "Let $g(x)=\\dfrac{|x|}{x}$ for $x\\ne0$. Can any choice of $g(0)$ make $g$ continuous at 0? Explain.",
           "answerText": "No. The one-sided limits are -1 and 1.",
           "stepText": [
-            "For $x\\lt 0$, $|x|/x=-1$; for $x\\gt 0$, $|x|/x=1$.",
+            "For $x<0$, $|x|/x=-1$; for $x>0$, $|x|/x=1$.",
             "The two-sided limit does not exist, so a point redefinition cannot repair continuity."
           ]
         }

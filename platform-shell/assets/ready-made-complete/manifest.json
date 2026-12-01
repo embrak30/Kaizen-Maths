@@ -6750,8 +6750,8 @@
       "path": "assets/ready-made-complete/ap-calculus-complete.pdf",
       "topics": 111,
       "pages": 602,
-      "bytes": 23169204,
-      "sha256": "4216286287e783d19d3a959dd04139991e9ad04ca3cb46200fdbf48a06974bb4",
+      "bytes": 23253667,
+      "sha256": "15013d2c36adb7d2a104f956cca632b05c4d7c8a46886b82c9e2c57267abcf88",
       "parts": {
         "student": {
           "startPage": 1,
@@ -6849,7 +6849,7 @@
           "path": "assets/ap-calculus/ap-1-11-questions.pdf",
           "pages": 1,
           "startPage": 11,
-          "sha256": "47f8d2abd7de7d620f999f7b0e63bc4ba4aca271ebd3a365be408d3c33d48526"
+          "sha256": "a04ce03d9808b7e165db8b4f4d426150522e7ae41347153893e73d197e296344"
         },
         {
           "id": "1.12",
@@ -6865,7 +6865,7 @@
           "path": "assets/ap-calculus/ap-1-13-questions.pdf",
           "pages": 1,
           "startPage": 13,
-          "sha256": "1a150da19c171907dda3b4f37909a15d3c4f92068193656753d260e1cbce1681"
+          "sha256": "93402571e699874388669c5028503d6e3e82fada243032d7e6f2bcb4efa7e6b9"
         },
         {
           "id": "1.14",
@@ -6873,7 +6873,7 @@
           "path": "assets/ap-calculus/ap-1-14-questions.pdf",
           "pages": 1,
           "startPage": 14,
-          "sha256": "d205d67de2afc2f0d26a945755f1a97d153e8ae32cbd42f060c96f8f4d565528"
+          "sha256": "11496da89b75cca86c9228c3dcd90af17f16ebaadad5500b8879ca10c1507bdc"
         },
         {
           "id": "1.15",
@@ -7737,7 +7737,7 @@
           "path": "assets/ap-calculus/ap-1-11-answers.pdf",
           "pages": 4,
           "startPage": 153,
-          "sha256": "5306988668091eea39b71f53bfed87da7864d1f653ff1091e313a0b2700611dc"
+          "sha256": "2c627a1ce4f35897835477e90503b1c8d47cfee1250df306ffbd2d75fc914af3"
         },
         {
           "id": "1.12",
@@ -7753,7 +7753,7 @@
           "path": "assets/ap-calculus/ap-1-13-answers.pdf",
           "pages": 4,
           "startPage": 161,
-          "sha256": "4e971e0ffffa6b9582cb62d481f3c411af94da3073a925a5151d82ff603d4550"
+          "sha256": "f8d8722be746f28eba3689757d883b9dd92469a8a4bdf1d875e3feb9a8e5bb50"
         },
         {
           "id": "1.14",

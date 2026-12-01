@@ -904,12 +904,12 @@
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(3)=6$",
+          "question": "Define $f(x)=\\dfrac{x^2+x-6}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(2)=5$",
           "steps": [
-            "$x^2-9=(x-3)(x+3)$",
-            "For $x\\ne3$, the quotient equals $x+3$.",
-            "The limit is 6, so assigning that point value gives continuity."
+            "$x^2+x-6=(x-2)(x+3)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x+3$.",
+            "The limit is 5. Set $f(2)=5$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -920,21 +920,21 @@
           ],
           "origin": "authored",
           "number": 3,
-          "questionText": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(3)=6$",
+          "questionText": "Define $f(x)=\\dfrac{x^2+x-6}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(2)=5$",
           "stepText": [
-            "$x^2-9=(x-3)(x+3)$",
-            "For $x\\ne3$, the quotient equals $x+3$.",
-            "The limit is 6, so assigning that point value gives continuity."
+            "$x^2+x-6=(x-2)(x+3)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x+3$.",
+            "The limit is 5. Set $f(2)=5$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(4)=8$",
+          "question": "Define $f(x)=\\dfrac{2x^2-5x-3}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(3)=7$",
           "steps": [
-            "$x^2-16=(x-4)(x+4)$",
-            "For $x\\ne4$, the quotient equals $x+4$.",
-            "The limit is 8, so assigning that point value gives continuity."
+            "$2x^2-5x-3=(x-3)(2x+1)$",
+            "For $x\\ne3$, cancel the common factor to obtain $f(x)=2x+1$.",
+            "The limit is 7. Set $f(3)=7$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -945,21 +945,21 @@
           ],
           "origin": "authored",
           "number": 4,
-          "questionText": "Define $f(x)=\\dfrac{x^2-16}{x-4}$ for $x\\ne4$. Find the value that must be assigned to $f(4)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(4)=8$",
+          "questionText": "Define $f(x)=\\dfrac{2x^2-5x-3}{x-3}$ for $x\\ne3$. Find the value that must be assigned to $f(3)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(3)=7$",
           "stepText": [
-            "$x^2-16=(x-4)(x+4)$",
-            "For $x\\ne4$, the quotient equals $x+4$.",
-            "The limit is 8, so assigning that point value gives continuity."
+            "$2x^2-5x-3=(x-3)(2x+1)$",
+            "For $x\\ne3$, cancel the common factor to obtain $f(x)=2x+1$.",
+            "The limit is 7. Set $f(3)=7$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-25}{x-5}$ for $x\\ne5$. Find the value that must be assigned to $f(5)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(5)=10$",
+          "question": "Define $f(x)=\\dfrac{x^3-8}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(2)=12$",
           "steps": [
-            "$x^2-25=(x-5)(x+5)$",
-            "For $x\\ne5$, the quotient equals $x+5$.",
-            "The limit is 10, so assigning that point value gives continuity."
+            "$x^3-8=(x-2)(x^2+2x+4)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x^2+2x+4$.",
+            "The limit is 12. Set $f(2)=12$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -970,21 +970,21 @@
           ],
           "origin": "authored",
           "number": 5,
-          "questionText": "Define $f(x)=\\dfrac{x^2-25}{x-5}$ for $x\\ne5$. Find the value that must be assigned to $f(5)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(5)=10$",
+          "questionText": "Define $f(x)=\\dfrac{x^3-8}{x-2}$ for $x\\ne2$. Find the value that must be assigned to $f(2)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(2)=12$",
           "stepText": [
-            "$x^2-25=(x-5)(x+5)$",
-            "For $x\\ne5$, the quotient equals $x+5$.",
-            "The limit is 10, so assigning that point value gives continuity."
+            "$x^3-8=(x-2)(x^2+2x+4)$",
+            "For $x\\ne2$, cancel the common factor to obtain $f(x)=x^2+2x+4$.",
+            "The limit is 12. Set $f(2)=12$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-36}{x-6}$ for $x\\ne6$. Find the value that must be assigned to $f(6)$ for continuity, and explain why the discontinuity is removable.",
-          "answer": "$f(6)=12$",
+          "question": "Define $f(x)=\\dfrac{x^3+27}{x+3}$ for $x\\ne-3$. Find the value that must be assigned to $f(-3)$ for continuity, and explain why the discontinuity is removable.",
+          "answer": "$f(-3)=27$",
           "steps": [
-            "$x^2-36=(x-6)(x+6)$",
-            "For $x\\ne6$, the quotient equals $x+6$.",
-            "The limit is 12, so assigning that point value gives continuity."
+            "$x^3+27=(x+3)(x^2-3x+9)$",
+            "For $x\\ne-3$, cancel the common factor to obtain $f(x)=x^2-3x+9$.",
+            "The limit is 27. Set $f(-3)=27$ to remove the hole."
           ],
           "instruction": "",
           "marks": 3,
@@ -995,20 +995,21 @@
           ],
           "origin": "authored",
           "number": 6,
-          "questionText": "Define $f(x)=\\dfrac{x^2-36}{x-6}$ for $x\\ne6$. Find the value that must be assigned to $f(6)$ for continuity, and explain why the discontinuity is removable.",
-          "answerText": "$f(6)=12$",
+          "questionText": "Define $f(x)=\\dfrac{x^3+27}{x+3}$ for $x\\ne-3$. Find the value that must be assigned to $f(-3)$ for continuity, and explain why the discontinuity is removable.",
+          "answerText": "$f(-3)=27$",
           "stepText": [
-            "$x^2-36=(x-6)(x+6)$",
-            "For $x\\ne6$, the quotient equals $x+6$.",
-            "The limit is 12, so assigning that point value gives continuity."
+            "$x^3+27=(x+3)(x^2-3x+9)$",
+            "For $x\\ne-3$, cancel the common factor to obtain $f(x)=x^2-3x+9$.",
+            "The limit is 27. Set $f(-3)=27$ to remove the hole."
           ]
         },
         {
-          "question": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. What value of $f(3)$ makes the extended function continuous? Justify.",
-          "answer": "$f(3)=6$",
+          "question": "Define $f(x)=\\dfrac{x^2-6x+9}{x-3}$ for $x\\ne3$. Find the value of $f(3)$ that removes the hole. Explain.",
+          "answer": "$f(3)=0$",
           "steps": [
-            "For $x\\ne3$, $f(x)=x+3$.",
-            "$\\lim_{x\\to3}f(x)=6$. Set $f(3)$ equal to this limit."
+            "Factor: $x^2-6x+9=(x-3)^2$.",
+            "For $x\\ne3$, $f(x)=x-3$, so $\\lim_{x\\to3}f(x)=0$.",
+            "Set $f(3)=0$ to equal the limit."
           ],
           "instruction": "",
           "marks": 3,
@@ -1019,18 +1020,19 @@
           ],
           "origin": "authored",
           "number": 7,
-          "questionText": "Define $f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$. What value of $f(3)$ makes the extended function continuous? Justify.",
-          "answerText": "$f(3)=6$",
+          "questionText": "Define $f(x)=\\dfrac{x^2-6x+9}{x-3}$ for $x\\ne3$. Find the value of $f(3)$ that removes the hole. Explain.",
+          "answerText": "$f(3)=0$",
           "stepText": [
-            "For $x\\ne3$, $f(x)=x+3$.",
-            "$\\lim_{x\\to3}f(x)=6$. Set $f(3)$ equal to this limit."
+            "Factor: $x^2-6x+9=(x-3)^2$.",
+            "For $x\\ne3$, $f(x)=x-3$, so $\\lim_{x\\to3}f(x)=0$.",
+            "Set $f(3)=0$ to equal the limit."
           ]
         },
         {
           "question": "Let $g(x)=\\dfrac{|x|}{x}$ for $x\\ne0$. Can any choice of $g(0)$ make $g$ continuous at 0? Explain.",
           "answer": "No. The one-sided limits are -1 and 1.",
           "steps": [
-            "For $x\\lt 0$, $|x|/x=-1$; for $x\\gt 0$, $|x|/x=1$.",
+            "For $x<0$, $|x|/x=-1$; for $x>0$, $|x|/x=1$.",
             "The two-sided limit does not exist, so a point redefinition cannot repair continuity."
           ],
           "instruction": "",
@@ -1044,7 +1046,7 @@
           "questionText": "Let $g(x)=\\dfrac{|x|}{x}$ for $x\\ne0$. Can any choice of $g(0)$ make $g$ continuous at 0? Explain.",
           "answerText": "No. The one-sided limits are -1 and 1.",
           "stepText": [
-            "For $x\\lt 0$, $|x|/x=-1$; for $x\\gt 0$, $|x|/x=1$.",
+            "For $x<0$, $|x|/x=-1$; for $x>0$, $|x|/x=1$.",
             "The two-sided limit does not exist, so a point redefinition cannot repair continuity."
           ]
         }
@@ -14991,36 +14993,36 @@
           "number": 4
         },
         {
-          "question": "Find c so that $f(x)=\\begin{cases}x^2+5,&x\\ne 5\\\\c,&x=5\\end{cases}$ is continuous at $5$.",
-          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+5,&x\\ne 5\\\\c,&x=5\\end{cases}$ is continuous at $5$.",
+          "question": "Find c so that $f(x)=\\begin{cases}x^2+5,&x<5\\\\c,&x=5\\\\5x+5,&x>5\\end{cases}$ is continuous at $5$.",
+          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+5,&x<5\\\\c,&x=5\\\\5x+5,&x>5\\end{cases}$ is continuous at $5$.",
           "answer": "$c=30$",
           "steps": [
-            "<p><b>Step 1.</b> The polynomial has limit $30$ at the target.</p>",
-            "<p><b>Step 2.</b> Continuity requires the point value c to equal that limit.</p>",
-            "<p><b>Step 3.</b> Therefore $c=30$.</p>"
+            "<p><b>Step 1.</b> $\\lim_{x\\to5^-}f(x)=30$ using the left-hand rule.</p>",
+            "<p><b>Step 2.</b> $\\lim_{x\\to5^+}f(x)=30$ using the right-hand rule.</p>",
+            "<p><b>Step 3.</b> Both one-sided limits agree. Set $f(5)=c=30$.</p>"
           ],
           "criteria": [
-            "Correct setup or interpretation [1].",
-            "Correct mathematical process [1].",
-            "Correct result and justification [1]."
+            "Correct left-hand limit [1].",
+            "Correct right-hand limit [1].",
+            "Sets the point value equal to the common limit [1]."
           ],
           "marks": 3,
           "origin": "authored-completion",
           "number": 5
         },
         {
-          "question": "Find c so that $f(x)=\\begin{cases}x^2+6,&x\\ne 6\\\\c,&x=6\\end{cases}$ is continuous at $6$.",
-          "questionText": "Find c so that $f(x)=\\begin{cases}x^2+6,&x\\ne 6\\\\c,&x=6\\end{cases}$ is continuous at $6$.",
-          "answer": "$c=42$",
+          "question": "Find c so that $f(x)=\\begin{cases}2x+3,&x<6\\\\c,&x=6\\\\x^2-21,&x>6\\end{cases}$ is continuous at $6$.",
+          "questionText": "Find c so that $f(x)=\\begin{cases}2x+3,&x<6\\\\c,&x=6\\\\x^2-21,&x>6\\end{cases}$ is continuous at $6$.",
+          "answer": "$c=15$",
           "steps": [
-            "<p><b>Step 1.</b> The polynomial has limit $42$ at the target.</p>",
-            "<p><b>Step 2.</b> Continuity requires the point value c to equal that limit.</p>",
-            "<p><b>Step 3.</b> Therefore $c=42$.</p>"
+            "<p><b>Step 1.</b> $\\lim_{x\\to6^-}f(x)=15$ using the left-hand rule.</p>",
+            "<p><b>Step 2.</b> $\\lim_{x\\to6^+}f(x)=15$ using the right-hand rule.</p>",
+            "<p><b>Step 3.</b> Both one-sided limits agree. Set $f(6)=c=15$.</p>"
           ],
           "criteria": [
-            "Correct setup or interpretation [1].",
-            "Correct mathematical process [1].",
-            "Correct result and justification [1]."
+            "Correct left-hand limit [1].",
+            "Correct right-hand limit [1].",
+            "Sets the point value equal to the common limit [1]."
           ],
           "marks": 3,
           "origin": "authored-completion",
@@ -15215,8 +15217,8 @@
       "scope": "AB + BC",
       "questions": [
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{1}{(x-(-2))^1}$ at $-2$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{1}{(x-(-2))^1}$ at $-2$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{1}{(x+2)^3}$ at $-2$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{1}{(x+2)^3}$ at $-2$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=-2$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15233,8 +15235,8 @@
           "number": 1
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{2}{(x-(-1))^2}$ at $-1$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{2}{(x-(-1))^2}$ at $-1$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{2}{(x+1)^2}$ at $-1$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{2}{(x+1)^2}$ at $-1$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=-1$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15251,8 +15253,8 @@
           "number": 2
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{3}{(x-(0))^1}$ at $0$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{3}{(x-(0))^1}$ at $0$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{3}{(x)^5}$ at $0$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{3}{(x)^5}$ at $0$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=0$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15269,8 +15271,8 @@
           "number": 3
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{4}{(x-(1))^2}$ at $1$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{4}{(x-(1))^2}$ at $1$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{4}{(x-1)^4}$ at $1$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{4}{(x-1)^4}$ at $1$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=1$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15287,8 +15289,8 @@
           "number": 4
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{5}{(x-(2))^1}$ at $2$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{5}{(x-(2))^1}$ at $2$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{5}{(x-2)^3}$ at $2$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{5}{(x-2)^3}$ at $2$, and state the vertical asymptote.",
           "answer": "Left: $-\\infty$; right: $+\\infty$. Asymptote $x=2$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15305,8 +15307,8 @@
           "number": 5
         },
         {
-          "question": "Find both one-sided limits of $f(x)=\\frac{6}{(x-(3))^2}$ at $3$, and state the vertical asymptote.",
-          "questionText": "Find both one-sided limits of $f(x)=\\frac{6}{(x-(3))^2}$ at $3$, and state the vertical asymptote.",
+          "question": "Find both one-sided limits of $f(x)=\\frac{6}{(x-3)^6}$ at $3$, and state the vertical asymptote.",
+          "questionText": "Find both one-sided limits of $f(x)=\\frac{6}{(x-3)^6}$ at $3$, and state the vertical asymptote.",
           "answer": "Both: $+\\infty$. Asymptote $x=3$.",
           "steps": [
             "<p><b>Step 1.</b> The numerator stays positive.</p>",
@@ -15323,7 +15325,7 @@
           "number": 6
         },
         {
-          "question": "For $f(x)=\\frac{x-2}{x^2-4}$, is x = 2 a vertical asymptote? Justify.",
+          "question": "For $f(x)=(x-2)/(x^2-4)$, is x = 2 a vertical asymptote? Justify.",
           "questionText": "For $f(x)=(x-2)/(x^2-4)$, is x = 2 a vertical asymptote? Justify.",
           "answer": "No; it is a hole.",
           "steps": [

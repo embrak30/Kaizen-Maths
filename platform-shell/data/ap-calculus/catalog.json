@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-11-18.5",
+  "revision": "2026-12-01.1",
   "units": [
     {
       "number": 1,
@@ -234,7 +234,7 @@
             "marks": 22,
             "questionCount": 8,
             "calculator": "Calculator optional",
-            "revision": "2026-11-18.5",
+            "revision": "2026-12-01.1",
             "preview": "assets/ap-calculus/previews/ap-1-11.png"
           }
         },
@@ -276,7 +276,7 @@
             "marks": 23,
             "questionCount": 8,
             "calculator": "Calculator optional",
-            "revision": "2026-11-18.5",
+            "revision": "2026-12-01.1",
             "preview": "assets/ap-calculus/previews/ap-1-13.png"
           }
         },
@@ -298,7 +298,7 @@
             "marks": 22,
             "questionCount": 8,
             "calculator": "Calculator optional",
-            "revision": "2026-11-18.5",
+            "revision": "2026-12-01.1",
             "preview": "assets/ap-calculus/previews/ap-1-14.png"
           }
         },

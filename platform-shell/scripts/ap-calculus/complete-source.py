@@ -91,7 +91,13 @@ for k,kind in enumerate(['hole','jump','pole','hole','jump','pole'],1):
 a += [Q('Can redefining a single function value repair a jump? Explain.','No.',['A jump has unequal one-sided limits.','A point value cannot make those limits equal.']),Q('For $f(x)=\\sin(1/x)$, x ≠ 0, classify the failure at 0.','Oscillatory discontinuity.',['Choose sequences tending to 0 on which sine equals 1 and -1.','The outputs have no single limit; no choice of f(0) repairs it.'])];add('1.10',a)
 a=[]
 for k in range(1,7):
- a.append(Q('Find c so that '+M(f'f(x)=\\begin{{cases}}x^2+{k},&x\\ne {k}\\\\c,&x={k}\\end{{cases}}')+' is continuous at '+M(k)+'.',M(f'c={k*k+k}'),['The polynomial has limit '+M(k*k+k)+' at the target.','Continuity requires the point value c to equal that limit.','Therefore '+M(f'c={k*k+k}')+'.']))
+ if k<=4:
+  a.append(Q('Find c so that '+M(f'f(x)=\\begin{{cases}}x^2+{k},&x\\ne {k}\\\\c,&x={k}\\end{{cases}}')+' is continuous at '+M(k)+'.',M(f'c={k*k+k}'),['The polynomial has limit '+M(k*k+k)+' at the target.','Continuity requires the point value c to equal that limit.','Therefore '+M(f'c={k*k+k}')+'.']))
+ else:
+  left,right,value=('x^2+5','5x+5',30) if k==5 else ('2x+3','x^2-21',15)
+  expr=f'f(x)=\\begin{{cases}}{left},&x<{k}\\\\c,&x={k}\\\\{right},&x>{k}\\end{{cases}}'
+  a.append(Q('Find c so that '+M(expr)+' is continuous at '+M(k)+'.',M(f'c={value}'),[M(f'\\lim_{{x\\to{k}^-}}f(x)={value}')+' using the left-hand rule.',M(f'\\lim_{{x\\to{k}^+}}f(x)={value}')+' using the right-hand rule.','Both one-sided limits agree. Set '+M(f'f({k})=c={value}')+'.'],['Correct left-hand limit','Correct right-hand limit','Sets the point value equal to the common limit']))
+  a[-1]['questionText']=a[-1]['question']
 a += [Q('State the three conditions for continuity of f at a.','f(a) exists; the finite two-sided limit exists; they are equal.',['Check the point value and the nearby behaviour separately.','Finally compare the limit with f(a).']),Q('Let f(x) = 1 for x &lt; 0 and f(x) = 2 for x ≥ 0. Which continuity condition fails at 0?','The two-sided limit does not exist.',['f(0) = 2 is defined.','The left and right limits, 1 and 2, disagree.'])];add('1.11',a)
 a=[]
 exprs=[(1/(x-2),[2]),(S.sqrt(x+1),[-1]),(S.log(x-3),[3]),(1/(x*x-4),[-2,2]),(S.sqrt(9-x*x),[-3,3]),((x*x-1)/(x-1),[1])]
@@ -100,8 +106,8 @@ for (expr,_),ans in zip(exprs,answers):a.append(Q('Give the maximal intervals of
 a += [Q('What does continuity on [a, b] require at a and b?','Right continuity at a and left continuity at b.',['Inside the interval, use ordinary two-sided continuity.','At each endpoint, only the side inside the interval is required.']),Q('The function f(x) = 1/x is continuous at every point of its domain. Is it continuous on [-1, 1]?','No.',['Continuity on the interval requires definition at every point.','The function is undefined at 0.'])];add('1.12',a)
 a=[]
 for k in range(1,7):
- c=k-3;power=1 if k%2 else 2
- a.append(Q('Find both one-sided limits of '+M(f'f(x)=\\frac{{{k}}}{{(x-({c}))^{power}}}')+' at '+M(c)+', and state the vertical asymptote.',('Left: $-\\infty$; right: $+\\infty$.' if power==1 else 'Both: $+\\infty$.')+' Asymptote '+M(f'x={c}')+'.',['The numerator stays positive.','Inspect the denominator sign on each side; an even power stays positive.','The denominator tends to zero, giving the stated unbounded behaviour.']))
+ c=k-3;power=[3,2,5,4,3,6][k-1];shift="x" if c==0 else (f"x+{-c}" if c<0 else f"x-{c}")
+ a.append(Q('Find both one-sided limits of '+M(f'f(x)=\\frac{{{k}}}{{({shift})^{power}}}')+' at '+M(c)+', and state the vertical asymptote.',('Left: $-\\infty$; right: $+\\infty$.' if power%2 else 'Both: $+\\infty$.')+' Asymptote '+M(f'x={c}')+'.',['The numerator stays positive.','Inspect the denominator sign on each side; an even power stays positive.','The denominator tends to zero, giving the stated unbounded behaviour.']))
 a += [Q('For $f(x)=(x-2)/(x^2-4)$, is x = 2 a vertical asymptote? Justify.','No; it is a hole.',['For x ≠ ±2 the quotient equals 1/(x + 2).','Its limit at 2 is 1/4, not infinite.']),Q('Can a vertical asymptote occur where a function value has been separately defined? Explain.','Yes.',['An asymptote concerns nearby unbounded outputs.','Changing the single point value does not change that behaviour.'])];add('1.14',a)
 a=[]
 for k in range(1,7):
