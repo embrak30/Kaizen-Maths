@@ -989,6 +989,20 @@ const tools = [
     ]
   },
   {
+    slug: "similarity-explorer",
+    title: "Similarity: Length, Area and Volume",
+    category: "Geometry",
+    level: "Upper Primary / KS3 / GCSE / IGCSE",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Match corresponding sides, change the scale factor and see why similar shapes have length ratio k, area ratio k² and volume ratio k³. Tile triangles and rectangles, stack rotatable 3D blocks and compare a one-direction stretch.",
+    tags: ["similar triangles", "similar shapes", "similarity", "scale factor", "enlargement", "reduction", "area ratio", "volume ratio", "manipulatives", "visual proof"],
+    toolPath: "tools/similarity-explorer/index.html?v=similarity-1",
+    imported: true,
+    teacherNotes: ["Five guided stages in four views: similar triangles, similar shapes, area and volume. Adjustable positive scale factors from 0.5 to 4 include reductions.", "Integer factors tile the copy with k² original shapes or k³ original blocks. Fractional edges are clipped to their true sizes rather than counted as full copies.", "Rotate the 3D solid by dragging, keyboard or auto-rotation. A one-direction stretch shows why equal angles alone do not establish similarity for rectangles."]
+  },
+  {
     slug: "scale-drawing-similar-shapes",
     title: "Scale Drawings and Similar Shapes",
     category: "Geometry",
@@ -2807,6 +2821,7 @@ const subjectToolGroups = {
     "loci-constructions": "Constructions and Loci",
     "free-vectors": "Vectors and Similarity",
     "scale-drawing-similar-shapes": "Vectors and Similarity",
+    "similarity-explorer": "Vectors and Similarity",
     "missing-angles": "Angles and Shape Geometry",
     "polygons-angles": "Angles and Shape Geometry",
     "circle-theorems": "Angles and Shape Geometry"
@@ -18063,7 +18078,7 @@ function bindToolIndexAccordion() {
 const visualProofGroups = {
   "Visual proofs and demonstrations": ["pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
   "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
-  "Secondary and advanced visual tools": ["dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
+  "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
 };
 function isVisualTeachingTool(tool) {
@@ -24555,7 +24570,9 @@ const curatedRelatedToolSlugs = {
   "odd-one-out": ["number-sense-flexible-calculation", "polygons-angles", "missing-angles"],
   "pythagoras-proof": ["pythagoras-theorem", "area-rearrangement", "radians-explainer"],
   "pythagoras-theorem": ["pythagoras-proof", "trigonometric-ratios", "area-rearrangement"],
-  "area-rearrangement": ["pythagoras-proof", "circles-area-circumference", "area-triangles", "area-rectangles"],
+  "similarity-explorer": ["scale-drawing-similar-shapes", "area-rearrangement", "volume-surface-area-prisms"],
+  "scale-drawing-similar-shapes": ["similarity-explorer", "transformations", "area-models"],
+  "area-rearrangement": ["similarity-explorer", "pythagoras-proof", "circles-area-circumference", "area-triangles", "area-rectangles"],
   "circles-area-circumference": ["area-rearrangement", "area-rectangles", "area-triangles"],
   "area-triangles": ["area-rearrangement", "area-rectangles", "circles-area-circumference"],
   "loci-constructions": ["transformations", "missing-angles", "circle-theorems", "scale-drawing-similar-shapes"],
@@ -24956,6 +24973,10 @@ function toolInfoText(tool) {
 }
 
 function toolInsightProfile(tool) {
+  if (tool.slug === "similarity-explorer") return {
+    misconceptions: ["Using the length multiplier for area or volume instead of squaring or cubing it.", "Treating a one-direction stretch as a similar enlargement.", "Thinking equal angles alone establish similarity for rectangles, or counting fractional edge blocks as whole copies."],
+    questions: ["If every side doubles, why does the area quadruple?", "How many original blocks are in one base layer, and how many layers are needed?", "Can two rectangles have equal angles without being similar?", "What happens to area and volume when the length scale factor is one half?"]
+  };
   if (tool.slug === "pythagoras-proof") return {
     misconceptions: ["Pythagoras applies to right-angled triangles; c is always opposite the right angle.", "The equation compares square areas, not a + b with c.", "The pieces translate without resizing; the final tiling, rather than overlaps during movement, establishes equality."],
     questions: ["What must stay unchanged as the pieces move?", "Does the fit still work when the legs are equal or are not a Pythagorean triple?", "How does the final fit show a² + b² = c²?"]
