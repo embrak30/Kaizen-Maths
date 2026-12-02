@@ -2521,6 +2521,20 @@ const tools = [
     teacherNotes: ["Every set has a checked mathematical reason for each card to be the odd one out; no choice is automatically marked correct or incorrect.", "Includes 16 number sets and 12 shape sets, two levels, position shuffling and optional shape names.", "Teacher ideas are hidden behind a separate button so the main board stays focused on pupil reasoning."]
   },
   {
+    slug: "fraction-snap",
+    title: "Fraction Snap: Rename and Add",
+    category: "Classroom Tools",
+    level: "Primary / Elementary / KS3",
+    type: "Interactive Display",
+    access: "Trial",
+    status: "Imported",
+    description: "Drag equal-sized fraction cards into outlines, lock common-unit tiles into original pieces, rename both addends and combine them into wholes. Includes LCM, two-eighths-to-a-quarter grouping, twentieths, mixed numbers and undo.",
+    tags: ["fractions", "adding fractions", "equivalent fractions", "common denominator", "lowest common multiple", "fraction bars", "fraction cards", "mixed numbers", "manipulatives", "drag and drop"],
+    toolPath: "tools/fraction-snap/index.html?v=fraction-snap-1",
+    imported: true,
+    teacherNotes: ["Four freely selectable stages: original fractions, find/build a common unit, rename original pieces and snap the sum together.", "All wholes are equal in size. Each original piece has exactly the same width as its renamed common-unit tiles. Join/split makes the equivalence visible without stretching.", "Drag or tap to snap, or use Place next tile. The final inventory is finite, with individual returns, undo, stage restart, mixed numbers and simplest form. LCM is capped at 24 for clear classroom display."]
+  },
+  {
     slug: "bar-models",
     title: "Bar Models",
     category: "Classroom Tools",
@@ -2863,6 +2877,7 @@ const subjectToolGroups = {
     "elementary-manipulatives": "Board Displays and Visuals",
     "build-add-take-away": "Board Displays and Visuals",
     "bar-models": "Board Displays and Visuals",
+    "fraction-snap": "Board Displays and Visuals",
     "odd-one-out": "Board Displays and Visuals",
     "number-web": "Board Displays and Visuals",
     "multiplication-methods": "Board Displays and Visuals",
@@ -18077,7 +18092,7 @@ function bindToolIndexAccordion() {
 
 const visualProofGroups = {
   "Visual proofs and demonstrations": ["pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
-  "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
+  "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
   "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
 };
@@ -24601,9 +24616,10 @@ const curatedRelatedToolSlugs = {
   "concept-explainer": ["anchor-charts", "classroom-displays", "dynamic-classroom-displays", "bar-models"],
   "anchor-charts": ["elementary-manipulatives", "elementary-maths-playground", "bar-models", "area-models"],
   "word-search-builder": ["fractions-table", "elementary-starter-board", "elementary-maths-playground", "classroom-displays"],
-  "bar-models": ["maths-structure-lab", "equation-balance-models", "area-models", "elementary-manipulatives"],
+  "fraction-snap": ["maths-structure-lab", "bar-models", "fractions-practice", "elementary-manipulatives"],
+  "bar-models": ["fraction-snap", "maths-structure-lab", "equation-balance-models", "area-models", "elementary-manipulatives"],
   "area-models": ["maths-structure-lab", "anchor-charts", "bar-models", "fractions-practice"],
-  "maths-structure-lab": ["equation-balance-models", "bar-models", "area-models", "elementary-manipulatives"],
+  "maths-structure-lab": ["fraction-snap", "equation-balance-models", "bar-models", "area-models", "elementary-manipulatives"],
   "equation-balance-models": ["maths-structure-lab", "bar-models", "linear-equations", "simplification"],
   "build-add-take-away": ["elementary-maths-playground", "elementary-manipulatives", "bar-models", "elementary-starter-board"],
   "elementary-maths-playground": ["anchor-charts", "bar-models", "area-models", "elementary-starter-board"],
@@ -24973,6 +24989,10 @@ function toolInfoText(tool) {
 }
 
 function toolInsightProfile(tool) {
+  if (tool.slug === "fraction-snap") return {
+    misconceptions: ["Adding denominators, rather than counting pieces of a shared unit.", "Thinking a larger numerator after renaming means a larger amount, rather than more smaller pieces.", "Comparing fractions with different-sized wholes, or counting the same tile twice."],
+    questions: ["How many eighths fit exactly into one quarter?", "What does the LCM tell us about the size of a common piece?", "What stays unchanged when one quarter becomes five twentieths?", "How do eleven eighths form one whole and three eighths?"]
+  };
   if (tool.slug === "similarity-explorer") return {
     misconceptions: ["Using the length multiplier for area or volume instead of squaring or cubing it.", "Treating a one-direction stretch as a similar enlargement.", "Thinking equal angles alone establish similarity for rectangles, or counting fractional edge blocks as whole copies."],
     questions: ["If every side doubles, why does the area quadruple?", "How many original blocks are in one base layer, and how many layers are needed?", "Can two rectangles have equal angles without being similar?", "What happens to area and volume when the length scale factor is one half?"]
