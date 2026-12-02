@@ -22,7 +22,7 @@
     .problems-section{padding:12px 18px 18px;min-height:520px}.problem-set-header{display:none;margin-bottom:8px;padding:8px 14px;border-radius:6px;background:#0f766e;color:#fff;text-align:center;font-size:1.08em;font-weight:850}.problem-set-header.visible{display:block}.set-instruction{display:none;margin:0 0 10px;padding:8px 14px;border-radius:6px;background:#ecfdf5;border:1px solid #a7f3d0;color:#134e4a;text-align:center;font-weight:800}.set-instruction.visible{display:block}
     .problem-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none}.problem-item{background:#f8fafc;border-left:4px solid #0f766e;border-radius:7px;padding:10px;display:flex;flex-direction:column;gap:9px;min-height:292px}.problem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.problem-left{display:flex;gap:10px;align-items:flex-start;min-width:0}.problem-number{background:#0f766e;color:#fff;min-width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:850}
     .polygon-row{display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;align-items:center}.diagram-wrap{width:260px;background:#fff;border:1px solid #d7e3f0;border-radius:6px;padding:4px}.diagram-wrap svg{width:100%;height:auto;display:block}.question-text{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:1.1em;line-height:1.35;color:#111827;font-weight:520}.diagram-note{font-size:10px;fill:#64748b;font-family:"Segoe UI",Tahoma,sans-serif}
-    .polygon-outline,.angle-ray,.extension-line,.split-line{fill:none;stroke:#111827;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.polygon-outline{fill:#fff}.extension-line{stroke-dasharray:5 4}.split-line{stroke-width:1.5;stroke:#475569}.angle-arc,.turn-arc{fill:none;stroke:#111827;stroke-width:1.35;stroke-linecap:round}.point-dot{fill:#111827}.angle-label,.side-label,.point-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.angle-label{font-size:13.5px;font-weight:850}.unknown-label{font-size:18px;font-style:italic;font-weight:900}.side-label{font-size:13px;font-weight:850}.point-label{font-size:12px;font-weight:850}
+    .polygon-outline,.angle-ray,.extension-line,.split-line{fill:none;stroke:#111827;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.polygon-outline{fill:#eff6ff;stroke:#315b8a}.extension-line{stroke-dasharray:5 4}.split-line{stroke-width:1.5;stroke:#475569}.angle-arc,.turn-arc{fill:none;stroke:#0f766e;stroke-width:1.35;stroke-linecap:round}.point-dot{fill:#111827}.angle-label,.side-label,.point-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.angle-label{font-size:11.5px;font-weight:650;stroke-width:3px}.unknown-label{font-size:13px;font-style:italic;font-weight:750}.expression-label{font-size:11px;font-weight:650}.side-label{font-size:13px;font-weight:850}.point-label{font-size:12px;font-weight:850}
     .problem-answer{background:#15803d;color:#fff;padding:7px 11px;border-radius:999px;font-weight:850;display:none;font-size:.94em;line-height:1.35;white-space:nowrap}.problem-answer.visible{display:block}.steps-section{display:none;margin-top:auto;padding:10px;background:#eff6ff;border-left:3px solid #2563eb;border-radius:6px}.steps-section.visible{display:block}.answer-label{font-weight:850;color:#2563eb;margin-bottom:6px}.solution-steps{line-height:1.45;font-size:.96em}.step{margin:6px 0;color:#111827}.step-equation{margin:6px 0;text-align:center;font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:650;color:#134e4a;background:#fff;border:1px solid #bfdbfe;border-radius:5px;padding:6px}.final-answer{margin-top:8px;text-align:center;background:#15803d;color:#fff;border-radius:6px;padding:8px;font-weight:850}
     .timer-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;z-index:1100}.modal-content{background:#fff;padding:28px;border-radius:10px;text-align:center;max-width:340px;box-shadow:0 10px 30px rgba(0,0,0,.28)}.modal-content h2{color:#b91c1c;margin-bottom:10px}.modal-content p{color:#64748b;margin-bottom:18px}.hidden{display:none}
     @media (max-width:980px){.problem-list{grid-template-columns:1fr}.polygon-row{grid-template-columns:260px minmax(0,1fr)}}
@@ -154,28 +154,54 @@
     function point(cx,cy,r,angle){const rad=angle*Math.PI/180;return{x:cx+r*Math.cos(rad),y:cy+r*Math.sin(rad)}}
     function regularPoints(n,cx=135,cy=111,r=68){return Array.from({length:n},(_,i)=>point(cx,cy,r,-90+i*360/n))}
     function pointsAttr(points){return points.map(p=>`${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}
-    function label(text,x,y,cls='angle-label'){return `<text class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle">${text}</text>`}
+    function label(text,x,y,cls='angle-label'){return `<text class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" dominant-baseline="middle">${text}</text>`}
     function vertexLabel(text,vertex,cx=135,cy=111,scale=.32,cls='angle-label'){return label(text,vertex.x+(cx-vertex.x)*scale,vertex.y+(cy-vertex.y)*scale+4,cls)}
     function line(a,b,cls='angle-ray'){return `<line class="${cls}" x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}"></line>`}
     function unit(v){const len=Math.hypot(v.x,v.y)||1;return{x:v.x/len,y:v.y/len}}
     function add(a,b,k=1){return{x:a.x+b.x*k,y:a.y+b.y*k}}
-    function arcAt(vertex,rayA,rayB,r=22,cls='angle-arc'){const a=add(vertex,unit({x:rayA.x-vertex.x,y:rayA.y-vertex.y}),r),b=add(vertex,unit({x:rayB.x-vertex.x,y:rayB.y-vertex.y}),r);return `<path class="${cls}" d="M ${a.x.toFixed(1)} ${a.y.toFixed(1)} A ${r} ${r} 0 0 1 ${b.x.toFixed(1)} ${b.y.toFixed(1)}"></path>`}
-    function regularPolygonSvg(n,angleText='',mode='interior'){
-      const pts=regularPoints(n);
+    function angleGeometry(vertex,rayA,rayB){
+      const u=unit({x:rayA.x-vertex.x,y:rayA.y-vertex.y}),v=unit({x:rayB.x-vertex.x,y:rayB.y-vertex.y});
+      return {u,v,bisector:unit({x:u.x+v.x,y:u.y+v.y}),sweep:u.x*v.y-u.y*v.x>=0?1:0};
+    }
+    function arcAt(vertex,rayA,rayB,r=17,cls='angle-arc'){
+      const g=angleGeometry(vertex,rayA,rayB),a=add(vertex,g.u,r),b=add(vertex,g.v,r);
+      return `<path class="${cls}" d="M ${a.x.toFixed(1)} ${a.y.toFixed(1)} A ${r} ${r} 0 0 ${g.sweep} ${b.x.toFixed(1)} ${b.y.toFixed(1)}"></path>`;
+    }
+    function angleAnnotation(text,vertex,rayA,rayB,exterior=false,boundary=null){
+      const g=angleGeometry(vertex,rayA,rayB),plain=cleanText(text),expression=plain.includes('x')&&plain.length>1;
+      const edge=Math.min(Math.hypot(rayA.x-vertex.x,rayA.y-vertex.y),Math.hypot(rayB.x-vertex.x,rayB.y-vertex.y)),radius=Math.min(17,edge*.3);
+      // Keep text beyond the arc, along the actual angle bisector.
+      let distance=exterior?(expression?49:37):(expression?32:29),at=add(vertex,g.bisector,distance);
+      if(boundary){
+        const inside=p=>{let yes=false;for(let i=0,j=boundary.length-1;i<boundary.length;j=i++){
+          const a=boundary[i],b=boundary[j];if((a.y>p.y)!==(b.y>p.y)&&p.x<(b.x-a.x)*(p.y-a.y)/(b.y-a.y)+a.x)yes=!yes;
+        }return yes;};
+        const halfWidth=plain.length*(expression?11:11.5)*.29+2,halfHeight=8;
+        for(let step=0;step<20;step++){
+          if([-1,1].every(dx=>[-1,1].every(dy=>inside({x:at.x+dx*halfWidth,y:at.y+dy*halfHeight}))))break;
+          distance+=2;at=add(vertex,g.bisector,distance);
+        }
+      }
+      return arcAt(vertex,rayA,rayB,radius,exterior?'turn-arc':'angle-arc')+label(text,at.x,at.y,'angle-label'+(plain.includes('x')?' unknown-label':'')+(expression?' expression-label':''));
+    }
+    let polygonDiagramIndex=0;
+    function regularPolygonSvg(n,angleText='',mode='interior',interiorText=''){
+      const rotation=[0,12,-12,24][polygonDiagramIndex++%4],pts=regularPoints(n,135,116,78).map(p=>{
+        const a=rotation*Math.PI/180,x=p.x-135,y=p.y-116;return{x:135+x*Math.cos(a)-y*Math.sin(a),y:116+x*Math.sin(a)+y*Math.cos(a)};
+      });
       let inner=`<polygon class="polygon-outline" points="${pointsAttr(pts)}"></polygon>`;
       if(mode==='triangles'){
         const top=pts[0];
         for(let i=2;i<n-1;i++)inner+=line(top,pts[i],'split-line');
-        inner+=label(`${n - 2} triangles`,135,113,'side-label');
+        inner+=label(`${n - 2} triangles`,135,120,'side-label');
       }
       if(angleText){
         const v=pts[0],prev=pts[n-1],next=pts[1];
         if(mode==='exterior'||mode==='sides'){
-          const ext=add(v,unit({x:v.x-prev.x,y:v.y-prev.y}),45);
-          inner+=line(v,ext,'extension-line')+arcAt(v,ext,next,22,'turn-arc')+label(angleText,v.x+38,v.y+20,angleText==='x'?'angle-label unknown-label':'angle-label');
-        }else{
-          inner+=arcAt(v,prev,next,20,'angle-arc')+vertexLabel(angleText,v,135,111,.28,angleText==='x'?'angle-label unknown-label':'angle-label');
-        }
+          const ext=add(v,unit({x:v.x-prev.x,y:v.y-prev.y}),48);
+          inner+=line(v,ext,'extension-line')+angleAnnotation(angleText,v,ext,next,true);
+          if(interiorText)inner+=angleAnnotation(interiorText,v,prev,next);
+        }else inner+=angleAnnotation(angleText,v,prev,next);
       }
       return svg(inner);
     }
@@ -184,9 +210,9 @@
       return [{x:61,y:164},{x:45,y:97},{x:88,y:43},{x:166,y:38},{x:223,y:90},{x:210,y:164}];
     }
     function irregularSvg(labels){
-      const pts=irregularPoints(labels.length),cx=135,cy=111;
+      const cx=135,cy=111,pts=irregularPoints(labels.length).map(p=>({x:cx+(p.x-cx)*1.1,y:cy+(p.y-cy)*1.1}));
       let inner=`<polygon class="polygon-outline" points="${pointsAttr(pts)}"></polygon>`;
-      pts.forEach((p,i)=>{inner+=vertexLabel(labels[i],p,cx,cy,.28,labels[i]==='x'||labels[i].includes('x')?'angle-label unknown-label':'angle-label')});
+      pts.forEach((p,i)=>{inner+=angleAnnotation(labels[i],p,pts[(i+pts.length-1)%pts.length],pts[(i+1)%pts.length],false,pts)});
       return svg(inner);
     }
     function numberOptions(){return [5,6,8,9,10,12]}
@@ -330,7 +356,7 @@
       const d=regularData(choice([5,6,8,9,10])),x=randInt(10,20),a=choice([3,4,5]),c=1;
       const b=d.interior-a*x,dd=d.exterior-c*x;
       const interior=expr(a,b),exterior=expr(c,dd),intPlain=exprPlain(a,b),extPlain=exprPlain(c,dd);
-      return problemShell(`In a regular polygon, one interior angle is ${interior} and the exterior angle at the same vertex is ${exterior}. Find x and the number of sides.`,regularPolygonSvg(d.n,exterior,'exterior'),`x = ${x}, ${d.n} sides`,[
+      return problemShell(`In a regular polygon, one interior angle is ${interior} and the exterior angle at the same vertex is ${exterior}. Find x and the number of sides.`,regularPolygonSvg(d.n,exterior,'exterior',interior),`x = ${x}, ${d.n} sides`,[
         `At one vertex, interior angle + exterior angle = 180&deg;.`,
         `(${intPlain}) + (${extPlain}) = 180`,
         `${a+c}x + ${b+dd} = 180`,

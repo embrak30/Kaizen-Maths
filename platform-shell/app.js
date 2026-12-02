@@ -1264,7 +1264,7 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-based polygon angle practice covering interior angle sums, exterior angles, regular polygons, sides from angles, and algebraic polygon problems.",
     tags: ["geometry", "polygons", "interior angles", "exterior angles", "regular polygons", "irregular polygons", "angle sum", "algebra", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/polygons-angles/index.html?v=polygons-angles-1",
+    toolPath: "tools/polygons-angles/index.html?v=polygons-angles-2",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on interior angle sums, exterior angle sums, and missing interior angles in irregular polygons.",
