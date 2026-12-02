@@ -12304,7 +12304,6 @@ function homepageVideoPanelHtml() {
         <div class="button-row">
           <a class="button primary" href="#/kaizen-university">Certification Pathway</a>
           <a class="button" href="#/how-to-use-this-site">Open Site Guide</a>
-          <a class="marketing-secondary-link" href="https://www.youtube.com/channel/UCYVeEP4k1ognbmXuxNZMJGA" target="_blank" rel="noopener noreferrer">Kaizen Maths Academy on YouTube</a>
         </div>
       </div>
       ${window.KaizenMarketing.proofHtml({externalMention:window.KaizenMarketingProof?.externalMention})}
