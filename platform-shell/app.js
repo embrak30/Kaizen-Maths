@@ -1012,7 +1012,7 @@ const tools = [
     status: "Imported",
     description: "Generate scale drawing and similarity practice covering map scales, similar shapes, similar triangles, perimeter ratios, area ratios, and volume ratios.",
     tags: ["geometry", "scale drawing", "map scale", "similar shapes", "similar triangles", "scale factor", "area ratio", "volume ratio", "perimeter ratio"],
-    toolPath: "tools/scale-drawing-similar-shapes/index.html?v=scale-similar-1",
+    toolPath: "tools/scale-drawing-similar-shapes/index.html?v=scale-similar-2",
     imported: true,
     teacherNotes: [
       "Level 1 covers scale drawings and map scale problems with unit conversion.",

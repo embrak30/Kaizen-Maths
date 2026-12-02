@@ -18,6 +18,8 @@
     .problem-item{background:#f8fafc;border-left:4px solid #1d4ed8;border-radius:7px;padding:10px 11px;display:flex;flex-direction:column;gap:8px;min-height:250px}.problem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.problem-left{display:flex;gap:10px;align-items:flex-start;min-width:0}.problem-number{background:#1d4ed8;color:#fff;min-width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:850}.problem-type{background:#dbeafe;color:#1e3a8a;border-radius:999px;padding:5px 9px;font-size:.76em;font-weight:850;display:inline-flex;margin-bottom:5px}.question-text{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:1.08em;color:#14213d;font-weight:650;line-height:1.35;overflow-wrap:anywhere}.question-text .word{font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;font-size:.88em;font-weight:700;color:#334155}.diagram-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:10px;align-items:center}.shape-diagram{width:220px;height:142px;background:#fff;border:1px solid #d7e3f0;border-radius:6px;padding:4px}.shape-diagram svg{width:100%;height:100%;display:block;overflow:visible}.shape-outline{fill:none;stroke:#111827;stroke-width:2.4;stroke-linejoin:round}.shape-line{stroke:#111827;stroke-width:2.2;stroke-linecap:round}.dash-line{stroke:#111827;stroke-width:2;stroke-dasharray:5 4}.shape-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:12px;fill:#111827;font-weight:750;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.measure-label{font-size:10px;font-weight:700;stroke-width:3.5px}.shape-title{font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;font-size:11px;fill:#334155;font-weight:800}.unknown-label{fill:#6d28d9;font-style:italic;font-weight:850}.problem-answer{background:#2f855a;color:#fff;padding:7px 11px;border-radius:999px;font-weight:850;display:none;white-space:nowrap;font-size:.92em}.problem-answer.visible{display:block}.steps-section{display:none;margin-top:auto;padding:10px;background:#eff6ff;border-left:3px solid #1d4ed8;border-radius:6px}.steps-section.visible{display:block}.answer-label{font-weight:850;color:#1d4ed8;margin-bottom:6px}.solution-steps{line-height:1.45;font-size:.96em}.step{margin:5px 0;color:#14213d}.step-equation{margin:6px 0;text-align:center;font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:800;color:#6d28d9;background:#fff;border:1px solid #dbeafe;border-radius:5px;padding:7px}.final-answer{margin-top:8px;text-align:center;background:#2f855a;color:#fff;border-radius:6px;padding:8px;font-weight:850}.timer-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;z-index:1100}.modal-content{background:#fff;padding:28px;border-radius:10px;text-align:center;max-width:340px;box-shadow:0 10px 30px rgba(0,0,0,.28)}.modal-content h2{color:#d92d20;margin-bottom:10px}.modal-content p{color:#667085;margin-bottom:18px}.hidden{display:none}
     @media (max-width:900px){.problem-list{grid-template-columns:1fr}.diagram-row{grid-template-columns:210px minmax(0,1fr)}.shape-diagram{width:210px;height:136px}}
     @media (max-width:650px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.problem-header{flex-direction:column}.diagram-row{grid-template-columns:1fr}.shape-diagram{width:100%;height:150px}.problem-answer{white-space:normal}.question-text{font-size:1.02em}}
+    .diagram-row{grid-template-columns:1fr;gap:8px}.shape-diagram{width:100%;height:210px;padding:6px}.shape-label{font-size:15px}.measure-label{font-size:12px}.shape-title{font-size:12px}.problem-left{width:100%}.problem-left>div:last-child{flex:1;min-width:0}.problem-header{flex-wrap:wrap}.problem-answer{margin-left:40px}.shape-diagram svg{overflow:hidden}
+    @media(max-width:900px){.diagram-row{grid-template-columns:1fr}.shape-diagram{width:100%;height:210px}}
   </style>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
@@ -143,41 +145,73 @@
     }
 
     function rectanglesDiagram(aW,aH,bW,bH,unknown=''){
-      const bw=64,bh=46,cw=92,ch=66;
-      return `<div class="shape-diagram"><svg viewBox="0 0 220 142" role="img" aria-label="Similar rectangles">
-        <text class="shape-title" x="55" y="17" text-anchor="middle">Shape A</text>
-        <rect class="shape-outline" x="24" y="37" width="${bw}" height="${bh}"/>
-        <text class="shape-label measure-label" x="${24+bw/2}" y="94" text-anchor="middle">${aW}</text>
-        <text class="shape-label measure-label" x="30" y="${37+bh/2+3}" text-anchor="start">${aH}</text>
-        <text class="shape-title" x="162" y="17" text-anchor="middle">Shape B</text>
-        <rect class="shape-outline" x="126" y="28" width="${cw}" height="${ch}"/>
-        <text class="shape-label measure-label ${unknown==='width'?'unknown-label':''}" x="${126+cw/2}" y="106" text-anchor="middle">${bW}</text>
-        <text class="shape-label measure-label ${unknown==='height'?'unknown-label':''}" x="212" y="${28+ch/2+3}" text-anchor="end">${bH}</text>
-      </svg></div>`;
+      const tall=Math.random()<.5,w=tall?66:110,h=tall?104:62,small=.72;
+      const rect=(cx,cy,width,height,labelW,labelH,colour)=>{
+        const area=String(labelW).includes('²');
+        return `<rect x="${cx-width/2}" y="${cy-height/2}" width="${width}" height="${height}" fill="${colour}" fill-opacity=".13" stroke="${colour}" stroke-width="2.5"/>
+          ${diagramLabel(cx,area?cy:cy+height/2+19,labelW,String(labelW).includes('x')?'unknown-label':'')}
+          ${diagramLabel(cx-width/2-24,cy,labelH,String(labelH).includes('x')?'unknown-label':'')}`;
+      };
+      return `<div class="shape-diagram"><svg viewBox="0 0 360 220" role="img" aria-label="Similar rectangles with corresponding measurements">
+        <text class="shape-title" x="95" y="20" text-anchor="middle">Shape A</text><text class="shape-title" x="265" y="20" text-anchor="middle">Shape B</text>
+        ${rect(95,108,w*small,h*small,aW,aH,'#2563eb')}${rect(265,108,w,h,bW,bH,'#0f766e')}
+        <text class="shape-title" x="180" y="212" text-anchor="middle">Not drawn to scale</text></svg></div>`;
     }
 
+    // Geometry and labels share the same transform, preserving correspondence.
+    function diagramLabel(x,y,text,extra=''){
+      return text?`<text class="shape-label ${extra}" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${text}</text>`:'';
+    }
+    function trianglePoints(cx,cy,size,angle,variant){
+      const forms=[[[ -0.5,.34],[.5,.34],[-.25,-.48]], [[-.5,.3],[.5,.3],[.15,-.5]], [[-.5,.28],[.5,.28],[-.5,-.48]]];
+      const rad=angle*Math.PI/180;
+      return forms[variant].map(([x,y])=>[cx+size*(x*Math.cos(rad)-y*Math.sin(rad)),cy+size*(x*Math.sin(rad)+y*Math.cos(rad))]);
+    }
+    function triangleSvg(points,labels,colour){
+      const centre=points.reduce((a,p)=>[a[0]+p[0]/3,a[1]+p[1]/3],[0,0]);
+      let out=`<polygon points="${points.map(p=>p.join(',')).join(' ')}" fill="${colour}" fill-opacity=".14" stroke="${colour}" stroke-width="2.5"/>`;
+      [[0,1],[0,2]].forEach(([i,j],k)=>{
+        const mid=[(points[i][0]+points[j][0])/2,(points[i][1]+points[j][1])/2],dx=mid[0]-centre[0],dy=mid[1]-centre[1],len=Math.hypot(dx,dy);
+        out+=diagramLabel(mid[0]+dx/len*20,mid[1]+dy/len*20,labels[k],String(labels[k]).includes('x')?'unknown-label':'');
+      });return out;
+    }
+    let triangleDiagramIndex=0;
     function trianglesDiagram(a1,a2,b1,b2,unknown=''){
-      return `<div class="shape-diagram"><svg viewBox="0 0 220 142" role="img" aria-label="Similar triangles">
-        <text class="shape-title" x="56" y="16" text-anchor="middle">Triangle A</text>
-        <polygon class="shape-outline" points="20,104 96,104 38,36"/>
-        <text class="shape-label measure-label" x="58" y="116" text-anchor="middle">${a1}</text>
-        <text class="shape-label measure-label" x="40" y="70" text-anchor="start">${a2}</text>
-        <text class="shape-title" x="162" y="16" text-anchor="middle">Triangle B</text>
-        <polygon class="shape-outline" points="122,108 212,108 144,26"/>
-        <text class="shape-label measure-label ${unknown==='base'?'unknown-label':''}" x="167" y="120" text-anchor="middle">${b1}</text>
-        <text class="shape-label measure-label ${unknown==='side'?'unknown-label':''}" x="144" y="70" text-anchor="start">${b2}</text>
-      </svg></div>`;
+      const index=triangleDiagramIndex++,variant=index%3,angle=[-20,0,20,160,180][index%5];
+      const A=trianglePoints(86,112,95,angle,variant),B=trianglePoints(260,112,125,angle+choice([0,0,180]),variant);
+      return `<div class="shape-diagram"><svg viewBox="0 0 360 220" role="img" aria-label="Similar triangles with corresponding side labels">
+        <text class="shape-title" x="86" y="20" text-anchor="middle">Triangle A</text><text class="shape-title" x="260" y="20" text-anchor="middle">Triangle B</text>
+        ${triangleSvg(A,[a1,a2],'#2563eb')}${triangleSvg(B,[b1,b2],'#0f766e')}
+        <text class="shape-title" x="180" y="211" text-anchor="middle">Not drawn to scale</text></svg></div>`;
     }
-
-    function nestedTriangleDiagram(wholeBase,smallBase,wholeSide,smallSide){
-      return `<div class="shape-diagram"><svg viewBox="0 0 220 142" role="img" aria-label="Nested similar triangles">
-        <polygon class="shape-outline" points="24,112 198,112 64,26"/>
-        <line class="shape-line" x1="64" y1="74" x2="138" y2="74"/>
-        <text class="shape-label measure-label" x="111" y="124" text-anchor="middle">${wholeBase}</text>
-        <text class="shape-label measure-label" x="52" y="74" text-anchor="start">${wholeSide}</text>
-        <text class="shape-label measure-label" x="101" y="68" text-anchor="middle">${smallBase}</text>
-        <text class="shape-label measure-label unknown-label" x="76" y="50" text-anchor="middle">${smallSide}</text>
-      </svg></div>`;
+    function nestedTriangleDiagram(wholeBase,smallBase,wholeSide,smallSide,ratio=.5){
+      const flipped=Math.random()<.5,apex=[flipped?242:118,36],left=[68,175],right=[292,175];
+      const cut=p=>[apex[0]+ratio*(p[0]-apex[0]),apex[1]+ratio*(p[1]-apex[1])],L=cut(left),R=cut(right);
+      return `<div class="shape-diagram"><svg viewBox="0 0 360 220" role="img" aria-label="Nested similar triangles with parallel bases">
+        <polygon points="${apex} ${left} ${right}" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+        <polygon points="${apex} ${L} ${R}" fill="#99f6e4" fill-opacity=".7" stroke="#0f766e" stroke-width="2.5"/>
+        ${diagramLabel(180,195,wholeBase)}${diagramLabel((L[0]+R[0])/2,L[1]+15,smallBase)}
+        ${diagramLabel((apex[0]+left[0])/2-38,(apex[1]+left[1])/2+25,wholeSide)}
+        ${diagramLabel((apex[0]+L[0])/2+26,(apex[1]+L[1])/2,smallSide,'unknown-label')}
+        <path d="M174 171l6 4-6 4 M${(L[0]+R[0])/2-6} ${L[1]-4}l6 4-6 4" fill="none" stroke="#14213d" stroke-width="2"/>
+        </svg></div>`;
+    }
+    function solidsDiagram(a,b,volume){
+      const mirror=Math.random()<.5?-1:1;
+      const block=(cx,cy,w,h,depth,colour)=>{
+        const x=cx-w/2,y=cy-h/2,dx=mirror*depth,dy=-depth*.55;
+        return `<g stroke="${colour}" stroke-width="2" stroke-linejoin="round">
+          <path d="M${x} ${y}h${w}v${h}h${-w}Z" fill="${colour}" fill-opacity=".16"/>
+          <path d="M${x} ${y}l${dx} ${dy}h${w}l${-dx} ${-dy}Z" fill="${colour}" fill-opacity=".3"/>
+          <path d="M${mirror>0?x+w:x} ${y}l${dx} ${dy}v${h}l${-dx} ${-dy}Z" fill="${colour}" fill-opacity=".45"/></g>`;
+      };
+      const factor=choice([.65,.75,.8]),w=choice([76,90]),h=choice([60,78]),depth=24;
+      return `<div class="shape-diagram"><svg viewBox="0 0 360 220" role="img" aria-label="Two similar three-dimensional cuboids, smaller volume ${volume} cubic centimetres and unknown larger volume">
+        <text class="shape-title" x="85" y="20" text-anchor="middle">Solid A</text><text class="shape-title" x="260" y="20" text-anchor="middle">Solid B</text>
+        ${block(85,106,w*factor,h*factor,depth*factor,'#2563eb')}${block(260,106,w,h,depth,'#0f766e')}
+        ${diagramLabel(85,165,`V = ${volume} cm³`)}${diagramLabel(260,165,'V = ? cm³','unknown-label')}
+        <text class="shape-title" x="180" y="193" text-anchor="middle">Length ratio A : B = ${a} : ${b}</text>
+        <text class="shape-title" x="180" y="213" text-anchor="middle">Not drawn to scale</text></svg></div>`;
     }
 
     function genDrawingFromActual(){
@@ -277,7 +311,7 @@
 
     function genSimilarTrianglesNested(){
       const factor=choice([2,3,4]),smallBase=choice([4,5,6]),smallSide=choice([5,7,8]),wholeBase=smallBase*factor,wholeSide=smallSide*factor;
-      return problem(`The line inside the triangle is parallel to the base, so the small triangle is similar to the whole triangle. Find x.`,nestedTriangleDiagram(`${wholeBase} cm`,`${smallBase} cm`,`${wholeSide} cm`,'x cm'),`${smallSide} cm`,[
+      return problem(`The line inside the triangle is parallel to the base, so the small triangle is similar to the whole triangle. Find x.`,nestedTriangleDiagram(`${wholeBase} cm`,`${smallBase} cm`,`${wholeSide} cm`,'x cm',1/factor),`${smallSide} cm`,[
         `The parallel line creates two similar triangles.`,
         `Scale factor from the small triangle to the whole triangle = whole base ÷ small base.`,
         `Scale factor = ${wholeBase} ÷ ${smallBase} = ${factor}.`,
@@ -318,7 +352,7 @@
 
     function genVolumeRatio(){
       const m=choice([2,3,4]),n=m+choice([1,2,3]),[a,b]=simplifyRatio(m,n),volumeA=a*a*a*choice([2,3,4]),volumeB=volumeA*b*b*b/(a*a*a);
-      return problem(`Two similar solids have length ratio ${a}:${b}. The smaller solid has volume ${volumeA} cm³. Find the volume of the larger solid.`,lineDiagram('Length ratio',`${a}:${b}`,'Volume ratio','?'),`${volumeB} cm³`,[
+      return problem(`Two similar solids have length ratio ${a}:${b}. The smaller solid has volume ${volumeA} cm³. Find the volume of the larger solid.`,solidsDiagram(a,b,volumeA),`${volumeB} cm³`,[
         `Volume ratio is the cube of the length ratio.`,
         `Length ratio = ${a}:${b}.`,
         `Volume ratio = ${a}³:${b}³ = ${a*a*a}:${b*b*b}.`,
