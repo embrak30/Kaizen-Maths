@@ -21,7 +21,7 @@
     .problems-section{min-height:530px;padding:12px 18px 18px}.problem-set-header{display:none;margin-bottom:8px;padding:8px 14px;border-radius:6px;background:#0f766e;color:#fff;text-align:center;font-size:1.08em;font-weight:850}.problem-set-header.visible{display:block}.set-instruction{display:none;margin:0 0 10px;padding:8px 14px;border:1px solid #99f6e4;border-radius:6px;background:#ecfdf5;color:#134e4a;text-align:center;font-weight:800}.set-instruction.visible{display:block}
     .problem-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none}.problem-item{display:flex;flex-direction:column;gap:9px;min-height:294px;padding:10px;border-left:4px solid #0f766e;border-radius:7px;background:#f8fafc}.problem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.problem-left{display:flex;align-items:flex-start;gap:10px;min-width:0}.problem-number{display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:50%;background:#0f766e;color:#fff;font-weight:850}
     .proof-row{display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;align-items:center}.diagram-wrap{width:260px;background:#fff;border:1px solid #d7e3f0;border-radius:6px;padding:4px}.diagram-wrap svg{width:100%;height:auto;display:block}.question-text{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:1.08em;line-height:1.36;color:#111827;font-weight:520}.diagram-note{font-size:10px;fill:#64748b;font-family:"Segoe UI",Tahoma,sans-serif}
-    .geo-line,.geo-dash,.geo-shape,.geo-arc,.geo-ray,.geo-tick,.geo-arrow{fill:none;stroke:#111827;stroke-linecap:round;stroke-linejoin:round}.geo-line,.geo-shape{stroke-width:2.2}.geo-dash{stroke-width:1.7;stroke-dasharray:6 5}.geo-ray{stroke-width:2}.geo-arc{stroke-width:1.45}.geo-tick{stroke-width:2}.geo-arrow{stroke-width:1.8}.geo-point{fill:#111827}.geo-fill{fill:#fff;stroke:#111827;stroke-width:2.2;stroke-linejoin:round}.angle-label,.point-label,.side-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.angle-label{font-size:13px;font-weight:850}.unknown-label{font-size:18px;font-style:italic;font-weight:900}.point-label{font-size:12px;font-weight:850}.side-label{font-size:12px;font-weight:850}
+    .geo-line,.geo-dash,.geo-shape,.geo-arc,.geo-ray,.geo-tick,.geo-arrow{fill:none;stroke:#111827;stroke-linecap:round;stroke-linejoin:round}.geo-line,.geo-shape{stroke-width:2.2}.geo-dash{stroke-width:1.7;stroke-dasharray:6 5}.geo-ray{stroke-width:2}.geo-arc{stroke-width:1.45}.geo-tick{stroke-width:2}.geo-arrow{stroke-width:1.8}.geo-point{fill:#111827}.geo-fill{fill:#fff;stroke:#111827;stroke-width:2.2;stroke-linejoin:round}.angle-label,.point-label,.side-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}.angle-label{font-size:12px;font-weight:650}.unknown-label{font-size:14px;font-style:italic;font-weight:900}.point-label{font-size:12px;font-weight:850}.side-label{font-size:12px;font-weight:850}
     .proof-table{width:100%;border-collapse:collapse;margin:6px 0;background:#fff;font-size:.94em}.proof-table th,.proof-table td{border:1px solid #cbd5e1;padding:7px 8px;vertical-align:top;text-align:left}.proof-table th{background:#e6fffb;color:#134e4a;font-weight:850}.proof-table td:first-child{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:550}
     .problem-answer{display:none;max-width:42%;padding:7px 11px;border-radius:999px;background:#15803d;color:#fff;font-size:.92em;font-weight:850;line-height:1.35;text-align:center}.problem-answer.visible{display:block}.steps-section{display:none;margin-top:auto;padding:10px;border-left:3px solid #2563eb;border-radius:6px;background:#eff6ff}.steps-section.visible{display:block}.answer-label{margin-bottom:6px;color:#2563eb;font-weight:850}.solution-steps{line-height:1.45;font-size:.96em}.step{margin:6px 0;color:#111827}.step-equation{margin:6px 0;padding:6px;border:1px solid #bfdbfe;border-radius:5px;background:#fff;color:#134e4a;text-align:center;font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:650}.final-answer{margin-top:8px;padding:8px;border-radius:6px;background:#15803d;color:#fff;text-align:center;font-weight:850}
     .timer-modal{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7)}.modal-content{max-width:340px;padding:28px;border-radius:10px;background:#fff;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.28)}.modal-content h2{margin-bottom:10px;color:#b91c1c}.modal-content p{margin-bottom:18px;color:#64748b}.hidden{display:none!important}
@@ -171,10 +171,13 @@
     function problemShell(prompt,diagram,answer,steps){return{equation:`<div class="proof-row"><div class="diagram-wrap">${diagram}</div><div class="question-text">${prompt}</div></div>`,question:cleanText(prompt),answer,steps,instruction:setInstructions[currentType]||"Complete each proof.",instructionText:setInstructions[currentType]||"Complete each proof.",typeLabel:typeDisplayNames[currentType]||"Formal Geometric Proof"}}
 
     function parallelDiagram(a=62,b=62,showX=false){
-      const A=pt(42,70),B=pt(224,70),C=pt(38,154),D=pt(220,154),E=pt(86,32),F=pt(178,188);
-      const arrow1=`<path class="geo-arrow" d="M 118 66 l8 4 l-8 4"></path><path class="geo-arrow" d="M 142 66 l8 4 l-8 4"></path>`;
-      const arrow2=`<path class="geo-arrow" d="M 114 150 l8 4 l-8 4"></path><path class="geo-arrow" d="M 138 150 l8 4 l-8 4"></path>`;
-      return svg(line(A,B)+line(C,D)+line(E,F,"geo-ray")+arrow1+arrow2+arc(103,70,18,196,240)+arc(147,154,18,16,60)+label(deg(a),95,61)+label(showX?"x":deg(b),162,151,showX?"angle-label unknown-label":"angle-label")+label("l",34,73,"side-label")+label("m",30,157,"side-label")+dot("A",pt(103,70),-15,-9)+dot("B",pt(147,154),8,18));
+      const rad=a*Math.PI/180,U=pt(135,70),V=pt(135+84/Math.tan(rad),154),direction=pt(Math.cos(rad),Math.sin(rad));
+      const E=pt(U.x-44*direction.x,U.y-44*direction.y),F=pt(V.x+38*direction.x,V.y+38*direction.y);
+      const first=polar(U.x,U.y,38,a/2),second=polar(V.x,V.y,38,180+a/2);
+      return svg(line(pt(32,70),pt(238,70))+line(pt(32,154),pt(238,154))+line(E,F,"geo-ray")+
+        `<path class="geo-arrow" d="M 58 66 l8 4 l-8 4 M 58 150 l8 4 l-8 4"></path>`+
+        arc(U.x,U.y,16,0,a)+arc(V.x,V.y,16,180,180+a)+label(deg(a),first.x,first.y)+label(showX?"x":deg(b),second.x,second.y,showX?"angle-label unknown-label":"angle-label")+
+        label("l",22,73,"side-label")+label("m",22,157,"side-label")+dot("A",U,-18,-12)+dot("B",V,10,20));
     }
 
     function isoscelesDiagram(value=48,showX=false){
@@ -216,8 +219,11 @@
     }
 
     function similarityDiagram(){
-      const A=pt(55,165),B=pt(118,72),C=pt(181,165),D=pt(188,165),E=pt(225,106),F=pt(260,165);
-      return svg(poly([A,B,C])+poly([D,E,F])+arc(A.x,A.y,18,305,350)+arc(D.x,D.y,15,303,350)+arc(C.x,C.y,18,190,235)+arc(F.x,F.y,15,190,235)+label("48&deg;",78,151)+label("48&deg;",202,153)+label("67&deg;",158,151)+label("67&deg;",247,153)+dot("A",A,-17,14)+dot("B",B,-5,-12)+dot("C",C,8,14)+dot("D",D,-4,18)+dot("E",E,-3,-12)+dot("F",F,8,14));
+      const A=pt(32,174),B=pt(96,58),C=pt(150,174),D=pt(200,174),E=pt(242,100),F=pt(280,174);
+      return `<svg viewBox="0 0 320 230" role="img" aria-label="Geometric proof diagram">`+poly([A,B,C])+poly([D,E,F])+
+        arc(A.x,A.y,16,300,350)+arc(D.x,D.y,14,300,350)+arc(C.x,C.y,16,190,240)+arc(F.x,F.y,14,190,240)+
+        label("48&deg;",58,155)+label("48&deg;",221,154)+label("67&deg;",128,155)+label("67&deg;",261,154)+
+        dot("A",A,-15,18)+dot("B",B,-4,-12)+dot("C",C,7,18)+dot("D",D,-10,18)+dot("E",E,-4,-12)+dot("F",F,7,18)+`</svg>`;
     }
 
     function genReasonParallel(){

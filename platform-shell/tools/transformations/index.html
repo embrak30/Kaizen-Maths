@@ -337,7 +337,7 @@
       return `<line class="line-marker" x1="${toSvgX(GRID_MIN)}" y1="${toSvgY(GRID_MIN)}" x2="${toSvgX(GRID_MAX)}" y2="${toSvgY(GRID_MAX)}" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"></line><text class="line-label" x="${toSvgX(3.8)}" y="${toSvgY(3.25)}" font-size="12" font-weight="800" fill="#9a3412" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">${lineText(line)}</text>`;
     }
     function centreSvg(c,label){
-      return `<circle class="centre-dot" cx="${toSvgX(c.x)}" cy="${toSvgY(c.y)}" r="4" fill="#c2410c" stroke="#fff" stroke-width="2"></circle><text class="centre-label" x="${toSvgX(c.x)+7}" y="${toSvgY(c.y)-7}" font-size="12" font-weight="850" fill="#9a3412" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">${label}${pointText(c)}</text>`;
+      return `<circle class="centre-dot" cx="${toSvgX(c.x)}" cy="${toSvgY(c.y)}" r="4" fill="#c2410c" stroke="#fff" stroke-width="2"></circle><text class="centre-label" x="${SVG_SIZE-MARGIN}" y="18" text-anchor="end" font-size="12" font-weight="850" fill="#9a3412" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Centre ${label}${pointText(c)}</text>`;
     }
 
     function coordsTable(original,image,ruleLabel){

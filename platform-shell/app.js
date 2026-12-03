@@ -1045,7 +1045,7 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-based practice for triangle perimeter and area using right triangles, internal altitudes, external altitudes, and reverse area problems.",
     tags: ["geometry", "area", "triangles", "perimeter", "altitude", "height", "compound measure"],
-    toolPath: "tools/area-triangles/index.html?v=area-triangles-1",
+    toolPath: "tools/area-triangles/index.html?v=geometry-clarity-2",
     imported: true,
     teacherNotes: [
       "Level 1 warms up with perimeter and right-triangle area using base and height.",
@@ -1118,7 +1118,7 @@ const tools = [
     status: "Imported",
     description: "Generate coordinate-grid transformation practice for translations, reflections, rotations, enlargements, describing transformations, and combined transformations.",
     tags: ["geometry", "transformations", "translation", "reflection", "rotation", "enlargement", "coordinate grid", "vectors", "scale factor"],
-    toolPath: "tools/transformations/index.html?v=transformations-2",
+    toolPath: "tools/transformations/index.html?v=geometry-clarity-2",
     imported: true,
     teacherNotes: [
       "Level 1 covers translations and reflections using coordinate rules and mirror lines.",
@@ -1137,7 +1137,7 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-led loci and construction practice covering perpendicular bisectors, angle bisectors, fixed-distance loci, equidistant loci, construction arcs, and region problems.",
     tags: ["geometry", "loci", "constructions", "perpendicular bisector", "angle bisector", "compass", "straightedge", "equidistant", "fixed distance", "regions", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/loci-constructions/index.html?v=loci-constructions-1",
+    toolPath: "tools/loci-constructions/index.html?v=geometry-clarity-2",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on standard ruler-and-compass constructions, including perpendicular bisectors, angle bisectors, perpendiculars, and SSS triangles.",
@@ -1296,7 +1296,7 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-based circle theorem practice for angles at the centre and circumference, semicircles, same-segment angles, cyclic quadrilaterals, tangents, alternate segments, algebra, and proof-style reasoning.",
     tags: ["geometry", "circle theorems", "circles", "angles", "cyclic quadrilateral", "tangent", "alternate segment theorem", "semicircle", "same segment", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/circle-theorems/index.html?v=circle-theorems-2",
+    toolPath: "tools/circle-theorems/index.html?v=geometry-clarity-2",
     imported: true,
     teacherNotes: [
       "Level 1 isolates the core circle theorems one at a time.",
@@ -1314,7 +1314,7 @@ const tools = [
     status: "Imported",
     description: "Generate formal geometry proof practice using statement-reason tables, theorem chains, parallel-line reasoning, triangle congruence, similarity, circle theorems, and proof-style justification.",
     tags: ["geometry", "proof", "formal proof", "statement reason", "theorem chains", "parallel lines", "congruence", "similarity", "circle theorems", "angle facts", "GCSE", "IGCSE", "CSEC", "Common Core", "Geometry"],
-    toolPath: "tools/formal-geometric-proof/index.html?v=formal-proof-1",
+    toolPath: "tools/formal-geometric-proof/index.html?v=geometry-clarity-2",
     imported: true,
     teacherNotes: [
       "Level 1 asks students to identify the correct theorem or reason from a diagram.",

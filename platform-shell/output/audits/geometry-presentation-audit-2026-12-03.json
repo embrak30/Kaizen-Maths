@@ -1,0 +1,2117 @@
+{
+  "date": "2026-12-03",
+  "scope": "Local checkout; 22 standard Geometry Practice Generators. Interactive explainers, production deployment, all random seeds and full mobile/full-screen tool shells were not audited.",
+  "method": {
+    "generatedQuestions": 588,
+    "questionTypes": 196,
+    "browserSamples": 196,
+    "pdfPacksInventoried": 68,
+    "pdfPagesInventoried": 616,
+    "pdfPagesVisuallyReviewed": 8,
+    "notes": "Browser gallery renders the real worksheet-adapter output in isolated source styles. Bounding-box flags were visually reviewed. CSS-only SVG styling is an export risk, not proof that a PDF is broken. This is a presentation audit, not a complete mathematical correctness review."
+  },
+  "tools": [
+    {
+      "slug": "area-rectangles",
+      "title": "Area and Perimeter of Rectangles",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Rectangle Area",
+          "types": [
+            "basic_area",
+            "reverse_side",
+            "area_perimeter"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Compound Shapes",
+          "types": [
+            "compound_area",
+            "compound_missing",
+            "compound_context"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Algebraic Area",
+          "types": [
+            "algebra_expression",
+            "algebra_missing",
+            "algebra_compound"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 9,
+      "questions": 27,
+      "diagrams": 27,
+      "styledOnly": 27,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "pythagoras-theorem",
+      "title": "Pythagoras' Theorem",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Missing Sides",
+          "types": [
+            "hypotenuse_basic",
+            "short_side_basic"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Exact & Rounded Answers",
+          "types": [
+            "exact_surd_hypotenuse",
+            "exact_surd_short_side",
+            "decimal_units"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Area & Perimeter Applications",
+          "types": [
+            "perimeter_with_pythagoras",
+            "area_with_pythagoras"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 7,
+      "questions": 21,
+      "diagrams": 21,
+      "styledOnly": 21,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "scale-drawing-similar-shapes",
+      "title": "Scale Drawings and Similar Shapes",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Scale Drawings",
+          "types": [
+            "drawing_from_actual",
+            "actual_from_drawing",
+            "map_scale"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Similar Shapes",
+          "types": [
+            "similar_shapes_length",
+            "scale_factor_find",
+            "perimeter_ratio"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Similar Triangles",
+          "types": [
+            "similar_triangles_missing",
+            "similar_triangles_nested",
+            "similar_triangles_perimeter"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Level 4: Area & Volume Ratios",
+          "types": [
+            "area_ratio_find_area",
+            "area_ratio_find_length",
+            "volume_ratio"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 12,
+      "questions": 36,
+      "diagrams": 36,
+      "styledOnly": 9,
+      "assessment": "Refresh PDFs",
+      "finding": "Current generator samples clear. Frozen volume_ratio question still uses old Scale line diagram SVG; PDF library not refreshed for recent redesign."
+    },
+    {
+      "slug": "area-triangles",
+      "title": "Area and Perimeter of Triangles",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Basics",
+          "types": [
+            "perimeter_basic",
+            "right_area"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Altitudes",
+          "types": [
+            "internal_altitude",
+            "isosceles_altitude"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Mixed Area",
+          "types": [
+            "external_altitude",
+            "reverse_area"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 6,
+      "questions": 18,
+      "diagrams": 18,
+      "styledOnly": 18,
+      "assessment": "Repair first",
+      "finding": "External-altitude height label exceeds SVG right edge in sampled generated question; other sampled triangle diagrams clear."
+    },
+    {
+      "slug": "circles-area-circumference",
+      "title": "Area and Circumference of Circles",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Circumference",
+          "types": [
+            "circumference_radius",
+            "circumference_diameter",
+            "reverse_circumference"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Area",
+          "types": [
+            "area_radius",
+            "area_diameter",
+            "reverse_area"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Connect Area and Circumference",
+          "types": [
+            "circumference_to_area",
+            "area_to_circumference"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 8,
+      "questions": 24,
+      "diagrams": 24,
+      "styledOnly": 24,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "equation-of-a-circle",
+      "title": "Equation of a Circle",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Centre and Radius",
+          "types": [
+            "centre_radius_standard",
+            "centre_radius_expanded"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Equation Forms",
+          "types": [
+            "write_from_centre_radius",
+            "write_from_diameter"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Intersections",
+          "types": [
+            "line_circle_intersection",
+            "circle_circle_intersection"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Level 4: Tangents",
+          "types": [
+            "tangent_at_point",
+            "tangent_length"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 8,
+      "questions": 24,
+      "diagrams": 0,
+      "styledOnly": 0,
+      "assessment": "Visual opportunity",
+      "finding": "No coordinate-circle diagrams in sampled question output. Symbolic format works, but graph/tangent examples could be stronger visually."
+    },
+    {
+      "slug": "midpoint-length-lines",
+      "title": "Midpoint and Length of Line Segments",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Midpoint",
+          "types": [
+            "midpoint_two_points",
+            "endpoint_from_midpoint"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Length of a Line Segment",
+          "types": [
+            "axis_aligned_length",
+            "distance_two_points"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Missing Values",
+          "types": [
+            "missing_endpoint",
+            "missing_coordinate_length"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Level 4: Challenge",
+          "types": [
+            "combined_midpoint_length",
+            "diameter_centre_radius"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 8,
+      "questions": 24,
+      "diagrams": 0,
+      "styledOnly": 0,
+      "assessment": "Visual opportunity",
+      "finding": "No coordinate-segment diagrams in sampled output. Optional grids would support the methods."
+    },
+    {
+      "slug": "transformations",
+      "title": "Transformations",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Translate & Reflect",
+          "types": [
+            "translation_vectors",
+            "reflection_axis_lines",
+            "reflection_diagonal_lines"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Rotate & Enlarge",
+          "types": [
+            "rotation_origin",
+            "rotation_centre",
+            "enlargement_positive",
+            "enlargement_fractional"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Describe Transformations",
+          "types": [
+            "describe_translation",
+            "describe_reflection",
+            "describe_rotation",
+            "describe_enlargement"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Level 4: Challenge Transformations",
+          "types": [
+            "negative_enlargement",
+            "combined_transformations"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 13,
+      "questions": 39,
+      "diagrams": 39,
+      "styledOnly": 0,
+      "assessment": "Repair",
+      "finding": "Rotation/enlargement centre-coordinate text overlaps a nearby vertex label in sampled questions. Grid otherwise clear."
+    },
+    {
+      "slug": "loci-constructions",
+      "title": "Loci and Constructions",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Constructions",
+          "types": [
+            "perpendicular_bisector",
+            "angle_bisector",
+            "perpendicular_at_point",
+            "triangle_sss"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Loci",
+          "types": [
+            "fixed_distance_point",
+            "fixed_distance_line",
+            "equidistant_points",
+            "equidistant_lines",
+            "describe_locus"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Regions",
+          "types": [
+            "circle_and_bisector_region",
+            "line_band_and_point_region",
+            "two_circle_intersections"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 12,
+      "questions": 36,
+      "diagrams": 36,
+      "styledOnly": 36,
+      "assessment": "Repair first",
+      "finding": "Angle-bisector arm and A label extend beyond the SVG; A is missing in the reviewed screen/PDF examples."
+    },
+    {
+      "slug": "sectors-arc-length",
+      "title": "Sectors, Arc Length and Area",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Arc Length",
+          "types": [
+            "arc_from_radius_angle",
+            "arc_reverse_angle",
+            "arc_reverse_radius"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Sector Area",
+          "types": [
+            "area_from_radius_angle",
+            "area_reverse_angle",
+            "area_reverse_radius"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Mixed Sector Links",
+          "types": [
+            "arc_and_area",
+            "arc_to_area",
+            "area_to_arc"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 9,
+      "questions": 27,
+      "diagrams": 27,
+      "styledOnly": 27,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "trigonometric-ratios",
+      "title": "Right-Angled Trigonometry",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: SOH CAH TOA",
+          "types": [
+            "find_side_basic"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Missing Sides",
+          "types": [
+            "sine_cosine_sides",
+            "tangent_sides"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Missing Angles",
+          "types": [
+            "inverse_sin_cos",
+            "inverse_tan"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 5,
+      "questions": 15,
+      "diagrams": 15,
+      "styledOnly": 15,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "bearings",
+      "title": "Bearings",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Basic Bearings",
+          "types": [
+            "read_bearing",
+            "reverse_bearing"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Hidden Bearings",
+          "types": [
+            "hidden_bearing",
+            "reverse_hidden_bearing"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Bearings and Trigonometry",
+          "types": [
+            "components_from_bearing",
+            "distance_and_bearing"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 6,
+      "questions": 18,
+      "diagrams": 18,
+      "styledOnly": 0,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "earth-geometry",
+      "title": "Earth Geometry",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Latitude and Longitude",
+          "types": [
+            "read_coordinates",
+            "same_meridian_distance",
+            "equator_distance"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Parallels and Routes",
+          "types": [
+            "small_circle_radius",
+            "parallel_distance",
+            "combined_meridian_parallel"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Inverse and Time Problems",
+          "types": [
+            "time_difference",
+            "find_longitude_difference",
+            "inverse_parallel_distance"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 9,
+      "questions": 27,
+      "diagrams": 27,
+      "styledOnly": 27,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "free-vectors",
+      "title": "Column Vectors and Vector Geometry",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Add and Subtract",
+          "types": [
+            "add_vectors",
+            "subtract_vectors"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Scalar Multiples",
+          "types": [
+            "scalar_multiple",
+            "scalar_addition"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Length",
+          "types": [
+            "vector_length",
+            "resultant_vector",
+            "resultant_length"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 7,
+      "questions": 21,
+      "diagrams": 0,
+      "styledOnly": 0,
+      "assessment": "Visual opportunity",
+      "finding": "Column-vector notation is present; no geometric vector arrow diagrams in the seven sampled types."
+    },
+    {
+      "slug": "missing-angles",
+      "title": "Missing Angles in Lines and Shapes",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Core Facts",
+          "types": [
+            "straight_line",
+            "triangle_angles",
+            "quadrilateral_angles",
+            "angles_at_point"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Mixed Core",
+          "types": []
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Algebraic Angles",
+          "types": [
+            "algebra_straight_line",
+            "algebra_triangle",
+            "algebra_quadrilateral",
+            "algebra_point"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 8,
+      "questions": 24,
+      "diagrams": 24,
+      "styledOnly": 24,
+      "assessment": "Refresh PDFs",
+      "finding": "Current samples clear. Frozen library still contains original 240x140 straight-line diagram rather than new 320x220 angle/point geometry."
+    },
+    {
+      "slug": "parallel-lines-angles",
+      "title": "Parallel Lines and Transversals",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Angle Pairs",
+          "types": [
+            "corresponding",
+            "alternate_interior",
+            "alternate_exterior",
+            "co_interior",
+            "co_exterior"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Three Parallel Lines",
+          "types": [
+            "corresponding",
+            "alternate_interior",
+            "alternate_exterior",
+            "co_interior",
+            "co_exterior"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Algebra",
+          "types": [
+            "corresponding",
+            "alternate_interior",
+            "alternate_exterior",
+            "co_interior",
+            "co_exterior"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 15,
+      "questions": 45,
+      "diagrams": 45,
+      "styledOnly": 0,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "polygons-angles",
+      "title": "Polygons and Interior/Exterior Angles",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Core Angle Facts",
+          "types": [
+            "interior_sum",
+            "exterior_sum",
+            "missing_irregular"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Regular Polygons",
+          "types": [
+            "regular_interior",
+            "regular_exterior",
+            "sides_from_exterior",
+            "sides_from_interior"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Algebraic Polygons",
+          "types": [
+            "algebra_irregular",
+            "algebra_regular_interior",
+            "algebra_regular_exterior",
+            "interior_exterior_link"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 11,
+      "questions": 33,
+      "diagrams": 33,
+      "styledOnly": 33,
+      "assessment": "Refresh PDFs",
+      "finding": "Current sampled labels clear. Existing algebra PDF still places expressions across polygon edges and arc."
+    },
+    {
+      "slug": "circle-theorems",
+      "title": "Circle Theorems",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Core Theorems",
+          "types": [
+            "centre_circumference",
+            "semicircle_angle",
+            "same_segment",
+            "cyclic_quadrilateral",
+            "tangent_radius",
+            "alternate_segment"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Connected Angles",
+          "types": [
+            "centre_isosceles",
+            "tangent_chord_triangle",
+            "tangent_radius_triangle"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Algebra & Proof",
+          "types": [
+            "algebra_cyclic",
+            "algebra_same_segment",
+            "theorem_chain",
+            "proof_reasoning"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 13,
+      "questions": 39,
+      "diagrams": 39,
+      "styledOnly": 39,
+      "assessment": "Polish",
+      "finding": "Screen samples have no detected text-text overlaps; reviewed PDF has crowded centre/arc and vertex/arc labels. Give arcs and O/unknown labels more separation."
+    },
+    {
+      "slug": "formal-geometric-proof",
+      "title": "Formal Geometric Proof",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Proof Foundations",
+          "types": [
+            "reason_parallel",
+            "reason_isosceles",
+            "reason_cyclic",
+            "reason_tangent"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Angle Chains",
+          "types": [
+            "parallel_triangle_chain",
+            "isosceles_chain",
+            "circle_chain"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Congruence & Similarity",
+          "types": [
+            "congruence_sas",
+            "congruence_asa",
+            "similarity_aa",
+            "cpctc_conclusion"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Level 4: Formal Proofs",
+          "types": [
+            "two_column_parallel",
+            "two_column_circle",
+            "paragraph_congruence"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 14,
+      "questions": 42,
+      "diagrams": 42,
+      "styledOnly": 42,
+      "assessment": "Repair first",
+      "finding": "Confirmed angle/vertex text overlaps in parallel-line reasons and AA similarity; AA endpoint F exceeds SVG frame. Existing proof PDF shows overlap too."
+    },
+    {
+      "slug": "volume-surface-area-prisms",
+      "title": "Prisms: Volume and Surface Area",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Volume",
+          "types": [
+            "cuboid_volume",
+            "tri_prism_volume"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Surface Area",
+          "types": [
+            "cuboid_surface_area",
+            "tri_prism_surface_area"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Reverse & Mixed",
+          "types": [
+            "reverse_volume",
+            "reverse_surface_area"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 6,
+      "questions": 18,
+      "diagrams": 18,
+      "styledOnly": 0,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "cylinders-cones-volume-surface-area",
+      "title": "Cylinders and Cones: Volume and Surface Area",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Volume",
+          "types": [
+            "cylinder_volume",
+            "cone_volume"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Surface Area",
+          "types": [
+            "cylinder_surface_area",
+            "cone_surface_area"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Reverse & Mixed",
+          "types": [
+            "reverse_volume",
+            "reverse_surface_area"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 6,
+      "questions": 18,
+      "diagrams": 18,
+      "styledOnly": 0,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    },
+    {
+      "slug": "pyramids-spheres-volume-surface-area",
+      "title": "Spheres: Volume and Surface Area",
+      "levels": [
+        {
+          "id": 1,
+          "title": "Level 1: Volume",
+          "types": [
+            "sphere_volume"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Level 2: Surface Area",
+          "types": [
+            "sphere_surface_area"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Level 3: Reverse & Mixed",
+          "types": [
+            "reverse_sphere_surface_area",
+            "reverse_sphere_volume"
+          ]
+        }
+      ],
+      "issues": [],
+      "types": 4,
+      "questions": 12,
+      "diagrams": 12,
+      "styledOnly": 0,
+      "assessment": "Clear in sampled output",
+      "finding": "No text-text overlap or SVG label clipping flagged in the rendered representative samples; retain existing layout pending broader responsive/PDF review."
+    }
+  ],
+  "browserMeasurements": [
+    {
+      "slug": "area-rectangles",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the area of a rectangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given area, find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Link area and perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find area of a compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing dimension in compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Compound shape word problem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Write an algebraic area expression"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, solve for x"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebraic compound shapes"
+        }
+      ]
+    },
+    {
+      "slug": "pythagoras-theorem",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Decimal answers with units"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the area"
+        }
+      ]
+    },
+    {
+      "slug": "scale-drawing-similar-shapes",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Drawing length from actual length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Actual length from drawing length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Map scale problems"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing lengths in similar shapes"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find the scale factor"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Perimeter ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing side in similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Nested similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Triangle perimeter using similarity"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Area from length ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length ratio from area ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Volume ratio"
+        }
+      ]
+    },
+    {
+      "slug": "area-triangles",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Right-triangle area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area with internal altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles triangle area"
+        },
+        {
+          "clipped": [
+            "11 cm"
+          ],
+          "collisions": [],
+          "type": "3 \u00b7 Area with external altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find base or height"
+        }
+      ]
+    },
+    {
+      "slug": "circles-area-circumference",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given circumference, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given area, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given circumference, find area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find circumference"
+        }
+      ]
+    },
+    {
+      "slug": "equation-of-a-circle",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius from expanded form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from endpoints of a diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of a line and circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of two circles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Tangent at a point on the circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length of a tangent from an external point"
+        }
+      ]
+    },
+    {
+      "slug": "midpoint-length-lines",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find an endpoint from the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Horizontal or vertical length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance between two points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing endpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing coordinate from length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Midpoint and length together"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Diameter, centre and radius"
+        }
+      ]
+    },
+    {
+      "slug": "transformations",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Translate Shapes by Vectors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in x = a or y = b"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in y = x"
+        },
+        {
+          "clipped": [],
+          "collisions": [
+            [
+              "O(0, 0)",
+              "D"
+            ]
+          ],
+          "type": "2 \u00b7 Rotate about the Origin"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Rotate about a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Positive Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Fractional Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Translation"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Reflection"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Rotation"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe an Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [
+            [
+              "C(-1, -1)",
+              "A"
+            ]
+          ],
+          "type": "4 \u00b7 Negative Scale Factor Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Combined Transformations"
+        }
+      ]
+    },
+    {
+      "slug": "loci-constructions",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular Bisector"
+        },
+        {
+          "clipped": [
+            "A"
+          ],
+          "collisions": [],
+          "type": "1 \u00b7 Construct an Angle Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular to a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Triangle from Three Sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Describe the Locus Shown"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Circle and Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Line and a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Possible Positions from Two Distances"
+        }
+      ]
+    },
+    {
+      "slug": "sectors-arc-length",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Arc length from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sector area from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find arc length and sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given arc length, find sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given sector area, find arc length"
+        }
+      ]
+    },
+    {
+      "slug": "trigonometric-ratios",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sine and cosine sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse sine and cosine"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse tangent"
+        }
+      ]
+    },
+    {
+      "slug": "bearings",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read bearings from diagrams"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reverse bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Hidden compass-angle bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Reverse hidden bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Components from a bearing and distance"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Distance and bearing from components"
+        }
+      ]
+    },
+    {
+      "slug": "earth-geometry",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read latitude and longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along a meridian"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along the equator"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Radius of a parallel of latitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance along a parallel"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combined meridian and parallel route"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Time difference from longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Longitude difference from time"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find longitude difference from distance"
+        }
+      ]
+    },
+    {
+      "slug": "free-vectors",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector addition"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector subtraction"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Scalar multiplication"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combining scalar multiples"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding vector length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding a resultant vector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding the length of a resultant vector"
+        }
+      ]
+    },
+    {
+      "slug": "missing-angles",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a quadrilateral"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles at a point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra at a point"
+        }
+      ]
+    },
+    {
+      "slug": "parallel-lines-angles",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-exterior angles"
+        }
+      ]
+    },
+    {
+      "slug": "polygons-angles",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Interior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Exterior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Missing Angle in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Interior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exterior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Exterior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Interior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Interior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Exterior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra Linking Interior and Exterior Angles"
+        }
+      ]
+    },
+    {
+      "slug": "circle-theorems",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle at Centre and Circumference"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle in a Semicircle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in the Same Segment"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Tangent and Radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate Segment Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Centre Angle with Isosceles Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Chord with Triangle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Radius with Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Same Segment Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Multi-Step Theorem Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Proof-Style Reasoning"
+        }
+      ]
+    },
+    {
+      "slug": "formal-geometric-proof",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [
+            [
+              "72\u00b0",
+              "A"
+            ]
+          ],
+          "type": "1 \u00b7 Identify a Parallel-Line Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify an Isosceles Triangle Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Cyclic Quadrilateral Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Tangent-Radius Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Parallel Lines and Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Circle Theorem Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by SAS"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by ASA"
+        },
+        {
+          "clipped": [
+            "F"
+          ],
+          "collisions": [
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "type": "3 \u00b7 Prove Triangles Similar by AA"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Use Congruence to Prove a Final Statement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Parallel Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Circle Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Paragraph Proof: Congruence"
+        }
+      ]
+    },
+    {
+      "slug": "volume-surface-area-prisms",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "cylinders-cones-volume-surface-area",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "pyramids-spheres-volume-surface-area",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from surface area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from volume"
+        }
+      ]
+    }
+  ],
+  "pdfExamples": [
+    {
+      "slug": "formal-geometric-proof",
+      "pdf": "assets/practice-packs/library/formal-geometric-proof-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-formal-geometric-proof.jpg"
+    },
+    {
+      "slug": "loci-constructions",
+      "pdf": "assets/practice-packs/library/loci-constructions-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-loci-constructions.jpg"
+    },
+    {
+      "slug": "area-triangles",
+      "pdf": "assets/practice-packs/library/area-triangles-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-area-triangles.jpg"
+    },
+    {
+      "slug": "scale-drawing-similar-shapes",
+      "pdf": "assets/practice-packs/library/scale-drawing-similar-shapes-level-4.pdf",
+      "preview": "/tmp/geometry-pdf-scale-drawing-similar-shapes.jpg"
+    },
+    {
+      "slug": "missing-angles",
+      "pdf": "assets/practice-packs/library/missing-angles-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-missing-angles.jpg"
+    },
+    {
+      "slug": "polygons-angles",
+      "pdf": "assets/practice-packs/library/polygons-angles-level-3.pdf",
+      "preview": "/tmp/geometry-pdf-polygons-angles.jpg"
+    },
+    {
+      "slug": "circle-theorems",
+      "pdf": "assets/practice-packs/library/circle-theorems-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-circle-theorems.jpg"
+    },
+    {
+      "slug": "transformations",
+      "pdf": "assets/practice-packs/library/transformations-level-1.pdf",
+      "preview": "/tmp/geometry-pdf-transformations.jpg"
+    }
+  ],
+  "implementationChanges": "None; audit only.",
+  "recommendedSequence": [
+    "Repair formal proof, loci and external-altitude labels.",
+    "Separate transformation centres from vertex labels.",
+    "Refresh existing Missing Angles, Polygon Angles and Scale/Similarity PDFs from current diagrams.",
+    "Polish circle theorem labels.",
+    "Standardise portable SVG styling and print checks across remaining generators.",
+    "Consider optional coordinate/vector diagrams."
+  ],
+  "resolution": {
+    "date": "2026-12-03",
+    "toolsRepaired": [
+      "formal-geometric-proof",
+      "loci-constructions",
+      "area-triangles",
+      "transformations",
+      "circle-theorems"
+    ],
+    "pdfToolsRefreshed": [
+      "area-triangles",
+      "circle-theorems",
+      "formal-geometric-proof",
+      "loci-constructions",
+      "missing-angles",
+      "polygons-angles",
+      "scale-drawing-similar-shapes",
+      "transformations"
+    ],
+    "pdfPacks": 27,
+    "pdfPages": 264,
+    "browserResult": "No sampled text-text collisions or clipping in eight affected tools after repair.",
+    "verification": "Geometry regression and PDF glyph/content checks passed. Catalogue-wide practice-packs.test.cjs still fails its pre-existing hard-coded 110-generator assumption: inventory now has 112, with parallel-lines-angles and pep-practice absent from the starter/exit catalogue.",
+    "optionalEnhancements": "Coordinate-circle, midpoint and geometric-vector diagram additions remain optional future work.",
+    "deployment": "Local changes only."
+  }
+}
