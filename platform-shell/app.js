@@ -1255,6 +1255,20 @@ const tools = [
     ]
   },
   {
+    slug: "parallel-lines-angles",
+    title: "Parallel Lines and Transversals",
+    category: "Geometry",
+    level: "KS3 / GCSE / IGCSE / CSEC",
+    type: "Practice Generator",
+    access: "Free",
+    status: "Imported",
+    description: "Find corresponding, alternate interior/exterior and co-interior/co-exterior angles when a transversal crosses two or three parallel lines, with rotated diagrams and algebraic practice.",
+    tags: ["geometry", "parallel lines", "transversal", "corresponding angles", "alternate angles", "co-interior", "co-exterior", "same-side angles", "algebra"],
+    toolPath: "tools/parallel-lines-angles/index.html?v=parallel-1",
+    imported: true,
+    teacherNotes: ["Level 1 covers five angle relationships across two parallel lines. Matching arrows identify the parallel lines.", "Level 2 compares marked angles across three parallel lines, with varied rotations and reflections.", "Level 3 forms and solves equations, then checks x by substituting into the angle expression."]
+  },
+  {
     slug: "polygons-angles",
     title: "Polygons and Interior/Exterior Angles",
     category: "Geometry",
@@ -2837,6 +2851,7 @@ const subjectToolGroups = {
     "scale-drawing-similar-shapes": "Vectors and Similarity",
     "similarity-explorer": "Vectors and Similarity",
     "missing-angles": "Angles and Shape Geometry",
+    "parallel-lines-angles": "Angles and Shape Geometry",
     "polygons-angles": "Angles and Shape Geometry",
     "circle-theorems": "Angles and Shape Geometry"
   },
@@ -13262,7 +13277,7 @@ const textbookAlignmentCourses = [
         focus: "Parallel lines, transversals, corresponding angles, alternate angles, perpendicular lines, gradients, and coordinate-line links.",
         coverage: "Strong",
         tools: [
-          ["missing-angles", "parallel-line and angle relationship practice"],
+          ["parallel-lines-angles", "parallel-line and angle relationship practice"],
           ["straight-lines", "gradient, perpendicular gradients, and coordinate lines"],
           ["loci-constructions", "perpendicular and parallel construction links"],
           ["classroom-displays", "blank angle and line diagrams for board modelling"]
@@ -24626,7 +24641,9 @@ const curatedRelatedToolSlugs = {
   "midpoint-length-lines": ["straight-lines", "equation-of-a-circle", "transformations", "pythagoras-theorem"],
   "equation-of-a-circle": ["conic-sections-explorer", "conic-intersections", "straight-lines", "transformations"],
   "formal-geometric-proof": ["missing-angles", "polygons-angles", "circle-theorems", "transformations"],
-  "polygons-angles": ["formal-geometric-proof", "missing-angles", "circle-theorems", "loci-constructions"],
+  "parallel-lines-angles": ["missing-angles", "polygons-angles", "formal-geometric-proof"],
+  "missing-angles": ["parallel-lines-angles", "polygons-angles"],
+  "polygons-angles": ["parallel-lines-angles","formal-geometric-proof", "missing-angles", "circle-theorems", "loci-constructions"],
   "circle-theorems": ["formal-geometric-proof", "missing-angles", "polygons-angles", "circles-area-circumference"],
   "earth-geometry": ["bearings", "trigonometric-ratios", "circles-area-circumference", "sectors-arc-length"],
   "bearings": ["trigonometric-ratios", "earth-geometry", "missing-angles", "sine-cosine-rule"],
