@@ -1244,14 +1244,14 @@ const tools = [
     type: "Practice Generator",
     access: "Free",
     status: "Imported",
-    description: "Generate missing-angle practice for straight lines, triangles, quadrilaterals, mixed core facts, and algebraic angle equations.",
+    description: "Generate missing-angle practice for straight lines, triangles, quadrilaterals, angles at a point, mixed core facts, and algebraic angle equations.",
     tags: ["geometry", "angles", "straight line", "triangle", "quadrilateral", "angle facts", "algebra"],
-    toolPath: "tools/missing-angles/index.html?v=missing-angles-5",
+    toolPath: "tools/missing-angles/index.html?v=missing-angles-6",
     imported: true,
     teacherNotes: [
-      "Level 1 covers straight lines, triangles, and quadrilaterals.",
+      "Level 1 covers straight lines, triangles, quadrilaterals, and angles at a point, with right-angle and varied triangle examples.",
       "Level 2 uses mixed core angle facts for method selection.",
-      "Level 3 introduces algebraic angle equations based on straight lines, triangles, and quadrilaterals."
+      "Level 3 introduces algebraic angle equations based on straight lines, triangles, quadrilaterals, and angles at a point."
     ]
   },
   {
