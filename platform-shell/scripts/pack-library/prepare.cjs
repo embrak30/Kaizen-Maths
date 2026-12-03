@@ -13,9 +13,9 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const unicode={'−':'-','×':'\\times ','÷':'\\div ','π':'\\pi ','θ':'\\theta ','μ':'\\mu ','σ':'\\sigma ','α':'\\alpha ','β':'\\beta ','λ':'\\lambda ','∞':'\\infty ','±':'\\pm ','≤':'\\le ','≥':'\\ge ','ℝ':'\\mathbb{R}','ℕ':'\\mathbb{N}','ℤ':'\\mathbb{Z}','ℚ':'\\mathbb{Q}','ℂ':'\\mathbb{C}'};
 function texText(s){return String(s).replace(/[−×÷πθμσαβλ∞±≤≥ℝℕℤℚℂ]/g,c=>unicode[c]).replace(/&/g,'\\&');}
 function nodeTex(n){if(n.nodeType===3)return texText(n.textContent);if(n.nodeType===1&&n.matches('.fraction,.frac,.vfrac,.cancel-fraction')){const a=n.querySelector('.numerator,.num')||n.children[0],b=n.querySelector('.denominator,.den')||n.children[1];if(a&&b)return '\\frac{'+nodeTex(a)+'}{'+nodeTex(b)+'}';}if(n.nodeType===1&&n.matches('.root'))return '\\sqrt{'+nodeTex(n.querySelector('.radicand')||n.firstElementChild)+'}';const children=[...n.childNodes].map(nodeTex).join('');if((n.tagName==='SUP'||n.matches('.superscript')))return `^{${children}}`;if(n.tagName==='SUB')return `_{${children}}`;return children;}
-async function raster(svg,key,w,h){
+async function raster(svg,key,w,h,scale=3){
  const file=path.join(folder,key+'.png');if(!fs.existsSync(file)){
-  const scale=3;svg=svg.replace(/width="[^"]*"/,'width="'+Math.ceil(w*scale)+'"').replace(/height="[^"]*"/,'height="'+Math.ceil(h*scale)+'"');
+  svg=svg.replace(/width="[^"]*"/,'width="'+Math.ceil(w*scale)+'"').replace(/height="[^"]*"/,'height="'+Math.ceil(h*scale)+'"');
   const img=await loadImage(Buffer.from(svg));const c=createCanvas(Math.ceil(w*scale),Math.ceil(h*scale)),cx=c.getContext('2d');cx.clearRect(0,0,c.width,c.height);cx.drawImage(img,0,0,c.width,c.height);fs.writeFileSync(file,c.toBuffer('image/png'));
  }return file;
 }
@@ -65,10 +65,10 @@ async function svgBlock(n,css){
   for(const prop of props){let value=computed.getPropertyValue(prop);if(!value)continue;value=value.replace(/var\((--[a-z0-9-]+)(?:,\s*([^)]*))?\)/gi,(_,name,fallback)=>vars[name]||fallback||'#26344b');copies[i].setAttribute(prop,value);}
  }
  if(n.getAttribute('aria-label')==='Cylinder diagram')for(const line of clone.querySelectorAll('.shape-line,.shape-dim'))line.setAttribute('fill','none');
- for(const label of clone.querySelectorAll('text,tspan')){label.setAttribute('stroke','none');if(h>250)label.setAttribute('font-size',Math.max(parseFloat(label.getAttribute('font-size'))||12,15));label.removeAttribute('paint-order');}
+ for(const label of clone.querySelectorAll('text,tspan')){label.setAttribute('stroke','none');if(h>250&&n.getAttribute('data-diagram-kind')!=='bearing')label.setAttribute('font-size',Math.max(parseFloat(label.getAttribute('font-size'))||12,15));label.removeAttribute('paint-order');}
  clone.setAttribute('xmlns','http://www.w3.org/2000/svg');clone.setAttribute('viewBox',view.join(' '));clone.setAttribute('width',w);clone.setAttribute('height',h);clone.removeAttribute('style');
  let svg=clone.outerHTML;
- const key=crypto.createHash('sha1').update(svg).digest('hex');const file=await raster(svg,key,w,h);return {kind:'image',file,w,h,alt:n.getAttribute('aria-label')||'Diagram'};
+ const printScale=n.getAttribute('data-diagram-kind')==='bearing'?6:3;const key=crypto.createHash('sha1').update(svg+(printScale===6?'|bearing-6x':'')).digest('hex');const file=await raster(svg,key,w,h,printScale);return {kind:'image',file,w,h,alt:n.getAttribute('aria-label')||'Diagram'};
 }
 async function blocks(value,doc,css){
  const host=doc.createElement('div');host.innerHTML=String(value??'');doc.body.appendChild(host);const out=[];let pending='';
