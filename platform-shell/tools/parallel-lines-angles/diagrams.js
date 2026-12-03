@@ -3,7 +3,7 @@
 function render(q){
  const rotation=[0,25,-25,90,155,180,235,270][serial%8]*Math.PI/180,mirror=serial++%2?-1:1;
  const transform=([x,y])=>[180+.88*(mirror*x*Math.cos(rotation)-y*Math.sin(rotation)),140+.88*(mirror*x*Math.sin(rotation)+y*Math.cos(rotation))];
- const line=(a,b,cls)=>{a=transform(a);b=transform(b);return `<line class="${cls}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`;};
+ const line=(a,b,cls)=>{a=transform(a);b=transform(b);const colour=cls==='transversal'?'#334155':'#245d8c';return `<line stroke="${colour}" stroke-width="${cls==='parallel-mark'?2:2.4}" fill="none" class="${cls}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`;};
  const theta=q.theta*Math.PI/180,tan=Math.tan(theta),levels=q.lines===2?[-54,54]:[-72,0,72];
  let out='',bounds=[0,0,360,280];
  for(const y of levels){
@@ -23,11 +23,12 @@ function render(q){
    distance+=1.5;
   }
   bounds=[Math.min(bounds[0],p[0]-halfWidth-12),Math.min(bounds[1],p[1]-halfHeight-12),Math.max(bounds[2],p[0]+halfWidth+12),Math.max(bounds[3],p[1]+halfHeight+12)];
-  return `<path class="angle-arc ${cls}" d="M${start[0]} ${start[1]} A${r*.88} ${r*.88} 0 0 ${sweep} ${end[0]} ${end[1]}"/><text class="angle-label ${cls}${label.length>4?' expression-label':''}" x="${p[0]}" y="${p[1]}" text-anchor="middle" dominant-baseline="middle">${label}</text>`;
+  const colour=cls==='unknown-angle'?'#7044a2':'#244763';
+  return `<path fill="none" stroke="${colour}" stroke-width="1.5" class="angle-arc ${cls}" d="M${start[0]} ${start[1]} A${r*.88} ${r*.88} 0 0 ${sweep} ${end[0]} ${end[1]}"/><text fill="${colour}" stroke="none" font-family="Arial, sans-serif" font-size="${label.length>4?12:13}" font-weight="600" class="angle-label ${cls}${label.length>4?' expression-label':''}" x="${p[0]}" y="${p[1]}" text-anchor="middle" dominant-baseline="middle">${label}</text>`;
  }
  out+=annotation(0,q.sectors[0],q.given+'°','given-angle');
  out+=annotation(q.lines-1,q.sectors[1],q.algebra?root.ParallelAngleModel.expression(q):'x','unknown-angle');
- return `<svg viewBox="${bounds[0]} ${bounds[1]} ${bounds[2]-bounds[0]} ${bounds[3]-bounds[1]}" role="img" aria-label="${q.lines} marked parallel lines crossed by a transversal; ${q.given} degrees and ${q.algebra?'an algebraic angle':'x'}" data-kind="${q.kind}" data-theta="${q.theta}">${out}</svg>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" data-diagram-kind="parallel-angles" viewBox="${bounds[0]} ${bounds[1]} ${bounds[2]-bounds[0]} ${bounds[3]-bounds[1]}" role="img" aria-label="${q.lines} marked parallel lines crossed by a transversal; ${q.given} degrees and ${q.algebra?'an algebraic angle':'x'}" data-kind="${q.kind}" data-theta="${q.theta}">${out}</svg>`;
 }
 root.ParallelAngleDiagram={render};
 })(window);

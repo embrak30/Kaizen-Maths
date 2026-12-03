@@ -14419,3 +14419,10 @@ sup .worksheet-fraction > span:last-child {
 .worksheet-question-text svg[data-diagram-kind="bearing"]{width:100%;height:250px;max-width:100%;overflow:visible}
 .worksheet-question-text svg[data-diagram-kind="bearing"] text{font-family:Arial,sans-serif;stroke:none;paint-order:normal}
 @media print{.worksheet-question-text svg[data-diagram-kind="bearing"]{height:60mm;break-inside:avoid}}
+
+/* Preserve transversal linework and upright labels in worksheet/PDF extraction. */
+.worksheet-question-text .shape-row:has(svg[data-diagram-kind="parallel-angles"]){grid-template-columns:1fr;gap:8px}
+.worksheet-question-text .shape-diagram:has(svg[data-diagram-kind="parallel-angles"]){max-width:100%;padding:4px}
+.worksheet-question-text svg[data-diagram-kind="parallel-angles"]{width:100%;height:240px;max-width:100%}
+.worksheet-question-text svg[data-diagram-kind="parallel-angles"] text{font-family:Arial,sans-serif;stroke:none;paint-order:normal}
+@media print{.worksheet-question-text svg[data-diagram-kind="parallel-angles"]{height:60mm;break-inside:avoid}}

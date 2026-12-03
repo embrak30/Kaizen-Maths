@@ -1264,7 +1264,7 @@ const tools = [
     status: "Imported",
     description: "Find corresponding, alternate interior/exterior and co-interior/co-exterior angles when a transversal crosses two or three parallel lines, with rotated diagrams and algebraic practice.",
     tags: ["geometry", "parallel lines", "transversal", "corresponding angles", "alternate angles", "co-interior", "co-exterior", "same-side angles", "algebra"],
-    toolPath: "tools/parallel-lines-angles/index.html?v=parallel-1",
+    toolPath: "tools/parallel-lines-angles/index.html?v=parallel-print-2",
     imported: true,
     teacherNotes: ["Level 1 covers five angle relationships across two parallel lines. Matching arrows identify the parallel lines.", "Level 2 compares marked angles across three parallel lines, with varied rotations and reflections.", "Level 3 forms and solves equations, then checks x by substituting into the angle expression."]
   },
