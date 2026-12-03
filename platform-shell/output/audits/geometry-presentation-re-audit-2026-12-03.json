@@ -1,0 +1,2276 @@
+{
+  "date": "2026-12-03",
+  "scope": "Second local audit; no application changes.",
+  "checks": {
+    "tools": 22,
+    "questionTypes": 196,
+    "generatedQuestions": 1176,
+    "seeds": [
+      20261203,
+      20261204
+    ],
+    "generationErrors": 0,
+    "browserSamples": 392,
+    "originalSampleFlags": 0,
+    "freshSampleFlags": 1,
+    "pdfPacks": 27,
+    "pdfPagesTextChecked": 264,
+    "pdfPagesVisuallyReviewed": 4
+  },
+  "resolved": "Original proof/construction clipping, external-altitude label, centre caption, circle labels and stale PDF sources are repaired.",
+  "remaining": [
+    {
+      "tool": "transformations",
+      "priority": "medium",
+      "finding": "B-prime and x-axis label crowd/overlap at right edge in a fresh enlargement example.",
+      "evidence": "/tmp/geometry-re-audit-transformations.png"
+    },
+    {
+      "tool": "area-triangles",
+      "priority": "medium",
+      "finding": "Reverse-area height label 6 cm crosses a sloping side in the reviewed PDF.",
+      "evidence": "/tmp/geometry-re-audit-triangle-height.jpg"
+    },
+    {
+      "tool": "scale-drawing-similar-shapes",
+      "priority": "low",
+      "finding": "Singular length sometimes says 1 units."
+    }
+  ],
+  "limitations": [
+    "Local desktop output, not production or exhaustive mobile review.",
+    "264 PDF pages checked programmatically; four representative pages reviewed visually.",
+    "Optional coordinate/vector diagrams remain enhancements."
+  ],
+  "browserMeasurements": [
+    {
+      "slug": "area-rectangles",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the area of a rectangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given area, find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Link area and perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find area of a compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing dimension in compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Compound shape word problem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Write an algebraic area expression"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, solve for x"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebraic compound shapes"
+        }
+      ]
+    },
+    {
+      "slug": "pythagoras-theorem",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Decimal answers with units"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the area"
+        }
+      ]
+    },
+    {
+      "slug": "scale-drawing-similar-shapes",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Drawing length from actual length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Actual length from drawing length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Map scale problems"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing lengths in similar shapes"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find the scale factor"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Perimeter ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing side in similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Nested similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Triangle perimeter using similarity"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Area from length ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length ratio from area ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Volume ratio"
+        }
+      ]
+    },
+    {
+      "slug": "area-triangles",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Right-triangle area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area with internal altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles triangle area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Area with external altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find base or height"
+        }
+      ]
+    },
+    {
+      "slug": "circles-area-circumference",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given circumference, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given area, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given circumference, find area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find circumference"
+        }
+      ]
+    },
+    {
+      "slug": "equation-of-a-circle",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius from expanded form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from endpoints of a diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of a line and circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of two circles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Tangent at a point on the circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length of a tangent from an external point"
+        }
+      ]
+    },
+    {
+      "slug": "midpoint-length-lines",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find an endpoint from the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Horizontal or vertical length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance between two points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing endpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing coordinate from length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Midpoint and length together"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Diameter, centre and radius"
+        }
+      ]
+    },
+    {
+      "slug": "transformations",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Translate Shapes by Vectors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in x = a or y = b"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in y = x"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Rotate about the Origin"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Rotate about a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Positive Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Fractional Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Translation"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Reflection"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Rotation"
+        },
+        {
+          "clipped": [],
+          "collisions": [
+            [
+              "x",
+              "B'"
+            ]
+          ],
+          "type": "3 \u00b7 Describe an Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Negative Scale Factor Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Combined Transformations"
+        }
+      ]
+    },
+    {
+      "slug": "loci-constructions",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct an Angle Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular to a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Triangle from Three Sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Describe the Locus Shown"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Circle and Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Line and a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Possible Positions from Two Distances"
+        }
+      ]
+    },
+    {
+      "slug": "sectors-arc-length",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Arc length from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sector area from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find arc length and sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given arc length, find sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given sector area, find arc length"
+        }
+      ]
+    },
+    {
+      "slug": "trigonometric-ratios",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sine and cosine sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse sine and cosine"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse tangent"
+        }
+      ]
+    },
+    {
+      "slug": "bearings",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read bearings from diagrams"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reverse bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Hidden compass-angle bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Reverse hidden bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Components from a bearing and distance"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Distance and bearing from components"
+        }
+      ]
+    },
+    {
+      "slug": "earth-geometry",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read latitude and longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along a meridian"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along the equator"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Radius of a parallel of latitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance along a parallel"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combined meridian and parallel route"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Time difference from longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Longitude difference from time"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find longitude difference from distance"
+        }
+      ]
+    },
+    {
+      "slug": "free-vectors",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector addition"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector subtraction"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Scalar multiplication"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combining scalar multiples"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding vector length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding a resultant vector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding the length of a resultant vector"
+        }
+      ]
+    },
+    {
+      "slug": "missing-angles",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a quadrilateral"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles at a point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra at a point"
+        }
+      ]
+    },
+    {
+      "slug": "parallel-lines-angles",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-exterior angles"
+        }
+      ]
+    },
+    {
+      "slug": "polygons-angles",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Interior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Exterior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Missing Angle in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Interior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exterior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Exterior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Interior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Interior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Exterior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra Linking Interior and Exterior Angles"
+        }
+      ]
+    },
+    {
+      "slug": "circle-theorems",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle at Centre and Circumference"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle in a Semicircle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in the Same Segment"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Tangent and Radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate Segment Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Centre Angle with Isosceles Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Chord with Triangle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Radius with Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Same Segment Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Multi-Step Theorem Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Proof-Style Reasoning"
+        }
+      ]
+    },
+    {
+      "slug": "formal-geometric-proof",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Parallel-Line Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify an Isosceles Triangle Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Cyclic Quadrilateral Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Tangent-Radius Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Parallel Lines and Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Circle Theorem Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by SAS"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by ASA"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Similar by AA"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Use Congruence to Prove a Final Statement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Parallel Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Circle Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Paragraph Proof: Congruence"
+        }
+      ]
+    },
+    {
+      "slug": "volume-surface-area-prisms",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "cylinders-cones-volume-surface-area",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "pyramids-spheres-volume-surface-area",
+      "seed": "fresh",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from surface area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from volume"
+        }
+      ]
+    },
+    {
+      "slug": "area-rectangles",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the area of a rectangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given area, find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Link area and perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find area of a compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing dimension in compound shape"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Compound shape word problem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Write an algebraic area expression"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, solve for x"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebraic compound shapes"
+        }
+      ]
+    },
+    {
+      "slug": "pythagoras-theorem",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the labelled side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exact surd form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Decimal answers with units"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find the area"
+        }
+      ]
+    },
+    {
+      "slug": "scale-drawing-similar-shapes",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Drawing length from actual length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Actual length from drawing length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Map scale problems"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Missing lengths in similar shapes"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Find the scale factor"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Perimeter ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing side in similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Nested similar triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Triangle perimeter using similarity"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Area from length ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length ratio from area ratio"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Volume ratio"
+        }
+      ]
+    },
+    {
+      "slug": "area-triangles",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the perimeter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Right-triangle area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area with internal altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles triangle area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Area with external altitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find base or height"
+        }
+      ]
+    },
+    {
+      "slug": "circles-area-circumference",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Circumference from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given circumference, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Area from diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given area, find radius or diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given circumference, find area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given area, find circumference"
+        }
+      ]
+    },
+    {
+      "slug": "equation-of-a-circle",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find centre and radius from expanded form"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from centre and radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Write equation from endpoints of a diameter"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of a line and circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Intersection of two circles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Tangent at a point on the circle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Length of a tangent from an external point"
+        }
+      ]
+    },
+    {
+      "slug": "midpoint-length-lines",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find an endpoint from the midpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Horizontal or vertical length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance between two points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing endpoint"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Missing coordinate from length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Midpoint and length together"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Diameter, centre and radius"
+        }
+      ]
+    },
+    {
+      "slug": "transformations",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Translate Shapes by Vectors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in x = a or y = b"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reflect in y = x"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Rotate about the Origin"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Rotate about a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Positive Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Enlarge with Fractional Scale Factors"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Translation"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Reflection"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe a Rotation"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Describe an Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Negative Scale Factor Enlargement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Combined Transformations"
+        }
+      ]
+    },
+    {
+      "slug": "loci-constructions",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct an Angle Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Perpendicular to a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Construct a Triangle from Three Sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus at a Fixed Distance from a Line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Points"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Locus Equidistant from Two Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Describe the Locus Shown"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Circle and Bisector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Region Using a Line and a Point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Possible Positions from Two Distances"
+        }
+      ]
+    },
+    {
+      "slug": "sectors-arc-length",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Arc length from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Given arc length, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sector area from radius and angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Given sector area, find radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find arc length and sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given arc length, find sector area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Given sector area, find arc length"
+        }
+      ]
+    },
+    {
+      "slug": "trigonometric-ratios",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Find a missing side"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Sine and cosine sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent sides"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse sine and cosine"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Inverse tangent"
+        }
+      ]
+    },
+    {
+      "slug": "bearings",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read bearings from diagrams"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Reverse bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Hidden compass-angle bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Reverse hidden bearings"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Components from a bearing and distance"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Distance and bearing from components"
+        }
+      ]
+    },
+    {
+      "slug": "earth-geometry",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Read latitude and longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along a meridian"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Distance along the equator"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Radius of a parallel of latitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Distance along a parallel"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combined meridian and parallel route"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Time difference from longitude"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Longitude difference from time"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find longitude difference from distance"
+        }
+      ]
+    },
+    {
+      "slug": "free-vectors",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector addition"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Vector subtraction"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Scalar multiplication"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Combining scalar multiples"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding vector length"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding a resultant vector"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Finding the length of a resultant vector"
+        }
+      ]
+    },
+    {
+      "slug": "missing-angles",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in a quadrilateral"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles at a point"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra on a straight line"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in triangles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra at a point"
+        }
+      ]
+    },
+    {
+      "slug": "parallel-lines-angles",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Co-exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Corresponding angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Alternate exterior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-interior angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Co-exterior angles"
+        }
+      ]
+    },
+    {
+      "slug": "polygons-angles",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Interior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Exterior Angle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Missing Angle in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Interior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Exterior Angle of a Regular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Exterior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Number of Sides from an Interior Angle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in an Irregular Polygon"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Interior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra with Regular Exterior Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra Linking Interior and Exterior Angles"
+        }
+      ]
+    },
+    {
+      "slug": "circle-theorems",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle at Centre and Circumference"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angle in a Semicircle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Angles in the Same Segment"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Tangent and Radius"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Alternate Segment Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Centre Angle with Isosceles Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Chord with Triangle Sum"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Tangent-Radius with Triangle"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Cyclic Quadrilaterals"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Algebra in Same Segment Angles"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Multi-Step Theorem Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Proof-Style Reasoning"
+        }
+      ]
+    },
+    {
+      "slug": "formal-geometric-proof",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Parallel-Line Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify an Isosceles Triangle Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Cyclic Quadrilateral Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Identify a Tangent-Radius Reason"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Parallel Lines and Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Isosceles Triangle Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Circle Theorem Proof Chain"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by SAS"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Congruent by ASA"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Prove Triangles Similar by AA"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Use Congruence to Prove a Final Statement"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Parallel Lines"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Two-Column Proof: Circle Theorem"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "4 \u00b7 Paragraph Proof: Congruence"
+        }
+      ]
+    },
+    {
+      "slug": "volume-surface-area-prisms",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cuboids"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of triangular prisms"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "cylinders-cones-volume-surface-area",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cylinders"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of cones"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse volume"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Reverse surface area"
+        }
+      ]
+    },
+    {
+      "slug": "pyramids-spheres-volume-surface-area",
+      "seed": "original",
+      "metrics": [
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "1 \u00b7 Volume of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "2 \u00b7 Surface area of spheres"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from surface area"
+        },
+        {
+          "clipped": [],
+          "collisions": [],
+          "type": "3 \u00b7 Find radius from volume"
+        }
+      ]
+    }
+  ]
+}
