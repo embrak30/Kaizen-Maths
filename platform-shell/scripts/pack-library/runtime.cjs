@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const base=process.env.KAIZEN_PACK_NODE_MODULES||'/tmp/kaizen-pack-runtime/node_modules';
 const {JSDOM,VirtualConsole}=require(path.join(base,'jsdom'));
-function inventory(root){const source=fs.readFileSync(path.join(root,'app.js'),'utf8'),start=source.indexOf('const tools = [');return vm.runInNewContext(source.slice(start,source.indexOf('\n];',start)+3)+';tools').filter(t=>t.type==='Practice Generator'&&!t.hidden&&t.imported!==false);}
+function inventory(root){const source=fs.readFileSync(path.join(root,'app.js'),'utf8'),start=source.indexOf('const tools = [');return vm.runInNewContext(source.slice(start,source.indexOf('\n];',start)+3)+';tools').filter(t=>(t.type==='Practice Generator'||t.worksheetSourcePath)&&!t.hidden&&t.imported!==false).map(t=>t.worksheetSourcePath?{...t,toolPath:t.worksheetSourcePath}:t);}
 function openGenerator(root,tool,seed=20261021){
  const html=fs.readFileSync(path.join(root,tool.toolPath.split('?')[0]),'utf8');
  const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://kaizen.test/'+tool.toolPath.split('?')[0],virtualConsole:new VirtualConsole(),pretendToBeVisual:true}),w=dom.window,context=dom.getInternalVMContext();

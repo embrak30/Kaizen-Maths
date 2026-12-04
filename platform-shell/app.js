@@ -1306,21 +1306,22 @@ const tools = [
   },
   {
     slug: "formal-geometric-proof",
-    title: "Formal Geometric Proof",
+    title: "Geometric Proofs Explainer",
     category: "Geometry",
     level: "GCSE / IGCSE / CSEC / Geometry",
-    type: "Practice Generator",
+    type: "Interactive Explainer",
     access: "Free",
     status: "Imported",
-    description: "Generate formal geometry proof practice using statement-reason tables, theorem chains, parallel-line reasoning, triangle congruence, similarity, circle theorems, and proof-style justification.",
+    description: "Demonstrate geometric proofs one statement and reason at a time: triangle angle sum, isosceles base angles, congruence, similarity, parallel lines and circle theorems.",
     tags: ["geometry", "proof", "formal proof", "statement reason", "theorem chains", "parallel lines", "congruence", "similarity", "circle theorems", "angle facts", "GCSE", "IGCSE", "CSEC", "Common Core", "Geometry"],
-    toolPath: "tools/formal-geometric-proof/index.html?v=proof-correct-2",
+    toolPath: "tools/formal-geometric-proof/explainer.html?v=1",
+    worksheetSourcePath: "tools/formal-geometric-proof/index.html?v=proof-correct-2",
     imported: true,
     teacherNotes: [
-      "Level 1 asks students to identify the correct theorem or reason from a diagram.",
-      "Level 2 builds angle proof chains using parallel lines, triangles, isosceles reasoning, and circle theorems.",
-      "Level 3 develops congruence and similarity proofs, including corresponding parts after congruence.",
-      "Level 4 uses two-column and paragraph-style formal proofs so every conclusion has a reason."
+      "Choose one of thirteen demonstrations and keep the givens and goal visible throughout.",
+      "Reveal one statement and reason at a time, move backwards, restart, or play the whole proof.",
+      "Triangle angle sum and isosceles base angles include auxiliary constructions; cyclic angles are derived from the inscribed-angle theorem.",
+      "The teacher notes state which results are starting facts. Congruence criteria and circle facts are distinguished from the claims being proved."
     ]
   },
   {
@@ -18105,7 +18106,7 @@ function bindToolIndexAccordion() {
 }
 
 const visualProofGroups = {
-  "Visual proofs and demonstrations": ["pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
+  "Visual proofs and demonstrations": ["formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
   "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
   "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
