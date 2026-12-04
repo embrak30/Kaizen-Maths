@@ -15,7 +15,7 @@ def records(key):
  source='data/alevel-maths/edexcel-9ma0/catalog.json' if key=='alevel-maths' else 'data/'+key+'/catalog.json'
  data=read(source)
  return data['packs']+data.get('reviews',[])
-TITLES={'primary-packs':'Primary Practice Packs','practice-packs':'Starters & Exit Tickets','gcse-maths':'GCSE Mathematics — Foundation & Higher','precalculus':'U.S. Precalculus','ap-calculus':'AP Calculus — AB & BC','csec-maths':'CSEC Mathematics','ib-maths':'IB Mathematics — AA & AI, SL & HL','alevel-maths':'A level Mathematics','further-maths':'Further Mathematics — Edexcel UK Core Pure'}
+TITLES={'us-geometry':'U.S. High-School Geometry','primary-packs':'Primary Practice Packs','practice-packs':'Starters & Exit Tickets','gcse-maths':'GCSE Mathematics — Foundation & Higher','precalculus':'U.S. Precalculus','ap-calculus':'AP Calculus — AB & BC','csec-maths':'CSEC Mathematics','ib-maths':'IB Mathematics — AA & AI, SL & HL','alevel-maths':'A level Mathematics','further-maths':'Further Mathematics — Edexcel UK Core Pure'}
 selected=set(sys.argv[1:]) or set(TITLES)
 assert selected<=set(TITLES),selected
 manifest=[b for b in read('assets/ready-made-complete/manifest.json')['collections'] if b['id'] not in selected] if (OUT/'manifest.json').exists() else []

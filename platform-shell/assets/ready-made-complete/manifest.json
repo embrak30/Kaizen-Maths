@@ -1,6 +1,667 @@
 {
   "collections": [
     {
+      "id": "us-geometry",
+      "title": "U.S. High-School Geometry",
+      "path": "assets/ready-made-complete/us-geometry-complete.pdf",
+      "topics": 40,
+      "pages": 160,
+      "bytes": 4799538,
+      "sha256": "674c7097b020af16a61fc1d4e67fff08e81efe96f650dccf79715aad9257962a",
+      "parts": {
+        "student": {
+          "startPage": 1,
+          "pages": 40
+        },
+        "teacher": {
+          "startPage": 41,
+          "pages": 120
+        }
+      },
+      "sources": [
+        {
+          "id": "GEO-01",
+          "role": "student",
+          "path": "assets/us-geometry/geo-01-questions.pdf",
+          "pages": 1,
+          "startPage": 1,
+          "sha256": "f45391789d8b1770551c1c3ce91f311b7e14bc46350cdc76886dbaf7a55b5e62"
+        },
+        {
+          "id": "GEO-02",
+          "role": "student",
+          "path": "assets/us-geometry/geo-02-questions.pdf",
+          "pages": 1,
+          "startPage": 2,
+          "sha256": "cdbbd0c6f05bfa19ab0692cd044f8461633c91a6b90c7b584eb0bf7a057c2c5b"
+        },
+        {
+          "id": "GEO-03",
+          "role": "student",
+          "path": "assets/us-geometry/geo-03-questions.pdf",
+          "pages": 1,
+          "startPage": 3,
+          "sha256": "c1d0217f4200f3198599f3013b8a38e095947edf7978b353f4b5a8ef7bcc0d1d"
+        },
+        {
+          "id": "GEO-04",
+          "role": "student",
+          "path": "assets/us-geometry/geo-04-questions.pdf",
+          "pages": 1,
+          "startPage": 4,
+          "sha256": "7ff191510808ad6b15ff3d0a73f3290905f1710aefcbf45789a34b4257cdc247"
+        },
+        {
+          "id": "GEO-05",
+          "role": "student",
+          "path": "assets/us-geometry/geo-05-questions.pdf",
+          "pages": 1,
+          "startPage": 5,
+          "sha256": "f1c29f7e04b0fb3febaa61655e9cd574c281f0cd8580519859709f5f2d850c01"
+        },
+        {
+          "id": "GEO-06",
+          "role": "student",
+          "path": "assets/us-geometry/geo-06-questions.pdf",
+          "pages": 1,
+          "startPage": 6,
+          "sha256": "7df88f94606bea295fc3bb9cdbcbcee939bfd43a3acb3f2e7c82c34e9d1ecd51"
+        },
+        {
+          "id": "GEO-07",
+          "role": "student",
+          "path": "assets/us-geometry/geo-07-questions.pdf",
+          "pages": 1,
+          "startPage": 7,
+          "sha256": "8019dac47774e15fde9bccc12fb9c600245a85a9828bc600a952b3922b5900d0"
+        },
+        {
+          "id": "GEO-08",
+          "role": "student",
+          "path": "assets/us-geometry/geo-08-questions.pdf",
+          "pages": 1,
+          "startPage": 8,
+          "sha256": "8c33492f5035f3863ca62b3fdc1a92a3a5aafc646ab7e527ef14e66a4dcd1f52"
+        },
+        {
+          "id": "GEO-09",
+          "role": "student",
+          "path": "assets/us-geometry/geo-09-questions.pdf",
+          "pages": 1,
+          "startPage": 9,
+          "sha256": "f8146f3827262f9961c80aed022e6cab06f6ebce91b6055daa3df2a0abe738db"
+        },
+        {
+          "id": "GEO-10",
+          "role": "student",
+          "path": "assets/us-geometry/geo-10-questions.pdf",
+          "pages": 1,
+          "startPage": 10,
+          "sha256": "7682ace39ef28976d7fe93ff99fc10bbcea4778b1428ec3927ea09099a87bac3"
+        },
+        {
+          "id": "GEO-11",
+          "role": "student",
+          "path": "assets/us-geometry/geo-11-questions.pdf",
+          "pages": 1,
+          "startPage": 11,
+          "sha256": "f7bc67c5e1d98ec7e0f6980711a36bbe90a8fd5461ce884206d8b2b24f23ddbc"
+        },
+        {
+          "id": "GEO-12",
+          "role": "student",
+          "path": "assets/us-geometry/geo-12-questions.pdf",
+          "pages": 1,
+          "startPage": 12,
+          "sha256": "5d03d3baf913356ffbecb12c017d8d3b1f2b71dd34f5f4db7d41564ef9e8035d"
+        },
+        {
+          "id": "GEO-13",
+          "role": "student",
+          "path": "assets/us-geometry/geo-13-questions.pdf",
+          "pages": 1,
+          "startPage": 13,
+          "sha256": "d21cd90c36dd75c3ae7fac0837c4920da0ba14a4537d66a99de46c2f83ff780a"
+        },
+        {
+          "id": "GEO-14",
+          "role": "student",
+          "path": "assets/us-geometry/geo-14-questions.pdf",
+          "pages": 1,
+          "startPage": 14,
+          "sha256": "4e3142ca140e1e1640ed4488cd3335db42670e26a77f7b79a1754e3809ebdf2e"
+        },
+        {
+          "id": "GEO-15",
+          "role": "student",
+          "path": "assets/us-geometry/geo-15-questions.pdf",
+          "pages": 1,
+          "startPage": 15,
+          "sha256": "354aad1bf8fe8f7ecca9b34c41c7f8c288ba274d03ba98fa897e750e234c2a76"
+        },
+        {
+          "id": "GEO-16",
+          "role": "student",
+          "path": "assets/us-geometry/geo-16-questions.pdf",
+          "pages": 1,
+          "startPage": 16,
+          "sha256": "43569b90e8505606cf3b32d28789db444b11226b967a76bca026bd60adf218f6"
+        },
+        {
+          "id": "GEO-17",
+          "role": "student",
+          "path": "assets/us-geometry/geo-17-questions.pdf",
+          "pages": 1,
+          "startPage": 17,
+          "sha256": "c5fe2db6650b862684de32c7eb21f83b9b22bea5e1352e66be73bc5652e5c4ad"
+        },
+        {
+          "id": "GEO-18",
+          "role": "student",
+          "path": "assets/us-geometry/geo-18-questions.pdf",
+          "pages": 1,
+          "startPage": 18,
+          "sha256": "b81ffcf0a63a90a7219d2a809402b8f7c558a53aaefeefa1ee01bcb8f3fd8113"
+        },
+        {
+          "id": "GEO-19",
+          "role": "student",
+          "path": "assets/us-geometry/geo-19-questions.pdf",
+          "pages": 1,
+          "startPage": 19,
+          "sha256": "837d2935f557a4052f48445a7f6b25a5f20dbaffac604e9d9c471b6434b7462c"
+        },
+        {
+          "id": "GEO-20",
+          "role": "student",
+          "path": "assets/us-geometry/geo-20-questions.pdf",
+          "pages": 1,
+          "startPage": 20,
+          "sha256": "7c17cd3a2cd94213b12e90926cfc495b3e9e434cf3cba40c4e76cfe2305bb5ab"
+        },
+        {
+          "id": "GEO-21",
+          "role": "student",
+          "path": "assets/us-geometry/geo-21-questions.pdf",
+          "pages": 1,
+          "startPage": 21,
+          "sha256": "6ba0d8505085e2e713a0ca27d0fa68bb87ae2090c11b7f3912210a2ee7f1a586"
+        },
+        {
+          "id": "GEO-22",
+          "role": "student",
+          "path": "assets/us-geometry/geo-22-questions.pdf",
+          "pages": 1,
+          "startPage": 22,
+          "sha256": "92279ac34991016a6b4eed0f6b39c59258595935c4671a32134b70fdf4a2ba7e"
+        },
+        {
+          "id": "GEO-23",
+          "role": "student",
+          "path": "assets/us-geometry/geo-23-questions.pdf",
+          "pages": 1,
+          "startPage": 23,
+          "sha256": "ec57c38eecb237487963854129392495f4e9ba73abec3059bababb829092b05e"
+        },
+        {
+          "id": "GEO-24",
+          "role": "student",
+          "path": "assets/us-geometry/geo-24-questions.pdf",
+          "pages": 1,
+          "startPage": 24,
+          "sha256": "cd9845fe571c9c3f95d66fd19fc8d1acfb241a8a5b1aea49f609e2303f0e9d6d"
+        },
+        {
+          "id": "GEO-25",
+          "role": "student",
+          "path": "assets/us-geometry/geo-25-questions.pdf",
+          "pages": 1,
+          "startPage": 25,
+          "sha256": "3e38da7404a6a75e5801721c876656700066fdfc209a0e6590c3300b539b7378"
+        },
+        {
+          "id": "GEO-26",
+          "role": "student",
+          "path": "assets/us-geometry/geo-26-questions.pdf",
+          "pages": 1,
+          "startPage": 26,
+          "sha256": "53b10359bf66d690db410caf392b6afd914ed8ebd127303c8be58ae28a9a8b21"
+        },
+        {
+          "id": "GEO-27",
+          "role": "student",
+          "path": "assets/us-geometry/geo-27-questions.pdf",
+          "pages": 1,
+          "startPage": 27,
+          "sha256": "16f28de2f2192d81a1ddb7afb1a1fb0349de0d912ded5e4707cb56d95c5ee251"
+        },
+        {
+          "id": "GEO-28",
+          "role": "student",
+          "path": "assets/us-geometry/geo-28-questions.pdf",
+          "pages": 1,
+          "startPage": 28,
+          "sha256": "d254029f387cdef22863a0e1c84903f78c272752a1bdc6bb378776e287151739"
+        },
+        {
+          "id": "GEO-29",
+          "role": "student",
+          "path": "assets/us-geometry/geo-29-questions.pdf",
+          "pages": 1,
+          "startPage": 29,
+          "sha256": "f756fb5a93765bb1b2dd460a0018f09245bf7c4691e31c9e9fdf1dbcfde1c073"
+        },
+        {
+          "id": "GEO-30",
+          "role": "student",
+          "path": "assets/us-geometry/geo-30-questions.pdf",
+          "pages": 1,
+          "startPage": 30,
+          "sha256": "cc743354f35e366e8cf7c63c138b1c8f80da650eec70a497c2f6d93d11e58cfe"
+        },
+        {
+          "id": "GEO-31",
+          "role": "student",
+          "path": "assets/us-geometry/geo-31-questions.pdf",
+          "pages": 1,
+          "startPage": 31,
+          "sha256": "4c6788a5479972082f64ff27e95db86ccac7ba3759dd3caf1cebf20d9facf703"
+        },
+        {
+          "id": "GEO-32",
+          "role": "student",
+          "path": "assets/us-geometry/geo-32-questions.pdf",
+          "pages": 1,
+          "startPage": 32,
+          "sha256": "dd58a0cdd693d0b5180ea693e482305727f8605559b6027caf46bfb72de4407b"
+        },
+        {
+          "id": "GEO-33",
+          "role": "student",
+          "path": "assets/us-geometry/geo-33-questions.pdf",
+          "pages": 1,
+          "startPage": 33,
+          "sha256": "0e0bd0abafa6bb97ff5dfeafaef445f2132a8addf88d8ba3dd517331f9949a4c"
+        },
+        {
+          "id": "GEO-34",
+          "role": "student",
+          "path": "assets/us-geometry/geo-34-questions.pdf",
+          "pages": 1,
+          "startPage": 34,
+          "sha256": "cc557185e6b1c7dafed6a3c081599c3948fa00bee4127e88c7bb7606978f4311"
+        },
+        {
+          "id": "GEO-35",
+          "role": "student",
+          "path": "assets/us-geometry/geo-35-questions.pdf",
+          "pages": 1,
+          "startPage": 35,
+          "sha256": "e108c7a7b75f3219c0d64810cf2cd66b333fcccd85949a49c3b80221ab4a3620"
+        },
+        {
+          "id": "GEO-36",
+          "role": "student",
+          "path": "assets/us-geometry/geo-36-questions.pdf",
+          "pages": 1,
+          "startPage": 36,
+          "sha256": "8f80b5483b614ff3536626053c899451633489b1a18e6d5f6d0c123b12b8e549"
+        },
+        {
+          "id": "GEO-37",
+          "role": "student",
+          "path": "assets/us-geometry/geo-37-questions.pdf",
+          "pages": 1,
+          "startPage": 37,
+          "sha256": "ac8f60f2b168e2e7dc16e1bde727586ba18c70ba48b7385d1ebb3d6df8dd5c93"
+        },
+        {
+          "id": "GEO-38",
+          "role": "student",
+          "path": "assets/us-geometry/geo-38-questions.pdf",
+          "pages": 1,
+          "startPage": 38,
+          "sha256": "17ddb29c0d26957b94841f0d1e0a162cc6e364ec4ab4ef1b6b5a680207b5c9be"
+        },
+        {
+          "id": "GEO-39",
+          "role": "student",
+          "path": "assets/us-geometry/geo-39-questions.pdf",
+          "pages": 1,
+          "startPage": 39,
+          "sha256": "215cc341f8e931415da10ed6b95ab9d04251e66489ef8cc8da9addc825910457"
+        },
+        {
+          "id": "GEO-40",
+          "role": "student",
+          "path": "assets/us-geometry/geo-40-questions.pdf",
+          "pages": 1,
+          "startPage": 40,
+          "sha256": "33c2fcf13113bcdabee52a37fcd34299d0bc35c7d2d3acf9f6341556ea2784fa"
+        },
+        {
+          "id": "GEO-01",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-01-solutions.pdf",
+          "pages": 3,
+          "startPage": 41,
+          "sha256": "d11050da2479f7a56ef24b0f9b89652e346fa73af5899201f2d362e4a57d76ee"
+        },
+        {
+          "id": "GEO-02",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-02-solutions.pdf",
+          "pages": 2,
+          "startPage": 44,
+          "sha256": "888f8378dd0242624c5b7bf5650794b48224dc68a7400784162453aa8b022f21"
+        },
+        {
+          "id": "GEO-03",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-03-solutions.pdf",
+          "pages": 2,
+          "startPage": 46,
+          "sha256": "f86a472ea4946815f097863c98094400a1c346288f98434695fbd4f5d58eefed"
+        },
+        {
+          "id": "GEO-04",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-04-solutions.pdf",
+          "pages": 3,
+          "startPage": 48,
+          "sha256": "305cbabdbc6ce368b6bebc6bd961f171d7363ddf3de451acc5bdeea546d4698e"
+        },
+        {
+          "id": "GEO-05",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-05-solutions.pdf",
+          "pages": 2,
+          "startPage": 51,
+          "sha256": "f910d3f79ccb72b81efb2300f20b53b9756257563ab1a43b7852ab37887ce773"
+        },
+        {
+          "id": "GEO-06",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-06-solutions.pdf",
+          "pages": 4,
+          "startPage": 53,
+          "sha256": "4770d77238d78994081ec9f79ac6e4fb459b70158370fe54dcd592fbbaac1b26"
+        },
+        {
+          "id": "GEO-07",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-07-solutions.pdf",
+          "pages": 3,
+          "startPage": 57,
+          "sha256": "f75c3f8fea0fd96811b151d063236438f773e6caa02548a361ae8090e603cf05"
+        },
+        {
+          "id": "GEO-08",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-08-solutions.pdf",
+          "pages": 2,
+          "startPage": 60,
+          "sha256": "8ac219e2c3da9f023624bae0ddd5efc9d1c4cea11e8da675c3fa4a40964cf400"
+        },
+        {
+          "id": "GEO-09",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-09-solutions.pdf",
+          "pages": 3,
+          "startPage": 62,
+          "sha256": "0a0dd78b8edb269bc983d72cfad724f50c1d14508b155837f7e4945d4afdfc5d"
+        },
+        {
+          "id": "GEO-10",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-10-solutions.pdf",
+          "pages": 3,
+          "startPage": 65,
+          "sha256": "fb831d07f638a86e748999f0b835cd33441c45773502ea4691603c3dddbfed16"
+        },
+        {
+          "id": "GEO-11",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-11-solutions.pdf",
+          "pages": 3,
+          "startPage": 68,
+          "sha256": "8688f04c85e2553e5b78fa2acee4236962539e2d23e3f9ffe4d00b4219f811ff"
+        },
+        {
+          "id": "GEO-12",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-12-solutions.pdf",
+          "pages": 2,
+          "startPage": 71,
+          "sha256": "2696f579f4557af11218b2221c72d7a90ce6f610ab7916ac8a073fb96bae51ab"
+        },
+        {
+          "id": "GEO-13",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-13-solutions.pdf",
+          "pages": 3,
+          "startPage": 73,
+          "sha256": "d55ef3a52af78a5338ad17029567979e6a2428712fe15bf8f975ab68e2d4d888"
+        },
+        {
+          "id": "GEO-14",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-14-solutions.pdf",
+          "pages": 3,
+          "startPage": 76,
+          "sha256": "050707879e816dfa4e373d0af6e1aa6cbc86119639d5593408fb43c6c707083b"
+        },
+        {
+          "id": "GEO-15",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-15-solutions.pdf",
+          "pages": 3,
+          "startPage": 79,
+          "sha256": "5d6422894ce26cb3ecea655932f1aae77e1fab1b3a7e052bbedfdac829d54ec7"
+        },
+        {
+          "id": "GEO-16",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-16-solutions.pdf",
+          "pages": 3,
+          "startPage": 82,
+          "sha256": "ed4a5a4bfbedf549c6ce0b982b2a9be021f8735f6cc1cd3c5e8896d508cacf79"
+        },
+        {
+          "id": "GEO-17",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-17-solutions.pdf",
+          "pages": 3,
+          "startPage": 85,
+          "sha256": "90d3e06f0f5b1f67e4f25c436513b9bca82b3c3aa9682d3151c898c54e57e9eb"
+        },
+        {
+          "id": "GEO-18",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-18-solutions.pdf",
+          "pages": 3,
+          "startPage": 88,
+          "sha256": "2eda8dc68e965f7a3ead39b3786c2e7d280988d07036a6baaf244d068ba457b8"
+        },
+        {
+          "id": "GEO-19",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-19-solutions.pdf",
+          "pages": 4,
+          "startPage": 91,
+          "sha256": "a93ad550ffe5ba795bfa6c29a9ad71084b1710aa4c8829333c6f10724155fef8"
+        },
+        {
+          "id": "GEO-20",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-20-solutions.pdf",
+          "pages": 2,
+          "startPage": 95,
+          "sha256": "7ede75910ec9bce8e0602a0e6dfa78aafba022b2280ca59793c2b54a321bbb58"
+        },
+        {
+          "id": "GEO-21",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-21-solutions.pdf",
+          "pages": 3,
+          "startPage": 97,
+          "sha256": "b5b2957b8343b82bc71617c1bafb07be5155ebc4c326a2ee36863a8199228f5a"
+        },
+        {
+          "id": "GEO-22",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-22-solutions.pdf",
+          "pages": 2,
+          "startPage": 100,
+          "sha256": "4795f0f97a5675c1af2baf27f4922ad2ccaa69b0f1703cf5b508ed5af9dce943"
+        },
+        {
+          "id": "GEO-23",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-23-solutions.pdf",
+          "pages": 2,
+          "startPage": 102,
+          "sha256": "3f7225d4cd32a0a16af2a498b391e9d382eb60f0c738c6c33afaca57e8f7f0b7"
+        },
+        {
+          "id": "GEO-24",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-24-solutions.pdf",
+          "pages": 3,
+          "startPage": 104,
+          "sha256": "15e73e107d21b5135b39394b9c493f4270fe4dd1859685b6e63bfeb9eeb9ed0d"
+        },
+        {
+          "id": "GEO-25",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-25-solutions.pdf",
+          "pages": 4,
+          "startPage": 107,
+          "sha256": "39a75a127d6348729a9ee5a82b5bb87b92479fc20a01d2d091483826a73f9736"
+        },
+        {
+          "id": "GEO-26",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-26-solutions.pdf",
+          "pages": 5,
+          "startPage": 111,
+          "sha256": "27ec166b7ac94b28d5e2bf370ba98062229ef37f11e34e7dc37cf88d414c27f4"
+        },
+        {
+          "id": "GEO-27",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-27-solutions.pdf",
+          "pages": 3,
+          "startPage": 116,
+          "sha256": "15a7010ded3867d960901d5b5ddd8d4b968d10cd3ac5844d23fd2a2e7f13226d"
+        },
+        {
+          "id": "GEO-28",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-28-solutions.pdf",
+          "pages": 4,
+          "startPage": 119,
+          "sha256": "016ca4e5e1cd3f0f522157015755436590d854ab2a84c80f56e146fc6bc31a21"
+        },
+        {
+          "id": "GEO-29",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-29-solutions.pdf",
+          "pages": 3,
+          "startPage": 123,
+          "sha256": "7e3d7c0e428c7be2c89f7c2e30bcb06e1b3b6f2d3ccbc1050e8a88630f72dec6"
+        },
+        {
+          "id": "GEO-30",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-30-solutions.pdf",
+          "pages": 2,
+          "startPage": 126,
+          "sha256": "97a0141a02b4a5fd32525d8c8dec32394b152904a796b8d0c12d4d763c42d3e8"
+        },
+        {
+          "id": "GEO-31",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-31-solutions.pdf",
+          "pages": 2,
+          "startPage": 128,
+          "sha256": "f9dc9c0d2395c579ceda44af4d7580761c83f6f6ca375eddbb4014a529902078"
+        },
+        {
+          "id": "GEO-32",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-32-solutions.pdf",
+          "pages": 4,
+          "startPage": 130,
+          "sha256": "1d4a677aaedbd25368e58b243bdd390f17466b31aa8866fdab76ac07c27cd0a9"
+        },
+        {
+          "id": "GEO-33",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-33-solutions.pdf",
+          "pages": 3,
+          "startPage": 134,
+          "sha256": "4a35974d4107a6cd4f02ebb6108eab97e0ad0189a015f46e94713a759a36f1fb"
+        },
+        {
+          "id": "GEO-34",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-34-solutions.pdf",
+          "pages": 3,
+          "startPage": 137,
+          "sha256": "66c61bc2a7dda23c27f15ccda7aeb6c6adc37fb0f57620c8e8c751b3e96b6cec"
+        },
+        {
+          "id": "GEO-35",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-35-solutions.pdf",
+          "pages": 4,
+          "startPage": 140,
+          "sha256": "ec3f6b26a2ad3be8b2bd7337d1e8a3c5d7499c476edfbaacca786480daf6e3d3"
+        },
+        {
+          "id": "GEO-36",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-36-solutions.pdf",
+          "pages": 4,
+          "startPage": 144,
+          "sha256": "9e422d883b3c70a196b0528e884dfbff28da08e308b7e7ce7352910f54ee9af2"
+        },
+        {
+          "id": "GEO-37",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-37-solutions.pdf",
+          "pages": 3,
+          "startPage": 148,
+          "sha256": "04432afe0d7f7862f7d4eca6dce561789b09be1408fe69f0dac1e856d408ec9c"
+        },
+        {
+          "id": "GEO-38",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-38-solutions.pdf",
+          "pages": 3,
+          "startPage": 151,
+          "sha256": "d489d7d9fdb1811edb8daa02a9e63859e7b57a58972642de009f5c6584442fdc"
+        },
+        {
+          "id": "GEO-39",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-39-solutions.pdf",
+          "pages": 3,
+          "startPage": 154,
+          "sha256": "55883b585fa23d21dd4acf66291adbecfc24f7d5a24b39593dffc1f85eb4d023"
+        },
+        {
+          "id": "GEO-40",
+          "role": "teacher",
+          "path": "assets/us-geometry/geo-40-solutions.pdf",
+          "pages": 4,
+          "startPage": 157,
+          "sha256": "8969fc0b8e40b312348f9d787ddca8b5199f2b6c3cbfcd6c61091d55a377d24a"
+        }
+      ]
+    },
+    {
       "id": "primary-packs",
       "title": "Primary Practice Packs",
       "path": "assets/ready-made-complete/primary-packs-complete.pdf",
