@@ -27,6 +27,11 @@
     .timer-modal{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7)}.modal-content{max-width:340px;padding:28px;border-radius:10px;background:#fff;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.28)}.modal-content h2{margin-bottom:10px;color:#b91c1c}.modal-content p{margin-bottom:18px;color:#64748b}.hidden{display:none!important}
     @media (max-width:980px){.problem-list{grid-template-columns:1fr}.proof-row{grid-template-columns:260px minmax(0,1fr)}}
     @media (max-width:650px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.proof-row{grid-template-columns:1fr}.diagram-wrap{width:min(300px,100%)}.problem-header{flex-direction:column}.problem-answer{max-width:none}}
+    .proof-row{display:grid;grid-template-columns:1fr;gap:10px}.diagram-wrap{width:100%;height:245px;max-width:none;padding:6px}.diagram-wrap svg{width:100%;height:100%;display:block;overflow:visible}.proof-givens{font-family:"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.45}.proof-givens ul{margin:4px 0 9px;padding-left:20px}.proof-goal{padding:7px 9px;background:#edf7f4;border-left:3px solid #267c72;margin-bottom:7px}.proof-scaffold{margin-top:12px;font-size:14px}.proof-table{font-size:14px;table-layout:fixed;width:100%}.proof-table td{overflow-wrap:anywhere;padding:8px}.proof-table th{padding:8px}.problem-left{width:100%}.problem-left .equation{width:100%;min-width:0}.problem-header{flex-wrap:wrap}.problem-answer{max-width:100%;margin-left:38px}.solution-steps{font-size:15px}.proof-diagram-label{paint-order:normal;stroke:none}
+    @media(min-width:1200px){.proof-row{grid-template-columns:1fr}.diagram-wrap{width:100%;height:245px}}
+    @media(max-width:900px){.proof-row{grid-template-columns:1fr}.diagram-wrap{width:100%;height:245px}}
+    @media print{.diagram-wrap{height:62mm}.proof-givens{font-size:11pt}.proof-table{font-size:10pt}}
+    @media(min-width:900px){html.teacher-example-mode .proof-row{grid-template-columns:minmax(360px,1fr) minmax(300px,1fr);align-items:center}html.teacher-example-mode .diagram-wrap{height:300px;min-height:300px}html.teacher-example-mode .proof-givens{font-size:18px}}
   </style>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
@@ -51,7 +56,7 @@
       <ul>
         <li>Insist that every statement has a reason.</li>
         <li>Ask students to point to the diagram before naming the theorem.</li>
-        <li>Keep corresponding vertices in the same order for congruence and similarity statements.</li>
+        <li>Read the Given and Prove sections first. Matching marks show givens; do not assume an unmarked equality. Keep corresponding vertices in the same order.</li>
         <li>Encourage concise proof language: statement first, reason second.</li>
       </ul>
     </div>
@@ -102,6 +107,8 @@
     </div>
   </div>
 
+  <script src="model.js?v=proof-correct-2"></script>
+  <script src="diagrams.js?v=proof-correct-2"></script>
   <script>
     let currentLevel=1,currentType="select",timerInterval=null,timeRemaining=0,timerActive=false,problems=[],answersVisible=false,stepsVisible=false;
 
@@ -157,184 +164,31 @@
     function choice(arr){return arr[Math.floor(Math.random()*arr.length)]}
     function deg(n){return n+"&deg;"}
     function cleanText(html){const template=document.createElement("template");template.innerHTML=String(html||"");return template.content.textContent.replace(/\s+/g," ").trim()}
-    function svg(inner){return `<svg viewBox="0 0 270 230" role="img" aria-label="Geometric proof diagram">${inner}</svg>`}
-    function pt(x,y){return{x,y}}
-    function line(a,b,cls="geo-line"){return `<line class="${cls}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"></line>`}
-    function poly(points,cls="geo-fill"){return `<polygon class="${cls}" points="${points.map((p)=>`${p.x},${p.y}`).join(" ")}"></polygon>`}
-    function label(text,x,y,cls="angle-label"){return `<text class="${cls}" x="${x}" y="${y}" text-anchor="middle">${text}</text>`}
-    function dot(name,p,dx=0,dy=0){return `<circle class="geo-point" cx="${p.x}" cy="${p.y}" r="3"></circle><text class="point-label" x="${p.x+dx}" y="${p.y+dy}">${name}</text>`}
-    function arc(x,y,r,a1,a2){const s=polar(x,y,r,a1),e=polar(x,y,r,a2),large=Math.abs(a2-a1)>180?1:0,sweep=a2>a1?1:0;return `<path class="geo-arc" d="M ${s.x.toFixed(1)} ${s.y.toFixed(1)} A ${r} ${r} 0 ${large} ${sweep} ${e.x.toFixed(1)} ${e.y.toFixed(1)}"></path>`}
-    function polar(x,y,r,a){const rad=a*Math.PI/180;return{x:x+r*Math.cos(rad),y:y+r*Math.sin(rad)}}
-    function tick(a,b,count=1){const mx=(a.x+b.x)/2,my=(a.y+b.y)/2,dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1,nx=-dy/len,ny=dx/len,gap=count===1?0:4;let out="";for(let i=0;i<count;i++){const off=(i-(count-1)/2)*gap;out+=line(pt(Math.round(mx+nx*8+dx/len*off),Math.round(my+ny*8+dy/len*off)),pt(Math.round(mx-nx*8+dx/len*off),Math.round(my-ny*8+dy/len*off)),"geo-tick")}return out}
-    function proofTable(rows){return `<table class="proof-table"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody>${rows.map(([statement,reason])=>`<tr><td>${statement}</td><td>${reason}</td></tr>`).join("")}</tbody></table>`}
-    function stepTable(rows){return {html:proofTable(rows)}}
-    function problemShell(prompt,diagram,answer,steps){return{equation:`<div class="proof-row"><div class="diagram-wrap">${diagram}</div><div class="question-text">${prompt}</div></div>`,question:cleanText(prompt),answer,steps,instruction:setInstructions[currentType]||"Complete each proof.",instructionText:setInstructions[currentType]||"Complete each proof.",typeLabel:typeDisplayNames[currentType]||"Formal Geometric Proof"}}
-
-    function parallelDiagram(a=62,b=62,showX=false){
-      const rad=a*Math.PI/180,U=pt(135,70),V=pt(135+84/Math.tan(rad),154),direction=pt(Math.cos(rad),Math.sin(rad));
-      const E=pt(U.x-44*direction.x,U.y-44*direction.y),F=pt(V.x+38*direction.x,V.y+38*direction.y);
-      const first=polar(U.x,U.y,38,a/2),second=polar(V.x,V.y,38,180+a/2);
-      return svg(line(pt(32,70),pt(238,70))+line(pt(32,154),pt(238,154))+line(E,F,"geo-ray")+
-        `<path class="geo-arrow" d="M 58 66 l8 4 l-8 4 M 58 150 l8 4 l-8 4"></path>`+
-        arc(U.x,U.y,16,0,a)+arc(V.x,V.y,16,180,180+a)+label(deg(a),first.x,first.y)+label(showX?"x":deg(b),second.x,second.y,showX?"angle-label unknown-label":"angle-label")+
-        label("l",22,73,"side-label")+label("m",22,157,"side-label")+dot("A",U,-18,-12)+dot("B",V,10,20));
+    const proofModel=window.KaizenProofModel,proofDiagrams=window.KaizenProofDiagrams;
+    const proofEscape=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    function proofTable(rows){return `<table class="proof-table"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${proofEscape(r.statement)}</td><td>${proofEscape(r.reason)}</td></tr>`).join('')}</tbody></table>`}
+    function makeProof(type){
+      const p=proofModel.create(type),diagram=proofDiagrams.render(p),givens=p.givens.map(g=>`<li>${proofEscape(g)}</li>`).join('');
+      const student=p.studentRows?`<div class="proof-scaffold"><strong>Complete the proof</strong>${proofTable(p.studentRows)}</div>`:'';
+      const prompt=`<div class="proof-givens"><strong>Given</strong><ul>${givens}</ul><p class="proof-goal"><strong>Prove:</strong> ${proofEscape(p.prove)}</p><p>${proofEscape(p.task)}</p></div>`;
+      const equation=`<div class="proof-row"><div class="diagram-wrap">${diagram}</div>${prompt}</div>${student}`;
+      const steps=type==='paragraph_congruence'?[p.rows.map(r=>r.statement+' — '+r.reason).join(' ')]:[{html:proofTable(p.rows)}];
+      return {equation,question:`Given: ${p.givens.join(' ')} Prove: ${p.prove} ${p.task}`,answer:p.answer,steps,proof:p,instruction:setInstructions[currentType]||'Give a reason for every statement.',typeLabel:typeDisplayNames[currentType]||'Geometric Proof'};
     }
-
-    function isoscelesDiagram(value=48,showX=false){
-      const A=pt(135,36),B=pt(62,170),C=pt(208,170);
-      return svg(poly([A,B,C])+tick(A,B,1)+tick(A,C,1)+arc(B.x,B.y,21,300,350)+arc(C.x,C.y,21,190,240)+label(deg(value),82,157)+label(showX?"x":deg(value),188,157,showX?"angle-label unknown-label":"angle-label")+dot("A",A,-4,-12)+dot("B",B,-18,14)+dot("C",C,8,14));
-    }
-
-    function isoscelesVertexDiagram(vertex){
-      const A=pt(135,36),B=pt(62,170),C=pt(208,170);
-      return svg(poly([A,B,C])+tick(A,B,1)+tick(A,C,1)+arc(A.x,A.y,20,108,72)+arc(B.x,B.y,21,300,350)+arc(C.x,C.y,21,190,240)+label(deg(vertex),135,60)+label("x",82,157,"angle-label unknown-label")+label("x",188,157,"angle-label unknown-label")+dot("A",A,-4,-12)+dot("B",B,-18,14)+dot("C",C,8,14));
-    }
-
-    function parallelTriangleDiagram(a,b){
-      return svg(line(pt(38,66),pt(228,66))+line(pt(38,166),pt(228,166))+line(pt(80,166),pt(140,66),"geo-ray")+line(pt(80,166),pt(198,166))+line(pt(140,66),pt(198,166))+`<path class="geo-arrow" d="M 114 62 l8 4 l-8 4"></path><path class="geo-arrow" d="M 114 162 l8 4 l-8 4"></path>`+arc(140,66,20,120,180)+arc(198,166,20,205,250)+arc(80,166,20,315,350)+label(deg(a),118,80)+label(deg(b),180,153)+label("x",103,154,"angle-label unknown-label")+dot("A",pt(140,66),-5,-12)+dot("B",pt(80,166),-18,14)+dot("C",pt(198,166),8,14));
-    }
-
-    function cyclicDiagram(a=112,showX=true){
-      const cx=135,cy=112,r=74,A=polar(cx,cy,r,225),B=polar(cx,cy,r,130),C=polar(cx,cy,r,40),D=polar(cx,cy,r,315);
-      const x=180-a;
-      return svg(`<circle class="geo-shape" cx="${cx}" cy="${cy}" r="${r}"></circle>`+line(A,B)+line(B,C)+line(C,D)+line(D,A)+label(deg(a),B.x+23,B.y+28)+label(showX?"x":deg(x),D.x-25,D.y-22,showX?"angle-label unknown-label":"angle-label")+dot("A",A,-18,10)+dot("B",B,-20,-8)+dot("C",C,9,-8)+dot("D",D,8,15));
-    }
-
-    function tangentDiagram(){
-      const cx=133,cy=112,r=72,A=polar(cx,cy,r,315),O=pt(cx,cy),T1=pt(A.x-45,A.y-45),T2=pt(A.x+45,A.y+45);
-      return svg(`<circle class="geo-shape" cx="${cx}" cy="${cy}" r="${r}"></circle>`+line(O,A,"geo-line")+line(T1,T2,"geo-ray")+`<path class="geo-arc" d="M ${A.x-9} ${A.y-9} L ${A.x+3} ${A.y-21} L ${A.x+15} ${A.y-9}"></path>`+label("x",A.x+19,A.y-22,"angle-label unknown-label")+dot("O",O,6,14)+dot("A",A,8,16));
-    }
-
-    function centreCircleDiagram(circ=42){
-      const cx=135,cy=112,r=74,A=polar(cx,cy,r,218),B=polar(cx,cy,r,322),C=polar(cx,cy,r,90),O=pt(cx,cy),centre=2*circ;
-      return svg(`<circle class="geo-shape" cx="${cx}" cy="${cy}" r="${r}"></circle>`+line(O,A)+line(O,B)+line(A,C)+line(B,C)+arc(C.x,C.y,20,236,304)+arc(cx,cy,26,218,322)+label(deg(circ),C.x,C.y+28)+label("x",cx,cy+31,"angle-label unknown-label")+dot("A",A,-17,10)+dot("B",B,8,10)+dot("C",C,-4,-10)+dot("O",O,6,14));
-    }
-
-    function congruenceDiagram(mode="sas"){
-      const A=pt(52,158),B=pt(121,62),C=pt(177,158),D=pt(177,158),E=pt(231,62),F=pt(254,158);
-      let inner=poly([A,B,C])+poly([D,E,F])+tick(A,B,1)+tick(E,F,1);
-      if(mode==="sas") inner+=tick(B,C,2)+tick(D,E,2)+arc(B.x,B.y,18,108,152)+arc(E.x,E.y,18,25,72);
-      if(mode==="asa") inner+=tick(A,C,1)+arc(A.x,A.y,18,305,350)+arc(D.x,D.y,18,190,237)+arc(C.x,C.y,18,190,235)+arc(F.x,F.y,18,305,350);
-      return svg(inner+dot("A",A,-17,14)+dot("B",B,-5,-12)+dot("C",C,8,14)+dot("D",D,-4,18)+dot("E",E,-3,-12)+dot("F",F,8,14));
-    }
-
-    function similarityDiagram(){
-      const A=pt(32,174),B=pt(96,58),C=pt(150,174),D=pt(200,174),E=pt(242,100),F=pt(280,174);
-      return `<svg viewBox="0 0 320 230" role="img" aria-label="Geometric proof diagram">`+poly([A,B,C])+poly([D,E,F])+
-        arc(A.x,A.y,16,300,350)+arc(D.x,D.y,14,300,350)+arc(C.x,C.y,16,190,240)+arc(F.x,F.y,14,190,240)+
-        label("48&deg;",58,155)+label("48&deg;",221,154)+label("67&deg;",128,155)+label("67&deg;",261,154)+
-        dot("A",A,-15,18)+dot("B",B,-4,-12)+dot("C",C,7,18)+dot("D",D,-10,18)+dot("E",E,-4,-12)+dot("F",F,7,18)+`</svg>`;
-    }
-
-    function genReasonParallel(){
-      const a=choice([56,64,72,118]);
-      return problemShell(`Lines l and m are parallel. The marked angles are equal. State the reason.`,parallelDiagram(a,a,false),"Alternate interior angles are equal.",[
-        "The diagram shows l parallel to m.",
-        "The two marked angles are inside the parallel lines and on opposite sides of the transversal.",
-        "That relationship is called alternate interior angles.",
-        "Therefore the correct reason is: alternate interior angles are equal."
-      ]);
-    }
-
-    function genReasonIsosceles(){
-      const a=choice([42,48,54,61]);
-      return problemShell(`In triangle ABC, AB = AC. Explain why angle B equals angle C.`,isoscelesDiagram(a,false),"Base angles in an isosceles triangle are equal.",[
-        "AB = AC, so triangle ABC has two equal sides.",
-        "The equal sides meet the base BC at B and C.",
-        "In an isosceles triangle, equal sides have equal opposite angles.",
-        "Therefore angle B = angle C."
-      ]);
-    }
-
-    function genReasonCyclic(){
-      const a=choice([104,112,118,126]);
-      return problemShell(`ABCD is cyclic. Explain why the opposite angles add to 180&deg;.`,cyclicDiagram(a,true),"Opposite angles in a cyclic quadrilateral are supplementary.",[
-        "All four vertices lie on the circumference, so ABCD is a cyclic quadrilateral.",
-        "A cyclic quadrilateral has opposite angles that are supplementary.",
-        "Supplementary means the two angles add to 180&deg;.",
-        "Therefore angle B + angle D = 180&deg;."
-      ]);
-    }
-
-    function genReasonTangent(){
-      return problemShell(`The line touches the circle at A. State the angle between the tangent and radius OA.`,tangentDiagram(),"90&deg;",[
-        "The line through A is a tangent because it touches the circle at A.",
-        "OA is a radius drawn to the point of contact.",
-        "A tangent is perpendicular to the radius at the point of contact.",
-        "Therefore the angle between the tangent and OA is 90&deg;."
-      ]);
-    }
-
-    function genParallelTriangleChain(){
-      const a=choice([54,62,68]),b=choice([42,48,56]),x=180-a-b;
-      const diagram=parallelTriangleDiagram(a,b);
-      return problemShell(`The two horizontal lines are parallel. Prove that x = ${deg(x)}.`,diagram,deg(x),[
-        stepTable([["Angle at A in triangle ABC = "+deg(a),"Alternate interior angles are equal because the lines are parallel."],["Angle at C = "+deg(b),"Given in the diagram."],["x + "+deg(a)+" + "+deg(b)+" = 180&deg;","Angles in a triangle add to 180&deg;."],["x = 180&deg; - "+deg(a)+" - "+deg(b),"Rearrange to isolate x."],["x = "+deg(x),"Calculate the value."]])
-      ]);
-    }
-
-    function genIsoscelesChain(){
-      const vertex=choice([44,52,68]),base=(180-vertex)/2;
-      const diagram=isoscelesVertexDiagram(vertex);
-      return problemShell(`AB = AC and angle A = ${deg(vertex)}. Prove that each base angle is ${deg(base)}.`,diagram,deg(base),[
-        stepTable([["AB = AC","Given in the diagram."],["Angle B = angle C","Base angles in an isosceles triangle are equal."],["Angle A + angle B + angle C = 180&deg;","Angles in a triangle add to 180&deg;."],[""+deg(vertex)+" + x + x = 180&deg;","Substitute angle A = "+deg(vertex)+" and angle B = angle C = x."],["2x = "+deg(180-vertex),"Subtract "+deg(vertex)+" from both sides."],["x = "+deg(base),"Divide by 2."]])
-      ]);
-    }
-
-    function genCircleChain(){
-      const circ=choice([34,38,44,52]),centre=2*circ;
-      return problemShell(`Angle ACB = ${deg(circ)}. Prove that angle AOB = ${deg(centre)}.`,centreCircleDiagram(circ),deg(centre),[
-        stepTable([["Angle ACB stands on arc AB.","A and B are the endpoints of the chord or arc."],["Angle AOB also stands on arc AB.","O is the centre and OA, OB are radii."],["Angle AOB = 2 &times; angle ACB","The angle at the centre is twice the angle at the circumference on the same arc."],["Angle AOB = 2 &times; "+deg(circ),"Substitute angle ACB = "+deg(circ)+"."],["Angle AOB = "+deg(centre),"Calculate."]])
-      ]);
-    }
-
-    function genCongruenceSas(){
-      return problemShell(`Use the markings to prove triangle ABC is congruent to triangle EFD.`,congruenceDiagram("sas"),"Triangle ABC is congruent to triangle EFD by SAS.",[
-        stepTable([["AB = EF","Marked equal on the diagram."],["BC = FD","Marked equal on the diagram."],["Angle ABC = angle EFD","Marked equal on the diagram."],["Triangle ABC is congruent to triangle EFD","Two sides and the included angle are equal, so the triangles are congruent by SAS."]])
-      ]);
-    }
-
-    function genCongruenceAsa(){
-      return problemShell(`Use the markings to prove triangle ABC is congruent to triangle DFE.`,congruenceDiagram("asa"),"Triangle ABC is congruent to triangle DFE by ASA.",[
-        stepTable([["Angle BAC = angle FDE","Marked equal on the diagram."],["AC = DF","Marked equal on the diagram."],["Angle BCA = angle DFE","Marked equal on the diagram."],["Triangle ABC is congruent to triangle DFE","Two angles and the included side are equal, so the triangles are congruent by ASA."]])
-      ]);
-    }
-
-    function genSimilarityAa(){
-      return problemShell(`Use the angle markings to prove triangle ABC is similar to triangle DEF.`,similarityDiagram(),"Triangle ABC is similar to triangle DEF by AA.",[
-        stepTable([["Angle BAC = angle EDF","Both angles are 48&deg;."],["Angle BCA = angle DFE","Both angles are 67&deg;."],["Triangle ABC is similar to triangle DEF","Two pairs of corresponding angles are equal, so the triangles are similar by AA."]])
-      ]);
-    }
-
-    function genCpctc(){
-      const diagram=congruenceDiagram("sas");
-      return problemShell(`The markings show triangle ABC is congruent to triangle EFD. Prove that AC = ED.`,diagram,"AC = ED.",[
-        stepTable([["AB = EF","Marked equal on the diagram."],["BC = FD","Marked equal on the diagram."],["Angle ABC = angle EFD","Marked equal on the diagram."],["Triangle ABC is congruent to triangle EFD","SAS congruence."],["AC = ED","Corresponding parts of congruent triangles are equal."]])
-      ]);
-    }
-
-    function genTwoColumnParallel(){
-      const a=choice([58,66,74]),b=choice([46,52,60]),x=180-a-b;
-      return problemShell(`Complete the proof that x = ${deg(x)}.`,parallelTriangleDiagram(a,b),deg(x),[
-        stepTable([["The two marked angles on the parallel lines are equal.","Alternate interior angles are equal."],["One angle in the triangle is "+deg(a)+".","Substitute the corresponding angle value."],["The second given angle is "+deg(b)+".","Given."],["x + "+deg(a)+" + "+deg(b)+" = 180&deg;","Angles in a triangle add to 180&deg;."],["x = "+deg(x),"Solve the equation."]])
-      ]);
-    }
-
-    function genTwoColumnCircle(){
-      const a=choice([98,106,114,122]),x=180-a;
-      return problemShell(`ABCD is cyclic. Complete the proof that x = ${deg(x)}.`,cyclicDiagram(a,true),deg(x),[
-        stepTable([["ABCD is cyclic.","Given by the diagram."],["Angle B + angle D = 180&deg;","Opposite angles in a cyclic quadrilateral are supplementary."],[""+deg(a)+" + x = 180&deg;","Substitute angle B = "+deg(a)+"."],["x = 180&deg; - "+deg(a),"Subtract "+deg(a)+" from both sides."],["x = "+deg(x),"Calculate."]])
-      ]);
-    }
-
-    function genParagraphCongruence(){
-      return problemShell(`Write a paragraph proof that triangle ABC is congruent to triangle EFD.`,congruenceDiagram("sas"),"Triangle ABC is congruent to triangle EFD by SAS.",[
-        "From the diagram, AB = EF and BC = FD.",
-        "The included angles are also equal: angle ABC = angle EFD.",
-        "The equal angle is between the two equal sides in each triangle.",
-        "Therefore, by side-angle-side congruence, triangle ABC is congruent to triangle EFD."
-      ]);
-    }
+    function genReasonParallel(){return makeProof('reason_parallel')}
+    function genReasonIsosceles(){return makeProof('reason_isosceles')}
+    function genReasonCyclic(){return makeProof('reason_cyclic')}
+    function genReasonTangent(){return makeProof('reason_tangent')}
+    function genParallelTriangleChain(){return makeProof('parallel_triangle_chain')}
+    function genIsoscelesChain(){return makeProof('isosceles_chain')}
+    function genCircleChain(){return makeProof('circle_chain')}
+    function genCongruenceSas(){return makeProof('congruence_sas')}
+    function genCongruenceAsa(){return makeProof('congruence_asa')}
+    function genSimilarityAa(){return makeProof('similarity_aa')}
+    function genCpctc(){return makeProof('cpctc_conclusion')}
+    function genTwoColumnParallel(){return makeProof('two_column_parallel')}
+    function genTwoColumnCircle(){return makeProof('two_column_circle')}
+    function genParagraphCongruence(){return makeProof('paragraph_congruence')}
 
     function generateProblem(){
       const type=currentType==="select"?choice(levelConfigs[currentLevel].types):currentType;
@@ -361,7 +215,7 @@
     function switchLevel(level){currentLevel=level;currentType="select";document.querySelectorAll(".tab").forEach((tab,i)=>tab.classList.toggle("active",i+1===level));const cfg=levelConfigs[level];document.getElementById("level-title").textContent=cfg.title;document.getElementById("level-description").textContent=cfg.description;const dropdown=document.getElementById("type-dropdown");dropdown.innerHTML='<option value="select">Select Question Type</option>'+cfg.types.map((type)=>`<option value="${type}">${typeDisplayNames[type]}</option>`).join("");dropdown.value="select";showBlankPage()}
     function typeChanged(){currentType=document.getElementById("type-dropdown").value;currentType==="select"?showBlankPage():generateNewSet()}
     function showBlankPage(){document.getElementById("problem-set-header").classList.remove("visible");document.getElementById("set-instruction").classList.remove("visible");document.getElementById("problem-list").innerHTML='<li style="grid-column:1/-1;text-align:center;padding:36px;color:#64748b;font-size:1.05em">Please select a proof question type to begin.</li>'}
-    function generateNewSet(){if(currentType==="select"){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;for(let i=0;i<4;i++)problems.push(generateProblem());renderProblems()}
+    function generateNewSet(){if(currentType==="select"){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;const seen=new Set();for(let i=0;i<4;i++){let p;for(let attempt=0;attempt<24;attempt++){p=generateProblem();if(!seen.has(p.equation))break;}seen.add(p.equation);problems.push(p);}renderProblems()}
     function renderStep(step){if(step&&typeof step==="object"&&step.html)return step.html;const text=String(step||"");if(/[=]|&deg;|\bangle\b|triangle|congruent|similar/i.test(text))return `<div class="step-equation">${text}</div>`;return `<div class="step">${text}</div>`}
     function renderProblems(){const list=document.getElementById("problem-list"),header=document.getElementById("problem-set-header");list.innerHTML="";header.textContent=typeDisplayNames[currentType]||"Formal Geometric Proof";header.className="problem-set-header visible";setInstructionForType();problems.forEach((p,i)=>{const li=document.createElement("li");li.className="problem-item";if(problems.length===1)li.style.gridColumn="1 / -1";const steps=(p.steps||[]).map(renderStep).join("");li.innerHTML=`<div class="problem-header"><div class="problem-left"><div class="problem-number">${i+1}</div><div class="equation">${p.equation}</div></div><div class="problem-answer" id="quick-answer-${i}">${p.answer}</div></div><div class="steps-section" id="steps-${i}"><div class="answer-label">Solution Steps:</div><div class="solution-steps">${steps}<div class="final-answer">${p.answer}</div></div></div>`;list.appendChild(li)})}
     function showAnswers(){answersVisible=!answersVisible;problems.forEach((_,i)=>document.getElementById("quick-answer-"+i)?.classList.toggle("visible",answersVisible))}

@@ -1,6 +1,7 @@
 const fs=require('fs'),path=require('path'),assert=require('assert'),{openGenerator,inventory}=require('../pack-library/runtime.cjs');
 const root=path.resolve(__dirname,'../..'),file=root+'/data/us-geometry/library.json',source=JSON.parse(fs.readFileSync(file)),tools=inventory(root);
-for(const pack of source.packs.filter(p=>p.selection)){
+const requested=new Set(process.argv.slice(2));
+for(const pack of source.packs.filter(p=>p.selection&&(!requested.size||requested.has(p.id)))){
  const tool=tools.find(t=>t.slug===pack.sourceTool);assert(tool,pack.sourceTool);const r=openGenerator(root,tool,20261204);try{
   const levels=r.api.getState().levels;pack.questions=[];
   for(const [level,type] of pack.selection){assert(levels.some(l=>String(l.id)===String(level)&&l.types.some(t=>t.id===type)),pack.id+' unknown selection '+level+'/'+type);

@@ -65,10 +65,10 @@ async function svgBlock(n,css){
   for(const prop of props){let value=computed.getPropertyValue(prop);if(!value)continue;value=value.replace(/var\((--[a-z0-9-]+)(?:,\s*([^)]*))?\)/gi,(_,name,fallback)=>vars[name]||fallback||'#26344b');copies[i].setAttribute(prop,value);}
  }
  if(n.getAttribute('aria-label')==='Cylinder diagram')for(const line of clone.querySelectorAll('.shape-line,.shape-dim'))line.setAttribute('fill','none');
- for(const label of clone.querySelectorAll('text,tspan')){label.setAttribute('stroke','none');if(h>250&&!['bearing','parallel-angles'].includes(n.getAttribute('data-diagram-kind')))label.setAttribute('font-size',Math.max(parseFloat(label.getAttribute('font-size'))||12,15));label.removeAttribute('paint-order');}
+ for(const label of clone.querySelectorAll('text,tspan')){label.setAttribute('stroke','none');if(h>250&&!['bearing','parallel-angles','proof'].includes(n.getAttribute('data-diagram-kind')))label.setAttribute('font-size',Math.max(parseFloat(label.getAttribute('font-size'))||12,15));label.removeAttribute('paint-order');}
  clone.setAttribute('xmlns','http://www.w3.org/2000/svg');clone.setAttribute('viewBox',view.join(' '));clone.setAttribute('width',w);clone.setAttribute('height',h);clone.removeAttribute('style');
  let svg=clone.outerHTML;
- const printScale=['bearing','parallel-angles'].includes(n.getAttribute('data-diagram-kind'))?6:3;const key=crypto.createHash('sha1').update(svg+(printScale===6?'|clear-diagram-6x':'')).digest('hex');const file=await raster(svg,key,w,h,printScale);return {kind:'image',file,w,h,alt:n.getAttribute('aria-label')||'Diagram'};
+ const printScale=['bearing','parallel-angles','proof'].includes(n.getAttribute('data-diagram-kind'))?6:3;const key=crypto.createHash('sha1').update(svg+(printScale===6?'|clear-diagram-6x':'')).digest('hex');const file=await raster(svg,key,w,h,printScale);return {kind:'image',file,w,h,alt:n.getAttribute('aria-label')||'Diagram'};
 }
 async function blocks(value,doc,css){
  const host=doc.createElement('div');host.innerHTML=String(value??'');doc.body.appendChild(host);const out=[];let pending='';

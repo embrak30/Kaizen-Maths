@@ -14432,3 +14432,13 @@ sup .worksheet-fraction > span:last-child {
 .geometry-pages button{padding:7px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
 .geometry-pages button:disabled{opacity:.4;cursor:default}
 @media(min-width:761px){.geometry-library .ap-topic-row{grid-template-columns:64px minmax(0,1fr) auto}.geometry-library .ap-topic-number{white-space:nowrap}}
+
+/* Proof premises, conclusions and scaffolds must survive worksheet extraction. */
+.worksheet-question-text .proof-row{display:grid;grid-template-columns:1fr;gap:8px}
+.worksheet-question-text svg[data-diagram-kind="proof"]{height:240px;width:100%;max-width:100%}
+.worksheet-question-text .proof-givens ul{margin:4px 0 8px;padding-left:20px}
+.worksheet-question-text .proof-goal{margin:8px 0;font-weight:600}
+.worksheet-question-text .proof-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11pt}
+.worksheet-question-text .proof-table :is(th,td){border:1px solid #cbd5e1;padding:7px;vertical-align:top;overflow-wrap:anywhere}
+.worksheet-question-text .proof-table th{background:#eef6f7}
+@media print{.worksheet-question-text svg[data-diagram-kind="proof"]{height:60mm}.worksheet-question-text .proof-table{font-size:10pt}}

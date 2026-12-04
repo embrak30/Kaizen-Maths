@@ -6,8 +6,8 @@
       "path": "assets/ready-made-complete/us-geometry-complete.pdf",
       "topics": 40,
       "pages": 160,
-      "bytes": 4799538,
-      "sha256": "674c7097b020af16a61fc1d4e67fff08e81efe96f650dccf79715aad9257962a",
+      "bytes": 5072585,
+      "sha256": "15561c791817e01984378b422effbb12ba7866c0d96740937ca22bce28510843",
       "parts": {
         "student": {
           "startPage": 1,
@@ -57,7 +57,7 @@
           "path": "assets/us-geometry/geo-05-questions.pdf",
           "pages": 1,
           "startPage": 5,
-          "sha256": "f1c29f7e04b0fb3febaa61655e9cd574c281f0cd8580519859709f5f2d850c01"
+          "sha256": "5afcd2c6949e0441aaad114bd1c72d20e7d6f7a51348fdcf80617492514de4b0"
         },
         {
           "id": "GEO-06",
@@ -377,7 +377,7 @@
           "path": "assets/us-geometry/geo-05-solutions.pdf",
           "pages": 2,
           "startPage": 51,
-          "sha256": "f910d3f79ccb72b81efb2300f20b53b9756257563ab1a43b7852ab37887ce773"
+          "sha256": "4e046d985b89949b9739901efb0af6544122ec99d2f57e073db2b91d6c99a7b2"
         },
         {
           "id": "GEO-06",
@@ -1887,13 +1887,13 @@
       "title": "Starters & Exit Tickets",
       "path": "assets/ready-made-complete/practice-packs-complete.pdf",
       "topics": 373,
-      "pages": 2526,
-      "bytes": 63654344,
-      "sha256": "c7b3efa375a83963eaa0f78bcb07824e230a472c8beb002c98a4cdc8370e2204",
+      "pages": 2547,
+      "bytes": 67171979,
+      "sha256": "d5115083333dace7d232ae4b6134471bef1f09e90a5bd728b9de971401e98f2c",
       "parts": {
         "complete": {
           "startPage": 1,
-          "pages": 2526
+          "pages": 2547
         }
       },
       "sources": [
@@ -3383,7 +3383,7 @@
           "path": "assets/practice-packs/library/area-triangles-level-1.pdf",
           "pages": 7,
           "startPage": 1201,
-          "sha256": "68010712280ea63d06d7b9a231086385989ddba251d02bb80b20ed712fa69df2"
+          "sha256": "0631b131b4da66b1dc43a511684c9781531097d603defa0ec0fae42748ea069c"
         },
         {
           "id": "GEO-8899-L2",
@@ -3391,7 +3391,7 @@
           "path": "assets/practice-packs/library/area-triangles-level-2.pdf",
           "pages": 7,
           "startPage": 1208,
-          "sha256": "a83c3d9a131cadd8a8fefa777e02643cea97b285d64c4ade6d32d9f5cb0180f1"
+          "sha256": "bf0ccd65d35424543b5844691df555ee4a815390e603f855bb431f96fbfcee76"
         },
         {
           "id": "GEO-8899-L3",
@@ -3399,7 +3399,7 @@
           "path": "assets/practice-packs/library/area-triangles-level-3.pdf",
           "pages": 10,
           "startPage": 1215,
-          "sha256": "dd2571db88909c3bd0ed7f618b6b1f00ef956ef2deecd8e8a1d92de3551e8b40"
+          "sha256": "73a096870a0b9fccf718881dae4d838bf8514f0613f822d514cb1cf94628a1e8"
         },
         {
           "id": "GEO-5B87-L1",
@@ -3407,7 +3407,7 @@
           "path": "assets/practice-packs/library/bearings-level-1.pdf",
           "pages": 10,
           "startPage": 1225,
-          "sha256": "7b8a54d4b4b62387669a608bcbf14b1093039aadd9b8752bd5ac22fe8d2a3517"
+          "sha256": "0c1817f682b49ec663e4a23192b9417be2cb396acef77e6d52ee7a5562993481"
         },
         {
           "id": "GEO-5B87-L2",
@@ -3415,7 +3415,7 @@
           "path": "assets/practice-packs/library/bearings-level-2.pdf",
           "pages": 10,
           "startPage": 1235,
-          "sha256": "3cccc0378583c150fc4660d0b734708f44cc66d45f99c5e667c7ef931006328d"
+          "sha256": "be98c9d6320d7ddb29d0c0cd326ba8ad4b48f491e7fbe2143d0a56cc752cab14"
         },
         {
           "id": "GEO-5B87-L3",
@@ -3423,7 +3423,7 @@
           "path": "assets/practice-packs/library/bearings-level-3.pdf",
           "pages": 10,
           "startPage": 1245,
-          "sha256": "053a56e6d2abc187202fd26dc5ca1d91cc863692ebeda5045567fda830501bcc"
+          "sha256": "0898525d49b9db055f8870565fd809703a6b48d67c3a817266daf690bc67578e"
         },
         {
           "id": "GEO-475F-L1",
@@ -3431,7 +3431,7 @@
           "path": "assets/practice-packs/library/circle-theorems-level-1.pdf",
           "pages": 10,
           "startPage": 1255,
-          "sha256": "3d093dd9c817d477e292d75c027148d96122b01bb9f21230c3aad6b8d5b49268"
+          "sha256": "98119736dd4376e8609b06c66ddaf5fa3dbeae64ec428af42cea74afe81d4614"
         },
         {
           "id": "GEO-475F-L2",
@@ -3439,7 +3439,7 @@
           "path": "assets/practice-packs/library/circle-theorems-level-2.pdf",
           "pages": 10,
           "startPage": 1265,
-          "sha256": "e06432e3c485680c2a4875434e0378e9273ecbf60022960f6d344f7ade743adb"
+          "sha256": "ff266b0e047caa17d02864ee688644c8848a44b82af9f33da2f37eddafbd94fe"
         },
         {
           "id": "GEO-475F-L3",
@@ -3447,7 +3447,7 @@
           "path": "assets/practice-packs/library/circle-theorems-level-3.pdf",
           "pages": 10,
           "startPage": 1275,
-          "sha256": "a5c16c7a12223542bc6cab13ab42734fcc9b61c2fead029f3d2b327c390e1788"
+          "sha256": "75c67263d2a8b7621b9444edc97a0298d77c18e9584465b5561f50c94561f4d7"
         },
         {
           "id": "GEO-7284-L1",
@@ -3557,64 +3557,64 @@
           "id": "GEO-EB04-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/formal-geometric-proof-level-1.pdf",
-          "pages": 10,
+          "pages": 14,
           "startPage": 1385,
-          "sha256": "10c0e1d0bc1647351ae7e9cf034a046b20d52216c9f3e9e631d09b3d99701d20"
+          "sha256": "43fc626369314c80f64420e7c4b0aa6386aa5dd8a083491397f34a391ee30269"
         },
         {
           "id": "GEO-EB04-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/formal-geometric-proof-level-2.pdf",
-          "pages": 10,
-          "startPage": 1395,
-          "sha256": "29d9587e733880cca4475c2baa0997a5c4bb64b6e2308b2e24b767f3d023b118"
+          "pages": 14,
+          "startPage": 1399,
+          "sha256": "36b67d03076faea3c8e5c39807f3c6ab63f813cea6a94cd7918cd53ea4a39b39"
         },
         {
           "id": "GEO-EB04-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/formal-geometric-proof-level-3.pdf",
-          "pages": 7,
-          "startPage": 1405,
-          "sha256": "db6aba28fee06665c3d42b4a784d80096f99cc4f716af6da76c634e8b0ee4093"
+          "pages": 14,
+          "startPage": 1413,
+          "sha256": "80102e69d2bdda62d600e8c7acb31b43cf03729bfaeaa3493ae568dfc82bcf25"
         },
         {
           "id": "GEO-EB04-L4",
           "role": "complete",
           "path": "assets/practice-packs/library/formal-geometric-proof-level-4.pdf",
-          "pages": 9,
-          "startPage": 1412,
-          "sha256": "c1d94fa9282f540d085073ed2e7c9ae22239396f61c1b973fe313461eaa3423f"
+          "pages": 14,
+          "startPage": 1427,
+          "sha256": "49824b5a6db4f653c5608135e27fc7b10d34542cc6df192b813c035368f5b625"
         },
         {
           "id": "GEO-F01A-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/loci-constructions-level-1.pdf",
-          "pages": 9,
-          "startPage": 1421,
-          "sha256": "2fc22860d4483965244678fee2ef9284a6b8ca442bc101d6e15c5f0e9ec8c378"
+          "pages": 10,
+          "startPage": 1441,
+          "sha256": "da752de02d39f8b818935c0c35154b2a7a9ad0b430f303ec377eac3a7383602f"
         },
         {
           "id": "GEO-F01A-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/loci-constructions-level-2.pdf",
           "pages": 10,
-          "startPage": 1430,
-          "sha256": "cc9acb7696147bd27409ed756db42f5636bb795221e97b7d7df42140a61bb38a"
+          "startPage": 1451,
+          "sha256": "8ac2bb3ab82b8d4be62cf6d7f2c27dbdeb3e1a52400709f5ded89b920b8233d6"
         },
         {
           "id": "GEO-F01A-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/loci-constructions-level-3.pdf",
           "pages": 10,
-          "startPage": 1440,
-          "sha256": "e3cff478ca1972c51c5c7e5938fe97d19239fafc9b48dced91a9f346465ccb80"
+          "startPage": 1461,
+          "sha256": "34567bc392245cc59ca1756dfc2ad030ed8ac9ae218265a841b41269fe47c975"
         },
         {
           "id": "GEO-3384-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/midpoint-length-lines-level-1.pdf",
           "pages": 5,
-          "startPage": 1450,
+          "startPage": 1471,
           "sha256": "c9a290611d5f3a53255d6a1fa58c7856587e2b8d42775dbc48861b3f1da77228"
         },
         {
@@ -3622,7 +3622,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/midpoint-length-lines-level-2.pdf",
           "pages": 5,
-          "startPage": 1455,
+          "startPage": 1476,
           "sha256": "ae2b3e8677cd262728b20c35eae68506abf1a200c26c261b82d3902bda0679b8"
         },
         {
@@ -3630,7 +3630,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/midpoint-length-lines-level-3.pdf",
           "pages": 5,
-          "startPage": 1460,
+          "startPage": 1481,
           "sha256": "3844b16ad6731433aac8f072ae945e228237264462f688f653bde0d324b04f45"
         },
         {
@@ -3638,7 +3638,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/midpoint-length-lines-level-4.pdf",
           "pages": 5,
-          "startPage": 1465,
+          "startPage": 1486,
           "sha256": "12d8b335b44b2b10d1e8a249674e4eecbb45361599053bfdc762720199f9d832"
         },
         {
@@ -3646,55 +3646,55 @@
           "role": "complete",
           "path": "assets/practice-packs/library/missing-angles-level-1.pdf",
           "pages": 10,
-          "startPage": 1470,
-          "sha256": "eee511fed814652519bf56b3232ca999f5b3afb830f1479e79f8c13fba54c8b1"
+          "startPage": 1491,
+          "sha256": "be55cea4c937fad7b3dd34e0ed28adc855b9c7cfe38dff9d58e804c88e5ca613"
         },
         {
           "id": "GEO-BA75-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/missing-angles-level-2.pdf",
           "pages": 10,
-          "startPage": 1480,
-          "sha256": "d20d18cb78d33c97c48160556f5c7067c42efc711efab7fa8e6e4ed21f0f9d1d"
+          "startPage": 1501,
+          "sha256": "cd5c65594a2a4d8a53a06d46fe31ddef09f03a7e5377c58f2a37ffa337c517e6"
         },
         {
           "id": "GEO-BA75-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/missing-angles-level-3.pdf",
           "pages": 10,
-          "startPage": 1490,
-          "sha256": "de7893a7ee0039ce912c5e1f71577197497b9a350cefc68c541f18ce3ea9e66b"
+          "startPage": 1511,
+          "sha256": "dd0497b933c66d44b2dd14c56e33ceb60a80c545d7b74be16e6fc212fde3b947"
         },
         {
           "id": "GEO-BAE7-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/polygons-angles-level-1.pdf",
           "pages": 10,
-          "startPage": 1500,
-          "sha256": "c85bd097f12317a951c4c5b017d0e480e0ea869535bf2117c4732947c49368b0"
+          "startPage": 1521,
+          "sha256": "ffb213830adbd47be28c5f432dec69f37d666a170d4ff11f050155f8f355630c"
         },
         {
           "id": "GEO-BAE7-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/polygons-angles-level-2.pdf",
           "pages": 10,
-          "startPage": 1510,
-          "sha256": "a2dc5543b597f50fdae601c71bda921dfd528c7798e7eb0694137e187dcfb8ad"
+          "startPage": 1531,
+          "sha256": "5f6fef31b3599916aa7a018b7ec9de39b404322789038c5bd104185a71211ca2"
         },
         {
           "id": "GEO-BAE7-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/polygons-angles-level-3.pdf",
           "pages": 10,
-          "startPage": 1520,
-          "sha256": "4f43c4bf3432f305c1af3acf7f32e4dad1f98e305ba1f130333196f26ecfa5fe"
+          "startPage": 1541,
+          "sha256": "d1ef50d8180cf81285ce03d5b04915ae222faadcfbcf41feddea661a58a8116e"
         },
         {
           "id": "GEO-5A44-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/volume-surface-area-prisms-level-1.pdf",
           "pages": 10,
-          "startPage": 1530,
+          "startPage": 1551,
           "sha256": "3628faa8bc605688a1fcbabd41d9447ac70810cf65ea3265bc2da608a614e4e5"
         },
         {
@@ -3702,7 +3702,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/volume-surface-area-prisms-level-2.pdf",
           "pages": 7,
-          "startPage": 1540,
+          "startPage": 1561,
           "sha256": "fbc2f9bc19c4c9e21b4f253f096bf0382d54a6a57e3e8d22f22c18522e604493"
         },
         {
@@ -3710,7 +3710,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/volume-surface-area-prisms-level-3.pdf",
           "pages": 10,
-          "startPage": 1547,
+          "startPage": 1568,
           "sha256": "2b02ec6cf4a8a41804b464cbe9ec1cdf84e28367221bab33b96a0c5feb9af557"
         },
         {
@@ -3718,7 +3718,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pythagoras-theorem-level-1.pdf",
           "pages": 10,
-          "startPage": 1557,
+          "startPage": 1578,
           "sha256": "5735bd8e233d9c1a702a0ee6d0a5889bc42a4e4c098a8ecdd4bf62a3a21aa00f"
         },
         {
@@ -3726,7 +3726,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pythagoras-theorem-level-2.pdf",
           "pages": 10,
-          "startPage": 1567,
+          "startPage": 1588,
           "sha256": "f1af7dfd08a810f1e40dd8ca34741de7c152e9212fd9f54d4f2da0c7b1bd3568"
         },
         {
@@ -3734,7 +3734,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pythagoras-theorem-level-3.pdf",
           "pages": 10,
-          "startPage": 1577,
+          "startPage": 1598,
           "sha256": "5fed1d392e69fa050f6663477ba6f0ee80d1176054209fe4ad030c0727c2c4df"
         },
         {
@@ -3742,7 +3742,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/trigonometric-ratios-level-1.pdf",
           "pages": 10,
-          "startPage": 1587,
+          "startPage": 1608,
           "sha256": "5be0b098810e7e944cb734ed461dab3950e6a1a71da6ef1dd5e722d0a78fcb7e"
         },
         {
@@ -3750,7 +3750,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/trigonometric-ratios-level-2.pdf",
           "pages": 10,
-          "startPage": 1597,
+          "startPage": 1618,
           "sha256": "101662918a002deeace6ea1a8ecc35a8638548c0472f6ab9758c0b10ee55ffcc"
         },
         {
@@ -3758,7 +3758,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/trigonometric-ratios-level-3.pdf",
           "pages": 10,
-          "startPage": 1607,
+          "startPage": 1628,
           "sha256": "3e14f83da9ccb89d3be473ec87ffcdb489b5070163fe894de97986eed3523cd6"
         },
         {
@@ -3766,39 +3766,39 @@
           "role": "complete",
           "path": "assets/practice-packs/library/scale-drawing-similar-shapes-level-1.pdf",
           "pages": 10,
-          "startPage": 1617,
-          "sha256": "ef5adc33853ce8307ad581732fd660f1eb1c66eb8f06c013e2138fda52d7b2a0"
+          "startPage": 1638,
+          "sha256": "0d3c77e478d62f074156ef2e7318f1fb6270aa35fa5773ed62ad505962b9beb9"
         },
         {
           "id": "GEO-9EE4-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/scale-drawing-similar-shapes-level-2.pdf",
           "pages": 10,
-          "startPage": 1627,
-          "sha256": "cdf8af21c8a8a36de3037ae11857d3e164c9d44b3013d9708b2a67e6c0cf3316"
+          "startPage": 1648,
+          "sha256": "18e71acac0acfd35039925c42fa9c5274003309daabe2d706005f6f8ebac7331"
         },
         {
           "id": "GEO-9EE4-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/scale-drawing-similar-shapes-level-3.pdf",
           "pages": 10,
-          "startPage": 1637,
-          "sha256": "66dcdcd7e67d41fc6734f5be63bdf89af264ac12de7590fb20e6891083e3fa17"
+          "startPage": 1658,
+          "sha256": "7c41632bbaf2f60a67649a34a8d1fa6956223e9d7f6fd174d482588b82b8279b"
         },
         {
           "id": "GEO-9EE4-L4",
           "role": "complete",
           "path": "assets/practice-packs/library/scale-drawing-similar-shapes-level-4.pdf",
           "pages": 10,
-          "startPage": 1647,
-          "sha256": "0e6cfffac0d717c4df876b7608cf0f8a72e6759e20d67367fa74c65253925fa2"
+          "startPage": 1668,
+          "sha256": "253c9ad1c759595e72cae0e8c196070f4e36cc959fa31d134b7cde8e7d2db0c8"
         },
         {
           "id": "GEO-2EB5-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/sectors-arc-length-level-1.pdf",
           "pages": 10,
-          "startPage": 1657,
+          "startPage": 1678,
           "sha256": "40989d43102130aacb4a7affc76bbc44b7eb0ea7ceaa3e3059580265e976fc7e"
         },
         {
@@ -3806,7 +3806,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/sectors-arc-length-level-2.pdf",
           "pages": 10,
-          "startPage": 1667,
+          "startPage": 1688,
           "sha256": "0373fd730949fe62fa1e4e87d02a76bea16828dbcbd8a5bfdfb9014b26514f6c"
         },
         {
@@ -3814,7 +3814,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/sectors-arc-length-level-3.pdf",
           "pages": 10,
-          "startPage": 1677,
+          "startPage": 1698,
           "sha256": "f28d97704cf856ea4b5bc95d1d7e06a648a4d8aab697ff79f2b73081cf4bc23f"
         },
         {
@@ -3822,7 +3822,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pyramids-spheres-volume-surface-area-level-1.pdf",
           "pages": 10,
-          "startPage": 1687,
+          "startPage": 1708,
           "sha256": "781274b1775e8a3b0ffec8d8301c1e0dc53f22ce9b1d6ba9b8c49df34fdbb1ff"
         },
         {
@@ -3830,7 +3830,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pyramids-spheres-volume-surface-area-level-2.pdf",
           "pages": 10,
-          "startPage": 1697,
+          "startPage": 1718,
           "sha256": "47e3a668df77a0cd850bec8a5685aaf6319d06ad7b3b74c48a5e4996a1cc0c48"
         },
         {
@@ -3838,7 +3838,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/pyramids-spheres-volume-surface-area-level-3.pdf",
           "pages": 10,
-          "startPage": 1707,
+          "startPage": 1728,
           "sha256": "55327d98cd8f9a31289b2861c40a55a6fe1a82f7e9bbb86d15339604512ee941"
         },
         {
@@ -3846,39 +3846,39 @@
           "role": "complete",
           "path": "assets/practice-packs/library/transformations-level-1.pdf",
           "pages": 10,
-          "startPage": 1717,
-          "sha256": "7808e8a2baf1aa432884ddbdfc8fd6217c6bd07fb0f86f30a9255e2596c7c5f3"
+          "startPage": 1738,
+          "sha256": "dbdb927e189e44b92bb987aed165e40b9ebd5aaed18f22ad335d27eee855ccf2"
         },
         {
           "id": "GEO-C8E6-L2",
           "role": "complete",
           "path": "assets/practice-packs/library/transformations-level-2.pdf",
           "pages": 10,
-          "startPage": 1727,
-          "sha256": "26f7c802db0621599bf3b26f9803ad95a98d52bc26d32899688951e64fe12f07"
+          "startPage": 1748,
+          "sha256": "7fd1d04f906e2d2c13226ee6b6676f1723c9e99a1ebca2fcf8b94fcfc7276fbc"
         },
         {
           "id": "GEO-C8E6-L3",
           "role": "complete",
           "path": "assets/practice-packs/library/transformations-level-3.pdf",
           "pages": 10,
-          "startPage": 1737,
-          "sha256": "431faba121326ff2d2da06712f69257b779c1216b7e94c831b34893a30c74e74"
+          "startPage": 1758,
+          "sha256": "771ce70f5883fc4dd3481d9fe51116ec30d6205c1571f5abcee8c6faaf2d8751"
         },
         {
           "id": "GEO-C8E6-L4",
           "role": "complete",
           "path": "assets/practice-packs/library/transformations-level-4.pdf",
           "pages": 10,
-          "startPage": 1747,
-          "sha256": "5d2b8d0c271fabded977d0294352b5b2b32a84f03655d4de4fd8725d8693ee6c"
+          "startPage": 1768,
+          "sha256": "cdd6a100e2e07d9f648a0f9e6b73ab1f089ef542b21c1d69cfe2c9898c33ad6d"
         },
         {
           "id": "MEC-DED4-L1",
           "role": "complete",
           "path": "assets/practice-packs/library/friction-level-1.pdf",
           "pages": 5,
-          "startPage": 1757,
+          "startPage": 1778,
           "sha256": "573597f3001396639967b586e796fc2013e84568c52466f4f8dad9f163cc6bc4"
         },
         {
@@ -3886,7 +3886,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/friction-level-2.pdf",
           "pages": 6,
-          "startPage": 1762,
+          "startPage": 1783,
           "sha256": "41f1c5a8b99305f16b93476f663b6b1c34c5fd4868163b6bef71f59e8e018538"
         },
         {
@@ -3894,7 +3894,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/friction-level-3.pdf",
           "pages": 6,
-          "startPage": 1768,
+          "startPage": 1789,
           "sha256": "128968633aae19e7130679d225b553e1b5ec8979466cc2e3c80b82c97b84b1f6"
         },
         {
@@ -3902,7 +3902,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/moments-level-1.pdf",
           "pages": 10,
-          "startPage": 1774,
+          "startPage": 1795,
           "sha256": "2e1e1c26685f82aa087fc8f2bbf9e169db289f9e2c86e8781d5933f365afb657"
         },
         {
@@ -3910,7 +3910,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/moments-level-2.pdf",
           "pages": 10,
-          "startPage": 1784,
+          "startPage": 1805,
           "sha256": "198fc72b444a2710f2d7028afb91b23d14c4ba8f9da4f31bf4728df247b72aa2"
         },
         {
@@ -3918,7 +3918,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/moments-level-3.pdf",
           "pages": 10,
-          "startPage": 1794,
+          "startPage": 1815,
           "sha256": "c79e3443e750801015bba6ad4eabc14e6bae954e0566b39f02e7b26723a85463"
         },
         {
@@ -3926,7 +3926,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/momentum-level-1.pdf",
           "pages": 6,
-          "startPage": 1804,
+          "startPage": 1825,
           "sha256": "bf428b69b6d5619346e0edafdcec71a9a889357b57c7a37544691bad937e622e"
         },
         {
@@ -3934,7 +3934,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/momentum-level-2.pdf",
           "pages": 6,
-          "startPage": 1810,
+          "startPage": 1831,
           "sha256": "832891e84d5dc5dd296cdea91b4850bfac3c505e2be2096eecb686a96d3ec05d"
         },
         {
@@ -3942,7 +3942,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/momentum-level-3.pdf",
           "pages": 6,
-          "startPage": 1816,
+          "startPage": 1837,
           "sha256": "356e58d2c85de432efeddae50b3ac824dc1d4320e3727141954560ffd6420edc"
         },
         {
@@ -3950,7 +3950,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/motion-graphs-constant-acceleration-level-1.pdf",
           "pages": 7,
-          "startPage": 1822,
+          "startPage": 1843,
           "sha256": "f04b452cbbee9024ec3dea16bf7c9359446df6ffa8beec9a4b3f583e270e8e17"
         },
         {
@@ -3958,7 +3958,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/motion-graphs-constant-acceleration-level-2.pdf",
           "pages": 10,
-          "startPage": 1829,
+          "startPage": 1850,
           "sha256": "840177c381ae5ffff65a70e63713fd15da9a838bb12b255ba8d1a936749e6831"
         },
         {
@@ -3966,7 +3966,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/motion-graphs-constant-acceleration-level-3.pdf",
           "pages": 9,
-          "startPage": 1839,
+          "startPage": 1860,
           "sha256": "8eb5445e82ee0c00484301ad7cbcdbb863361bc21ec888ed4c2b947a52669074"
         },
         {
@@ -3974,7 +3974,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/newtons-second-law-level-1.pdf",
           "pages": 5,
-          "startPage": 1848,
+          "startPage": 1869,
           "sha256": "063ddb9f5655dff656a17ff9ceb7c6546d0623e6e3352f57ae77e18a11492c19"
         },
         {
@@ -3982,7 +3982,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/newtons-second-law-level-2.pdf",
           "pages": 6,
-          "startPage": 1853,
+          "startPage": 1874,
           "sha256": "6ad7941eab7c28ab05b4c0c40d5b461ff19631de33fce9f66b018b8b5e93c4b7"
         },
         {
@@ -3990,7 +3990,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/newtons-second-law-level-3.pdf",
           "pages": 6,
-          "startPage": 1859,
+          "startPage": 1880,
           "sha256": "373dae939683b92009d530d5f067d1f928a0db0e40ecf06390f0b1f0b7715e0b"
         },
         {
@@ -3998,7 +3998,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/projectiles-level-1.pdf",
           "pages": 10,
-          "startPage": 1865,
+          "startPage": 1886,
           "sha256": "8d3a54abee9e0e5989e48b2a452fe8c471fe83e2cc0c78311681d52582edba8a"
         },
         {
@@ -4006,7 +4006,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/projectiles-level-2.pdf",
           "pages": 10,
-          "startPage": 1875,
+          "startPage": 1896,
           "sha256": "8a357f3741cfbdddd5b3e5aa2d241fd1d5425f9257289c73b746a18efc48082e"
         },
         {
@@ -4014,7 +4014,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/projectiles-level-3.pdf",
           "pages": 10,
-          "startPage": 1885,
+          "startPage": 1906,
           "sha256": "4fd9906e9e6241efe5f1efcb5e831f25c7bd2528e55b13a141dba4fd57e80bc3"
         },
         {
@@ -4022,7 +4022,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/equations-of-motion-level-1.pdf",
           "pages": 6,
-          "startPage": 1895,
+          "startPage": 1916,
           "sha256": "4c92fba0309a5eb09b6114a5dfb29bcf83a0ea6cc683e248414dad62070246ea"
         },
         {
@@ -4030,7 +4030,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/equations-of-motion-level-2.pdf",
           "pages": 6,
-          "startPage": 1901,
+          "startPage": 1922,
           "sha256": "6fcf06fefd1b398c05192f8fd3516f5dedba6b5ce77921a1ebd39d8634d20880"
         },
         {
@@ -4038,7 +4038,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/equations-of-motion-level-3.pdf",
           "pages": 6,
-          "startPage": 1907,
+          "startPage": 1928,
           "sha256": "54dc2eba1c3102553e561fb287624df53da9f9e8f489a80decbd98486104028a"
         },
         {
@@ -4046,7 +4046,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/work-energy-power-level-1.pdf",
           "pages": 5,
-          "startPage": 1913,
+          "startPage": 1934,
           "sha256": "e53c6f5f34ddc8e61e0240d68f0715881c572f8139999af57a8973bde0f45d60"
         },
         {
@@ -4054,7 +4054,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/work-energy-power-level-2.pdf",
           "pages": 5,
-          "startPage": 1918,
+          "startPage": 1939,
           "sha256": "c4b917f5eaa3ceadf8c3dfa31cf0a0a815749095610f146b05a6884c0429996f"
         },
         {
@@ -4062,7 +4062,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/work-energy-power-level-3.pdf",
           "pages": 6,
-          "startPage": 1923,
+          "startPage": 1944,
           "sha256": "3f033e0ff7eceb77e6c4317817cce8cea3c0ee0fb467d2b4092b3113f11893fe"
         },
         {
@@ -4070,7 +4070,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/four-operations-level-1.pdf",
           "pages": 5,
-          "startPage": 1929,
+          "startPage": 1950,
           "sha256": "fd163d4895b239aa7aa68166bf58b2a3af2b68eab6a0c8a850ab69c1f5c82dd5"
         },
         {
@@ -4078,7 +4078,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/four-operations-level-2.pdf",
           "pages": 5,
-          "startPage": 1934,
+          "startPage": 1955,
           "sha256": "30b135a4377fe8be3d24b95dbfe8c6addaa8792cf0354d3841eddf61c03138a2"
         },
         {
@@ -4086,7 +4086,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/four-operations-level-3.pdf",
           "pages": 6,
-          "startPage": 1939,
+          "startPage": 1960,
           "sha256": "00ac4b68bd530a6b5fab73e0392ae15b545963c829fcefb0500484fd6fd39b13"
         },
         {
@@ -4094,7 +4094,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/four-operations-level-4.pdf",
           "pages": 5,
-          "startPage": 1945,
+          "startPage": 1966,
           "sha256": "a3d02bb47845b6e943175d0486c89427e449f4861d157b598b4f753489766d27"
         },
         {
@@ -4102,7 +4102,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/decimals-practice-lab-level-1.pdf",
           "pages": 5,
-          "startPage": 1950,
+          "startPage": 1971,
           "sha256": "aa21cbd1c0b02730e6970065f21954e8e441d199dee20f8a23d9f6b3a01ee024"
         },
         {
@@ -4110,7 +4110,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/decimals-practice-lab-level-2.pdf",
           "pages": 5,
-          "startPage": 1955,
+          "startPage": 1976,
           "sha256": "464fa9c4e288b4d3961c6d34c65aeaf2ea5104323baf6d09785b219882913b16"
         },
         {
@@ -4118,7 +4118,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/decimals-practice-lab-level-3.pdf",
           "pages": 5,
-          "startPage": 1960,
+          "startPage": 1981,
           "sha256": "39ebd4ff40cde799072bef35331f1298bb5ba6f6c081bfc4db4b2fc8887499ac"
         },
         {
@@ -4126,7 +4126,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/financial-real-life-maths-level-1.pdf",
           "pages": 5,
-          "startPage": 1965,
+          "startPage": 1986,
           "sha256": "575471fef54a8d546d5216d3839f334179d8e203ce294f297680bc7d088f762a"
         },
         {
@@ -4134,7 +4134,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/financial-real-life-maths-level-2.pdf",
           "pages": 6,
-          "startPage": 1970,
+          "startPage": 1991,
           "sha256": "d4f8d13dca29d0d198eeea3b4926f5492269de2a12ce0559a093ac158212723b"
         },
         {
@@ -4142,7 +4142,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/financial-real-life-maths-level-3.pdf",
           "pages": 6,
-          "startPage": 1976,
+          "startPage": 1997,
           "sha256": "d284e7ee1f707e56cd0db8afccfd59fd9a738cbb9f3df59b71cc6eac3dc4e722"
         },
         {
@@ -4150,7 +4150,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/financial-real-life-maths-level-4.pdf",
           "pages": 6,
-          "startPage": 1982,
+          "startPage": 2003,
           "sha256": "27027f51cbcf8f61520e78caa31a8b8b63138f923820253855d64e80612fc6f2"
         },
         {
@@ -4158,7 +4158,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/fractions-practice-level-1.pdf",
           "pages": 4,
-          "startPage": 1988,
+          "startPage": 2009,
           "sha256": "91dfb1c635965a65b88164202b978faaeba89ea232f45acb9a3fea95ebf96a3d"
         },
         {
@@ -4166,7 +4166,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/fractions-practice-level-2.pdf",
           "pages": 4,
-          "startPage": 1992,
+          "startPage": 2013,
           "sha256": "a9d4b3dca81a9b8374bec6ac4678fe79fa56e49e8dc79c93b7ffcee2b19c426b"
         },
         {
@@ -4174,7 +4174,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/fractions-practice-level-3.pdf",
           "pages": 5,
-          "startPage": 1996,
+          "startPage": 2017,
           "sha256": "e7ba0f54b91061d9d3723180ea7892db517a1bc42eea9d84d99f3c997eb5543a"
         },
         {
@@ -4182,7 +4182,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/fractions-practice-level-4.pdf",
           "pages": 6,
-          "startPage": 2001,
+          "startPage": 2022,
           "sha256": "a932b39b9a9612bba5cda43d29e5fcb700b874645f85e82311539e165e9b1e19"
         },
         {
@@ -4190,7 +4190,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hcf-lcm-level-1.pdf",
           "pages": 5,
-          "startPage": 2007,
+          "startPage": 2028,
           "sha256": "e0a800910f9faa13830522e2cacac609ef2f6732d178bbe6938d4ad17a493c22"
         },
         {
@@ -4198,7 +4198,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hcf-lcm-level-2.pdf",
           "pages": 6,
-          "startPage": 2012,
+          "startPage": 2033,
           "sha256": "1a99a96ef5f145439958fefe78b66df30a239083790ca59fbdb916dbe9a14dfb"
         },
         {
@@ -4206,7 +4206,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hcf-lcm-level-3.pdf",
           "pages": 5,
-          "startPage": 2018,
+          "startPage": 2039,
           "sha256": "e068ab5053ebc7acb09f11ed02ef171a26a88ba2dd7e6eb7285c27260cd22356"
         },
         {
@@ -4214,7 +4214,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hcf-lcm-level-4.pdf",
           "pages": 4,
-          "startPage": 2023,
+          "startPage": 2044,
           "sha256": "64e6c5859b9d47b19198d6b3b08d5a6088b9c5c1e2d68d3fa451f84491decd7d"
         },
         {
@@ -4222,7 +4222,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/integer-operations-level-1.pdf",
           "pages": 5,
-          "startPage": 2027,
+          "startPage": 2048,
           "sha256": "0e1ff4ddfb2310fd84a9d6feebcd024f8a6413a5d4c71cd82f74480faf5ef336"
         },
         {
@@ -4230,7 +4230,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/integer-operations-level-2.pdf",
           "pages": 5,
-          "startPage": 2032,
+          "startPage": 2053,
           "sha256": "5a687f9471046aaa7eda00dbc3f8ef1ceb9ff25b71dea06f13db73a1ba6c5edb"
         },
         {
@@ -4238,7 +4238,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/integer-operations-level-3.pdf",
           "pages": 5,
-          "startPage": 2037,
+          "startPage": 2058,
           "sha256": "4dead314addad1288e71fb9e805353e7b3e276966a8cb92f59f3c4116ca078c2"
         },
         {
@@ -4246,7 +4246,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/integer-operations-level-4.pdf",
           "pages": 5,
-          "startPage": 2042,
+          "startPage": 2063,
           "sha256": "ccb919395c391e67d5e4a3df4ac56c18874f4c54c3828924c601a0502830bfd3"
         },
         {
@@ -4254,7 +4254,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/number-bases-number-sets-level-1.pdf",
           "pages": 4,
-          "startPage": 2047,
+          "startPage": 2068,
           "sha256": "59ac95f8e9a664073b44b6fb0ca05387bcc9e2c2b6926673b620827de2aab046"
         },
         {
@@ -4262,7 +4262,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/number-bases-number-sets-level-2.pdf",
           "pages": 5,
-          "startPage": 2051,
+          "startPage": 2072,
           "sha256": "46e91a0a1fe6aaf326d8ee5b819fe4c0e50c3c300c280e1148c396f9ac3fe668"
         },
         {
@@ -4270,7 +4270,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/number-bases-number-sets-level-3.pdf",
           "pages": 5,
-          "startPage": 2056,
+          "startPage": 2077,
           "sha256": "37ac38f39a7dbd6701a1666107ae390c9786313416f92073ae4210538636bd21"
         },
         {
@@ -4278,7 +4278,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/number-bases-number-sets-level-4.pdf",
           "pages": 5,
-          "startPage": 2061,
+          "startPage": 2082,
           "sha256": "2d8938793102a5358d1714f389d849eb1589d91b13e1695c00d1b5b300ede1ce"
         },
         {
@@ -4286,7 +4286,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/order-of-operations-level-1.pdf",
           "pages": 5,
-          "startPage": 2066,
+          "startPage": 2087,
           "sha256": "51f5d41defb1074d7e2222426394e29605d47e979c0ec9432da4214e9db766b0"
         },
         {
@@ -4294,7 +4294,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/order-of-operations-level-2.pdf",
           "pages": 5,
-          "startPage": 2071,
+          "startPage": 2092,
           "sha256": "da0ab9b9dff62b582d6f0c96c27dcc2d829867113114f4654d3c4fcebfe3bdc6"
         },
         {
@@ -4302,7 +4302,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/order-of-operations-level-3.pdf",
           "pages": 6,
-          "startPage": 2076,
+          "startPage": 2097,
           "sha256": "7d6071760bb3bfbb38893ef6ada71d09c23df4c20de8faf0f3f7b0e9dd4bb627"
         },
         {
@@ -4310,7 +4310,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/percentages-real-world-level-1.pdf",
           "pages": 5,
-          "startPage": 2082,
+          "startPage": 2103,
           "sha256": "0a035ec03b1bb2736302db0846a1e17e346897a355d49eb4fb884b96af0c82da"
         },
         {
@@ -4318,7 +4318,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/percentages-real-world-level-2.pdf",
           "pages": 5,
-          "startPage": 2087,
+          "startPage": 2108,
           "sha256": "2ae9136c5a8ee1ce474386b7b63fb2b549bf38877c5159260804d10fb5ebfa9d"
         },
         {
@@ -4326,7 +4326,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/percentages-real-world-level-3.pdf",
           "pages": 5,
-          "startPage": 2092,
+          "startPage": 2113,
           "sha256": "60b074db4fc20d6cd9d9fa273873cedf5803f472e1d707fce0276a9729b0fa51"
         },
         {
@@ -4334,7 +4334,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/percentages-real-world-level-4.pdf",
           "pages": 5,
-          "startPage": 2097,
+          "startPage": 2118,
           "sha256": "06794dbc4229a76466620d983c31f7bd2330d5cfce468a0851cbc4bd3481838c"
         },
         {
@@ -4342,7 +4342,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/simple-percentage-tasks-level-1.pdf",
           "pages": 5,
-          "startPage": 2102,
+          "startPage": 2123,
           "sha256": "967a65e5137a5807f78c319ef2837549169e386f503e82eae9adba1142465071"
         },
         {
@@ -4350,7 +4350,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/simple-percentage-tasks-level-2.pdf",
           "pages": 5,
-          "startPage": 2107,
+          "startPage": 2128,
           "sha256": "ad041cbdcd716c7f02876b1d35d50f135685576d4a265b3cbc4bc74c6c19f0a1"
         },
         {
@@ -4358,7 +4358,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/simple-percentage-tasks-level-3.pdf",
           "pages": 5,
-          "startPage": 2112,
+          "startPage": 2133,
           "sha256": "9788c9c5a018e692c7b4cf48933f689922738a68efa606062a86ae5c08ee0854"
         },
         {
@@ -4366,7 +4366,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/simple-percentage-tasks-level-4.pdf",
           "pages": 5,
-          "startPage": 2117,
+          "startPage": 2138,
           "sha256": "ff624455183ddd57dfd19e997a554d52adeb1ddc2d1e7ca5994efbd9664265a6"
         },
         {
@@ -4374,7 +4374,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/powers-of-10-level-1.pdf",
           "pages": 6,
-          "startPage": 2122,
+          "startPage": 2143,
           "sha256": "e1b434c6db04b434aa7c30f42a36403871563a32aed11f65011f5053e05a2866"
         },
         {
@@ -4382,7 +4382,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/powers-of-10-level-2.pdf",
           "pages": 6,
-          "startPage": 2128,
+          "startPage": 2149,
           "sha256": "4b4d5ae36db3284db1a2158248f0235aabc46da753a27695f1c7083c8c0a1331"
         },
         {
@@ -4390,7 +4390,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/powers-of-10-level-3.pdf",
           "pages": 6,
-          "startPage": 2134,
+          "startPage": 2155,
           "sha256": "457befe49b8fedd528376123ba15a67f975f28cf61f02a34a997a81c3a629949"
         },
         {
@@ -4398,7 +4398,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/ratio-proportion-level-1.pdf",
           "pages": 6,
-          "startPage": 2140,
+          "startPage": 2161,
           "sha256": "d8ed239256f28543f6aa732780c4e8cf44c357f6a6bfc3fbc472f95b85aa8d32"
         },
         {
@@ -4406,7 +4406,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/ratio-proportion-level-2.pdf",
           "pages": 5,
-          "startPage": 2146,
+          "startPage": 2167,
           "sha256": "6124c6e95dc7bee6a6c9091971afa8a5aea62c44c5998ae50444b80c557f995e"
         },
         {
@@ -4414,7 +4414,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/ratio-proportion-level-3.pdf",
           "pages": 5,
-          "startPage": 2151,
+          "startPage": 2172,
           "sha256": "5a44028530e244f0652d36d97ef5353b9a5a6c942fbc5e7ef2cfa444cb9a1ffe"
         },
         {
@@ -4422,7 +4422,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/conversions-teaching-level-1.pdf",
           "pages": 5,
-          "startPage": 2156,
+          "startPage": 2177,
           "sha256": "df8de2d6d7f9fc58ee0d20e1a30c2d9e44ab4235095341f6485464d3c0c2f041"
         },
         {
@@ -4430,7 +4430,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/conversions-teaching-level-2.pdf",
           "pages": 4,
-          "startPage": 2161,
+          "startPage": 2182,
           "sha256": "b93d190e6485170d663ca882e8a9d9c1e409455a425bfcb971b0b3ef59994d37"
         },
         {
@@ -4438,7 +4438,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/upper-lower-bounds-level-1.pdf",
           "pages": 5,
-          "startPage": 2165,
+          "startPage": 2186,
           "sha256": "51fc6cc581cc73828fb0f16e9cfaad3f1c9276fdc32f42799ab5abba6d51c06a"
         },
         {
@@ -4446,7 +4446,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/upper-lower-bounds-level-2.pdf",
           "pages": 5,
-          "startPage": 2170,
+          "startPage": 2191,
           "sha256": "91bf2cbce5036c68a507e4d7a3500eb3fac14cdf3b682d955efda2187c42b7d8"
         },
         {
@@ -4454,7 +4454,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/upper-lower-bounds-level-3.pdf",
           "pages": 6,
-          "startPage": 2175,
+          "startPage": 2196,
           "sha256": "7e96da4c0b56393b016047410684454dca11ff5461500dc5dd87f33f2d09c1ee"
         },
         {
@@ -4462,7 +4462,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/upper-lower-bounds-level-4.pdf",
           "pages": 5,
-          "startPage": 2181,
+          "startPage": 2202,
           "sha256": "5d8114ed860dff5a8ecf2c99f47002db15aad00e6314b8d7ca90273424728802"
         },
         {
@@ -4470,7 +4470,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/averages-range-level-1.pdf",
           "pages": 6,
-          "startPage": 2186,
+          "startPage": 2207,
           "sha256": "a4d1e75127e963e9f2bfc44a702419ec06290726b80b6ef8d48a12f939473327"
         },
         {
@@ -4478,7 +4478,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/averages-range-level-2.pdf",
           "pages": 6,
-          "startPage": 2192,
+          "startPage": 2213,
           "sha256": "b8378ab23bd3b8bbf6f82b17c0a2b988c94d492731bec9cf8fc91dc5c7a4702a"
         },
         {
@@ -4486,7 +4486,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/averages-range-level-3.pdf",
           "pages": 4,
-          "startPage": 2198,
+          "startPage": 2219,
           "sha256": "5cfdfa3215e7e2004802b624da2f866bd56a2c023812b920fccbb317b51a8355"
         },
         {
@@ -4494,7 +4494,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/averages-range-level-4.pdf",
           "pages": 4,
-          "startPage": 2202,
+          "startPage": 2223,
           "sha256": "0e9aaa5c7ca6869dee235c073f2c809d8880f8d7e31804972ff612e00c03412b"
         },
         {
@@ -4502,7 +4502,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/binomial-geometric-distribution-level-1.pdf",
           "pages": 5,
-          "startPage": 2206,
+          "startPage": 2227,
           "sha256": "9685ab4f7a76b9e06c677c2256efffcdc7f556b3821ab9339f0d20d638e9b9aa"
         },
         {
@@ -4510,7 +4510,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/binomial-geometric-distribution-level-2.pdf",
           "pages": 5,
-          "startPage": 2211,
+          "startPage": 2232,
           "sha256": "10896891c8279e96f2e17a7d2059995378a9cdbe44f0b8664e9bc988462725f9"
         },
         {
@@ -4518,7 +4518,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/binomial-geometric-distribution-level-3.pdf",
           "pages": 5,
-          "startPage": 2216,
+          "startPage": 2237,
           "sha256": "eadad6378e98f7fc6392245b3e75ecded28e73bcbe30f3a833cf2f7a94e122c1"
         },
         {
@@ -4526,7 +4526,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/confidence-intervals-level-1.pdf",
           "pages": 6,
-          "startPage": 2221,
+          "startPage": 2242,
           "sha256": "0e2c39b6270d74ceb0000d4a4924a63e7c20aab9be750385cb2193dd9c49eb69"
         },
         {
@@ -4534,7 +4534,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/confidence-intervals-level-2.pdf",
           "pages": 5,
-          "startPage": 2227,
+          "startPage": 2248,
           "sha256": "3a030e6d0c9281e16f6bc108a12d0dd0aeb615aef88061db78fde71b3a2cdc86"
         },
         {
@@ -4542,7 +4542,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/confidence-intervals-level-3.pdf",
           "pages": 5,
-          "startPage": 2232,
+          "startPage": 2253,
           "sha256": "3611889dfc07d8a80f1e64566fa6ebae92eed69090627cb2d0bfd1f4d319b380"
         },
         {
@@ -4550,7 +4550,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/confidence-intervals-level-4.pdf",
           "pages": 6,
-          "startPage": 2237,
+          "startPage": 2258,
           "sha256": "efc45240886a03a1d3589b672de958603dd964c3ec5cab0fdda9f9ca52c5bb3f"
         },
         {
@@ -4558,7 +4558,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/continuous-random-variables-level-1.pdf",
           "pages": 6,
-          "startPage": 2243,
+          "startPage": 2264,
           "sha256": "fce7ed5e639d6dd80b82371256a06eeead8f0e5b4eb4cc03730207bfbe7e7957"
         },
         {
@@ -4566,7 +4566,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/continuous-random-variables-level-2.pdf",
           "pages": 6,
-          "startPage": 2249,
+          "startPage": 2270,
           "sha256": "abe3046e0cc810b4125521f11857d1741b3d0c75587f08b2fd02a88025773c11"
         },
         {
@@ -4574,7 +4574,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/continuous-random-variables-level-3.pdf",
           "pages": 5,
-          "startPage": 2255,
+          "startPage": 2276,
           "sha256": "998f0bf5d811fa4da73ae421835fabd9965da966ea7588b7eb11817da97f3e50"
         },
         {
@@ -4582,7 +4582,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/correlation-regression-level-1.pdf",
           "pages": 7,
-          "startPage": 2260,
+          "startPage": 2281,
           "sha256": "23dec2e64106ff45b5597033c4d94bfac588d4dfadd6ca75096addf5608ea13b"
         },
         {
@@ -4590,7 +4590,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/correlation-regression-level-2.pdf",
           "pages": 10,
-          "startPage": 2267,
+          "startPage": 2288,
           "sha256": "06f467576a51b084e7b0b1386249869a56c6b6b4af34bb8419f5ca2ad30a3a0f"
         },
         {
@@ -4598,7 +4598,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/correlation-regression-level-3.pdf",
           "pages": 8,
-          "startPage": 2277,
+          "startPage": 2298,
           "sha256": "41f3d520c28b2a44b577a90c7b6ec3ad1f770994b1e85f02872d7a94a78a768b"
         },
         {
@@ -4606,7 +4606,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/cumulative-frequency-curves-level-1.pdf",
           "pages": 10,
-          "startPage": 2285,
+          "startPage": 2306,
           "sha256": "2f107c753945e49154d818e0f78c7b62991e69d796c2b71770dc85b4bcf3788d"
         },
         {
@@ -4614,7 +4614,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/cumulative-frequency-curves-level-2.pdf",
           "pages": 10,
-          "startPage": 2295,
+          "startPage": 2316,
           "sha256": "2cb613b94290cd03d0bda0319a55f49d838efc589747865153389ede06bc36ee"
         },
         {
@@ -4622,7 +4622,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/cumulative-frequency-curves-level-3.pdf",
           "pages": 10,
-          "startPage": 2305,
+          "startPage": 2326,
           "sha256": "937dd94724d8687e5b89b1366f1fb096453a83420636c8b3be7d404dad7198e0"
         },
         {
@@ -4630,7 +4630,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/discrete-random-variables-level-1.pdf",
           "pages": 6,
-          "startPage": 2315,
+          "startPage": 2336,
           "sha256": "94e31dfd67563795923b5fa46349ef7faad81feb2f54eaa51a283b5d33080c96"
         },
         {
@@ -4638,7 +4638,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/discrete-random-variables-level-2.pdf",
           "pages": 6,
-          "startPage": 2321,
+          "startPage": 2342,
           "sha256": "e3d49484f21178ee020dc0b7c83b44df536be18457d22e7826eaf36b9451149a"
         },
         {
@@ -4646,7 +4646,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/discrete-random-variables-level-3.pdf",
           "pages": 5,
-          "startPage": 2327,
+          "startPage": 2348,
           "sha256": "922f8bbb42c34f6b45c6bf17e6488af546da7b4c9ebbeb79631ea9ea2b63b0b7"
         },
         {
@@ -4654,7 +4654,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/histograms-level-1.pdf",
           "pages": 10,
-          "startPage": 2332,
+          "startPage": 2353,
           "sha256": "aece74c1ba1442425440792d55a70517416788ca6aa98bd292273b5b8cfe14bd"
         },
         {
@@ -4662,7 +4662,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/histograms-level-2.pdf",
           "pages": 10,
-          "startPage": 2342,
+          "startPage": 2363,
           "sha256": "5b6b4ce6076cf00a9189db3301966327c0d542fef4dde4eb551939bbc5ca3ad5"
         },
         {
@@ -4670,7 +4670,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/histograms-level-3.pdf",
           "pages": 10,
-          "startPage": 2352,
+          "startPage": 2373,
           "sha256": "9a43f4bee310241e230690e8295e94a55566f20e4258d2f04222e5840f42e0d8"
         },
         {
@@ -4678,7 +4678,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hypothesis-testing-level-1.pdf",
           "pages": 6,
-          "startPage": 2362,
+          "startPage": 2383,
           "sha256": "0cae5b2d92ad7573476d4a0343cbd648d523d952b688a37200c27670c75b8b9d"
         },
         {
@@ -4686,7 +4686,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hypothesis-testing-level-2.pdf",
           "pages": 7,
-          "startPage": 2368,
+          "startPage": 2389,
           "sha256": "5974d4034d1e64cca19a021880c47b8c1fa5bb20252b3467e206d4bdaa470872"
         },
         {
@@ -4694,7 +4694,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/hypothesis-testing-level-3.pdf",
           "pages": 9,
-          "startPage": 2375,
+          "startPage": 2396,
           "sha256": "28d3a6e27e336d2ab472d384f1c1b8b30a3065e393cc02a996af24cd1f3a3cd1"
         },
         {
@@ -4702,7 +4702,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/kaizen-large-data-set-level-1.pdf",
           "pages": 5,
-          "startPage": 2384,
+          "startPage": 2405,
           "sha256": "fa36e28c6c5c8a0572e9829899d45bb61217b488a49a50e724ae9e57837fdd51"
         },
         {
@@ -4710,7 +4710,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/kaizen-large-data-set-level-2.pdf",
           "pages": 4,
-          "startPage": 2389,
+          "startPage": 2410,
           "sha256": "1deef104560de8a1df6c1f8c09216f6dc31b65f8aefa2644a623c781b0fee103"
         },
         {
@@ -4718,7 +4718,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/kaizen-large-data-set-level-3.pdf",
           "pages": 5,
-          "startPage": 2393,
+          "startPage": 2414,
           "sha256": "12c879cdb37262bd0d771b08beff72d3d285be5eb122f7c1cc5e3eb432b739d9"
         },
         {
@@ -4726,7 +4726,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/kaizen-large-data-set-level-4.pdf",
           "pages": 3,
-          "startPage": 2398,
+          "startPage": 2419,
           "sha256": "7e17eb619157bf0ea28792ae7ed1cf62418554d1e4c5a95deb0cbef76cf1c159"
         },
         {
@@ -4734,7 +4734,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/normal-distribution-level-1.pdf",
           "pages": 9,
-          "startPage": 2401,
+          "startPage": 2422,
           "sha256": "f38207abb647563e46d6bb53b33202a17ba7a24a42130224644babab115e69f8"
         },
         {
@@ -4742,7 +4742,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/normal-distribution-level-2.pdf",
           "pages": 9,
-          "startPage": 2410,
+          "startPage": 2431,
           "sha256": "f568449d9518923ee20ae05cf41aaedf39bd223742b870dd620ec273f22696d4"
         },
         {
@@ -4750,7 +4750,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/normal-distribution-level-3.pdf",
           "pages": 6,
-          "startPage": 2419,
+          "startPage": 2440,
           "sha256": "8da9848f1df9e9f60ba7964b6bd4970490443dbc96e8efb66d210b209d6c79f9"
         },
         {
@@ -4758,7 +4758,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/permutations-combinations-level-1.pdf",
           "pages": 5,
-          "startPage": 2425,
+          "startPage": 2446,
           "sha256": "db5b9b7eb80ec7af2f7a4420c5108f99cc58cba39ef95d9ce9bf1e61d4f3a619"
         },
         {
@@ -4766,7 +4766,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/permutations-combinations-level-2.pdf",
           "pages": 5,
-          "startPage": 2430,
+          "startPage": 2451,
           "sha256": "527d0ed98c98344adaf56e3aeadb5888a2df4d18ca21123d0fb0e4af824ac1e8"
         },
         {
@@ -4774,7 +4774,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/permutations-combinations-level-3.pdf",
           "pages": 5,
-          "startPage": 2435,
+          "startPage": 2456,
           "sha256": "258a387a1f748e2d6db56e7ca76d21bce7d9d40ac3141b32333f7e2e1b8c1b45"
         },
         {
@@ -4782,7 +4782,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/poisson-distribution-level-1.pdf",
           "pages": 5,
-          "startPage": 2440,
+          "startPage": 2461,
           "sha256": "a95c6bac55e39c385d4df85681b2ad614f0a5d268c3e823e5dcd8245b2367b8a"
         },
         {
@@ -4790,7 +4790,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/poisson-distribution-level-2.pdf",
           "pages": 5,
-          "startPage": 2445,
+          "startPage": 2466,
           "sha256": "02ecf78b81e5a7d23ed3132a33233fae7e4737856d4bf9ca543433e862dbb90d"
         },
         {
@@ -4798,7 +4798,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/poisson-distribution-level-3.pdf",
           "pages": 5,
-          "startPage": 2450,
+          "startPage": 2471,
           "sha256": "ac1e0877a127c9f9e740efa28b2552fe3fd38760ac0bf0d530b3b0de33bea203"
         },
         {
@@ -4806,7 +4806,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/poisson-distribution-level-4.pdf",
           "pages": 5,
-          "startPage": 2455,
+          "startPage": 2476,
           "sha256": "6df25decb40f99ddb5cb93a5c0f1db8899e3a4990dde1e9016d4bdd98b716c6a"
         },
         {
@@ -4814,7 +4814,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/sampling-methods-bias-level-1.pdf",
           "pages": 5,
-          "startPage": 2460,
+          "startPage": 2481,
           "sha256": "5888173a40f2bac12533b340a544231677a9e4b930c5133a04ec6a54740c7763"
         },
         {
@@ -4822,7 +4822,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/sampling-methods-bias-level-2.pdf",
           "pages": 7,
-          "startPage": 2465,
+          "startPage": 2486,
           "sha256": "dbc377cf98be33696a0473d1a0b2b3122ff8b2133f7bdd19071d38701d478caa"
         },
         {
@@ -4830,7 +4830,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/sampling-methods-bias-level-3.pdf",
           "pages": 6,
-          "startPage": 2472,
+          "startPage": 2493,
           "sha256": "95ce2228149089687a36f31e924c0e364364fa69dd8a116cc3adb491be467d95"
         },
         {
@@ -4838,7 +4838,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/tree-diagrams-conditional-probability-level-1.pdf",
           "pages": 7,
-          "startPage": 2478,
+          "startPage": 2499,
           "sha256": "1e72008ebb7381087d0cdad4589c02fb0029403cfee151424198be4978dc68fc"
         },
         {
@@ -4846,7 +4846,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/tree-diagrams-conditional-probability-level-2.pdf",
           "pages": 7,
-          "startPage": 2485,
+          "startPage": 2506,
           "sha256": "4651a867e75a423e16fd6bd87eb2bb676b6475e80b7d785c266ed11b03d11417"
         },
         {
@@ -4854,7 +4854,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/tree-diagrams-conditional-probability-level-3.pdf",
           "pages": 7,
-          "startPage": 2492,
+          "startPage": 2513,
           "sha256": "43d5ed83cf2689c2bd513566c81dd6bb911177acae86de718fab4e7fb14c33b7"
         },
         {
@@ -4862,7 +4862,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/venn-diagrams-level-1.pdf",
           "pages": 10,
-          "startPage": 2499,
+          "startPage": 2520,
           "sha256": "cd4229a4c9717e44b8febed638898c9678fb6a3ca2edc6aa95f58275cde21f11"
         },
         {
@@ -4870,7 +4870,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/venn-diagrams-level-2.pdf",
           "pages": 8,
-          "startPage": 2509,
+          "startPage": 2530,
           "sha256": "32c729bcf93b018fe78ea9a87041826cf3018bc54cd52cdc6dda6862f3801c39"
         },
         {
@@ -4878,7 +4878,7 @@
           "role": "complete",
           "path": "assets/practice-packs/library/venn-diagrams-level-3.pdf",
           "pages": 10,
-          "startPage": 2517,
+          "startPage": 2538,
           "sha256": "7d298c1bc2e38ff7c08381be1a5c6f95444696fbad60bfef1418a9613a423513"
         }
       ]

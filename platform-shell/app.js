@@ -1314,7 +1314,7 @@ const tools = [
     status: "Imported",
     description: "Generate formal geometry proof practice using statement-reason tables, theorem chains, parallel-line reasoning, triangle congruence, similarity, circle theorems, and proof-style justification.",
     tags: ["geometry", "proof", "formal proof", "statement reason", "theorem chains", "parallel lines", "congruence", "similarity", "circle theorems", "angle facts", "GCSE", "IGCSE", "CSEC", "Common Core", "Geometry"],
-    toolPath: "tools/formal-geometric-proof/index.html?v=geometry-clarity-2",
+    toolPath: "tools/formal-geometric-proof/index.html?v=proof-correct-2",
     imported: true,
     teacherNotes: [
       "Level 1 asks students to identify the correct theorem or reason from a diagram.",

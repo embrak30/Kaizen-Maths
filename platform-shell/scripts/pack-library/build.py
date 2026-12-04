@@ -175,7 +175,11 @@ def teacher_pages(pack,aliases):
 
 def build(pack,folder):
  out=folder/(pack['slug']+'.pdf');allq=pack['questions'];start=allq[:4];end=allq[4:] or allq[-min(2,len(allq)):]
- starters,cols,starter_diagram,starter_size=plan_groups(start,'starter',pack);exits,_,exit_diagram,exit_size=plan_groups(end,'exit',pack)
+ full_proof=pack['sourceTool']=='formal-geometric-proof'
+ if full_proof:
+  starters=[[q] for q in start];exits=[[q] for q in end];cols=1;starter_diagram=exit_diagram=230;starter_size=exit_size=12
+ else:
+  starters,cols,starter_diagram,starter_size=plan_groups(start,'starter',pack);exits,_,exit_diagram,exit_size=plan_groups(end,'exit',pack)
  aliases={q['number']:[] for q in allq}
  starter_ids=['S'] if len(starters)==1 else ['S'+chr(65+i) for i in range(len(starters))]
  exit_ids=['E'] if len(exits)==1 else ['E'+chr(65+i) for i in range(len(exits))]
@@ -184,21 +188,32 @@ def build(pack,folder):
  for name,group in zip(exit_ids,exits):
   for i,q in enumerate(group):aliases[q['number']].append(f'{name}{i+1}')
  assert all(aliases.values())
- teachers=teacher_pages(pack,aliases);starter_sheets=math.ceil(len(starters)/2);exit_sheets=math.ceil(len(exits)/4);student_pages=starter_sheets+exit_sheets;total=student_pages+len(teachers)
+ teachers=teacher_pages(pack,aliases);starter_sheets=math.ceil(len(starters)/2);exit_sheets=math.ceil(len(exits)/4);student_pages=len(allq) if full_proof else starter_sheets+exit_sheets;total=student_pages+len(teachers)
  c=canvas.Canvas(str(out),pagesize=(W,H),invariant=1,pageCompression=1);c.setTitle('Kaizen Maths | Starter & Exit Ticket Packs | '+pack['topic']+' | '+pack['title']);c.setAuthor('Kaizen Maths')
- for start_index in range(0,len(starters),2):
-  groups=list(zip(starter_ids,starters))[start_index:start_index+2]
-  if len(groups)==1:groups*=2
-  for (name,group),top in zip(groups,[H,H/2]):student_slip(c,pack,group,name,0,top,W,'starter',cols,starter_diagram,starter_size)
-  rule(c,9,H/2,W-9,H/2,'#8B98AA',[4,4]);c.showPage()
- for start_index in range(0,len(exits),4):
-  groups=list(zip(exit_ids,exits))[start_index:start_index+4];groups=[groups[i%len(groups)] for i in range(4)]
-  for (name,group),(x,top) in zip(groups,[(0,H),(W/2,H),(0,H/2),(W/2,H/2)]):student_slip(c,pack,group,name,x,top,W/2,'exit',1,exit_diagram,exit_size)
-  rule(c,W/2,9,W/2,H-9,'#8B98AA',[4,4]);rule(c,9,H/2,W-9,H/2,'#8B98AA',[4,4]);c.showPage()
+ if full_proof:
+  for index,q in enumerate(allq):
+   kind='Starter' if index<len(start) else 'Exit ticket';label=aliases[q['number']][0]
+   top=header(c,pack,0,H,W,'Proof '+kind.lower(),d.PURPLE if index<len(start) else d.TEAL)
+   top=short_text(c,label+' · Write a reason for every statement.',28,top-4,W-56,10,True,d.INK)-12
+   items=flows(student_blocks(q,pack),W-56,12,230)
+   if height(items)>top-65:raise DoesNotFit('Full-page proof question overflow: '+pack['id'])
+   draw_flows(c,items,28,top,W-56)
+   rule(c,28,43,W-28,43);d.text(c,28,29,'Kaizen Maths · Permission granted for classroom teaching and personal study.','Sans',8,d.MUTED)
+   c.setFont('Sans',8);c.drawRightString(W-28,16,f'Student page {index+1} of {student_pages}');c.showPage()
+ else:
+  for start_index in range(0,len(starters),2):
+   groups=list(zip(starter_ids,starters))[start_index:start_index+2]
+   if len(groups)==1:groups*=2
+   for (name,group),top in zip(groups,[H,H/2]):student_slip(c,pack,group,name,0,top,W,'starter',cols,starter_diagram,starter_size)
+   rule(c,9,H/2,W-9,H/2,'#8B98AA',[4,4]);c.showPage()
+  for start_index in range(0,len(exits),4):
+   groups=list(zip(exit_ids,exits))[start_index:start_index+4];groups=[groups[i%len(groups)] for i in range(4)]
+   for (name,group),(x,top) in zip(groups,[(0,H),(W/2,H),(0,H/2),(W/2,H/2)]):student_slip(c,pack,group,name,x,top,W/2,'exit',1,exit_diagram,exit_size)
+   rule(c,W/2,9,W/2,H-9,'#8B98AA',[4,4]);rule(c,9,H/2,W-9,H/2,'#8B98AA',[4,4]);c.showPage()
  for index,page in enumerate(teachers):
   d.fill(c,d.PURPLE);c.rect(0,H-8,W,8,fill=1,stroke=0);d.text(c,28,H-34,'KAIZEN MATHS','SansBold',10,d.PURPLE);d.text(c,28,H-63,'Teacher answers & working','STIX',23)
   yy=short_text(c,pack['topic']+' · '+pack['title'],28,H-76,W-56,10,True,d.INK)
-  short_text(c,f"{pack['id']} · Student pages 1-{student_pages}. Print at 100%, single-sided. Cut on dashed lines.",28,yy-6,W-56,8)
+  short_text(c,f"{pack['id']} · Student pages 1-{student_pages}. Print at 100%, single-sided. {'Keep each proof on its own page.' if full_proof else 'Cut on dashed lines.'}",28,yy-6,W-56,8)
   top=H-124
   for label,items in page:
    rule(c,28,top,W-28,top);d.text(c,28,top-15,label,'SansBold',10,d.TEAL);top=draw_flows(c,items,28,top-23,W-56)-4
@@ -207,7 +222,7 @@ def build(pack,folder):
  c.save();reader=PdfReader(out);assert len(reader.pages)==total
  for page in reader.pages:
   t=page.extract_text();assert not re.search(r'\bNaN\b|=\s*undefined\b|\\[A-Za-z]+|\^|\$(?!\d)',t),(pack['id'],'unrendered maths')
- return {k:v for k,v in pack.items() if k!='questions'}|{'questionCount':len(allq),'starterQuestionCount':max(map(len,starters)),'exitQuestionCount':max(map(len,exits)),'starterVariantCount':len(starters),'exitVariantCount':len(exits),'estimatedMinutes':5,'pageCount':total,'studentPageCount':student_pages,'teacherPageCount':len(teachers),'format':'half-page starters / quarter-page exit tickets','sections':['Starters','Exit tickets','Teacher answers and worked solutions'],'pdf':f"assets/practice-packs/library/{out.name}",'preview':f"assets/practice-packs/library/previews/{pack['slug']}.png"}
+ return {k:v for k,v in pack.items() if k!='questions'}|{'questionCount':len(allq),'starterQuestionCount':max(map(len,starters)),'exitQuestionCount':max(map(len,exits)),'starterVariantCount':len(starters),'exitVariantCount':len(exits),'estimatedMinutes':5,'pageCount':total,'studentPageCount':student_pages,'teacherPageCount':len(teachers),'format':'full-page proof starters and exit tickets' if full_proof else 'half-page starters / quarter-page exit tickets','sections':['Starters','Exit tickets','Teacher answers and worked solutions'],'pdf':f"assets/practice-packs/library/{out.name}",'preview':f"assets/practice-packs/library/previews/{pack['slug']}.png"}
 
 if __name__=='__main__':
  source=json.loads((ROOT/'tmp/pdfs/library-prepared.json').read_text());assert not source['renderErrors'];folder=ROOT/'output/pdf/library';folder.mkdir(parents=True,exist_ok=True);results=[];errors=[]

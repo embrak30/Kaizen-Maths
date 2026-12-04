@@ -72,12 +72,12 @@
           "number": 3
         },
         {
-          "question": "Ray BD bisects angle ABC. Angle ABD is 37\u00b0. Find angle ABC.",
-          "questionText": "Ray BD bisects angle ABC. Angle ABD is 37\u00b0. Find angle ABC.",
-          "answer": "74\u00b0.",
+          "question": "Ray BD bisects angle ABC. Angle ABD is 37°. Find angle ABC.",
+          "questionText": "Ray BD bisects angle ABC. Angle ABD is 37°. Find angle ABC.",
+          "answer": "74°.",
           "steps": [
             "The bisector makes two equal angles.",
-            "37\u00b0 + 37\u00b0 = 74\u00b0."
+            "37° + 37° = 74°."
           ],
           "marks": 2,
           "criteria": [
@@ -88,12 +88,12 @@
           "number": 4
         },
         {
-          "question": "A ray bisects a 118\u00b0 angle. Find each smaller angle.",
-          "questionText": "A ray bisects a 118\u00b0 angle. Find each smaller angle.",
-          "answer": "59\u00b0.",
+          "question": "A ray bisects a 118° angle. Find each smaller angle.",
+          "questionText": "A ray bisects a 118° angle. Find each smaller angle.",
+          "answer": "59°.",
           "steps": [
             "Divide the full angle into two equal parts.",
-            "118\u00b0 \u00f7 2 = 59\u00b0."
+            "118° ÷ 2 = 59°."
           ],
           "marks": 2,
           "criteria": [
@@ -104,12 +104,12 @@
           "number": 5
         },
         {
-          "question": "Find the midpoint of A(\u22124, 2) and B(6, 8).",
-          "questionText": "Find the midpoint of A(\u22124, 2) and B(6, 8).",
+          "question": "Find the midpoint of A(−4, 2) and B(6, 8).",
+          "questionText": "Find the midpoint of A(−4, 2) and B(6, 8).",
           "answer": "(1, 5).",
           "steps": [
             "Average each coordinate.",
-            "((\u22124 + 6)/2, (2 + 8)/2) = (1, 5)."
+            "((−4 + 6)/2, (2 + 8)/2) = (1, 5)."
           ],
           "marks": 2,
           "criteria": [
@@ -120,11 +120,11 @@
           "number": 6
         },
         {
-          "question": "An angle bisector makes angles 4x + 3 and 7x \u2212 18 degrees. Find x.",
-          "questionText": "An angle bisector makes angles 4x + 3 and 7x \u2212 18 degrees. Find x.",
+          "question": "An angle bisector makes angles 4x + 3 and 7x − 18 degrees. Find x.",
+          "questionText": "An angle bisector makes angles 4x + 3 and 7x − 18 degrees. Find x.",
           "answer": "x = 7.",
           "steps": [
-            "Set the two angles equal: 4x + 3 = 7x \u2212 18.",
+            "Set the two angles equal: 4x + 3 = 7x − 18.",
             "21 = 3x, so x = 7."
           ],
           "marks": 2,
@@ -171,14 +171,14 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Angles on a straight line\" data-angles=\"92,88\"><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"264\" y2=\"110\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"156.3704523429399\" y2=\"213.93664600998596\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"56\" y2=\"110.00000000000001\"/><path class=\"angle-mark\" d=\"M177 110 A17 17 0 0 1 159.40670855605748 126.98964405932463\"/><text class=\"angle-label\" x=\"199.60\" y=\"151.00\" text-anchor=\"middle\" dominant-baseline=\"middle\">92\u00b0</text><path class=\"angle-mark\" d=\"M159.40670855605748 126.98964405932463 A17 17 0 0 1 143 110\"/><text class=\"angle-label angle-x\" x=\"127.63\" y=\"141.26\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"#244763\"/></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "92\u00b0xFind x",
-          "answer": "88\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Angles on a straight line\" data-angles=\"92,88\"><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"264\" y2=\"110\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"156.3704523429399\" y2=\"213.93664600998596\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"56\" y2=\"110.00000000000001\"/><path class=\"angle-mark\" d=\"M177 110 A17 17 0 0 1 159.40670855605748 126.98964405932463\"/><text class=\"angle-label\" x=\"199.60\" y=\"151.00\" text-anchor=\"middle\" dominant-baseline=\"middle\">92°</text><path class=\"angle-mark\" d=\"M159.40670855605748 126.98964405932463 A17 17 0 0 1 143 110\"/><text class=\"angle-label angle-x\" x=\"127.63\" y=\"141.26\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"#244763\"/></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "92°xFind x",
+          "answer": "88°",
           "steps": [
-            "Angles on a straight line add to 180\u00b0",
+            "Angles on a straight line add to 180°",
             "x + 92 = 180",
             "x = 180 - 92",
-            "x = 88\u00b0"
+            "x = 88°"
           ],
           "marks": 3,
           "criteria": [
@@ -194,14 +194,14 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"45,90,45\"><polygon class=\"shape-fill\" points=\"283.0333209967908,122.06664199358161 127.03332099679079,32 36.966679003209194,188\"/><path class=\"angle-mark\" d=\"M269.5103594287438 125.6901086250169 A14 14 0 0 1 270.90896534380863 115.06664199358161\"/><text class=\"angle-label\" x=\"248.83\" y=\"117.56\" text-anchor=\"middle\" dominant-baseline=\"middle\">45\u00b0</text><path class=\"right-angle\" d=\"M137.42562584220406 38 l-5.999999999999999 10.392304845413264 l-10.392304845413264 -6\"/><path class=\"angle-mark\" d=\"M43.966679003209194 175.87564434701787 A14 14 0 0 1 50.48964057125615 184.3765333685647\"/><text class=\"angle-label angle-x\" x=\"58.39\" y=\"171.56\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "45\u00b0xFind x",
-          "answer": "45\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"45,90,45\"><polygon class=\"shape-fill\" points=\"283.0333209967908,122.06664199358161 127.03332099679079,32 36.966679003209194,188\"/><path class=\"angle-mark\" d=\"M269.5103594287438 125.6901086250169 A14 14 0 0 1 270.90896534380863 115.06664199358161\"/><text class=\"angle-label\" x=\"248.83\" y=\"117.56\" text-anchor=\"middle\" dominant-baseline=\"middle\">45°</text><path class=\"right-angle\" d=\"M137.42562584220406 38 l-5.999999999999999 10.392304845413264 l-10.392304845413264 -6\"/><path class=\"angle-mark\" d=\"M43.966679003209194 175.87564434701787 A14 14 0 0 1 50.48964057125615 184.3765333685647\"/><text class=\"angle-label angle-x\" x=\"58.39\" y=\"171.56\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "45°xFind x",
+          "answer": "45°",
           "steps": [
-            "Angles in a triangle add to 180\u00b0",
+            "Angles in a triangle add to 180°",
             "x + 45 + 90 = 180",
             "x = 180 - 135",
-            "x = 45\u00b0"
+            "x = 45°"
           ],
           "marks": 3,
           "criteria": [
@@ -219,12 +219,12 @@
           "number": 3,
           "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Quadrilateral angles\" data-angles=\"90,90,90,90\"><polygon class=\"shape-fill\" points=\"71.71805060222951,106.90882174816312 201.46393580516855,32 248.2819493977705,113.0911782518369 118.53606419483148,188\"/><path class=\"right-angle\" d=\"M77.71805060222951 117.30112659357638 l10.392304845413264 -5.999999999999998 l-6.000000000000002 -10.392304845413262\"/><path class=\"right-angle\" d=\"M191.07163095975528 38 l5.999999999999998 10.392304845413264 l10.392304845413264 -5.999999999999998\"/><path class=\"right-angle\" d=\"M242.2819493977705 102.69887340642363 l-10.392304845413264 5.999999999999998 l5.999999999999998 10.392304845413264\"/><path class=\"angle-mark\" d=\"M130.6604198478136 181 A14 14 0 0 0 111.53606419483148 175.87564434701787\"/><text class=\"angle-label angle-x\" x=\"125.52\" y=\"161.92\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
           "questionText": "xFind x",
-          "answer": "90\u00b0",
+          "answer": "90°",
           "steps": [
-            "Angles in a quadrilateral add to 360\u00b0",
+            "Angles in a quadrilateral add to 360°",
             "x + 90 + 90 + 90 = 360",
             "x = 360 - 270",
-            "x = 90\u00b0"
+            "x = 90°"
           ],
           "marks": 3,
           "criteria": [
@@ -240,14 +240,14 @@
         },
         {
           "number": 4,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Angles at a point\" data-angles=\"80,100,70,110\"><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"87.09546805827972\" y2=\"161.04830283524308\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"197.61302529492224\" y2=\"190.66139304626185\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"232.90453194172028\" y2=\"58.95169716475692\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"136.96510498587566\" y2=\"24.032601460272915\"/><path class=\"angle-mark\" d=\"M146.07441524708713 119.75079941796778 A17 17 0 0 0 167.1845104495919 125.40723237962305\"/><text class=\"angle-label angle-x\" x=\"148.35\" y=\"153.47\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><path class=\"angle-mark\" d=\"M167.1845104495919 125.40723237962305 A17 17 0 0 0 173.92558475291287 100.24920058203222\"/><text class=\"angle-label\" x=\"215.06\" y=\"124.75\" text-anchor=\"middle\" dominant-baseline=\"middle\">100\u00b0</text><path class=\"angle-mark\" d=\"M173.92558475291287 100.24920058203222 A17 17 0 0 0 155.60007623325714 93.57926095308584\"/><text class=\"angle-label\" x=\"179.50\" y=\"56.44\" text-anchor=\"middle\" dominant-baseline=\"middle\">70\u00b0</text><path class=\"angle-mark\" d=\"M155.60007623325714 93.57926095308584 A17 17 0 0 0 146.07441524708713 119.75079941796778\"/><text class=\"angle-label\" x=\"106.44\" y=\"90.50\" text-anchor=\"middle\" dominant-baseline=\"middle\">110\u00b0</text><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"#244763\"/></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "x100\u00b070\u00b0110\u00b0Find x",
-          "answer": "80\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Angles at a point\" data-angles=\"80,100,70,110\"><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"87.09546805827972\" y2=\"161.04830283524308\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"197.61302529492224\" y2=\"190.66139304626185\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"232.90453194172028\" y2=\"58.95169716475692\"/><line class=\"shape-line\" x1=\"160\" y1=\"110\" x2=\"136.96510498587566\" y2=\"24.032601460272915\"/><path class=\"angle-mark\" d=\"M146.07441524708713 119.75079941796778 A17 17 0 0 0 167.1845104495919 125.40723237962305\"/><text class=\"angle-label angle-x\" x=\"148.35\" y=\"153.47\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><path class=\"angle-mark\" d=\"M167.1845104495919 125.40723237962305 A17 17 0 0 0 173.92558475291287 100.24920058203222\"/><text class=\"angle-label\" x=\"215.06\" y=\"124.75\" text-anchor=\"middle\" dominant-baseline=\"middle\">100°</text><path class=\"angle-mark\" d=\"M173.92558475291287 100.24920058203222 A17 17 0 0 0 155.60007623325714 93.57926095308584\"/><text class=\"angle-label\" x=\"179.50\" y=\"56.44\" text-anchor=\"middle\" dominant-baseline=\"middle\">70°</text><path class=\"angle-mark\" d=\"M155.60007623325714 93.57926095308584 A17 17 0 0 0 146.07441524708713 119.75079941796778\"/><text class=\"angle-label\" x=\"106.44\" y=\"90.50\" text-anchor=\"middle\" dominant-baseline=\"middle\">110°</text><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"#244763\"/></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "x100°70°110°Find x",
+          "answer": "80°",
           "steps": [
-            "Angles at a point add to 360\u00b0",
+            "Angles at a point add to 360°",
             "x + 100 + 70 + 110 = 360",
             "x = 360 - 280",
-            "x = 80\u00b0"
+            "x = 80°"
           ],
           "marks": 3,
           "criteria": [
@@ -300,14 +300,14 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 122 degrees and x\" data-kind=\"corresponding\" data-theta=\"58\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"63.84\" y1=\"92.47999999999999\" x2=\"296.15999999999997\" y2=\"92.47999999999999\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"97.28\" y1=\"88.08\" x2=\"104.32\" y2=\"92.47999999999999\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"104.32\" y1=\"92.47999999999999\" x2=\"97.28\" y2=\"96.88\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"63.84\" y1=\"187.52\" x2=\"296.15999999999997\" y2=\"187.52\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"97.28\" y1=\"183.12\" x2=\"104.32\" y2=\"187.52\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"104.32\" y1=\"187.52\" x2=\"97.28\" y2=\"191.92000000000002\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"120.61241679453752\" y1=\"44.959999999999994\" x2=\"239.38758320546248\" y2=\"235.04000000000002\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M142.84494515686524 80.53948280611752 A14.08 14.08 0 0 1 164.38620839726875 92.47999999999999\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"164.81171223503918\" y=\"66.31137836238929\" text-anchor=\"middle\" dominant-baseline=\"middle\">122\u00b0</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M202.2325283623277 175.57948280611754 A14.08 14.08 0 0 1 223.77379160273125 187.51999999999998\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"224.19929544050166\" y=\"161.35137836238928\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
-          "questionText": "122\u00b0xFind x. Give an angle reason.",
-          "answer": "122\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 122 degrees and x\" data-kind=\"corresponding\" data-theta=\"58\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"63.84\" y1=\"92.47999999999999\" x2=\"296.15999999999997\" y2=\"92.47999999999999\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"97.28\" y1=\"88.08\" x2=\"104.32\" y2=\"92.47999999999999\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"104.32\" y1=\"92.47999999999999\" x2=\"97.28\" y2=\"96.88\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"63.84\" y1=\"187.52\" x2=\"296.15999999999997\" y2=\"187.52\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"97.28\" y1=\"183.12\" x2=\"104.32\" y2=\"187.52\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"104.32\" y1=\"187.52\" x2=\"97.28\" y2=\"191.92000000000002\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"120.61241679453752\" y1=\"44.959999999999994\" x2=\"239.38758320546248\" y2=\"235.04000000000002\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M142.84494515686524 80.53948280611752 A14.08 14.08 0 0 1 164.38620839726875 92.47999999999999\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"164.81171223503918\" y=\"66.31137836238929\" text-anchor=\"middle\" dominant-baseline=\"middle\">122°</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M202.2325283623277 175.57948280611754 A14.08 14.08 0 0 1 223.77379160273125 187.51999999999998\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"224.19929544050166\" y=\"161.35137836238928\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
+          "questionText": "122°xFind x. Give an angle reason.",
+          "answer": "122°",
           "steps": [
             "The arrow marks show that the 2 lines are parallel.",
             "Identify the two marked angles.",
             "Corresponding angles are equal.",
-            "x = 122\u00b0"
+            "x = 122°"
           ],
           "marks": 3,
           "criteria": [
@@ -323,14 +323,14 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 46 degrees and x\" data-kind=\"alternate_interior\" data-theta=\"46\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"305.3595323400953\" y1=\"146.02359124381803\" x2=\"94.80610725574078\" y2=\"47.840916676218754\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"276.9121202932488\" y1=\"127.90348230824779\" x2=\"268.6721931208517\" y2=\"128.91600400855452\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"268.6721931208517\" y1=\"128.91600400855452\" x2=\"273.1930795899307\" y2=\"135.8789908341703\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"265.1938927442592\" y1=\"232.15908332378126\" x2=\"54.6404676599047\" y2=\"133.97640875618197\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"236.74648069741272\" y1=\"214.038974388211\" x2=\"228.50655352501562\" y2=\"215.05149608851775\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"228.50655352501562\" y1=\"215.05149608851775\" x2=\"233.02743999409458\" y2=\"222.0144829141335\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"303.3457174099402\" y1=\"92.65201521068224\" x2=\"56.65428259005981\" y2=\"187.34798478931776\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M228.91204506349408 110.37554248003207 A14.08 14.08 0 0 0 228.5280462998895 121.37182833493894\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"205.1751057022327\" y=\"115.05147798576579\" text-anchor=\"middle\" dominant-baseline=\"middle\">46\u00b0</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M131.08795493650592 169.62445751996793 A14.08 14.08 0 0 0 131.4719537001105 158.62817166506105\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"148.22891483944125\" y=\"164.7181853359977\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
-          "questionText": "46\u00b0xFind x. Give an angle reason.",
-          "answer": "46\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 46 degrees and x\" data-kind=\"alternate_interior\" data-theta=\"46\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"305.3595323400953\" y1=\"146.02359124381803\" x2=\"94.80610725574078\" y2=\"47.840916676218754\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"276.9121202932488\" y1=\"127.90348230824779\" x2=\"268.6721931208517\" y2=\"128.91600400855452\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"268.6721931208517\" y1=\"128.91600400855452\" x2=\"273.1930795899307\" y2=\"135.8789908341703\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"265.1938927442592\" y1=\"232.15908332378126\" x2=\"54.6404676599047\" y2=\"133.97640875618197\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"236.74648069741272\" y1=\"214.038974388211\" x2=\"228.50655352501562\" y2=\"215.05149608851775\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"228.50655352501562\" y1=\"215.05149608851775\" x2=\"233.02743999409458\" y2=\"222.0144829141335\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"303.3457174099402\" y1=\"92.65201521068224\" x2=\"56.65428259005981\" y2=\"187.34798478931776\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M228.91204506349408 110.37554248003207 A14.08 14.08 0 0 0 228.5280462998895 121.37182833493894\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"205.1751057022327\" y=\"115.05147798576579\" text-anchor=\"middle\" dominant-baseline=\"middle\">46°</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M131.08795493650592 169.62445751996793 A14.08 14.08 0 0 0 131.4719537001105 158.62817166506105\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"148.22891483944125\" y=\"164.7181853359977\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
+          "questionText": "46°xFind x. Give an angle reason.",
+          "answer": "46°",
           "steps": [
             "The arrow marks show that the 2 lines are parallel.",
             "Identify the two marked angles.",
             "Alternate interior angles are equal.",
-            "x = 46\u00b0"
+            "x = 46°"
           ],
           "marks": 3,
           "criteria": [
@@ -346,15 +346,15 @@
         },
         {
           "number": 3,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 61 degrees and x\" data-kind=\"co_interior\" data-theta=\"61\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"54.6404676599047\" y1=\"146.02359124381803\" x2=\"265.1938927442592\" y2=\"47.840916676218754\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"83.0878797067512\" y1=\"127.90348230824779\" x2=\"91.3278068791483\" y2=\"128.91600400855452\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"91.3278068791483\" y1=\"128.91600400855452\" x2=\"86.80692041006935\" y2=\"135.8789908341703\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"94.80610725574078\" y1=\"232.15908332378126\" x2=\"305.3595323400953\" y2=\"133.97640875618197\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"123.25351930258728\" y1=\"214.038974388211\" x2=\"131.49344647498438\" y2=\"215.05149608851775\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"131.49344647498438\" y1=\"215.05149608851775\" x2=\"126.97256000590542\" y2=\"222.0144829141335\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"92.08867749290201\" y1=\"76.12868550539847\" x2=\"267.911322507098\" y2=\"203.87131449460153\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M148.80515238792702 102.1138776273902 A14.08 14.08 0 0 1 147.43529802725027 116.34035910497725\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"167.14051598344167\" y=\"111.05856406143103\" text-anchor=\"middle\" dominant-baseline=\"middle\">61\u00b0</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M212.56470197274973 163.65964089502276 A14.08 14.08 0 0 1 236.71647489502504 165.9851921219917\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"226.82336616895407\" y=\"142.15340299215478\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
-          "questionText": "61\u00b0xFind x. Give an angle reason.",
-          "answer": "119\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"2 marked parallel lines crossed by a transversal; 61 degrees and x\" data-kind=\"co_interior\" data-theta=\"61\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"54.6404676599047\" y1=\"146.02359124381803\" x2=\"265.1938927442592\" y2=\"47.840916676218754\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"83.0878797067512\" y1=\"127.90348230824779\" x2=\"91.3278068791483\" y2=\"128.91600400855452\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"91.3278068791483\" y1=\"128.91600400855452\" x2=\"86.80692041006935\" y2=\"135.8789908341703\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"94.80610725574078\" y1=\"232.15908332378126\" x2=\"305.3595323400953\" y2=\"133.97640875618197\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"123.25351930258728\" y1=\"214.038974388211\" x2=\"131.49344647498438\" y2=\"215.05149608851775\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"131.49344647498438\" y1=\"215.05149608851775\" x2=\"126.97256000590542\" y2=\"222.0144829141335\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"92.08867749290201\" y1=\"76.12868550539847\" x2=\"267.911322507098\" y2=\"203.87131449460153\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M148.80515238792702 102.1138776273902 A14.08 14.08 0 0 1 147.43529802725027 116.34035910497725\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"167.14051598344167\" y=\"111.05856406143103\" text-anchor=\"middle\" dominant-baseline=\"middle\">61°</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M212.56470197274973 163.65964089502276 A14.08 14.08 0 0 1 236.71647489502504 165.9851921219917\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"226.82336616895407\" y=\"142.15340299215478\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
+          "questionText": "61°xFind x. Give an angle reason.",
+          "answer": "119°",
           "steps": [
             "The arrow marks show that the 2 lines are parallel.",
             "Identify the two marked angles.",
-            "Co-interior angles add to 180\u00b0.",
-            "x = 180\u00b0 \u2212 61\u00b0",
-            "x = 119\u00b0"
+            "Co-interior angles add to 180°.",
+            "x = 180° − 61°",
+            "x = 119°"
           ],
           "marks": 3,
           "criteria": [
@@ -370,14 +370,14 @@
         },
         {
           "number": 4,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"3 marked parallel lines crossed by a transversal; 125 degrees and x\" data-kind=\"alternate_exterior\" data-theta=\"55\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"243.36\" y1=\"256.15999999999997\" x2=\"243.35999999999999\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"247.76\" y1=\"222.72\" x2=\"243.36\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"243.36\" y1=\"215.68\" x2=\"238.96\" y2=\"222.72\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"180\" y1=\"256.15999999999997\" x2=\"180\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"184.4\" y1=\"222.72\" x2=\"180\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"180\" y1=\"215.68\" x2=\"175.6\" y2=\"222.72\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"116.64000000000001\" y1=\"256.15999999999997\" x2=\"116.63999999999999\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"121.03999999999999\" y1=\"222.72\" x2=\"116.64\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"116.64\" y1=\"215.68\" x2=\"112.24\" y2=\"222.72\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"275.04\" y1=\"206.54772443145083\" x2=\"84.96\" y2=\"73.45227556854917\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M254.893660783589 192.44110584478994 A14.08 14.08 0 0 0 243.36 170.28514962096722\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"269.8993641286924\" y=\"170.549631112975\" text-anchor=\"middle\" dominant-baseline=\"middle\">125\u00b0</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M105.10633921641099 87.55889415521006 A14.08 14.08 0 0 0 116.64 109.7148503790328\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"90.1006358713076\" y=\"109.45036888702501\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
-          "questionText": "125\u00b0xFind x. Give an angle reason.",
-          "answer": "125\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-diagram-kind=\"parallel-angles\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"3 marked parallel lines crossed by a transversal; 125 degrees and x\" data-kind=\"alternate_exterior\" data-theta=\"55\"><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"243.36\" y1=\"256.15999999999997\" x2=\"243.35999999999999\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"247.76\" y1=\"222.72\" x2=\"243.36\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"243.36\" y1=\"215.68\" x2=\"238.96\" y2=\"222.72\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"180\" y1=\"256.15999999999997\" x2=\"180\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"184.4\" y1=\"222.72\" x2=\"180\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"180\" y1=\"215.68\" x2=\"175.6\" y2=\"222.72\"/><line stroke=\"#245d8c\" stroke-width=\"2.4\" fill=\"none\" class=\"parallel-line\" x1=\"116.64000000000001\" y1=\"256.15999999999997\" x2=\"116.63999999999999\" y2=\"23.840000000000003\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"121.03999999999999\" y1=\"222.72\" x2=\"116.64\" y2=\"215.68\"/><line stroke=\"#245d8c\" stroke-width=\"2\" fill=\"none\" class=\"parallel-mark\" x1=\"116.64\" y1=\"215.68\" x2=\"112.24\" y2=\"222.72\"/><line stroke=\"#334155\" stroke-width=\"2.4\" fill=\"none\" class=\"transversal\" x1=\"275.04\" y1=\"206.54772443145083\" x2=\"84.96\" y2=\"73.45227556854917\"/><path fill=\"none\" stroke=\"#244763\" stroke-width=\"1.5\" class=\"angle-arc given-angle\" d=\"M254.893660783589 192.44110584478994 A14.08 14.08 0 0 0 243.36 170.28514962096722\"/><text fill=\"#244763\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label given-angle\" x=\"269.8993641286924\" y=\"170.549631112975\" text-anchor=\"middle\" dominant-baseline=\"middle\">125°</text><path fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" class=\"angle-arc unknown-angle\" d=\"M105.10633921641099 87.55889415521006 A14.08 14.08 0 0 0 116.64 109.7148503790328\"/><text fill=\"#7044a2\" stroke=\"none\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"600\" class=\"angle-label unknown-angle\" x=\"90.1006358713076\" y=\"109.45036888702501\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x. Give an angle reason.</div></div>",
+          "questionText": "125°xFind x. Give an angle reason.",
+          "answer": "125°",
           "steps": [
             "The arrow marks show that the 3 lines are parallel.",
             "Compare the first and last parallel lines crossed by the same transversal.",
             "Alternate exterior angles are equal.",
-            "x = 125\u00b0"
+            "x = 125°"
           ],
           "marks": 3,
           "criteria": [
@@ -429,8 +429,8 @@
       "sourceTool": "formal-geometric-proof",
       "questions": [
         {
-          "question": "Write \u201cAll squares are rectangles\u201d as an if\u2013then statement.",
-          "questionText": "Write \u201cAll squares are rectangles\u201d as an if\u2013then statement.",
+          "question": "Write “All squares are rectangles” as an if–then statement.",
+          "questionText": "Write “All squares are rectangles” as an if–then statement.",
           "answer": "If a figure is a square, then it is a rectangle.",
           "steps": [
             "Identify square as the hypothesis.",
@@ -493,8 +493,8 @@
           "number": 4
         },
         {
-          "question": "Is \u201cIf a triangle has two equal sides, it has two equal opposite angles\u201d a definition or a theorem?",
-          "questionText": "Is \u201cIf a triangle has two equal sides, it has two equal opposite angles\u201d a definition or a theorem?",
+          "question": "Is “If a triangle has two equal sides, it has two equal opposite angles” a definition or a theorem?",
+          "questionText": "Is “If a triangle has two equal sides, it has two equal opposite angles” a definition or a theorem?",
           "answer": "A theorem: the isosceles triangle theorem.",
           "steps": [
             "It states a property that must be justified.",
@@ -511,9 +511,9 @@
         {
           "question": "Disprove: If two angles are supplementary, they are adjacent.",
           "questionText": "Disprove: If two angles are supplementary, they are adjacent.",
-          "answer": "Two separate angles of 70\u00b0 and 110\u00b0.",
+          "answer": "Two separate angles of 70° and 110°.",
           "steps": [
-            "They sum to 180\u00b0, so they are supplementary.",
+            "They sum to 180°, so they are supplementary.",
             "They need not share a vertex or a side."
           ],
           "marks": 2,
@@ -559,7 +559,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.CO.C.9\u201311",
+      "standards": "HSG.CO.C.9–11",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -576,14 +576,11 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 270 230\" role=\"img\" aria-label=\"Geometric proof diagram\"><line class=\"geo-line\" x1=\"32\" y1=\"70\" x2=\"238\" y2=\"70\"></line><line class=\"geo-line\" x1=\"32\" y1=\"154\" x2=\"238\" y2=\"154\"></line><line class=\"geo-ray\" x1=\"121.40325224750231\" y1=\"28.153513283013247\" x2=\"174.03590026981215\" y2=\"190.14014761921584\"></line><path class=\"geo-arrow\" d=\"M 58 66 l8 4 l-8 4 M 58 150 l8 4 l-8 4\"></path><path class=\"geo-arc\" d=\"M 151.0 70.0 A 16 16 0 0 1 139.9 85.2\"></path><path class=\"geo-arc\" d=\"M 146.3 154.0 A 16 16 0 0 1 157.3 138.8\"></path><text class=\"angle-label\" x=\"165.742645786248\" y=\"92.33583958711398\" text-anchor=\"middle\">72&deg;</text><text class=\"angle-label\" x=\"131.55060869731614\" y=\"131.66416041288602\" text-anchor=\"middle\">72&deg;</text><text class=\"side-label\" x=\"22\" y=\"73\" text-anchor=\"middle\">l</text><text class=\"side-label\" x=\"22\" y=\"157\" text-anchor=\"middle\">m</text><circle class=\"geo-point\" cx=\"135\" cy=\"70\" r=\"3\"></circle><text class=\"point-label\" x=\"117\" y=\"58\">A</text><circle class=\"geo-point\" cx=\"162.29325448356414\" cy=\"154\" r=\"3\"></circle><text class=\"point-label\" x=\"172.29325448356414\" y=\"174\">B</text></svg></div><div class=\"question-text\">Lines l and m are parallel. The marked angles are equal. State the reason.</div></div>",
-          "questionText": "72\u00b072\u00b0lmABLines l and m are parallel. The marked angles are equal. State the reason.",
+          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Geometric proof diagram\" data-diagram-kind=\"proof\" data-proof-type=\"reason_parallel\"><line x1=\"40\" y1=\"105\" x2=\"360\" y2=\"105\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"86.2\" y1=\"101\" x2=\"91.2\" y2=\"105\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"91.2\" y1=\"105\" x2=\"86.2\" y2=\"109\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"40\" y1=\"190\" x2=\"360\" y2=\"190\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"86.2\" y1=\"186\" x2=\"91.2\" y2=\"190\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"91.2\" y1=\"190\" x2=\"86.2\" y2=\"194\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"187.98111648396377\" y1=\"60.495174980794204\" x2=\"120.6735070673752\" y2=\"227.0873541826715\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><circle data-proof-point=\"P\" cx=\"45\" cy=\"105\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"R\" cx=\"355\" cy=\"105\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"S\" cx=\"45\" cy=\"190\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"U\" cx=\"355\" cy=\"190\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"Q\" cx=\"170\" cy=\"105\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"T\" cx=\"135.65777080401168\" cy=\"190\" r=\"2.6\" fill=\"#285d7b\"/><text class=\"proof-diagram-label\" x=\"190.13094452494687\" y=\"134.8453526119815\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#7044a2\" stroke=\"none\">x</text><text class=\"proof-diagram-label\" x=\"115.52682627906479\" y=\"160.1546473880185\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#7044a2\" stroke=\"none\">y</text><text class=\"proof-diagram-label\" x=\"45\" y=\"91\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">P</text><text class=\"proof-diagram-label\" x=\"355\" y=\"91\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">R</text><text class=\"proof-diagram-label\" x=\"45\" y=\"206\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">S</text><text class=\"proof-diagram-label\" x=\"355\" y=\"206\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">U</text><text class=\"proof-diagram-label\" x=\"152\" y=\"88\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">Q</text><text class=\"proof-diagram-label\" x=\"153.65777080401168\" y=\"207\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">T</text></svg></div><div class=\"proof-givens\"><strong>Given</strong><ul><li>P, Q, R lie on one line in that order; S, T, U lie on another in that order.</li><li>PR ∥ SU; QT is a transversal.</li></ul><p class=\"proof-goal\"><strong>Prove:</strong> ∠RQT = ∠STQ</p><p>State the angle fact that proves the conclusion.</p></div></div>",
+          "questionText": "xyPRSUQTGivenP, Q, R lie on one line in that order; S, T, U lie on another in that order.PR ∥ SU; QT is a transversal.Prove: ∠RQT = ∠STQState the angle fact that proves the conclusion.",
           "answer": "Alternate interior angles are equal.",
           "steps": [
-            "The diagram shows l parallel to m.",
-            "The two marked angles are inside the parallel lines and on opposite sides of the transversal.",
-            "That relationship is called alternate interior angles.",
-            "Therefore the correct reason is: alternate interior angles are equal."
+            "<table class=\"proof-table\"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody><tr><td>PR ∥ SU</td><td>Given.</td></tr><tr><td>∠RQT = ∠STQ</td><td>Alternate interior angles formed by a transversal across parallel lines are equal.</td></tr></tbody></table>"
           ],
           "marks": 3,
           "criteria": [
@@ -599,14 +596,11 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 270 230\" role=\"img\" aria-label=\"Geometric proof diagram\"><polygon class=\"geo-fill\" points=\"135,36 62,170 208,170\"></polygon><line class=\"geo-tick\" x1=\"91\" y1=\"99\" x2=\"106\" y2=\"107\"></line><line class=\"geo-tick\" x1=\"164\" y1=\"107\" x2=\"179\" y2=\"99\"></line><path class=\"geo-arc\" d=\"M 72.5 151.8 A 21 21 0 0 1 82.7 166.4\"></path><path class=\"geo-arc\" d=\"M 187.3 166.4 A 21 21 0 0 1 197.5 151.8\"></path><text class=\"angle-label\" x=\"82\" y=\"157\" text-anchor=\"middle\">61&deg;</text><text class=\"angle-label\" x=\"188\" y=\"157\" text-anchor=\"middle\">61&deg;</text><circle class=\"geo-point\" cx=\"135\" cy=\"36\" r=\"3\"></circle><text class=\"point-label\" x=\"131\" y=\"24\">A</text><circle class=\"geo-point\" cx=\"62\" cy=\"170\" r=\"3\"></circle><text class=\"point-label\" x=\"44\" y=\"184\">B</text><circle class=\"geo-point\" cx=\"208\" cy=\"170\" r=\"3\"></circle><text class=\"point-label\" x=\"216\" y=\"184\">C</text></svg></div><div class=\"question-text\">In triangle ABC, AB = AC. Explain why angle B equals angle C.</div></div>",
-          "questionText": "61\u00b061\u00b0ABCIn triangle ABC, AB = AC. Explain why angle B equals angle C.",
-          "answer": "Base angles in an isosceles triangle are equal.",
+          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Geometric proof diagram\" data-diagram-kind=\"proof\" data-proof-type=\"reason_isosceles\"><polygon points=\"200,131.5772485184053 130,215 270,215\" fill=\"#eef6fa\" stroke=\"#285d7b\" stroke-width=\"2\"/><line x1=\"169.59626665871386\" y1=\"177.1453499173219\" x2=\"160.40373334128614\" y2=\"169.43189860108342\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" data-proof-side=\"PQ\" data-mark=\"1\"/><line x1=\"239.59626665871386\" y1=\"169.43189860108342\" x2=\"230.40373334128614\" y2=\"177.1453499173219\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" data-proof-side=\"PR\" data-mark=\"1\"/><circle data-proof-point=\"P\" cx=\"200\" cy=\"131.5772485184053\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"Q\" cx=\"130\" cy=\"215\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"R\" cx=\"270\" cy=\"215\" r=\"2.6\" fill=\"#285d7b\"/><text class=\"proof-diagram-label\" x=\"200\" y=\"113.5772485184053\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">P</text><text class=\"proof-diagram-label\" x=\"113.27161035556138\" y=\"221.64537281902517\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">Q</text><text class=\"proof-diagram-label\" x=\"286.7283896444386\" y=\"221.64537281902517\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">R</text></svg></div><div class=\"proof-givens\"><strong>Given</strong><ul><li>PQ = PR.</li></ul><p class=\"proof-goal\"><strong>Prove:</strong> ∠PQR = ∠QRP</p><p>State the theorem that justifies the conclusion.</p></div></div>",
+          "questionText": "PQRGivenPQ = PR.Prove: ∠PQR = ∠QRPState the theorem that justifies the conclusion.",
+          "answer": "Angles opposite equal sides in a triangle are equal.",
           "steps": [
-            "AB = AC, so triangle ABC has two equal sides.",
-            "The equal sides meet the base BC at B and C.",
-            "In an isosceles triangle, equal sides have equal opposite angles.",
-            "Therefore angle B = angle C."
+            "<table class=\"proof-table\"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody><tr><td>PQ = PR</td><td>Given.</td></tr><tr><td>∠PQR = ∠QRP</td><td>Angles opposite equal sides are equal (isosceles triangle theorem).</td></tr></tbody></table>"
           ],
           "marks": 3,
           "criteria": [
@@ -622,14 +616,11 @@
         },
         {
           "number": 3,
-          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 270 230\" role=\"img\" aria-label=\"Geometric proof diagram\"><circle class=\"geo-shape\" cx=\"135\" cy=\"112\" r=\"74\"></circle><line class=\"geo-line\" x1=\"82.67409819219547\" y1=\"59.67409819219549\" x2=\"87.43371688319608\" y2=\"168.68728879080436\"></line><line class=\"geo-line\" x1=\"87.43371688319608\" y1=\"168.68728879080436\" x2=\"191.68728879080436\" y2=\"159.5662831168039\"></line><line class=\"geo-line\" x1=\"191.68728879080436\" y1=\"159.5662831168039\" x2=\"187.3259018078045\" y2=\"59.67409819219547\"></line><line class=\"geo-line\" x1=\"187.3259018078045\" y1=\"59.67409819219547\" x2=\"82.67409819219547\" y2=\"59.67409819219549\"></line><text class=\"angle-label\" x=\"110.43371688319608\" y=\"196.68728879080436\" text-anchor=\"middle\">126&deg;</text><text class=\"angle-label unknown-label\" x=\"162.3259018078045\" y=\"37.67409819219547\" text-anchor=\"middle\">x</text><circle class=\"geo-point\" cx=\"82.67409819219547\" cy=\"59.67409819219549\" r=\"3\"></circle><text class=\"point-label\" x=\"64.67409819219547\" y=\"69.67409819219549\">A</text><circle class=\"geo-point\" cx=\"87.43371688319608\" cy=\"168.68728879080436\" r=\"3\"></circle><text class=\"point-label\" x=\"67.43371688319608\" y=\"160.68728879080436\">B</text><circle class=\"geo-point\" cx=\"191.68728879080436\" cy=\"159.5662831168039\" r=\"3\"></circle><text class=\"point-label\" x=\"200.68728879080436\" y=\"151.5662831168039\">C</text><circle class=\"geo-point\" cx=\"187.3259018078045\" cy=\"59.67409819219547\" r=\"3\"></circle><text class=\"point-label\" x=\"195.3259018078045\" y=\"74.67409819219547\">D</text></svg></div><div class=\"question-text\">ABCD is cyclic. Explain why the opposite angles add to 180&deg;.</div></div>",
-          "questionText": "126\u00b0xABCDABCD is cyclic. Explain why the opposite angles add to 180\u00b0.",
-          "answer": "Opposite angles in a cyclic quadrilateral are supplementary.",
+          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Geometric proof diagram\" data-diagram-kind=\"proof\" data-proof-type=\"reason_cyclic\"><circle cx=\"200\" cy=\"140\" r=\"82\" fill=\"none\" stroke=\"#285d7b\" stroke-width=\"2\"/><polygon points=\"118,140 156.54662033287718,70.46005611517307 235.94643403670435,66.29888820346831 243.45337966712282,209.53994388482693\" fill=\"#eef6fa\" stroke=\"#285d7b\" stroke-width=\"2\"/><path d=\"M149.75928564942848 82.70473201512462 A14 14 0 0 0 170.52743381944123 69.72735272777186\" fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" data-proof-angle=\"\" data-mark=\"1\"/><path d=\"M231.20870376717127 202.75260920137822 A14 14 0 0 1 242.7206762797216 195.55913039826288\" fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" data-proof-angle=\"\" data-mark=\"2\"/><path d=\"M226.8356052314743 200.32856110014652 A19 19 0 0 1 242.45899649850688 190.56598272449003\" fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" data-proof-angle=\"\" data-mark=\"2\"/><circle data-proof-point=\"J\" cx=\"118\" cy=\"140\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"K\" cx=\"156.54662033287718\" cy=\"70.46005611517307\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"L\" cx=\"235.94643403670435\" cy=\"66.29888820346831\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"M\" cx=\"243.45337966712282\" cy=\"209.53994388482693\" r=\"2.6\" fill=\"#285d7b\"/><text class=\"proof-diagram-label\" x=\"100.58515221399665\" y=\"144.55226060219908\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">J</text><text class=\"proof-diagram-label\" x=\"147.0080735766795\" y=\"55.1951903843574\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">K</text><text class=\"proof-diagram-label\" x=\"247.67214555827067\" y=\"52.64210639687102\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">L</text><text class=\"proof-diagram-label\" x=\"252.9919264233205\" y=\"224.8048096156426\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">M</text></svg></div><div class=\"proof-givens\"><strong>Given</strong><ul><li>J, K, L, M lie on the same circle, in that order.</li></ul><p class=\"proof-goal\"><strong>Prove:</strong> ∠JKL + ∠JML = 180°</p><p>Explain why the opposite angles are supplementary.</p></div></div>",
+          "questionText": "JKLMGivenJ, K, L, M lie on the same circle, in that order.Prove: ∠JKL + ∠JML = 180°Explain why the opposite angles are supplementary.",
+          "answer": "Opposite angles in a cyclic quadrilateral sum to 180°.",
           "steps": [
-            "All four vertices lie on the circumference, so ABCD is a cyclic quadrilateral.",
-            "A cyclic quadrilateral has opposite angles that are supplementary.",
-            "Supplementary means the two angles add to 180\u00b0.",
-            "Therefore angle B + angle D = 180\u00b0."
+            "<table class=\"proof-table\"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody><tr><td>∠JKL is half the arc JML.</td><td>Inscribed angle theorem.</td></tr><tr><td>∠JML is half the arc JKL.</td><td>Inscribed angle theorem.</td></tr><tr><td>Arc JML + arc JKL = 360°</td><td>Together the two arcs form a whole circle.</td></tr><tr><td>∠JKL + ∠JML = 180°</td><td>Add the two half-arc measures: half of 360° is 180°.</td></tr></tbody></table>"
           ],
           "marks": 3,
           "criteria": [
@@ -645,14 +636,11 @@
         },
         {
           "number": 4,
-          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 270 230\" role=\"img\" aria-label=\"Geometric proof diagram\"><circle class=\"geo-shape\" cx=\"133\" cy=\"112\" r=\"72\"></circle><line class=\"geo-line\" x1=\"133\" y1=\"112\" x2=\"183.9116882454314\" y2=\"61.088311754568565\"></line><line class=\"geo-ray\" x1=\"138.9116882454314\" y1=\"16.088311754568565\" x2=\"228.9116882454314\" y2=\"106.08831175456856\"></line><path class=\"geo-arc\" d=\"M 174.9116882454314 52.088311754568565 L 186.9116882454314 40.088311754568565 L 198.9116882454314 52.088311754568565\"></path><text class=\"angle-label unknown-label\" x=\"202.9116882454314\" y=\"39.088311754568565\" text-anchor=\"middle\">x</text><circle class=\"geo-point\" cx=\"133\" cy=\"112\" r=\"3\"></circle><text class=\"point-label\" x=\"139\" y=\"126\">O</text><circle class=\"geo-point\" cx=\"183.9116882454314\" cy=\"61.088311754568565\" r=\"3\"></circle><text class=\"point-label\" x=\"191.9116882454314\" y=\"77.08831175456856\">A</text></svg></div><div class=\"question-text\">The line touches the circle at A. State the angle between the tangent and radius OA.</div></div>",
-          "questionText": "xOAThe line touches the circle at A. State the angle between the tangent and radius OA.",
-          "answer": "90&deg;",
+          "question": "<div class=\"proof-row\"><div class=\"diagram-wrap\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Geometric proof diagram\" data-diagram-kind=\"proof\" data-proof-type=\"reason_tangent\"><circle cx=\"200\" cy=\"140\" r=\"78\" fill=\"none\" stroke=\"#285d7b\" stroke-width=\"2\"/><line x1=\"200\" y1=\"140\" x2=\"270.6920073888587\" y2=\"172.96422441577457\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><line x1=\"300.2752857107077\" y1=\"109.52267932320908\" x2=\"241.10872906700976\" y2=\"236.40576950834006\" stroke=\"#285d7b\" stroke-width=\"2\" fill=\"none\" /><path d=\"M258.0036983703456 167.04756875140478 A14 14 0 0 0 264.7753517244889 185.65253343428768\" fill=\"none\" stroke=\"#7044a2\" stroke-width=\"1.5\" data-proof-angle=\"\" data-mark=\"1\"/><circle data-proof-point=\"X\" cx=\"200\" cy=\"140\" r=\"2.6\" fill=\"#285d7b\"/><circle data-proof-point=\"U\" cx=\"270.6920073888587\" cy=\"172.96422441577457\" r=\"2.6\" fill=\"#285d7b\"/><text class=\"proof-diagram-label\" x=\"236.863073040566\" y=\"185.27694957549863\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#7044a2\" stroke=\"none\">x</text><text class=\"proof-diagram-label\" x=\"182\" y=\"126\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">X</text><text class=\"proof-diagram-label\" x=\"288.8181631295917\" y=\"181.41658965058855\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">U</text><text class=\"proof-diagram-label\" x=\"235.61469166438067\" y=\"248.1877707398165\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#285d7b\" stroke=\"none\">ℓ</text></svg></div><div class=\"proof-givens\"><strong>Given</strong><ul><li>X is the circle's center; U lies on the circle.</li><li>Line ℓ is tangent to the circle at U.</li></ul><p class=\"proof-goal\"><strong>Prove:</strong> The angle between XU and ℓ is 90°.</p><p>State the theorem that proves the conclusion.</p></div></div>",
+          "questionText": "xXUℓGivenX is the circle's center; U lies on the circle.Line ℓ is tangent to the circle at U.Prove: The angle between XU and ℓ is 90°.State the theorem that proves the conclusion.",
+          "answer": "A tangent is perpendicular to the radius at the point of contact.",
           "steps": [
-            "The line through A is a tangent because it touches the circle at A.",
-            "OA is a radius drawn to the point of contact.",
-            "A tangent is perpendicular to the radius at the point of contact.",
-            "Therefore the angle between the tangent and OA is 90\u00b0."
+            "<table class=\"proof-table\"><thead><tr><th>Statement</th><th>Reason</th></tr></thead><tbody><tr><td>XU is a radius to the point of contact.</td><td>Given center, circle point and tangent location.</td></tr><tr><td>XU is perpendicular to ℓ</td><td>The tangent–radius theorem.</td></tr><tr><td>The angle between XU and ℓ is 90°.</td><td>Perpendicular lines form right angles.</td></tr></tbody></table>"
           ],
           "marks": 3,
           "criteria": [
@@ -669,7 +657,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.CO.C.9\u201311",
+      "standards": "HSG.CO.C.9–11",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -850,8 +838,8 @@
           "answer": "A'(1, -1), B'(3, 0), C'(4, 3)",
           "steps": [
             "A translation adds the same vector to every vertex.",
-            "Translation vector = <span class=\"mini-vector\"><span>1</span><span>3</span></span>, so the coordinate rule is (x, y) \u2192 (x + 1, y + 3).",
-            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(0, -4)</td><td>(x, y) \u2192 (x + 1, y + 3)</td><td>A' (1, -1)</td></tr><tr><td>B</td><td>(2, -3)</td><td>(x, y) \u2192 (x + 1, y + 3)</td><td>B' (3, 0)</td></tr><tr><td>C</td><td>(3, 0)</td><td>(x, y) \u2192 (x + 1, y + 3)</td><td>C' (4, 3)</td></tr></tbody></table>",
+            "Translation vector = <span class=\"mini-vector\"><span>1</span><span>3</span></span>, so the coordinate rule is (x, y) → (x + 1, y + 3).",
+            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(0, -4)</td><td>(x, y) → (x + 1, y + 3)</td><td>A' (1, -1)</td></tr><tr><td>B</td><td>(2, -3)</td><td>(x, y) → (x + 1, y + 3)</td><td>B' (3, 0)</td></tr><tr><td>C</td><td>(3, 0)</td><td>(x, y) → (x + 1, y + 3)</td><td>C' (4, 3)</td></tr></tbody></table>",
             "Final image coordinates: A'(1, -1), B'(3, 0), C'(4, 3)."
           ],
           "marks": 3,
@@ -874,8 +862,8 @@
           "steps": [
             "The mirror line is y = 0.",
             "Each image point is the same perpendicular distance from the mirror line as the original point.",
-            "Coordinate rule: (x, y) \u2192 (x, 0 - y).",
-            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(-2, -1)</td><td>(x, y) \u2192 (x, 0 - y)</td><td>A' (-2, 1)</td></tr><tr><td>B</td><td>(1, -1)</td><td>(x, y) \u2192 (x, 0 - y)</td><td>B' (1, 1)</td></tr><tr><td>C</td><td>(0, 2)</td><td>(x, y) \u2192 (x, 0 - y)</td><td>C' (0, -2)</td></tr><tr><td>D</td><td>(-3, 1)</td><td>(x, y) \u2192 (x, 0 - y)</td><td>D' (-3, -1)</td></tr></tbody></table>",
+            "Coordinate rule: (x, y) → (x, 0 - y).",
+            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(-2, -1)</td><td>(x, y) → (x, 0 - y)</td><td>A' (-2, 1)</td></tr><tr><td>B</td><td>(1, -1)</td><td>(x, y) → (x, 0 - y)</td><td>B' (1, 1)</td></tr><tr><td>C</td><td>(0, 2)</td><td>(x, y) → (x, 0 - y)</td><td>C' (0, -2)</td></tr><tr><td>D</td><td>(-3, 1)</td><td>(x, y) → (x, 0 - y)</td><td>D' (-3, -1)</td></tr></tbody></table>",
             "Final image coordinates: A'(-2, 1), B'(1, 1), C'(0, -2), D'(-3, -1)."
           ],
           "marks": 3,
@@ -898,7 +886,7 @@
           "steps": [
             "The mirror line is y = x.",
             "Reflection in y = x swaps the x-coordinate and y-coordinate.",
-            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(-2, 0)</td><td>(x, y) \u2192 (y, x)</td><td>A' (0, -2)</td></tr><tr><td>B</td><td>(0, 1)</td><td>(x, y) \u2192 (y, x)</td><td>B' (1, 0)</td></tr><tr><td>C</td><td>(1, 4)</td><td>(x, y) \u2192 (y, x)</td><td>C' (4, 1)</td></tr></tbody></table>",
+            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(-2, 0)</td><td>(x, y) → (y, x)</td><td>A' (0, -2)</td></tr><tr><td>B</td><td>(0, 1)</td><td>(x, y) → (y, x)</td><td>B' (1, 0)</td></tr><tr><td>C</td><td>(1, 4)</td><td>(x, y) → (y, x)</td><td>C' (4, 1)</td></tr></tbody></table>",
             "Final image coordinates: A'(0, -2), B'(1, 0), C'(4, 1)."
           ],
           "marks": 3,
@@ -939,7 +927,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.CO.A.2\u20135",
+      "standards": "HSG.CO.A.2–5",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -980,8 +968,8 @@
           "answer": "A'(0, -1), B'(0, -4), C'(3, -3), D'(2, 0)",
           "steps": [
             "The center of rotation is the origin (0, 0).",
-            "For a 90 degrees clockwise rotation about the origin, use the rule (x, y) \u2192 (y, -x).",
-            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(1, 0)</td><td>(x, y) \u2192 (y, -x)</td><td>A' (0, -1)</td></tr><tr><td>B</td><td>(4, 0)</td><td>(x, y) \u2192 (y, -x)</td><td>B' (0, -4)</td></tr><tr><td>C</td><td>(3, 3)</td><td>(x, y) \u2192 (y, -x)</td><td>C' (3, -3)</td></tr><tr><td>D</td><td>(0, 2)</td><td>(x, y) \u2192 (y, -x)</td><td>D' (2, 0)</td></tr></tbody></table>",
+            "For a 90 degrees clockwise rotation about the origin, use the rule (x, y) → (y, -x).",
+            "<table class=\"step-table\"><thead><tr><th>Vertex</th><th>Original point</th><th>Rule</th><th>Image point</th></tr></thead><tbody><tr><td>A</td><td>(1, 0)</td><td>(x, y) → (y, -x)</td><td>A' (0, -1)</td></tr><tr><td>B</td><td>(4, 0)</td><td>(x, y) → (y, -x)</td><td>B' (0, -4)</td></tr><tr><td>C</td><td>(3, 3)</td><td>(x, y) → (y, -x)</td><td>C' (3, -3)</td></tr><tr><td>D</td><td>(0, 2)</td><td>(x, y) → (y, -x)</td><td>D' (2, 0)</td></tr></tbody></table>",
             "Final image coordinates: A'(0, -1), B'(0, -4), C'(3, -3), D'(2, 0)."
           ],
           "marks": 3,
@@ -1046,7 +1034,7 @@
           "number": 4,
           "question": "Give the order of rotational symmetry of a non-square rectangle. State its smallest positive rotation angle.",
           "questionText": "Give the order of rotational symmetry of a non-square rectangle. State its smallest positive rotation angle.",
-          "answer": "Order 2; smallest angle 180\u00b0.",
+          "answer": "Order 2; smallest angle 180°.",
           "steps": [
             "A half-turn maps the rectangle onto itself.",
             "A quarter-turn does not unless the rectangle is a square."
@@ -1066,7 +1054,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.CO.A.3\u20135",
+      "standards": "HSG.CO.A.3–5",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -1133,12 +1121,12 @@
           "number": 2
         },
         {
-          "question": "A translation maps (\u22122, 5) to (4, 1). Find the translation rule.",
-          "questionText": "A translation maps (\u22122, 5) to (4, 1). Find the translation rule.",
-          "answer": "(x, y) maps to (x + 6, y \u2212 4).",
+          "question": "A translation maps (−2, 5) to (4, 1). Find the translation rule.",
+          "questionText": "A translation maps (−2, 5) to (4, 1). Find the translation rule.",
+          "answer": "(x, y) maps to (x + 6, y − 4).",
           "steps": [
-            "Horizontal change: 4 \u2212 (\u22122) = 6.",
-            "Vertical change: 1 \u2212 5 = \u22124."
+            "Horizontal change: 4 − (−2) = 6.",
+            "Vertical change: 1 − 5 = −4."
           ],
           "marks": 2,
           "criteria": [
@@ -1149,9 +1137,9 @@
           "number": 3
         },
         {
-          "question": "Reflect A(3, \u22124) over the y-axis.",
-          "questionText": "Reflect A(3, \u22124) over the y-axis.",
-          "answer": "A\u2032 = (\u22123, \u22124).",
+          "question": "Reflect A(3, −4) over the y-axis.",
+          "questionText": "Reflect A(3, −4) over the y-axis.",
+          "answer": "A′ = (−3, −4).",
           "steps": [
             "Reflection over the y-axis reverses x.",
             "The y-coordinate is unchanged."
@@ -1165,11 +1153,11 @@
           "number": 4
         },
         {
-          "question": "Rotate (2, 5) by 90\u00b0 counterclockwise about the origin.",
-          "questionText": "Rotate (2, 5) by 90\u00b0 counterclockwise about the origin.",
-          "answer": "(\u22125, 2).",
+          "question": "Rotate (2, 5) by 90° counterclockwise about the origin.",
+          "questionText": "Rotate (2, 5) by 90° counterclockwise about the origin.",
+          "answer": "(−5, 2).",
           "steps": [
-            "Use (x, y) maps to (\u2212y, x).",
+            "Use (x, y) maps to (−y, x).",
             "Substitute x = 2 and y = 5."
           ],
           "marks": 2,
@@ -1231,7 +1219,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.CO.B.6\u20138",
+      "standards": "HSG.CO.B.6–8",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -1262,8 +1250,8 @@
           "number": 1
         },
         {
-          "question": "Two triangles share two corresponding sides of 5 cm and 8 cm, with the included angle 40\u00b0. Name the criterion.",
-          "questionText": "Two triangles share two corresponding sides of 5 cm and 8 cm, with the included angle 40\u00b0. Name the criterion.",
+          "question": "Two triangles share two corresponding sides of 5 cm and 8 cm, with the included angle 40°. Name the criterion.",
+          "questionText": "Two triangles share two corresponding sides of 5 cm and 8 cm, with the included angle 40°. Name the criterion.",
           "answer": "SAS.",
           "steps": [
             "<p><b>1.</b> The angle is between the two given sides.</p>",
@@ -1277,8 +1265,8 @@
           "number": 2
         },
         {
-          "question": "Two triangles have corresponding angles 50\u00b0 and 60\u00b0 and the included side 7 cm. Name the criterion.",
-          "questionText": "Two triangles have corresponding angles 50\u00b0 and 60\u00b0 and the included side 7 cm. Name the criterion.",
+          "question": "Two triangles have corresponding angles 50° and 60° and the included side 7 cm. Name the criterion.",
+          "questionText": "Two triangles have corresponding angles 50° and 60° and the included side 7 cm. Name the criterion.",
           "answer": "ASA.",
           "steps": [
             "<p><b>1.</b> Two corresponding angles agree.</p>",
@@ -1409,9 +1397,9 @@
           "number": 1
         },
         {
-          "question": "Using that congruence, angle B = 68\u00b0. Find angle E.",
-          "questionText": "Using that congruence, angle B = 68\u00b0. Find angle E.",
-          "answer": "68\u00b0.",
+          "question": "Using that congruence, angle B = 68°. Find angle E.",
+          "questionText": "Using that congruence, angle B = 68°. Find angle E.",
+          "answer": "68°.",
           "steps": [
             "B corresponds to E.",
             "Corresponding angles of congruent triangles are congruent."
@@ -1457,8 +1445,8 @@
           "number": 4
         },
         {
-          "question": "Why can \u201ccorresponding parts are congruent\u201d not establish the initial triangle congruence?",
-          "questionText": "Why can \u201ccorresponding parts are congruent\u201d not establish the initial triangle congruence?",
+          "question": "Why can “corresponding parts are congruent” not establish the initial triangle congruence?",
+          "questionText": "Why can “corresponding parts are congruent” not establish the initial triangle congruence?",
           "answer": "It requires triangle congruence to have been established first.",
           "steps": [
             "First apply a valid congruence criterion.",
@@ -1491,10 +1479,10 @@
         {
           "question": "Using the preceding result, explain why AM is perpendicular to BC.",
           "questionText": "Using the preceding result, explain why AM is perpendicular to BC.",
-          "answer": "The equal adjacent angles AMB and AMC each equal 90\u00b0.",
+          "answer": "The equal adjacent angles AMB and AMC each equal 90°.",
           "steps": [
             "Corresponding angles at M are equal.",
-            "They form a straight angle, so each is half of 180\u00b0."
+            "They form a straight angle, so each is half of 180°."
           ],
           "marks": 3,
           "criteria": [
@@ -1508,7 +1496,7 @@
         {
           "question": "Two right triangles share hypotenuse AC and have one other corresponding leg equal. Which criterion proves congruence?",
           "questionText": "Two right triangles share hypotenuse AC and have one other corresponding leg equal. Which criterion proves congruence?",
-          "answer": "HL (hypotenuse\u2013leg).",
+          "answer": "HL (hypotenuse–leg).",
           "steps": [
             "Both are right triangles.",
             "Their hypotenuses and one pair of legs are congruent."
@@ -1541,14 +1529,14 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"45,90,45\"><polygon class=\"shape-fill\" points=\"81.99999999999999,32 238,32 238,188\"/><path class=\"angle-mark\" d=\"M91.89949493661165 41.89949493661166 A14 14 0 0 0 95.99999999999999 32\"/><text class=\"angle-label\" x=\"118.03\" y=\"46.92\" text-anchor=\"middle\" dominant-baseline=\"middle\">45\u00b0</text><path class=\"angle-mark\" d=\"M224 32 A14 14 0 0 0 238 46\"/><text class=\"angle-label angle-x\" x=\"218.91\" y=\"51.09\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><path class=\"angle-mark\" d=\"M238 174 A14 14 0 0 0 228.10050506338834 178.10050506338834\"/><text class=\"angle-label\" x=\"223.08\" y=\"151.97\" text-anchor=\"middle\" dominant-baseline=\"middle\">45\u00b0</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "45\u00b0x45\u00b0Find x",
-          "answer": "90\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"45,90,45\"><polygon class=\"shape-fill\" points=\"81.99999999999999,32 238,32 238,188\"/><path class=\"angle-mark\" d=\"M91.89949493661165 41.89949493661166 A14 14 0 0 0 95.99999999999999 32\"/><text class=\"angle-label\" x=\"118.03\" y=\"46.92\" text-anchor=\"middle\" dominant-baseline=\"middle\">45°</text><path class=\"angle-mark\" d=\"M224 32 A14 14 0 0 0 238 46\"/><text class=\"angle-label angle-x\" x=\"218.91\" y=\"51.09\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><path class=\"angle-mark\" d=\"M238 174 A14 14 0 0 0 228.10050506338834 178.10050506338834\"/><text class=\"angle-label\" x=\"223.08\" y=\"151.97\" text-anchor=\"middle\" dominant-baseline=\"middle\">45°</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "45°x45°Find x",
+          "answer": "90°",
           "steps": [
-            "Angles in a triangle add to 180\u00b0",
+            "Angles in a triangle add to 180°",
             "x + 45 + 45 = 180",
             "x = 180 - 90",
-            "x = 90\u00b0"
+            "x = 90°"
           ],
           "marks": 3,
           "criteria": [
@@ -1564,14 +1552,14 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"30,90,60\"><polygon class=\"shape-fill\" points=\"286,164.5596004384196 97,55.44039956158037 34,164.55960043841964\"/><path class=\"angle-mark\" d=\"M272 164.5596004384196 A14 14 0 0 1 273.87564434701784 157.5596004384196\"/><text class=\"angle-label\" x=\"236.74\" y=\"151.36\" text-anchor=\"middle\" dominant-baseline=\"middle\">30\u00b0</text><path class=\"right-angle\" d=\"M107.39230484541326 61.44039956158037 l-6 10.392304845413264 l-10.392304845413264 -5.999999999999999\"/><path class=\"angle-mark\" d=\"M41 152.4352447854375 A14 14 0 0 1 48 164.55960043841964\"/><text class=\"angle-label angle-x\" x=\"57.38\" y=\"151.06\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "30\u00b0xFind x",
-          "answer": "60\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"30,90,60\"><polygon class=\"shape-fill\" points=\"286,164.5596004384196 97,55.44039956158037 34,164.55960043841964\"/><path class=\"angle-mark\" d=\"M272 164.5596004384196 A14 14 0 0 1 273.87564434701784 157.5596004384196\"/><text class=\"angle-label\" x=\"236.74\" y=\"151.36\" text-anchor=\"middle\" dominant-baseline=\"middle\">30°</text><path class=\"right-angle\" d=\"M107.39230484541326 61.44039956158037 l-6 10.392304845413264 l-10.392304845413264 -5.999999999999999\"/><path class=\"angle-mark\" d=\"M41 152.4352447854375 A14 14 0 0 1 48 164.55960043841964\"/><text class=\"angle-label angle-x\" x=\"57.38\" y=\"151.06\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "30°xFind x",
+          "answer": "60°",
           "steps": [
-            "Angles in a triangle add to 180\u00b0",
+            "Angles in a triangle add to 180°",
             "x + 30 + 90 = 180",
             "x = 180 - 120",
-            "x = 60\u00b0"
+            "x = 60°"
           ],
           "marks": 3,
           "criteria": [
@@ -1587,15 +1575,15 @@
         },
         {
           "number": 3,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"40,60,80\"><polygon class=\"shape-fill\" points=\"56.50742408564558,151.50293312656058 263.4925759143544,32 263.49257591435435,188\"/><path class=\"angle-mark\" d=\"M70.2947326278165 153.9340076138976 A14 14 0 0 0 68.63177973862773 144.50293312656058\"/><text class=\"angle-label angle-x angle-expression\" x=\"112.64\" y=\"141.60\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 22\u00b0</text><path class=\"angle-mark\" d=\"M251.36822026137227 39 A14 14 0 0 0 263.4925759143544 46\"/><text class=\"angle-label angle-x angle-expression\" x=\"237.99\" y=\"76.17\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 42\u00b0</text><path class=\"angle-mark\" d=\"M263.49257591435435 174 A14 14 0 0 0 249.70526737218344 185.568925512663\"/><text class=\"angle-label angle-x angle-expression\" x=\"234.57\" y=\"153.53\" text-anchor=\"middle\" dominant-baseline=\"middle\">2x + 44\u00b0</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "x + 22\u00b0x + 42\u00b02x + 44\u00b0Find x",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"40,60,80\"><polygon class=\"shape-fill\" points=\"56.50742408564558,151.50293312656058 263.4925759143544,32 263.49257591435435,188\"/><path class=\"angle-mark\" d=\"M70.2947326278165 153.9340076138976 A14 14 0 0 0 68.63177973862773 144.50293312656058\"/><text class=\"angle-label angle-x angle-expression\" x=\"112.64\" y=\"141.60\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 22°</text><path class=\"angle-mark\" d=\"M251.36822026137227 39 A14 14 0 0 0 263.4925759143544 46\"/><text class=\"angle-label angle-x angle-expression\" x=\"237.99\" y=\"76.17\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 42°</text><path class=\"angle-mark\" d=\"M263.49257591435435 174 A14 14 0 0 0 249.70526737218344 185.568925512663\"/><text class=\"angle-label angle-x angle-expression\" x=\"234.57\" y=\"153.53\" text-anchor=\"middle\" dominant-baseline=\"middle\">2x + 44°</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "x + 22°x + 42°2x + 44°Find x",
           "answer": "18",
           "steps": [
-            "Angles in a triangle add to 180\u00b0",
-            "(x + 22\u00b0) + (x + 42\u00b0) + (2x + 44\u00b0) = 180\u00b0",
+            "Angles in a triangle add to 180°",
+            "(x + 22°) + (x + 42°) + (2x + 44°) = 180°",
             "4x + 108 = 180",
             "4x = 72",
-            "x = 72 \u00f7 4",
+            "x = 72 ÷ 4",
             "x = 18"
           ],
           "marks": 3,
@@ -1612,15 +1600,15 @@
         },
         {
           "number": 4,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"70,70,40\"><polygon class=\"shape-fill\" points=\"267.1516193587303,188 267.1516193587303,32 52.848380641269756,110.00000000000001\"/><path class=\"angle-mark\" d=\"M253.99592266772754 183.21171799344063 A14 14 0 0 1 267.1516193587303 174\"/><text class=\"angle-label angle-x angle-expression\" x=\"241.34\" y=\"151.14\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 54\u00b0</text><path class=\"angle-mark\" d=\"M267.1516193587303 46 A14 14 0 0 1 253.99592266772754 36.78828200655936\"/><text class=\"angle-label angle-x angle-expression\" x=\"238.76\" y=\"72.55\" text-anchor=\"middle\" dominant-baseline=\"middle\">3x + 22\u00b0</text><path class=\"angle-mark\" d=\"M66.00407733227247 105.21171799344064 A14 14 0 0 1 66.00407733227247 114.78828200655937\"/><text class=\"angle-label angle-x angle-expression\" x=\"100.85\" y=\"110.00\" text-anchor=\"middle\" dominant-baseline=\"middle\">2x + 8\u00b0</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "x + 54\u00b03x + 22\u00b02x + 8\u00b0Find x",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Triangle angles\" data-angles=\"70,70,40\"><polygon class=\"shape-fill\" points=\"267.1516193587303,188 267.1516193587303,32 52.848380641269756,110.00000000000001\"/><path class=\"angle-mark\" d=\"M253.99592266772754 183.21171799344063 A14 14 0 0 1 267.1516193587303 174\"/><text class=\"angle-label angle-x angle-expression\" x=\"241.34\" y=\"151.14\" text-anchor=\"middle\" dominant-baseline=\"middle\">x + 54°</text><path class=\"angle-mark\" d=\"M267.1516193587303 46 A14 14 0 0 1 253.99592266772754 36.78828200655936\"/><text class=\"angle-label angle-x angle-expression\" x=\"238.76\" y=\"72.55\" text-anchor=\"middle\" dominant-baseline=\"middle\">3x + 22°</text><path class=\"angle-mark\" d=\"M66.00407733227247 105.21171799344064 A14 14 0 0 1 66.00407733227247 114.78828200655937\"/><text class=\"angle-label angle-x angle-expression\" x=\"100.85\" y=\"110.00\" text-anchor=\"middle\" dominant-baseline=\"middle\">2x + 8°</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "x + 54°3x + 22°2x + 8°Find x",
           "answer": "16",
           "steps": [
-            "Angles in a triangle add to 180\u00b0",
-            "(x + 54\u00b0) + (3x + 22\u00b0) + (2x + 8\u00b0) = 180\u00b0",
+            "Angles in a triangle add to 180°",
+            "(x + 54°) + (3x + 22°) + (2x + 8°) = 180°",
             "6x + 84 = 180",
             "6x = 96",
-            "x = 96 \u00f7 6",
+            "x = 96 ÷ 6",
             "x = 16"
           ],
           "marks": 3,
@@ -1678,7 +1666,7 @@
           "answer": "9.",
           "steps": [
             "The segment joining midpoints is parallel to the third side.",
-            "Its length is half of BC: 18 \u00f7 2 = 9."
+            "Its length is half of BC: 18 ÷ 2 = 9."
           ],
           "marks": 2,
           "criteria": [
@@ -1726,7 +1714,7 @@
           "answer": "18.",
           "steps": [
             "AG is two thirds of AM.",
-            "AM = 12 \u00d7 3/2 = 18."
+            "AM = 12 × 3/2 = 18."
           ],
           "marks": 2,
           "criteria": [
@@ -1789,7 +1777,7 @@
           "questionText": "A student says every median is an angle bisector. Give a counterexample or explain the error.",
           "answer": "False for a general scalene triangle.",
           "steps": [
-            "A median is defined by the opposite side\u2019s midpoint.",
+            "A median is defined by the opposite side’s midpoint.",
             "That condition does not force the vertex angle to be bisected."
           ],
           "marks": 2,
@@ -1812,7 +1800,7 @@
     {
       "id": "GEO-14",
       "area": "Triangles & Quadrilaterals",
-      "title": "Triangle Inequalities and Side\u2013Angle Relationships",
+      "title": "Triangle Inequalities and Side–Angle Relationships",
       "tools": [
         "formal-geometric-proof"
       ],
@@ -1856,7 +1844,7 @@
           "answer": "4 < x < 16.",
           "steps": [
             "The third side exceeds the difference and is less than the sum.",
-            "|10 \u2212 6| < x < 10 + 6."
+            "|10 − 6| < x < 10 + 6."
           ],
           "marks": 2,
           "criteria": [
@@ -1872,7 +1860,7 @@
           "answer": "11.",
           "steps": [
             "Allowed integers are 5 through 15.",
-            "15 \u2212 5 + 1 = 11."
+            "15 − 5 + 1 = 11."
           ],
           "marks": 2,
           "criteria": [
@@ -1883,8 +1871,8 @@
           "number": 4
         },
         {
-          "question": "In triangle ABC, angle A = 38\u00b0, B = 67\u00b0 and C = 75\u00b0. Name the longest side.",
-          "questionText": "In triangle ABC, angle A = 38\u00b0, B = 67\u00b0 and C = 75\u00b0. Name the longest side.",
+          "question": "In triangle ABC, angle A = 38°, B = 67° and C = 75°. Name the longest side.",
+          "questionText": "In triangle ABC, angle A = 38°, B = 67° and C = 75°. Name the longest side.",
           "answer": "AB.",
           "steps": [
             "The longest side lies opposite the largest angle.",
@@ -1931,9 +1919,9 @@
           "number": 7
         },
         {
-          "question": "Two triangles have pairs of sides 5 and 8. Their included angles are 40\u00b0 and 70\u00b0. Which has the longer third side?",
-          "questionText": "Two triangles have pairs of sides 5 and 8. Their included angles are 40\u00b0 and 70\u00b0. Which has the longer third side?",
-          "answer": "The triangle with included angle 70\u00b0.",
+          "question": "Two triangles have pairs of sides 5 and 8. Their included angles are 40° and 70°. Which has the longer third side?",
+          "questionText": "Two triangles have pairs of sides 5 and 8. Their included angles are 40° and 70°. Which has the longer third side?",
+          "answer": "The triangle with included angle 70°.",
           "steps": [
             "With the two sides fixed, a larger included angle gives a longer opposite side.",
             "Apply the hinge theorem."
@@ -1999,7 +1987,7 @@
           "questionText": "State the order of rotational symmetry of a regular pentagon.",
           "answer": "5.",
           "steps": [
-            "<p><b>1.</b> A rotation of 72\u00b0 maps it onto itself.</p>",
+            "<p><b>1.</b> A rotation of 72° maps it onto itself.</p>",
             "<p><b>2.</b> There are five such positions in one full turn.</p>"
           ],
           "criteria": [
@@ -2010,9 +1998,9 @@
           "number": 3
         },
         {
-          "question": "Find each base angle of an isosceles triangle with vertex angle 38\u00b0.",
-          "questionText": "Find each base angle of an isosceles triangle with vertex angle 38\u00b0.",
-          "answer": "71\u00b0.",
+          "question": "Find each base angle of an isosceles triangle with vertex angle 38°.",
+          "questionText": "Find each base angle of an isosceles triangle with vertex angle 38°.",
+          "answer": "71°.",
           "steps": [
             "<p><b>1.</b> The other two angles are equal.</p>",
             "<p><b>2.</b> (180 - 38)/2 = 71.</p>"
@@ -2059,10 +2047,10 @@
         {
           "question": "An equilateral triangle has perimeter 27 cm. Find a side and an interior angle.",
           "questionText": "An equilateral triangle has perimeter 27 cm. Find a side and an interior angle.",
-          "answer": "9 cm and 60\u00b0.",
+          "answer": "9 cm and 60°.",
           "steps": [
             "<p><b>1.</b> The three equal sides share the perimeter equally.</p>",
-            "<p><b>2.</b> The three equal angles share 180\u00b0 equally.</p>"
+            "<p><b>2.</b> The three equal angles share 180° equally.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
@@ -2077,8 +2065,8 @@
           "questionText": "Can a triangle have two obtuse angles? Explain.",
           "answer": "No.",
           "steps": [
-            "<p><b>1.</b> Each obtuse angle exceeds 90\u00b0.</p>",
-            "<p><b>2.</b> Two would already exceed the total 180\u00b0.</p>"
+            "<p><b>1.</b> Each obtuse angle exceeds 90°.</p>",
+            "<p><b>2.</b> Two would already exceed the total 180°.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
@@ -2163,7 +2151,7 @@
           "answer": "AC = BD = 5.",
           "steps": [
             "Each diagonal has horizontal change 4 and vertical change 3.",
-            "Use \u221a(4\u00b2 + 3\u00b2) = 5."
+            "Use √(4² + 3²) = 5."
           ],
           "marks": 2,
           "criteria": [
@@ -2174,12 +2162,12 @@
           "number": 4
         },
         {
-          "question": "A(0,2), B(2,0), C(0,\u22122), D(\u22122,0). Show all sides have the same length.",
-          "questionText": "A(0,2), B(2,0), C(0,\u22122), D(\u22122,0). Show all sides have the same length.",
-          "answer": "Every side is \u221a8 = 2\u221a2.",
+          "question": "A(0,2), B(2,0), C(0,−2), D(−2,0). Show all sides have the same length.",
+          "questionText": "A(0,2), B(2,0), C(0,−2), D(−2,0). Show all sides have the same length.",
+          "answer": "Every side is √8 = 2√2.",
           "steps": [
             "Each side has coordinate changes of magnitude 2 and 2.",
-            "Distance = \u221a(2\u00b2 + 2\u00b2)."
+            "Distance = √(2² + 2²)."
           ],
           "marks": 2,
           "criteria": [
@@ -2192,10 +2180,10 @@
         {
           "question": "For that quadrilateral, show that adjacent sides are perpendicular.",
           "questionText": "For that quadrilateral, show that adjacent sides are perpendicular.",
-          "answer": "The adjacent slopes are \u22121 and 1.",
+          "answer": "The adjacent slopes are −1 and 1.",
           "steps": [
-            "Slope AB = \u22121 and slope BC = 1.",
-            "Their product is \u22121, so the lines are perpendicular."
+            "Slope AB = −1 and slope BC = 1.",
+            "Their product is −1, so the lines are perpendicular."
           ],
           "marks": 2,
           "criteria": [
@@ -2240,7 +2228,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.GPE.B.4\u20135",
+      "standards": "HSG.GPE.B.4–5",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -2350,7 +2338,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.SRT.A.1\u20132",
+      "standards": "HSG.SRT.A.1–2",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -2385,8 +2373,8 @@
       "sourceTool": "scale-drawing-similar-shapes",
       "questions": [
         {
-          "question": "Triangles have angles (48\u00b0,67\u00b0,65\u00b0) and (67\u00b0,65\u00b0,48\u00b0). Are they similar? State why.",
-          "questionText": "Triangles have angles (48\u00b0,67\u00b0,65\u00b0) and (67\u00b0,65\u00b0,48\u00b0). Are they similar? State why.",
+          "question": "Triangles have angles (48°,67°,65°) and (67°,65°,48°). Are they similar? State why.",
+          "questionText": "Triangles have angles (48°,67°,65°) and (67°,65°,48°). Are they similar? State why.",
           "answer": "Yes, by AA similarity.",
           "steps": [
             "Two corresponding angles are equal.",
@@ -2417,8 +2405,8 @@
           "number": 2
         },
         {
-          "question": "Two sides of one triangle are 4 and 6, with included angle 50\u00b0. Corresponding sides of another are 10 and 15 with included angle 50\u00b0. Are they similar?",
-          "questionText": "Two sides of one triangle are 4 and 6, with included angle 50\u00b0. Corresponding sides of another are 10 and 15 with included angle 50\u00b0. Are they similar?",
+          "question": "Two sides of one triangle are 4 and 6, with included angle 50°. Corresponding sides of another are 10 and 15 with included angle 50°. Are they similar?",
+          "questionText": "Two sides of one triangle are 4 and 6, with included angle 50°. Corresponding sides of another are 10 and 15 with included angle 50°. Are they similar?",
           "answer": "Yes, by SAS similarity.",
           "steps": [
             "10/4 = 15/6 = 2.5.",
@@ -2454,7 +2442,7 @@
           "answer": "21.",
           "steps": [
             "Scale factor from ABC to DEF is 15/5 = 3.",
-            "EF corresponds to BC, so EF = 7 \u00d7 3."
+            "EF corresponds to BC, so EF = 7 × 3."
           ],
           "marks": 2,
           "criteria": [
@@ -2470,7 +2458,7 @@
           "answer": "Many triangles share one angle but have different remaining angles.",
           "steps": [
             "AA requires two corresponding angle equalities.",
-            "One angle does not determine the triangle\u2019s shape."
+            "One angle does not determine the triangle’s shape."
           ],
           "marks": 2,
           "criteria": [
@@ -2502,7 +2490,7 @@
           "answer": "15.",
           "steps": [
             "AD/AB = AE/AC.",
-            "4/10 = 6/AC, so AC = 6 \u00d7 10/4."
+            "4/10 = 6/AC, so AC = 6 × 10/4."
           ],
           "marks": 2,
           "criteria": [
@@ -2515,7 +2503,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.SRT.A.3; HSG.SRT.B.4\u20135",
+      "standards": "HSG.SRT.A.3; HSG.SRT.B.4–5",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -2531,13 +2519,13 @@
       "sourceTool": "limits-first-principles",
       "questions": [
         {
-          "question": "Similar shapes have corresponding lengths in ratio A:B = 2:3. A has area 20 cm\u00b2. Find B\u2019s area.",
-          "questionText": "Similar shapes have corresponding lengths in ratio A:B = 2:3. A has area 20 cm\u00b2. Find B\u2019s area.",
-          "answer": "45 cm\u00b2.",
+          "question": "Similar shapes have corresponding lengths in ratio A:B = 2:3. A has area 20 cm². Find B’s area.",
+          "questionText": "Similar shapes have corresponding lengths in ratio A:B = 2:3. A has area 20 cm². Find B’s area.",
+          "answer": "45 cm².",
           "steps": [
             "<p><b>1.</b> The length scale factor from A to B is 3/2.</p>",
             "<p><b>2.</b> Square it to get the area factor 9/4.</p>",
-            "<p><b>3.</b> 20 \u00d7 9/4 = 45.</p>"
+            "<p><b>3.</b> 20 × 9/4 = 45.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2549,13 +2537,13 @@
           "number": 1
         },
         {
-          "question": "Similar solids have length ratio A:B = 4:7. A has volume 64 cm\u00b3. Find B\u2019s volume.",
-          "questionText": "Similar solids have length ratio A:B = 4:7. A has volume 64 cm\u00b3. Find B\u2019s volume.",
-          "answer": "343 cm\u00b3.",
+          "question": "Similar solids have length ratio A:B = 4:7. A has volume 64 cm³. Find B’s volume.",
+          "questionText": "Similar solids have length ratio A:B = 4:7. A has volume 64 cm³. Find B’s volume.",
+          "answer": "343 cm³.",
           "steps": [
             "<p><b>1.</b> The length scale factor is 7/4.</p>",
             "<p><b>2.</b> Cube it for the volume factor 343/64.</p>",
-            "<p><b>3.</b> Multiply by 64 cm\u00b3.</p>"
+            "<p><b>3.</b> Multiply by 64 cm³.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2573,7 +2561,7 @@
           "steps": [
             "<p><b>1.</b> Areas scale with the square of length.</p>",
             "<p><b>2.</b> Take the positive square root of each part.</p>",
-            "<p><b>3.</b> \u221a9:\u221a25 = 3:5.</p>"
+            "<p><b>3.</b> √9:√25 = 3:5.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2603,13 +2591,13 @@
           "number": 4
         },
         {
-          "question": "Corresponding lengths of similar shapes are 6 cm and 15 cm. The smaller area is 24 cm\u00b2. Find the larger area.",
-          "questionText": "Corresponding lengths of similar shapes are 6 cm and 15 cm. The smaller area is 24 cm\u00b2. Find the larger area.",
-          "answer": "150 cm\u00b2.",
+          "question": "Corresponding lengths of similar shapes are 6 cm and 15 cm. The smaller area is 24 cm². Find the larger area.",
+          "questionText": "Corresponding lengths of similar shapes are 6 cm and 15 cm. The smaller area is 24 cm². Find the larger area.",
+          "answer": "150 cm².",
           "steps": [
             "<p><b>1.</b> The length factor is 15/6 = 2.5.</p>",
-            "<p><b>2.</b> The area factor is 2.5\u00b2 = 6.25.</p>",
-            "<p><b>3.</b> 24 \u00d7 6.25 = 150.</p>"
+            "<p><b>2.</b> The area factor is 2.5² = 6.25.</p>",
+            "<p><b>3.</b> 24 × 6.25 = 150.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2621,13 +2609,13 @@
           "number": 5
         },
         {
-          "question": "Similar solids have volumes 128 cm\u00b3 and 432 cm\u00b3. The smaller height is 4 cm. Find the larger height.",
-          "questionText": "Similar solids have volumes 128 cm\u00b3 and 432 cm\u00b3. The smaller height is 4 cm. Find the larger height.",
+          "question": "Similar solids have volumes 128 cm³ and 432 cm³. The smaller height is 4 cm. Find the larger height.",
+          "questionText": "Similar solids have volumes 128 cm³ and 432 cm³. The smaller height is 4 cm. Find the larger height.",
           "answer": "6 cm.",
           "steps": [
             "<p><b>1.</b> The volume factor is 432/128 = 27/8.</p>",
             "<p><b>2.</b> Its cube root is the length factor 3/2.</p>",
-            "<p><b>3.</b> 4 \u00d7 3/2 = 6.</p>"
+            "<p><b>3.</b> 4 × 3/2 = 6.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2656,13 +2644,13 @@
           "number": 7
         },
         {
-          "question": "Similar shapes have areas 48 cm\u00b2 and 108 cm\u00b2. A side on the smaller is 8 cm. Find the matching larger side.",
-          "questionText": "Similar shapes have areas 48 cm\u00b2 and 108 cm\u00b2. A side on the smaller is 8 cm. Find the matching larger side.",
+          "question": "Similar shapes have areas 48 cm² and 108 cm². A side on the smaller is 8 cm. Find the matching larger side.",
+          "questionText": "Similar shapes have areas 48 cm² and 108 cm². A side on the smaller is 8 cm. Find the matching larger side.",
           "answer": "12 cm.",
           "steps": [
             "<p><b>1.</b> The area factor is 108/48 = 9/4.</p>",
-            "<p><b>2.</b> The length factor is \u221a(9/4) = 3/2.</p>",
-            "<p><b>3.</b> 8 \u00d7 3/2 = 12.</p>"
+            "<p><b>2.</b> The length factor is √(9/4) = 3/2.</p>",
+            "<p><b>3.</b> 8 × 3/2 = 12.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -2702,7 +2690,7 @@
             "Use a^2 + b^2 = c^2.",
             "h^2 = 8^2 + 15^2",
             "h^2 = 64 + 225 = 289",
-            "h = \u221a289 = 17",
+            "h = √289 = 17",
             "h = 17 mm."
           ],
           "marks": 3,
@@ -2727,7 +2715,7 @@
             "b^2 = hypotenuse^2 - known side^2",
             "b^2 = 13^2 - 12^2",
             "b^2 = 169 - 144 = 25",
-            "b = \u221a25 = 5",
+            "b = √25 = 5",
             "b = 5 m."
           ],
           "marks": 3,
@@ -2746,13 +2734,13 @@
           "number": 3,
           "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"175 120 60 120 175 35\"></polygon><path class=\"right-mark\" d=\"M175 120 H157 V102 H175\"></path><text class=\"shape-label\" x=\"118\" y=\"142\" text-anchor=\"middle\">4 mm</text><text class=\"shape-label\" x=\"196\" y=\"80\" text-anchor=\"middle\">7 mm</text><text class=\"shape-label unknown-label\" x=\"88\" y=\"56\" text-anchor=\"middle\">h</text></svg></div><div>Find h. Leave your answer in exact form.</div></div>",
           "questionText": "4 mm7 mmhFind h. Leave your answer in exact form.",
-          "answer": "h = \u221a65 mm",
+          "answer": "h = √65 mm",
           "steps": [
             "Use a^2 + b^2 = c^2.",
             "h^2 = 4^2 + 7^2",
             "h^2 = 16 + 49 = 65",
-            "h = \u221a65",
-            "In simplified surd form, h = \u221a65."
+            "h = √65",
+            "In simplified surd form, h = √65."
           ],
           "marks": 3,
           "criteria": [
@@ -2773,7 +2761,7 @@
           "answer": "Yes, it is right-angled.",
           "steps": [
             "The longest side is 17.",
-            "8\u00b2 + 15\u00b2 = 64 + 225 = 289 = 17\u00b2.",
+            "8² + 15² = 64 + 225 = 289 = 17².",
             "By the converse, the triangle has a right angle."
           ],
           "marks": 3,
@@ -2826,12 +2814,12 @@
       "sourceTool": "trigonometric-ratios",
       "questions": [
         {
-          "question": "A 45\u00b0\u201345\u00b0\u201390\u00b0 triangle has leg 6. Find its hypotenuse.",
-          "questionText": "A 45\u00b0\u201345\u00b0\u201390\u00b0 triangle has leg 6. Find its hypotenuse.",
-          "answer": "6\u221a2.",
+          "question": "A 45°–45°–90° triangle has leg 6. Find its hypotenuse.",
+          "questionText": "A 45°–45°–90° triangle has leg 6. Find its hypotenuse.",
+          "answer": "6√2.",
           "steps": [
             "The legs are equal.",
-            "Pythagoras gives c\u00b2 = 6\u00b2 + 6\u00b2 = 72."
+            "Pythagoras gives c² = 6² + 6² = 72."
           ],
           "marks": 2,
           "criteria": [
@@ -2842,12 +2830,12 @@
           "number": 1
         },
         {
-          "question": "A 45\u00b0\u201345\u00b0\u201390\u00b0 triangle has hypotenuse 10\u221a2. Find each leg.",
-          "questionText": "A 45\u00b0\u201345\u00b0\u201390\u00b0 triangle has hypotenuse 10\u221a2. Find each leg.",
+          "question": "A 45°–45°–90° triangle has hypotenuse 10√2. Find each leg.",
+          "questionText": "A 45°–45°–90° triangle has hypotenuse 10√2. Find each leg.",
           "answer": "10.",
           "steps": [
-            "The hypotenuse is a leg multiplied by \u221a2.",
-            "Divide 10\u221a2 by \u221a2."
+            "The hypotenuse is a leg multiplied by √2.",
+            "Divide 10√2 by √2."
           ],
           "marks": 2,
           "criteria": [
@@ -2858,11 +2846,11 @@
           "number": 2
         },
         {
-          "question": "A 30\u00b0\u201360\u00b0\u201390\u00b0 triangle has shorter leg 5. Find its other two sides.",
-          "questionText": "A 30\u00b0\u201360\u00b0\u201390\u00b0 triangle has shorter leg 5. Find its other two sides.",
-          "answer": "Longer leg 5\u221a3; hypotenuse 10.",
+          "question": "A 30°–60°–90° triangle has shorter leg 5. Find its other two sides.",
+          "questionText": "A 30°–60°–90° triangle has shorter leg 5. Find its other two sides.",
+          "answer": "Longer leg 5√3; hypotenuse 10.",
           "steps": [
-            "The side ratio is 1:\u221a3:2.",
+            "The side ratio is 1:√3:2.",
             "Multiply each ratio by 5."
           ],
           "marks": 2,
@@ -2874,12 +2862,12 @@
           "number": 3
         },
         {
-          "question": "In a 30\u00b0\u201360\u00b0\u201390\u00b0 triangle, the hypotenuse is 18. Find both legs.",
-          "questionText": "In a 30\u00b0\u201360\u00b0\u201390\u00b0 triangle, the hypotenuse is 18. Find both legs.",
-          "answer": "Shorter leg 9; longer leg 9\u221a3.",
+          "question": "In a 30°–60°–90° triangle, the hypotenuse is 18. Find both legs.",
+          "questionText": "In a 30°–60°–90° triangle, the hypotenuse is 18. Find both legs.",
+          "answer": "Shorter leg 9; longer leg 9√3.",
           "steps": [
             "The shorter leg is half the hypotenuse.",
-            "Multiply the shorter leg by \u221a3 for the longer leg."
+            "Multiply the shorter leg by √3 for the longer leg."
           ],
           "marks": 2,
           "criteria": [
@@ -2892,10 +2880,10 @@
         {
           "question": "An equilateral triangle has side 12. Find its altitude.",
           "questionText": "An equilateral triangle has side 12. Find its altitude.",
-          "answer": "6\u221a3.",
+          "answer": "6√3.",
           "steps": [
             "The altitude bisects the base into two lengths of 6.",
-            "Use a 30\u00b0\u201360\u00b0\u201390\u00b0 triangle with hypotenuse 12."
+            "Use a 30°–60°–90° triangle with hypotenuse 12."
           ],
           "marks": 2,
           "criteria": [
@@ -2908,10 +2896,10 @@
         {
           "question": "Find the area of that equilateral triangle.",
           "questionText": "Find the area of that equilateral triangle.",
-          "answer": "36\u221a3 square units.",
+          "answer": "36√3 square units.",
           "steps": [
-            "Area = (1/2) \u00d7 base \u00d7 height.",
-            "(1/2) \u00d7 12 \u00d7 6\u221a3 = 36\u221a3."
+            "Area = (1/2) × base × height.",
+            "(1/2) × 12 × 6√3 = 36√3."
           ],
           "marks": 2,
           "criteria": [
@@ -2924,10 +2912,10 @@
         {
           "question": "A square has diagonal 14. Find its side length exactly.",
           "questionText": "A square has diagonal 14. Find its side length exactly.",
-          "answer": "7\u221a2.",
+          "answer": "7√2.",
           "steps": [
-            "The diagonal is side \u00d7 \u221a2.",
-            "14/\u221a2 = 7\u221a2."
+            "The diagonal is side × √2.",
+            "14/√2 = 7√2."
           ],
           "marks": 2,
           "criteria": [
@@ -2938,12 +2926,12 @@
           "number": 7
         },
         {
-          "question": "A student says the side opposite 60\u00b0 is half the hypotenuse. Correct the statement.",
-          "questionText": "A student says the side opposite 60\u00b0 is half the hypotenuse. Correct the statement.",
-          "answer": "The side opposite 30\u00b0 is half the hypotenuse.",
+          "question": "A student says the side opposite 60° is half the hypotenuse. Correct the statement.",
+          "questionText": "A student says the side opposite 60° is half the hypotenuse. Correct the statement.",
+          "answer": "The side opposite 30° is half the hypotenuse.",
           "steps": [
-            "The longer leg is opposite 60\u00b0.",
-            "It is \u221a3/2 times the hypotenuse."
+            "The longer leg is opposite 60°.",
+            "It is √3/2 times the hypotenuse."
           ],
           "marks": 2,
           "criteria": [
@@ -2956,7 +2944,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.SRT.C.6\u20138",
+      "standards": "HSG.SRT.C.6–8",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -2973,14 +2961,14 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"42,112 172,112 172,32\"></polygon><path class=\"right-mark\" d=\"M 154 112 L 154 94 L 172 94\"></path><path class=\"angle-arc\" d=\"M 70 112 A 28 28 0 0 0 60 101\"></path><text class=\"angle-label\" x=\"72\" y=\"107\" text-anchor=\"middle\">60\u00b0</text><text class=\"shape-label \" x=\"108\" y=\"136\" text-anchor=\"middle\">6 mm</text><text class=\"shape-label unknown-label\" x=\"95\" y=\"62\" text-anchor=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "60\u00b06 mmxFind x",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"42,112 172,112 172,32\"></polygon><path class=\"right-mark\" d=\"M 154 112 L 154 94 L 172 94\"></path><path class=\"angle-arc\" d=\"M 70 112 A 28 28 0 0 0 60 101\"></path><text class=\"angle-label\" x=\"72\" y=\"107\" text-anchor=\"middle\">60°</text><text class=\"shape-label \" x=\"108\" y=\"136\" text-anchor=\"middle\">6 mm</text><text class=\"shape-label unknown-label\" x=\"95\" y=\"62\" text-anchor=\"middle\">x</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "60°6 mmxFind x",
           "answer": "12.00 mm",
           "steps": [
-            "cos \u03b8 = adjacent / hypotenuse",
-            "cos 60\u00b0 = 6 / x",
-            "x = 6 \u00f7 cos 60\u00b0",
-            "x \u2248 12.00 mm"
+            "cos θ = adjacent / hypotenuse",
+            "cos 60° = 6 / x",
+            "x = 6 ÷ cos 60°",
+            "x ≈ 12.00 mm"
           ],
           "marks": 3,
           "criteria": [
@@ -2996,14 +2984,14 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"178,112 48,112 48,32\"></polygon><path class=\"right-mark\" d=\"M 66 112 L 66 94 L 48 94\"></path><path class=\"angle-arc\" d=\"M 150 112 A 28 28 0 0 1 160 101\"></path><text class=\"angle-label\" x=\"148\" y=\"107\" text-anchor=\"middle\">50\u00b0</text><text class=\"shape-label unknown-label\" x=\"112\" y=\"136\" text-anchor=\"middle\">x</text><text class=\"shape-label \" x=\"26\" y=\"74\" text-anchor=\"middle\">7 mm</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
-          "questionText": "50\u00b0x7 mmFind x",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"178,112 48,112 48,32\"></polygon><path class=\"right-mark\" d=\"M 66 112 L 66 94 L 48 94\"></path><path class=\"angle-arc\" d=\"M 150 112 A 28 28 0 0 1 160 101\"></path><text class=\"angle-label\" x=\"148\" y=\"107\" text-anchor=\"middle\">50°</text><text class=\"shape-label unknown-label\" x=\"112\" y=\"136\" text-anchor=\"middle\">x</text><text class=\"shape-label \" x=\"26\" y=\"74\" text-anchor=\"middle\">7 mm</text></svg></div><div class=\"card-prompt\">Find x</div></div>",
+          "questionText": "50°x7 mmFind x",
           "answer": "5.87 mm",
           "steps": [
-            "tan \u03b8 = opposite / adjacent",
-            "tan 50\u00b0 = 7 / x",
-            "x = 7 \u00f7 tan 50\u00b0",
-            "x \u2248 5.87 mm"
+            "tan θ = opposite / adjacent",
+            "tan 50° = 7 / x",
+            "x = 7 ÷ tan 50°",
+            "x ≈ 5.87 mm"
           ],
           "marks": 3,
           "criteria": [
@@ -3019,14 +3007,14 @@
         },
         {
           "number": 3,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"42,38 172,38 172,118\"></polygon><path class=\"right-mark\" d=\"M 154 38 L 154 56 L 172 56\"></path><path class=\"angle-arc\" d=\"M 70 38 A 28 28 0 0 1 60 49\"></path><text class=\"angle-label\" x=\"72\" y=\"49\" text-anchor=\"middle\">\u03b8</text><text class=\"shape-label \" x=\"108\" y=\"22\" text-anchor=\"middle\">11.50 m</text><text class=\"shape-label \" x=\"95\" y=\"96\" text-anchor=\"middle\">23 m</text></svg></div><div class=\"card-prompt\">Find \u03b8</div></div>",
-          "questionText": "\u03b811.50 m23 mFind \u03b8",
-          "answer": "60.00\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"42,38 172,38 172,118\"></polygon><path class=\"right-mark\" d=\"M 154 38 L 154 56 L 172 56\"></path><path class=\"angle-arc\" d=\"M 70 38 A 28 28 0 0 1 60 49\"></path><text class=\"angle-label\" x=\"72\" y=\"49\" text-anchor=\"middle\">θ</text><text class=\"shape-label \" x=\"108\" y=\"22\" text-anchor=\"middle\">11.50 m</text><text class=\"shape-label \" x=\"95\" y=\"96\" text-anchor=\"middle\">23 m</text></svg></div><div class=\"card-prompt\">Find θ</div></div>",
+          "questionText": "θ11.50 m23 mFind θ",
+          "answer": "60.00°",
           "steps": [
-            "cos \u03b8 = adjacent / hypotenuse",
-            "cos \u03b8 = 11.50 / 23",
-            "\u03b8 = cos\u207b\u00b9(11.50 / 23)",
-            "\u03b8 \u2248 60.00\u00b0"
+            "cos θ = adjacent / hypotenuse",
+            "cos θ = 11.50 / 23",
+            "θ = cos⁻¹(11.50 / 23)",
+            "θ ≈ 60.00°"
           ],
           "marks": 3,
           "criteria": [
@@ -3042,14 +3030,14 @@
         },
         {
           "number": 4,
-          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"178,38 48,38 48,118\"></polygon><path class=\"right-mark\" d=\"M 66 38 L 66 56 L 48 56\"></path><path class=\"angle-arc\" d=\"M 150 38 A 28 28 0 0 0 160 49\"></path><text class=\"angle-label\" x=\"148\" y=\"49\" text-anchor=\"middle\">\u03b8</text><text class=\"shape-label \" x=\"112\" y=\"22\" text-anchor=\"middle\">18 m</text><text class=\"shape-label \" x=\"26\" y=\"82\" text-anchor=\"middle\">38.60 m</text></svg></div><div class=\"card-prompt\">Find \u03b8</div></div>",
-          "questionText": "\u03b818 m38.60 mFind \u03b8",
-          "answer": "65.00\u00b0",
+          "question": "<div class=\"shape-row\"><div class=\"shape-diagram\"><svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Right triangle diagram\"><polygon class=\"triangle-fill\" points=\"178,38 48,38 48,118\"></polygon><path class=\"right-mark\" d=\"M 66 38 L 66 56 L 48 56\"></path><path class=\"angle-arc\" d=\"M 150 38 A 28 28 0 0 0 160 49\"></path><text class=\"angle-label\" x=\"148\" y=\"49\" text-anchor=\"middle\">θ</text><text class=\"shape-label \" x=\"112\" y=\"22\" text-anchor=\"middle\">18 m</text><text class=\"shape-label \" x=\"26\" y=\"82\" text-anchor=\"middle\">38.60 m</text></svg></div><div class=\"card-prompt\">Find θ</div></div>",
+          "questionText": "θ18 m38.60 mFind θ",
+          "answer": "65.00°",
           "steps": [
-            "tan \u03b8 = opposite / adjacent",
-            "tan \u03b8 = 38.60 / 18",
-            "\u03b8 = tan\u207b\u00b9(38.60 / 18)",
-            "\u03b8 \u2248 65.00\u00b0"
+            "tan θ = opposite / adjacent",
+            "tan θ = 38.60 / 18",
+            "θ = tan⁻¹(38.60 / 18)",
+            "θ ≈ 65.00°"
           ],
           "marks": 3,
           "criteria": [
@@ -3066,7 +3054,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.SRT.C.6\u20138",
+      "standards": "HSG.SRT.C.6–8",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -3102,14 +3090,14 @@
       "questions": [
         {
           "number": 1,
-          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"67.7\" y2=\"153.6\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"192.3\" y2=\"153.6\"></line><line class=\"theorem-line\" x1=\"67.7\" y1=\"153.6\" x2=\"130.0\" y2=\"34.0\"></line><line class=\"theorem-line\" x1=\"192.3\" y1=\"153.6\" x2=\"130.0\" y2=\"34.0\"></line><path class=\"angle-arc\" d=\"M 121.5 52.1 A 20 20 0 0 0 138.5 52.1\"></path><path class=\"angle-arc\" d=\"M 108.7 124.9 A 26 26 0 0 0 151.3 124.9\"></path><text class=\"angle-label angle-x\" x=\"130\" y=\"66\" text-anchor=\"middle\">x</text><text class=\"angle-label \" x=\"130\" y=\"149\" text-anchor=\"middle\">84\u00b0</text><circle class=\"point-dot\" cx=\"67.7\" cy=\"153.6\" r=\"3\"></circle><text class=\"point-label\" x=\"50.7\" y=\"161.6\">A</text><circle class=\"point-dot\" cx=\"192.3\" cy=\"153.6\" r=\"3\"></circle><text class=\"point-label\" x=\"201.3\" y=\"161.6\">B</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"34.0\" r=\"3\"></circle><text class=\"point-label\" x=\"126.0\" y=\"24.0\">C</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"111.0\" y=\"102.0\">O</text></svg></div><div class=\"question-text\">In the circle, \u2220AOB = 84\u00b0. Find \u2220ACB.</div></div>",
-          "questionText": "x84\u00b0ABCOIn the circle, \u2220AOB = 84\u00b0. Find \u2220ACB.",
-          "answer": "42\u00b0",
+          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"67.7\" y2=\"153.6\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"192.3\" y2=\"153.6\"></line><line class=\"theorem-line\" x1=\"67.7\" y1=\"153.6\" x2=\"130.0\" y2=\"34.0\"></line><line class=\"theorem-line\" x1=\"192.3\" y1=\"153.6\" x2=\"130.0\" y2=\"34.0\"></line><path class=\"angle-arc\" d=\"M 121.5 52.1 A 20 20 0 0 0 138.5 52.1\"></path><path class=\"angle-arc\" d=\"M 108.7 124.9 A 26 26 0 0 0 151.3 124.9\"></path><text class=\"angle-label angle-x\" x=\"130\" y=\"66\" text-anchor=\"middle\">x</text><text class=\"angle-label \" x=\"130\" y=\"149\" text-anchor=\"middle\">84°</text><circle class=\"point-dot\" cx=\"67.7\" cy=\"153.6\" r=\"3\"></circle><text class=\"point-label\" x=\"50.7\" y=\"161.6\">A</text><circle class=\"point-dot\" cx=\"192.3\" cy=\"153.6\" r=\"3\"></circle><text class=\"point-label\" x=\"201.3\" y=\"161.6\">B</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"34.0\" r=\"3\"></circle><text class=\"point-label\" x=\"126.0\" y=\"24.0\">C</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"111.0\" y=\"102.0\">O</text></svg></div><div class=\"question-text\">In the circle, ∠AOB = 84°. Find ∠ACB.</div></div>",
+          "questionText": "x84°ABCOIn the circle, ∠AOB = 84°. Find ∠ACB.",
+          "answer": "42°",
           "steps": [
-            "\u2220ACB and \u2220AOB stand on the same arc AB.",
+            "∠ACB and ∠AOB stand on the same arc AB.",
             "The angle at the circumference is half the angle at the center.",
-            "\u2220ACB = 84\u00b0 \u00f7 2",
-            "\u2220ACB = 42\u00b0"
+            "∠ACB = 84° ÷ 2",
+            "∠ACB = 42°"
           ],
           "marks": 3,
           "criteria": [
@@ -3125,13 +3113,13 @@
         },
         {
           "number": 2,
-          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"theorem-line\" x1=\"54.0\" y1=\"110.0\" x2=\"206.0\" y2=\"110.0\"></line><line class=\"theorem-line\" x1=\"54.0\" y1=\"110.0\" x2=\"101.5\" y2=\"39.5\"></line><line class=\"theorem-line\" x1=\"206.0\" y1=\"110.0\" x2=\"101.5\" y2=\"39.5\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"54.0\" y2=\"110.0\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"206.0\" y2=\"110.0\"></line><path class=\"angle-arc\" d=\"M 87.7 51.1 A 18 18 0 0 0 114.3 52.3\"></path><text class=\"angle-label angle-x\" x=\"101.52989890039069\" y=\"73.53402705292416\" text-anchor=\"middle\">x</text><circle class=\"point-dot\" cx=\"54.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"37.0\" y=\"115.0\">A</text><circle class=\"point-dot\" cx=\"206.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"216.0\" y=\"115.0\">B</text><circle class=\"point-dot\" cx=\"101.5\" cy=\"39.5\" r=\"3\"></circle><text class=\"point-label\" x=\"97.5\" y=\"29.5\">C</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"113.0\" y=\"127.0\">O</text></svg></div><div class=\"question-text\">AB is a diameter. Find \u2220ACB.</div></div>",
-          "questionText": "xABCOAB is a diameter. Find \u2220ACB.",
-          "answer": "90\u00b0",
+          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"theorem-line\" x1=\"54.0\" y1=\"110.0\" x2=\"206.0\" y2=\"110.0\"></line><line class=\"theorem-line\" x1=\"54.0\" y1=\"110.0\" x2=\"101.5\" y2=\"39.5\"></line><line class=\"theorem-line\" x1=\"206.0\" y1=\"110.0\" x2=\"101.5\" y2=\"39.5\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"54.0\" y2=\"110.0\"></line><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"206.0\" y2=\"110.0\"></line><path class=\"angle-arc\" d=\"M 87.7 51.1 A 18 18 0 0 0 114.3 52.3\"></path><text class=\"angle-label angle-x\" x=\"101.52989890039069\" y=\"73.53402705292416\" text-anchor=\"middle\">x</text><circle class=\"point-dot\" cx=\"54.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"37.0\" y=\"115.0\">A</text><circle class=\"point-dot\" cx=\"206.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"216.0\" y=\"115.0\">B</text><circle class=\"point-dot\" cx=\"101.5\" cy=\"39.5\" r=\"3\"></circle><text class=\"point-label\" x=\"97.5\" y=\"29.5\">C</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"113.0\" y=\"127.0\">O</text></svg></div><div class=\"question-text\">AB is a diameter. Find ∠ACB.</div></div>",
+          "questionText": "xABCOAB is a diameter. Find ∠ACB.",
+          "answer": "90°",
           "steps": [
             "AB is a diameter, so arc AB is a semicircle.",
             "The angle in a semicircle is a right angle.",
-            "\u2220ACB = 90\u00b0"
+            "∠ACB = 90°"
           ],
           "marks": 3,
           "criteria": [
@@ -3147,15 +3135,15 @@
         },
         {
           "number": 3,
-          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"theorem-line\" x1=\"71.8\" y1=\"61.1\" x2=\"183.7\" y2=\"56.3\"></line><line class=\"theorem-line\" x1=\"183.7\" y1=\"56.3\" x2=\"195.8\" y2=\"148.0\"></line><line class=\"theorem-line\" x1=\"195.8\" y1=\"148.0\" x2=\"76.3\" y2=\"163.7\"></line><line class=\"theorem-line\" x1=\"76.3\" y1=\"163.7\" x2=\"71.8\" y2=\"61.1\"></line><text class=\"angle-label \" x=\"96.78062232295768\" y=\"85.148141663823\" text-anchor=\"middle\">112\u00b0</text><text class=\"angle-label angle-x\" x=\"165.81793068761732\" y=\"124.00000000000003\" text-anchor=\"middle\">x</text><circle class=\"point-dot\" cx=\"71.8\" cy=\"61.1\" r=\"3\"></circle><text class=\"point-label\" x=\"55.8\" y=\"53.1\">A</text><circle class=\"point-dot\" cx=\"183.7\" cy=\"56.3\" r=\"3\"></circle><text class=\"point-label\" x=\"191.7\" y=\"48.3\">B</text><circle class=\"point-dot\" cx=\"195.8\" cy=\"148.0\" r=\"3\"></circle><text class=\"point-label\" x=\"203.8\" y=\"162.0\">C</text><circle class=\"point-dot\" cx=\"76.3\" cy=\"163.7\" r=\"3\"></circle><text class=\"point-label\" x=\"56.3\" y=\"174.7\">D</text></svg></div><div class=\"question-text\">ABCD is a cyclic quadrilateral. If \u2220DAB = 112\u00b0, find \u2220BCD.</div></div>",
-          "questionText": "112\u00b0xABCDABCD is a cyclic quadrilateral. If \u2220DAB = 112\u00b0, find \u2220BCD.",
-          "answer": "68\u00b0",
+          "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"theorem-line\" x1=\"71.8\" y1=\"61.1\" x2=\"183.7\" y2=\"56.3\"></line><line class=\"theorem-line\" x1=\"183.7\" y1=\"56.3\" x2=\"195.8\" y2=\"148.0\"></line><line class=\"theorem-line\" x1=\"195.8\" y1=\"148.0\" x2=\"76.3\" y2=\"163.7\"></line><line class=\"theorem-line\" x1=\"76.3\" y1=\"163.7\" x2=\"71.8\" y2=\"61.1\"></line><text class=\"angle-label \" x=\"96.78062232295768\" y=\"85.148141663823\" text-anchor=\"middle\">112°</text><text class=\"angle-label angle-x\" x=\"165.81793068761732\" y=\"124.00000000000003\" text-anchor=\"middle\">x</text><circle class=\"point-dot\" cx=\"71.8\" cy=\"61.1\" r=\"3\"></circle><text class=\"point-label\" x=\"55.8\" y=\"53.1\">A</text><circle class=\"point-dot\" cx=\"183.7\" cy=\"56.3\" r=\"3\"></circle><text class=\"point-label\" x=\"191.7\" y=\"48.3\">B</text><circle class=\"point-dot\" cx=\"195.8\" cy=\"148.0\" r=\"3\"></circle><text class=\"point-label\" x=\"203.8\" y=\"162.0\">C</text><circle class=\"point-dot\" cx=\"76.3\" cy=\"163.7\" r=\"3\"></circle><text class=\"point-label\" x=\"56.3\" y=\"174.7\">D</text></svg></div><div class=\"question-text\">ABCD is a cyclic quadrilateral. If ∠DAB = 112°, find ∠BCD.</div></div>",
+          "questionText": "112°xABCDABCD is a cyclic quadrilateral. If ∠DAB = 112°, find ∠BCD.",
+          "answer": "68°",
           "steps": [
-            "Opposite angles in a cyclic quadrilateral add to 180\u00b0.",
-            "\u2220DAB + \u2220BCD = 180\u00b0",
-            "112\u00b0 + \u2220BCD = 180\u00b0",
-            "\u2220BCD = 180\u00b0 - 112\u00b0",
-            "\u2220BCD = 68\u00b0"
+            "Opposite angles in a cyclic quadrilateral add to 180°.",
+            "∠DAB + ∠BCD = 180°",
+            "112° + ∠BCD = 180°",
+            "∠BCD = 180° - 112°",
+            "∠BCD = 68°"
           ],
           "marks": 3,
           "criteria": [
@@ -3173,11 +3161,11 @@
           "number": 4,
           "question": "<div class=\"circle-theorem-row\"><div class=\"diagram-wrap\"><svg viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Circle theorem diagram\"><circle class=\"circle-outline\" cx=\"130\" cy=\"110\" r=\"76\"></circle><line class=\"radius-line\" x1=\"130.0\" y1=\"110.0\" x2=\"168.0\" y2=\"175.8\"></line><line class=\"tangent-line\" x1=\"223.4\" y1=\"143.8\" x2=\"112.6\" y2=\"207.8\"></line><path class=\"right-angle\" d=\"M 157.0 167.8 L 165.0 157.8 L 176.0 165.8\"></path><text class=\"angle-label angle-x\" x=\"140\" y=\"149.81793068761732\" text-anchor=\"middle\">x</text><circle class=\"point-dot\" cx=\"168.0\" cy=\"175.8\" r=\"3\"></circle><text class=\"point-label\" x=\"176.0\" y=\"189.8\">A</text><circle class=\"point-dot\" cx=\"130.0\" cy=\"110.0\" r=\"3\"></circle><text class=\"point-label\" x=\"111.0\" y=\"102.0\">O</text></svg></div><div class=\"question-text\">The line through A is a tangent. Find the angle between the tangent and radius OA.</div></div>",
           "questionText": "xAOThe line through A is a tangent. Find the angle between the tangent and radius OA.",
-          "answer": "90\u00b0",
+          "answer": "90°",
           "steps": [
             "A tangent is perpendicular to the radius at the point of contact.",
             "The tangent touches the circle at A and OA is a radius.",
-            "Therefore the angle between the tangent and OA is 90\u00b0."
+            "Therefore the angle between the tangent and OA is 90°."
           ],
           "marks": 3,
           "criteria": [
@@ -3194,7 +3182,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.C.A.2\u20133",
+      "standards": "HSG.C.A.2–3",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -3234,7 +3222,7 @@
           "answer": "6.",
           "steps": [
             "Products of intersecting-chord segments are equal.",
-            "3 \u00d7 8 = 4x, so x = 6."
+            "3 × 8 = 4x, so x = 6."
           ],
           "marks": 2,
           "criteria": [
@@ -3249,8 +3237,8 @@
           "questionText": "Two secants share an external point. One has external segment 4 and whole length 15. The other has external segment 5 and whole length x. Find x.",
           "answer": "12.",
           "steps": [
-            "External \u00d7 whole is equal for both secants.",
-            "4 \u00d7 15 = 5x, so x = 12."
+            "External × whole is equal for both secants.",
+            "4 × 15 = 5x, so x = 12."
           ],
           "marks": 2,
           "criteria": [
@@ -3265,8 +3253,8 @@
           "questionText": "A tangent of length t and a secant share an external point. The secant has external segment 4 and whole length 16. Find t.",
           "answer": "8.",
           "steps": [
-            "Tangent\u00b2 = external \u00d7 whole.",
-            "t\u00b2 = 4 \u00d7 16 = 64, so t = 8."
+            "Tangent² = external × whole.",
+            "t² = 4 × 16 = 64, so t = 8."
           ],
           "marks": 2,
           "criteria": [
@@ -3293,12 +3281,12 @@
           "number": 4
         },
         {
-          "question": "A chord is 16 units long and its distance from the center is 6. Find the circle\u2019s radius.",
-          "questionText": "A chord is 16 units long and its distance from the center is 6. Find the circle\u2019s radius.",
+          "question": "A chord is 16 units long and its distance from the center is 6. Find the circle’s radius.",
+          "questionText": "A chord is 16 units long and its distance from the center is 6. Find the circle’s radius.",
           "answer": "10.",
           "steps": [
             "A perpendicular from the center bisects the chord.",
-            "r\u00b2 = 8\u00b2 + 6\u00b2 = 100."
+            "r² = 8² + 6² = 100."
           ],
           "marks": 2,
           "criteria": [
@@ -3329,7 +3317,7 @@
           "questionText": "Why is a whole secant length not the same as its inside segment?",
           "answer": "Whole length includes the external segment and the segment inside the circle.",
           "steps": [
-            "Add the two segments before applying the external \u00d7 whole theorem.",
+            "Add the two segments before applying the external × whole theorem.",
             "Do not multiply the external segment by the inside segment alone."
           ],
           "marks": 2,
@@ -3345,8 +3333,8 @@
           "questionText": "A tangent has length 12. A secant from the same external point has external length 8. Find the whole and inside secant lengths.",
           "answer": "Whole 18; inside 10.",
           "steps": [
-            "12\u00b2 = 8 \u00d7 whole, so whole = 18.",
-            "Inside = 18 \u2212 8 = 10."
+            "12² = 8 × whole, so whole = 18.",
+            "Inside = 18 − 8 = 10."
           ],
           "marks": 3,
           "criteria": [
@@ -3376,13 +3364,13 @@
       "sourceTool": "limits-first-principles",
       "questions": [
         {
-          "question": "A sector has radius 6 cm and angle 60\u00b0. Find its arc length and area exactly.",
-          "questionText": "A sector has radius 6 cm and angle 60\u00b0. Find its arc length and area exactly.",
-          "answer": "\\(2 \\pi\\) cm; \\(6 \\pi\\) cm\u00b2.",
+          "question": "A sector has radius 6 cm and angle 60°. Find its arc length and area exactly.",
+          "questionText": "A sector has radius 6 cm and angle 60°. Find its arc length and area exactly.",
+          "answer": "\\(2 \\pi\\) cm; \\(6 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> A sector is \\(\\frac{1}{6}\\) of the full circle.</p>",
-            "<p><b>2.</b> Multiply full circumference 2\u03c0r by that fraction.</p>",
-            "<p><b>3.</b> Multiply full area \u03c0r\u00b2 by the same fraction.</p>"
+            "<p><b>2.</b> Multiply full circumference 2πr by that fraction.</p>",
+            "<p><b>3.</b> Multiply full area πr² by the same fraction.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3394,13 +3382,13 @@
           "number": 1
         },
         {
-          "question": "A sector has radius 10 cm and angle 72\u00b0. Find its arc length and area exactly.",
-          "questionText": "A sector has radius 10 cm and angle 72\u00b0. Find its arc length and area exactly.",
-          "answer": "\\(4 \\pi\\) cm; \\(20 \\pi\\) cm\u00b2.",
+          "question": "A sector has radius 10 cm and angle 72°. Find its arc length and area exactly.",
+          "questionText": "A sector has radius 10 cm and angle 72°. Find its arc length and area exactly.",
+          "answer": "\\(4 \\pi\\) cm; \\(20 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> A sector is \\(\\frac{1}{5}\\) of the full circle.</p>",
-            "<p><b>2.</b> Multiply full circumference 2\u03c0r by that fraction.</p>",
-            "<p><b>3.</b> Multiply full area \u03c0r\u00b2 by the same fraction.</p>"
+            "<p><b>2.</b> Multiply full circumference 2πr by that fraction.</p>",
+            "<p><b>3.</b> Multiply full area πr² by the same fraction.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3412,13 +3400,13 @@
           "number": 2
         },
         {
-          "question": "A sector has radius 8 cm and angle 135\u00b0. Find its arc length and area exactly.",
-          "questionText": "A sector has radius 8 cm and angle 135\u00b0. Find its arc length and area exactly.",
-          "answer": "\\(6 \\pi\\) cm; \\(24 \\pi\\) cm\u00b2.",
+          "question": "A sector has radius 8 cm and angle 135°. Find its arc length and area exactly.",
+          "questionText": "A sector has radius 8 cm and angle 135°. Find its arc length and area exactly.",
+          "answer": "\\(6 \\pi\\) cm; \\(24 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> A sector is \\(\\frac{3}{8}\\) of the full circle.</p>",
-            "<p><b>2.</b> Multiply full circumference 2\u03c0r by that fraction.</p>",
-            "<p><b>3.</b> Multiply full area \u03c0r\u00b2 by the same fraction.</p>"
+            "<p><b>2.</b> Multiply full circumference 2πr by that fraction.</p>",
+            "<p><b>3.</b> Multiply full area πr² by the same fraction.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3430,13 +3418,13 @@
           "number": 3
         },
         {
-          "question": "A sector has radius 12 cm and angle 150\u00b0. Find its arc length and area exactly.",
-          "questionText": "A sector has radius 12 cm and angle 150\u00b0. Find its arc length and area exactly.",
-          "answer": "\\(10 \\pi\\) cm; \\(60 \\pi\\) cm\u00b2.",
+          "question": "A sector has radius 12 cm and angle 150°. Find its arc length and area exactly.",
+          "questionText": "A sector has radius 12 cm and angle 150°. Find its arc length and area exactly.",
+          "answer": "\\(10 \\pi\\) cm; \\(60 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> A sector is \\(\\frac{5}{12}\\) of the full circle.</p>",
-            "<p><b>2.</b> Multiply full circumference 2\u03c0r by that fraction.</p>",
-            "<p><b>3.</b> Multiply full area \u03c0r\u00b2 by the same fraction.</p>"
+            "<p><b>2.</b> Multiply full circumference 2πr by that fraction.</p>",
+            "<p><b>3.</b> Multiply full area πr² by the same fraction.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3448,13 +3436,13 @@
           "number": 4
         },
         {
-          "question": "A sector of radius 4 cm has arc length 3\u03c0 cm. Find its angle in degrees and area.",
-          "questionText": "A sector of radius 4 cm has arc length 3\u03c0 cm. Find its angle in degrees and area.",
-          "answer": "\\(135\\)\u00b0; \\(6 \\pi\\) cm\u00b2.",
+          "question": "A sector of radius 4 cm has arc length 3π cm. Find its angle in degrees and area.",
+          "questionText": "A sector of radius 4 cm has arc length 3π cm. Find its angle in degrees and area.",
+          "answer": "\\(135\\)°; \\(6 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> Divide arc length by full circumference to obtain the fraction \\(\\frac{3}{8}\\).</p>",
-            "<p><b>2.</b> Multiply this fraction by 360\u00b0 for the angle.</p>",
-            "<p><b>3.</b> Multiply it by \u03c0r\u00b2 for the area.</p>"
+            "<p><b>2.</b> Multiply this fraction by 360° for the angle.</p>",
+            "<p><b>3.</b> Multiply it by πr² for the area.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3466,13 +3454,13 @@
           "number": 5
         },
         {
-          "question": "A sector of radius 9 cm has arc length 6\u03c0 cm. Find its angle in degrees and area.",
-          "questionText": "A sector of radius 9 cm has arc length 6\u03c0 cm. Find its angle in degrees and area.",
-          "answer": "\\(120\\)\u00b0; \\(27 \\pi\\) cm\u00b2.",
+          "question": "A sector of radius 9 cm has arc length 6π cm. Find its angle in degrees and area.",
+          "questionText": "A sector of radius 9 cm has arc length 6π cm. Find its angle in degrees and area.",
+          "answer": "\\(120\\)°; \\(27 \\pi\\) cm².",
           "steps": [
             "<p><b>1.</b> Divide arc length by full circumference to obtain the fraction \\(\\frac{1}{3}\\).</p>",
-            "<p><b>2.</b> Multiply this fraction by 360\u00b0 for the angle.</p>",
-            "<p><b>3.</b> Multiply it by \u03c0r\u00b2 for the area.</p>"
+            "<p><b>2.</b> Multiply this fraction by 360° for the angle.</p>",
+            "<p><b>3.</b> Multiply it by πr² for the area.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3484,13 +3472,13 @@
           "number": 6
         },
         {
-          "question": "A sector of radius 6 cm has area 9\u03c0 cm\u00b2. Find its angle and arc length.",
-          "questionText": "A sector of radius 6 cm has area 9\u03c0 cm\u00b2. Find its angle and arc length.",
-          "answer": "\\(90\\)\u00b0; \\(3 \\pi\\) cm.",
+          "question": "A sector of radius 6 cm has area 9π cm². Find its angle and arc length.",
+          "questionText": "A sector of radius 6 cm has area 9π cm². Find its angle and arc length.",
+          "answer": "\\(90\\)°; \\(3 \\pi\\) cm.",
           "steps": [
             "<p><b>1.</b> Divide sector area by full circle area to obtain \\(\\frac{1}{4}\\).</p>",
-            "<p><b>2.</b> Multiply by 360\u00b0 for the central angle.</p>",
-            "<p><b>3.</b> Multiply that fraction by 2\u03c0r for the arc length.</p>"
+            "<p><b>2.</b> Multiply by 360° for the central angle.</p>",
+            "<p><b>3.</b> Multiply that fraction by 2πr for the arc length.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3502,13 +3490,13 @@
           "number": 7
         },
         {
-          "question": "A sector of radius 10 cm has area 25\u03c0 cm\u00b2. Find its angle and arc length.",
-          "questionText": "A sector of radius 10 cm has area 25\u03c0 cm\u00b2. Find its angle and arc length.",
-          "answer": "\\(90\\)\u00b0; \\(5 \\pi\\) cm.",
+          "question": "A sector of radius 10 cm has area 25π cm². Find its angle and arc length.",
+          "questionText": "A sector of radius 10 cm has area 25π cm². Find its angle and arc length.",
+          "answer": "\\(90\\)°; \\(5 \\pi\\) cm.",
           "steps": [
             "<p><b>1.</b> Divide sector area by full circle area to obtain \\(\\frac{1}{4}\\).</p>",
-            "<p><b>2.</b> Multiply by 360\u00b0 for the central angle.</p>",
-            "<p><b>3.</b> Multiply that fraction by 2\u03c0r for the arc length.</p>"
+            "<p><b>2.</b> Multiply by 360° for the central angle.</p>",
+            "<p><b>3.</b> Multiply that fraction by 2πr for the arc length.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -3867,8 +3855,8 @@
           "number": 7
         },
         {
-          "question": "A(\u22122,1) and B(6,5). Find the point one quarter of the way from A to B.",
-          "questionText": "A(\u22122,1) and B(6,5). Find the point one quarter of the way from A to B.",
+          "question": "A(−2,1) and B(6,5). Find the point one quarter of the way from A to B.",
+          "questionText": "A(−2,1) and B(6,5). Find the point one quarter of the way from A to B.",
           "answer": "(0,2).",
           "steps": [
             "The displacement from A to B is (8,4).",
@@ -3885,7 +3873,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.GPE.B.6\u20137",
+      "standards": "HSG.GPE.B.6–7",
       "extension": false,
       "provenance": {
         "kind": "adapted-kaizen",
@@ -3905,7 +3893,7 @@
         {
           "question": "A triangle has base 8 cm and perpendicular height 5 cm. Find its area.",
           "questionText": "A triangle has base 8 cm and perpendicular height 5 cm. Find its area.",
-          "answer": "\\(20\\) cm\u00b2.",
+          "answer": "\\(20\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=\\frac12bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -3922,7 +3910,7 @@
         {
           "question": "A triangle has base 12 cm and perpendicular height 7 cm. Find its area.",
           "questionText": "A triangle has base 12 cm and perpendicular height 7 cm. Find its area.",
-          "answer": "\\(42\\) cm\u00b2.",
+          "answer": "\\(42\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=\\frac12bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -3939,7 +3927,7 @@
         {
           "question": "A parallelogram has base 9 cm and perpendicular height 4 cm. Find its area.",
           "questionText": "A parallelogram has base 9 cm and perpendicular height 4 cm. Find its area.",
-          "answer": "\\(36\\) cm\u00b2.",
+          "answer": "\\(36\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -3956,7 +3944,7 @@
         {
           "question": "A parallelogram has base 13 cm and perpendicular height 6 cm. Find its area.",
           "questionText": "A parallelogram has base 13 cm and perpendicular height 6 cm. Find its area.",
-          "answer": "\\(78\\) cm\u00b2.",
+          "answer": "\\(78\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -3973,7 +3961,7 @@
         {
           "question": "A triangle has base 6 cm and perpendicular height 9 cm. Find its area.",
           "questionText": "A triangle has base 6 cm and perpendicular height 9 cm. Find its area.",
-          "answer": "\\(27\\) cm\u00b2.",
+          "answer": "\\(27\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=\\frac12bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -3990,7 +3978,7 @@
         {
           "question": "A parallelogram has base 15 cm and perpendicular height 8 cm. Find its area.",
           "questionText": "A parallelogram has base 15 cm and perpendicular height 8 cm. Find its area.",
-          "answer": "\\(120\\) cm\u00b2.",
+          "answer": "\\(120\\) cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=bh\\).</p>",
             "<p><b>2.</b> The height is perpendicular to the base, not a sloping side.</p>",
@@ -4007,11 +3995,11 @@
         {
           "question": "A trapezoid has parallel sides 7 cm and 11 cm, separated by 5 cm. Find its area.",
           "questionText": "A trapezoid has parallel sides 7 cm and 11 cm, separated by 5 cm. Find its area.",
-          "answer": "45 cm\u00b2.",
+          "answer": "45 cm².",
           "steps": [
             "<p><b>1.</b> Use \\(A=\\frac12(a+b)h\\).</p>",
-            "<p><b>2.</b> Substitute: (1/2)(7 + 11) \u00d7 5.</p>",
-            "<p><b>3.</b> The area is 45 cm\u00b2.</p>"
+            "<p><b>2.</b> Substitute: (1/2)(7 + 11) × 5.</p>",
+            "<p><b>3.</b> The area is 45 cm².</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
@@ -4022,11 +4010,11 @@
           "number": 7
         },
         {
-          "question": "A triangle has area 36 cm\u00b2 and base 9 cm. Find its perpendicular height.",
-          "questionText": "A triangle has area 36 cm\u00b2 and base 9 cm. Find its perpendicular height.",
+          "question": "A triangle has area 36 cm² and base 9 cm. Find its perpendicular height.",
+          "questionText": "A triangle has area 36 cm² and base 9 cm. Find its perpendicular height.",
           "answer": "8 cm.",
           "steps": [
-            "<p><b>1.</b> Use 36 = (1/2) \u00d7 9 \u00d7 h.</p>",
+            "<p><b>1.</b> Use 36 = (1/2) × 9 × h.</p>",
             "<p><b>2.</b> Multiply both sides by 2 to get 72 = 9h.</p>",
             "<p><b>3.</b> Divide by 9.</p>"
           ],
@@ -4065,9 +4053,9 @@
           "answer": "133 cm^2",
           "steps": [
             "Split the shape into two rectangles.",
-            "Bottom rectangle area = 14 \u00d7 6 = 84",
+            "Bottom rectangle area = 14 × 6 = 84",
             "Top-left rectangle height = 13 - 6 = 7",
-            "Top-left rectangle area = 7 \u00d7 7 = 49",
+            "Top-left rectangle area = 7 × 7 = 49",
             "Total area = 84 + 49 = 133",
             "So the area is 133 cm^2."
           ],
@@ -4089,10 +4077,10 @@
           "questionText": "11 cm?3 cm6 cmThe total area is 69 cm^2. Find the total height.",
           "answer": "9 cm",
           "steps": [
-            "Bottom rectangle area = 11 \u00d7 3 = 33",
+            "Bottom rectangle area = 11 × 3 = 33",
             "Remaining area = 69 - 33 = 36",
-            "Extra height = remaining area \u00f7 top width",
-            "Extra height = 36 \u00f7 6 = 6",
+            "Extra height = remaining area ÷ top width",
+            "Extra height = 36 ÷ 6 = 6",
             "Total height = 3 + 6 = 9",
             "So the total height is 9 cm."
           ],
@@ -4115,9 +4103,9 @@
           "answer": "109 cm^2",
           "steps": [
             "Split the classroom display board into two rectangles.",
-            "Bottom rectangle = 15 \u00d7 4 = 60",
+            "Bottom rectangle = 15 × 4 = 60",
             "Upper rectangle height = 11 - 4 = 7",
-            "Upper rectangle = 7 \u00d7 7 = 49",
+            "Upper rectangle = 7 × 7 = 49",
             "Total area = 60 + 49 = 109 cm^2"
           ],
           "marks": 3,
@@ -4160,7 +4148,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.MG.A.1\u20133",
+      "standards": "HSG.MG.A.1–3",
       "extension": false,
       "provenance": {
         "kind": "kaizen-generator",
@@ -4201,7 +4189,7 @@
           "answer": "484 mm^2",
           "steps": [
             "SA = 2(lw + lh + wh)",
-            "SA = 2(10\u00d79 + 10\u00d78 + 9\u00d78)",
+            "SA = 2(10×9 + 10×8 + 9×8)",
             "SA = 484 mm^2"
           ],
           "marks": 3,
@@ -4222,8 +4210,8 @@
           "questionText": "6 m8 m5 m10 mFind SA",
           "answer": "168 m^2",
           "steps": [
-            "Two triangular ends = 2 \u00d7 1/2 \u00d7 6 \u00d7 8 = 48 m^2",
-            "Three rectangles = 5 \u00d7 (6 + 8 + 10) = 120 m^2",
+            "Two triangular ends = 2 × 1/2 × 6 × 8 = 48 m^2",
+            "Three rectangles = 5 × (6 + 8 + 10) = 120 m^2",
             "SA = 168 m^2"
           ],
           "marks": 3,
@@ -4245,7 +4233,7 @@
           "answer": "3 mm",
           "steps": [
             "SA = 2(lw + lh + wh)",
-            "262 = 2(11\u00d77 + 11x + 7x)",
+            "262 = 2(11×7 + 11x + 7x)",
             "262 = 154 + 36x",
             "x = 3 mm"
           ],
@@ -4268,7 +4256,7 @@
           "answer": "498 m^2",
           "steps": [
             "SA = 2(lw + lh + wh)",
-            "SA = 2(13\u00d76 + 13\u00d79 + 6\u00d79)",
+            "SA = 2(13×6 + 13×9 + 6×9)",
             "SA = 498 m^2"
           ],
           "marks": 3,
@@ -4326,8 +4314,8 @@
           "questionText": "10 mm9 mm8 mmFind V",
           "answer": "720 mm^3",
           "steps": [
-            "V = l \u00d7 w \u00d7 h",
-            "V = 10 \u00d7 9 \u00d7 8",
+            "V = l × w × h",
+            "V = 10 × 9 × 8",
             "V = 720 mm^3"
           ],
           "marks": 3,
@@ -4348,10 +4336,10 @@
           "questionText": "6 m8 m5 m10 mFind V",
           "answer": "120 m^3",
           "steps": [
-            "Area of triangle = 1/2 \u00d7 base \u00d7 height",
-            "Area = 1/2 \u00d7 6 \u00d7 8 = 24 m^2",
-            "V = cross-section area \u00d7 length",
-            "V = 24 \u00d7 5 = 120 m^3"
+            "Area of triangle = 1/2 × base × height",
+            "Area = 1/2 × 6 × 8 = 24 m^2",
+            "V = cross-section area × length",
+            "V = 24 × 5 = 120 m^3"
           ],
           "marks": 3,
           "criteria": [
@@ -4371,9 +4359,9 @@
           "questionText": "9 mm12 mmx15 mmV = 378 mm^3Find x",
           "answer": "7 mm",
           "steps": [
-            "V = cross-section area \u00d7 length",
-            "Cross-section area = 1/2 \u00d7 9 \u00d7 12 = 54 mm^2",
-            "378 = 54 \u00d7 x",
+            "V = cross-section area × length",
+            "Cross-section area = 1/2 × 9 × 12 = 54 mm^2",
+            "378 = 54 × x",
             "x = 7 mm"
           ],
           "marks": 3,
@@ -4394,10 +4382,10 @@
           "questionText": "8 mm15 mm10 mm17 mmFind V",
           "answer": "600 mm^3",
           "steps": [
-            "Area of triangle = 1/2 \u00d7 base \u00d7 height",
-            "Area = 1/2 \u00d7 8 \u00d7 15 = 60 mm^2",
-            "V = cross-section area \u00d7 length",
-            "V = 60 \u00d7 10 = 600 mm^3"
+            "Area of triangle = 1/2 × base × height",
+            "Area = 1/2 × 8 × 15 = 60 mm^2",
+            "V = cross-section area × length",
+            "V = 60 × 10 = 600 mm^3"
           ],
           "marks": 3,
           "criteria": [
@@ -4451,11 +4439,11 @@
         {
           "question": "Find the volume of a sphere of radius 3 cm. Give an exact answer.",
           "questionText": "Find the volume of a sphere of radius 3 cm. Give an exact answer.",
-          "answer": "\\(36 \\pi\\) cm\u00b3.",
+          "answer": "\\(36 \\pi\\) cm³.",
           "steps": [
             "<p><b>1.</b> Use the sphere-volume formula.</p>",
             "<p><b>2.</b> Substitute r = 3.</p>",
-            "<p><b>3.</b> (4/3)\u03c0 \u00d7 27 = 36\u03c0.</p>"
+            "<p><b>3.</b> (4/3)π × 27 = 36π.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4469,11 +4457,11 @@
         {
           "question": "Find the surface area of a sphere of radius 5 cm.",
           "questionText": "Find the surface area of a sphere of radius 5 cm.",
-          "answer": "\\(100 \\pi\\) cm\u00b2.",
+          "answer": "\\(100 \\pi\\) cm².",
           "steps": [
-            "<p><b>1.</b> Use 4\u03c0r\u00b2.</p>",
+            "<p><b>1.</b> Use 4πr².</p>",
             "<p><b>2.</b> Square the radius to get 25.</p>",
-            "<p><b>3.</b> Multiply by 4\u03c0.</p>"
+            "<p><b>3.</b> Multiply by 4π.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4487,11 +4475,11 @@
         {
           "question": "Find the volume of a cone with radius 3 cm and perpendicular height 4 cm.",
           "questionText": "Find the volume of a cone with radius 3 cm and perpendicular height 4 cm.",
-          "answer": "\\(12 \\pi\\) cm\u00b3.",
+          "answer": "\\(12 \\pi\\) cm³.",
           "steps": [
-            "<p><b>1.</b> Use (1/3)\u03c0r\u00b2h.</p>",
-            "<p><b>2.</b> Substitute r\u00b2 = 9 and h = 4.</p>",
-            "<p><b>3.</b> The volume is 12\u03c0.</p>"
+            "<p><b>1.</b> Use (1/3)πr²h.</p>",
+            "<p><b>2.</b> Substitute r² = 9 and h = 4.</p>",
+            "<p><b>3.</b> The volume is 12π.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4505,11 +4493,11 @@
         {
           "question": "Find the total surface area of a cone with radius 3 cm and slant height 5 cm.",
           "questionText": "Find the total surface area of a cone with radius 3 cm and slant height 5 cm.",
-          "answer": "\\(24 \\pi\\) cm\u00b2.",
+          "answer": "\\(24 \\pi\\) cm².",
           "steps": [
-            "<p><b>1.</b> Curved area is \u03c0rl = 15\u03c0.</p>",
-            "<p><b>2.</b> Base area is \u03c0r\u00b2 = 9\u03c0.</p>",
-            "<p><b>3.</b> Add them for total area 24\u03c0.</p>"
+            "<p><b>1.</b> Curved area is πrl = 15π.</p>",
+            "<p><b>2.</b> Base area is πr² = 9π.</p>",
+            "<p><b>3.</b> Add them for total area 24π.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4523,11 +4511,11 @@
         {
           "question": "A pyramid has rectangular base 6 cm by 4 cm and perpendicular height 5 cm. Find its volume.",
           "questionText": "A pyramid has rectangular base 6 cm by 4 cm and perpendicular height 5 cm. Find its volume.",
-          "answer": "40 cm\u00b3.",
+          "answer": "40 cm³.",
           "steps": [
-            "<p><b>1.</b> Base area is 24 cm\u00b2.</p>",
-            "<p><b>2.</b> Use (1/3) \u00d7 base area \u00d7 height.</p>",
-            "<p><b>3.</b> (1/3) \u00d7 24 \u00d7 5 = 40.</p>"
+            "<p><b>1.</b> Base area is 24 cm².</p>",
+            "<p><b>2.</b> Use (1/3) × base area × height.</p>",
+            "<p><b>3.</b> (1/3) × 24 × 5 = 40.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4541,10 +4529,10 @@
         {
           "question": "A square-based pyramid has base side 6 cm and four triangular faces, each with perpendicular face height 5 cm. Find total surface area.",
           "questionText": "A square-based pyramid has base side 6 cm and four triangular faces, each with perpendicular face height 5 cm. Find total surface area.",
-          "answer": "96 cm\u00b2.",
+          "answer": "96 cm².",
           "steps": [
-            "<p><b>1.</b> Base area is 6\u00b2 = 36.</p>",
-            "<p><b>2.</b> Each face area is (1/2) \u00d7 6 \u00d7 5 = 15.</p>",
+            "<p><b>1.</b> Base area is 6² = 36.</p>",
+            "<p><b>2.</b> Each face area is (1/2) × 6 × 5 = 15.</p>",
             "<p><b>3.</b> Add four faces: 36 + 60 = 96.</p>"
           ],
           "criteria": [
@@ -4559,10 +4547,10 @@
         {
           "question": "Find the volume of a hemisphere of radius 3 cm.",
           "questionText": "Find the volume of a hemisphere of radius 3 cm.",
-          "answer": "\\(18 \\pi\\) cm\u00b3.",
+          "answer": "\\(18 \\pi\\) cm³.",
           "steps": [
-            "<p><b>1.</b> A hemisphere has half a sphere\u2019s volume.</p>",
-            "<p><b>2.</b> The full sphere volume is 36\u03c0.</p>",
+            "<p><b>1.</b> A hemisphere has half a sphere’s volume.</p>",
+            "<p><b>2.</b> The full sphere volume is 36π.</p>",
             "<p><b>3.</b> Divide by 2.</p>"
           ],
           "criteria": [
@@ -4577,11 +4565,11 @@
         {
           "question": "A solid joins a cylinder of height 5 cm to a cone of height 4 cm. Both have radius 3 cm. Find total volume.",
           "questionText": "A solid joins a cylinder of height 5 cm to a cone of height 4 cm. Both have radius 3 cm. Find total volume.",
-          "answer": "\\(57 \\pi\\) cm\u00b3.",
+          "answer": "\\(57 \\pi\\) cm³.",
           "steps": [
-            "<p><b>1.</b> Cylinder volume = \u03c0 \u00d7 9 \u00d7 5 = 45\u03c0.</p>",
-            "<p><b>2.</b> Cone volume = (1/3)\u03c0 \u00d7 9 \u00d7 4 = 12\u03c0.</p>",
-            "<p><b>3.</b> Add to get 57\u03c0.</p>"
+            "<p><b>1.</b> Cylinder volume = π × 9 × 5 = 45π.</p>",
+            "<p><b>2.</b> Cone volume = (1/3)π × 9 × 4 = 12π.</p>",
+            "<p><b>3.</b> Add to get 57π.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -4593,9 +4581,9 @@
           "number": 8
         }
       ],
-      "stimulus": "<p>Use \\(V_{sphere}=\\frac43\\pi r^3,\\quad A_{sphere}=4\\pi r^2,\\quad V_{cone}=\\frac13\\pi r^2h\\). Cone curved area = \u03c0rl. Pyramid volume = (1/3) \u00d7 base area \u00d7 perpendicular height.</p>",
+      "stimulus": "<p>Use \\(V_{sphere}=\\frac43\\pi r^3,\\quad A_{sphere}=4\\pi r^2,\\quad V_{cone}=\\frac13\\pi r^2h\\). Cone curved area = πrl. Pyramid volume = (1/3) × base area × perpendicular height.</p>",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.GMD.A.1\u20133",
+      "standards": "HSG.GMD.A.1–3",
       "extension": false,
       "provenance": {
         "kind": "adapted-kaizen",
@@ -4692,10 +4680,10 @@
         {
           "question": "What is the volume if each cube edge is 2 cm?",
           "questionText": "What is the volume if each cube edge is 2 cm?",
-          "answer": "72 cm\u00b3.",
+          "answer": "72 cm³.",
           "steps": [
-            "<p><b>1.</b> Each cube has volume 2\u00b3 = 8 cm\u00b3.</p>",
-            "<p><b>2.</b> Nine cubes have volume 9 \u00d7 8.</p>"
+            "<p><b>1.</b> Each cube has volume 2³ = 8 cm³.</p>",
+            "<p><b>2.</b> Nine cubes have volume 9 × 8.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
@@ -4757,12 +4745,12 @@
       "sourceTool": "scale-drawing-similar-shapes",
       "questions": [
         {
-          "question": "A rectangular park measures 80 m by 50 m. There are 120 trees. Find the average trees per 1000 m\u00b2.",
-          "questionText": "A rectangular park measures 80 m by 50 m. There are 120 trees. Find the average trees per 1000 m\u00b2.",
-          "answer": "30 trees per 1000 m\u00b2.",
+          "question": "A rectangular park measures 80 m by 50 m. There are 120 trees. Find the average trees per 1000 m².",
+          "questionText": "A rectangular park measures 80 m by 50 m. There are 120 trees. Find the average trees per 1000 m².",
+          "answer": "30 trees per 1000 m².",
           "steps": [
-            "Area = 80 \u00d7 50 = 4000 m\u00b2.",
-            "120 \u00f7 4 = 30 for each 1000 m\u00b2."
+            "Area = 80 × 50 = 4000 m².",
+            "120 ÷ 4 = 30 for each 1000 m²."
           ],
           "marks": 2,
           "criteria": [
@@ -4773,12 +4761,12 @@
           "number": 1
         },
         {
-          "question": "A metal block has mass 540 g and volume 200 cm\u00b3. Find its density.",
-          "questionText": "A metal block has mass 540 g and volume 200 cm\u00b3. Find its density.",
-          "answer": "2.7 g/cm\u00b3.",
+          "question": "A metal block has mass 540 g and volume 200 cm³. Find its density.",
+          "questionText": "A metal block has mass 540 g and volume 200 cm³. Find its density.",
+          "answer": "2.7 g/cm³.",
           "steps": [
-            "Density = mass \u00f7 volume.",
-            "540 \u00f7 200 = 2.7."
+            "Density = mass ÷ volume.",
+            "540 ÷ 200 = 2.7."
           ],
           "marks": 2,
           "criteria": [
@@ -4789,12 +4777,12 @@
           "number": 2
         },
         {
-          "question": "A material has density 1.2 g/cm\u00b3. Find the mass of a 5 by 4 by 3 cm block.",
-          "questionText": "A material has density 1.2 g/cm\u00b3. Find the mass of a 5 by 4 by 3 cm block.",
+          "question": "A material has density 1.2 g/cm³. Find the mass of a 5 by 4 by 3 cm block.",
+          "questionText": "A material has density 1.2 g/cm³. Find the mass of a 5 by 4 by 3 cm block.",
           "answer": "72 g.",
           "steps": [
-            "Volume = 5 \u00d7 4 \u00d7 3 = 60 cm\u00b3.",
-            "Mass = density \u00d7 volume = 1.2 \u00d7 60."
+            "Volume = 5 × 4 × 3 = 60 cm³.",
+            "Mass = density × volume = 1.2 × 60."
           ],
           "marks": 2,
           "criteria": [
@@ -4805,12 +4793,12 @@
           "number": 3
         },
         {
-          "question": "A cylindrical tank has radius 2 m and height 3 m. Find capacity in cubic meters, in terms of \u03c0.",
-          "questionText": "A cylindrical tank has radius 2 m and height 3 m. Find capacity in cubic meters, in terms of \u03c0.",
-          "answer": "12\u03c0 m\u00b3.",
+          "question": "A cylindrical tank has radius 2 m and height 3 m. Find capacity in cubic meters, in terms of π.",
+          "questionText": "A cylindrical tank has radius 2 m and height 3 m. Find capacity in cubic meters, in terms of π.",
+          "answer": "12π m³.",
           "steps": [
-            "Volume = \u03c0r\u00b2h.",
-            "\u03c0 \u00d7 2\u00b2 \u00d7 3 = 12\u03c0."
+            "Volume = πr²h.",
+            "π × 2² × 3 = 12π."
           ],
           "marks": 2,
           "criteria": [
@@ -4825,8 +4813,8 @@
           "questionText": "A 4 m by 3 m floor is tiled with 0.5 m square tiles. Find the number of tiles, ignoring waste.",
           "answer": "48.",
           "steps": [
-            "Floor area = 12 m\u00b2; each tile covers 0.25 m\u00b2.",
-            "12 \u00f7 0.25 = 48."
+            "Floor area = 12 m²; each tile covers 0.25 m².",
+            "12 ÷ 0.25 = 48."
           ],
           "marks": 2,
           "criteria": [
@@ -4839,10 +4827,10 @@
         {
           "question": "A fence encloses a rectangle with perimeter 40 m. Compare areas when the length is 12 m and when it is 10 m.",
           "questionText": "A fence encloses a rectangle with perimeter 40 m. Compare areas when the length is 12 m and when it is 10 m.",
-          "answer": "96 m\u00b2 and 100 m\u00b2 respectively.",
+          "answer": "96 m² and 100 m² respectively.",
           "steps": [
             "The corresponding widths are 8 m and 10 m.",
-            "12 \u00d7 8 = 96; 10 \u00d7 10 = 100."
+            "12 × 8 = 96; 10 × 10 = 100."
           ],
           "marks": 3,
           "criteria": [
@@ -4856,10 +4844,10 @@
         {
           "question": "A map uses 1 cm for 20 m. A rectangular plot measures 3 cm by 2 cm on the map. Find its actual area.",
           "questionText": "A map uses 1 cm for 20 m. A rectangular plot measures 3 cm by 2 cm on the map. Find its actual area.",
-          "answer": "2400 m\u00b2.",
+          "answer": "2400 m².",
           "steps": [
             "Actual lengths are 60 m and 40 m.",
-            "Area = 60 \u00d7 40 = 2400 m\u00b2."
+            "Area = 60 × 40 = 2400 m²."
           ],
           "marks": 2,
           "criteria": [
@@ -4875,7 +4863,7 @@
           "answer": "Its volume is 1/1000 of the full-size volume.",
           "steps": [
             "Volume scales by the cube of the length factor.",
-            "(1/10)\u00b3 = 1/1000."
+            "(1/10)³ = 1/1000."
           ],
           "marks": 2,
           "criteria": [
@@ -4888,7 +4876,7 @@
       ],
       "stimulus": "",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.MG.A.1\u20133",
+      "standards": "HSG.MG.A.1–3",
       "extension": false,
       "provenance": {
         "kind": "original-kaizen"
@@ -4904,8 +4892,8 @@
       "sourceTool": "limits-first-principles",
       "questions": [
         {
-          "question": "A = 40\u00b0, B = 60\u00b0 and a = 8 cm. Find b.",
-          "questionText": "A = 40\u00b0, B = 60\u00b0 and a = 8 cm. Find b.",
+          "question": "A = 40°, B = 60° and a = 8 cm. Find b.",
+          "questionText": "A = 40°, B = 60° and a = 8 cm. Find b.",
           "answer": "b = 10.78 cm.",
           "steps": [
             "<p><b>1.</b> Use the sine rule: \\(\\frac b{\\sin B}=\\frac a{\\sin A}\\).</p>",
@@ -4922,13 +4910,13 @@
           "number": 1
         },
         {
-          "question": "A = 70\u00b0, a = 12 cm and b = 8 cm. Find the possible value(s) of B.",
-          "questionText": "A = 70\u00b0, a = 12 cm and b = 8 cm. Find the possible value(s) of B.",
-          "answer": "B = 38.79\u00b0 only.",
+          "question": "A = 70°, a = 12 cm and b = 8 cm. Find the possible value(s) of B.",
+          "questionText": "A = 70°, a = 12 cm and b = 8 cm. Find the possible value(s) of B.",
+          "answer": "B = 38.79° only.",
           "steps": [
             "<p><b>1.</b> The sine rule gives \\(\\sin B=\\frac{8\\sin70^\\circ}{12}\\).</p>",
-            "<p><b>2.</b> The two sine candidates are 38.7896\u00b0 and 141.2104\u00b0.</p>",
-            "<p><b>3.</b> The second exceeds 180\u00b0 when added to A = 70\u00b0, so reject it.</p>"
+            "<p><b>2.</b> The two sine candidates are 38.7896° and 141.2104°.</p>",
+            "<p><b>3.</b> The second exceeds 180° when added to A = 70°, so reject it.</p>"
           ],
           "criteria": [
             "M1: Correct initial setup [1].",
@@ -4941,12 +4929,12 @@
           "number": 2
         },
         {
-          "question": "b = 7 cm, c = 9 cm and A = 50\u00b0. Find a.",
-          "questionText": "b = 7 cm, c = 9 cm and A = 50\u00b0. Find a.",
+          "question": "b = 7 cm, c = 9 cm and A = 50°. Find a.",
+          "questionText": "b = 7 cm, c = 9 cm and A = 50°. Find a.",
           "answer": "a = 7.00 cm.",
           "steps": [
             "<p><b>1.</b> Use \\(a^2=b^2+c^2-2bc\\cos A\\).</p>",
-            "<p><b>2.</b> Substitute 7, 9 and 50\u00b0 to find a\u00b2.</p>",
+            "<p><b>2.</b> Substitute 7, 9 and 50° to find a².</p>",
             "<p><b>3.</b> Take the positive square root.</p>"
           ],
           "criteria": [
@@ -4961,7 +4949,7 @@
         {
           "question": "a = 8 cm, b = 6 cm and c = 9 cm. Find A.",
           "questionText": "a = 8 cm, b = 6 cm and c = 9 cm. Find A.",
-          "answer": "A = 60.61\u00b0.",
+          "answer": "A = 60.61°.",
           "steps": [
             "<p><b>1.</b> Rearrange the cosine rule: \\(\\cos A=\\frac{b^2+c^2-a^2}{2bc}\\).</p>",
             "<p><b>2.</b> \\(\\cos A=\\frac{6^2+9^2-8^2}{2\\times6\\times9}\\).</p>",
@@ -4977,9 +4965,9 @@
           "number": 4
         },
         {
-          "question": "a = 10 cm, b = 12 cm and their included angle C = 30\u00b0. Find the triangle\u2019s area.",
-          "questionText": "a = 10 cm, b = 12 cm and their included angle C = 30\u00b0. Find the triangle\u2019s area.",
-          "answer": "30.00 cm\u00b2.",
+          "question": "a = 10 cm, b = 12 cm and their included angle C = 30°. Find the triangle’s area.",
+          "questionText": "a = 10 cm, b = 12 cm and their included angle C = 30°. Find the triangle’s area.",
+          "answer": "30.00 cm².",
           "steps": [
             "<p><b>1.</b> Use \\(Area=\\frac12ab\\sin C\\).</p>",
             "<p><b>2.</b> Substitute the two sides and their included angle.</p>",
@@ -4994,9 +4982,9 @@
           "number": 5
         },
         {
-          "question": "a = 8 cm, b = 11 cm and their included angle C = 55\u00b0. Find the triangle\u2019s area.",
-          "questionText": "a = 8 cm, b = 11 cm and their included angle C = 55\u00b0. Find the triangle\u2019s area.",
-          "answer": "36.04 cm\u00b2.",
+          "question": "a = 8 cm, b = 11 cm and their included angle C = 55°. Find the triangle’s area.",
+          "questionText": "a = 8 cm, b = 11 cm and their included angle C = 55°. Find the triangle’s area.",
+          "answer": "36.04 cm².",
           "steps": [
             "<p><b>1.</b> Use \\(Area=\\frac12ab\\sin C\\).</p>",
             "<p><b>2.</b> Substitute the two sides and their included angle.</p>",
@@ -5011,13 +4999,13 @@
           "number": 6
         },
         {
-          "question": "A = 30\u00b0, a = 7 cm and b = 10 cm. Find both possible values of B.",
-          "questionText": "A = 30\u00b0, a = 7 cm and b = 10 cm. Find both possible values of B.",
-          "answer": "45.58\u00b0 or 134.42\u00b0.",
+          "question": "A = 30°, a = 7 cm and b = 10 cm. Find both possible values of B.",
+          "questionText": "A = 30°, a = 7 cm and b = 10 cm. Find both possible values of B.",
+          "answer": "45.58° or 134.42°.",
           "steps": [
             "<p><b>1.</b> The sine rule gives sin B = 5/7.</p>",
             "<p><b>2.</b> Use the principal inverse sine and its supplement.</p>",
-            "<p><b>3.</b> Both give A + B < 180\u00b0, so both triangles are valid.</p>"
+            "<p><b>3.</b> Both give A + B < 180°, so both triangles are valid.</p>"
           ],
           "criteria": [
             "M1: Correct initial setup [1].",
@@ -5030,13 +5018,13 @@
           "number": 7
         },
         {
-          "question": "b = c = 6 cm and A = 120\u00b0. Find a to 2 decimal places.",
-          "questionText": "b = c = 6 cm and A = 120\u00b0. Find a to 2 decimal places.",
+          "question": "b = c = 6 cm and A = 120°. Find a to 2 decimal places.",
+          "questionText": "b = c = 6 cm and A = 120°. Find a to 2 decimal places.",
           "answer": "10.39 cm.",
           "steps": [
-            "<p><b>1.</b> The cosine rule gives a\u00b2 = 36 + 36 - 72 cos 120\u00b0.</p>",
-            "<p><b>2.</b> Since cos 120\u00b0 = -1/2, a\u00b2 = 108.</p>",
-            "<p><b>3.</b> Thus a = 6\u221a3 cm; round only at the end.</p>"
+            "<p><b>1.</b> The cosine rule gives a² = 36 + 36 - 72 cos 120°.</p>",
+            "<p><b>2.</b> Since cos 120° = -1/2, a² = 108.</p>",
+            "<p><b>3.</b> Thus a = 6√3 cm; round only at the end.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical setup [1].",
@@ -5050,7 +5038,7 @@
       ],
       "stimulus": "<p>In triangle ABC, a, b and c are opposite angles A, B and C. Questions are independent. Use degree mode and give non-exact values to 2 decimal places.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" aria-label=\"Triangle with opposite sides a b c\"><polygon points=\"180,15 80,110 280,110\" fill=\"#e3f2ec\" stroke=\"#246e68\" stroke-width=\"1\"/><text x=\"174\" y=\"11\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">A</text><text x=\"62\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">B</text><text x=\"289\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">C</text><text x=\"175\" y=\"133\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">a</text><text x=\"240\" y=\"62\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">b</text><text x=\"109\" y=\"62\" font-family=\"Arial\" font-size=\"12\" fill=\"#203b43\">c</text></svg>",
       "instructions": "Work on separate paper. Show your reasoning. Diagrams are not to scale. Give exact answers unless rounding is requested.",
-      "standards": "HSG.SRT.D.9\u201311 (+)",
+      "standards": "HSG.SRT.D.9–11 (+)",
       "extension": true,
       "provenance": {
         "kind": "adapted-kaizen",
@@ -5262,8 +5250,8 @@
       "sourceTool": "loci-constructions",
       "questions": [
         {
-          "question": "Which construction finds the center of a circle through a triangle\u2019s three vertices?",
-          "questionText": "Which construction finds the center of a circle through a triangle\u2019s three vertices?",
+          "question": "Which construction finds the center of a circle through a triangle’s three vertices?",
+          "questionText": "Which construction finds the center of a circle through a triangle’s three vertices?",
           "answer": "Intersect two perpendicular bisectors of its sides.",
           "steps": [
             "Each perpendicular bisector gives points equidistant from two vertices.",
@@ -5294,8 +5282,8 @@
           "number": 2
         },
         {
-          "question": "Which construction finds the center of a triangle\u2019s inscribed circle?",
-          "questionText": "Which construction finds the center of a triangle\u2019s inscribed circle?",
+          "question": "Which construction finds the center of a triangle’s inscribed circle?",
+          "questionText": "Which construction finds the center of a triangle’s inscribed circle?",
           "answer": "Intersect two internal angle bisectors.",
           "steps": [
             "Points on an angle bisector are equidistant from its two sides.",
@@ -5310,11 +5298,11 @@
           "number": 3
         },
         {
-          "question": "How do you find the incircle\u2019s radius once its center is known?",
-          "questionText": "How do you find the incircle\u2019s radius once its center is known?",
+          "question": "How do you find the incircle’s radius once its center is known?",
+          "questionText": "How do you find the incircle’s radius once its center is known?",
           "answer": "Construct a perpendicular from the incenter to a side.",
           "steps": [
-            "The radius meets the tangent side at 90\u00b0.",
+            "The radius meets the tangent side at 90°.",
             "Use that perpendicular distance as radius."
           ],
           "marks": 2,
@@ -5330,7 +5318,7 @@
           "questionText": "A right triangle has legs 6 and 8. Find its circumradius.",
           "answer": "5.",
           "steps": [
-            "The hypotenuse is \u221a(36 + 64) = 10.",
+            "The hypotenuse is √(36 + 64) = 10.",
             "The circumradius is half the hypotenuse."
           ],
           "marks": 2,
@@ -5342,8 +5330,8 @@
           "number": 5
         },
         {
-          "question": "The same triangle has area 24 and semiperimeter 12. Use area = radius \u00d7 semiperimeter to find its inradius.",
-          "questionText": "The same triangle has area 24 and semiperimeter 12. Use area = radius \u00d7 semiperimeter to find its inradius.",
+          "question": "The same triangle has area 24 and semiperimeter 12. Use area = radius × semiperimeter to find its inradius.",
+          "questionText": "The same triangle has area 24 and semiperimeter 12. Use area = radius × semiperimeter to find its inradius.",
           "answer": "2.",
           "steps": [
             "24 = 12r.",
@@ -5360,10 +5348,10 @@
         {
           "question": "How many equal sectors are needed to construct a regular hexagon in a circle?",
           "questionText": "How many equal sectors are needed to construct a regular hexagon in a circle?",
-          "answer": "Six 60\u00b0 sectors.",
+          "answer": "Six 60° sectors.",
           "steps": [
-            "A full turn is 360\u00b0.",
-            "360\u00b0 \u00f7 6 = 60\u00b0."
+            "A full turn is 360°.",
+            "360° ÷ 6 = 60°."
           ],
           "marks": 2,
           "criteria": [
@@ -5376,10 +5364,10 @@
         {
           "question": "Explain why a quadrilateral inscribed in a circle has supplementary opposite angles.",
           "questionText": "Explain why a quadrilateral inscribed in a circle has supplementary opposite angles.",
-          "answer": "The intercepted arcs of opposite angles sum to 360\u00b0, so the angles sum to 180\u00b0.",
+          "answer": "The intercepted arcs of opposite angles sum to 360°, so the angles sum to 180°.",
           "steps": [
             "Each inscribed angle equals half its intercepted arc.",
-            "Half of 360\u00b0 is 180\u00b0."
+            "Half of 360° is 180°."
           ],
           "marks": 3,
           "criteria": [
@@ -5610,7 +5598,7 @@
           "answer": "36.",
           "steps": [
             "<p><b>1.</b> Each first-die outcome has six second-die partners.</p>",
-            "<p><b>2.</b> 6 \u00d7 6 = 36.</p>"
+            "<p><b>2.</b> 6 × 6 = 36.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
@@ -5638,8 +5626,8 @@
           "number": 5
         },
         {
-          "question": "A code has one letter from A, B, C followed by one digit from 0\u20134. How many codes?",
-          "questionText": "A code has one letter from A, B, C followed by one digit from 0\u20134. How many codes?",
+          "question": "A code has one letter from A, B, C followed by one digit from 0–4. How many codes?",
+          "questionText": "A code has one letter from A, B, C followed by one digit from 0–4. How many codes?",
           "answer": "15.",
           "steps": [
             "<p><b>1.</b> There are 3 letter choices and 5 digit choices.</p>",
@@ -5659,7 +5647,7 @@
           "answer": "20.",
           "steps": [
             "<p><b>1.</b> There are 5 captain choices.</p>",
-            "<p><b>2.</b> Then 4 people remain for deputy, giving 5 \u00d7 4.</p>"
+            "<p><b>2.</b> Then 4 people remain for deputy, giving 5 × 4.</p>"
           ],
           "criteria": [
             "M1: Correct mathematical method [1].",
