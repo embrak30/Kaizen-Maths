@@ -989,6 +989,20 @@ const tools = [
     ]
   },
   {
+    slug: "measurement-explorer",
+    title: "Measurement Explorer",
+    category: "Geometry",
+    level: "Primary / KS3 / Geometry",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Teach length, angles, mass and liquid volume with draggable rulers, a dual-scale protractor, weighing scales and a measuring jug. Animate instrument alignment, count the gaps and reveal readings, including non-zero ruler starts and eye-level meniscus reading.",
+    tags: ["measurement", "measuring", "ruler", "protractor", "length", "millimetres", "centimetres", "angles", "mass", "weighing scales", "grams", "kilograms", "capacity", "volume", "litres", "millilitres", "meniscus", "scale reading", "visual manipulative"],
+    toolPath: "tools/measurement-explorer/index.html?v=1",
+    imported: true,
+    teacherNotes: ["Four consistent instrument views separate placing the instrument, finding interval values and reading the measurement. Animate, step, scrub or manipulate the handles.", "Length includes non-zero starts and a magnified centimetre. The dual-scale protractor supports left and right starting arms and refuses a final reading when misaligned.", "Mass scales and measuring jugs have selectable ranges; the same pointer or fill position can represent different quantities. Water is read at the bottom of the concave meniscus, with an animated eye-level sight line.", "Teacher explanations are available in a side drawer. The SVG instruments are simulations; their centimetres are not physical on-screen centimetres."]
+  },
+  {
     slug: "construction-studio",
     title: "Ruler & Compass Construction Studio",
     category: "Geometry",
@@ -2863,6 +2877,7 @@ const subjectToolGroups = {
     "area-triangles": "Area, Perimeter and Circles",
     "circles-area-circumference": "Area, Perimeter and Circles",
     "sectors-arc-length": "Area, Perimeter and Circles",
+    "measurement-explorer": "Measurement and Instruments",
     "construction-studio": "Constructions and Loci",
     "nets-explorer": "3D Measures",
     "volume-surface-area-prisms": "3D Measures",
@@ -2953,6 +2968,7 @@ const subjectGroupOrder = {
     "Powers, Standard Form and Bases"
   ],
   Geometry: [
+    "Measurement and Instruments",
     "Area, Perimeter and Circles",
     "3D Measures",
     "Trigonometry and Bearings",
@@ -2987,6 +3003,7 @@ const subjectGroupOrder = {
 };
 
 const subjectGroupNotes = {
+  "Measurement and Instruments": "Place rulers and protractors, count scale intervals and read length, angles, mass and liquid volume.",
   "Algebra Foundations": "Core manipulation, substitution, indices, surds, algebraic fractions, and modulus notation.",
   "Equations and Inequalities": "Solving linear, simultaneous, quadratic, contextual, and inequality problems.",
   "Quadratics and Factorisation": "Factorising expressions, quadratic forms, grouping, difference of squares, cubics, and binomial expansion.",
@@ -18137,7 +18154,7 @@ function bindToolIndexAccordion() {
 
 const visualProofGroups = {
   "Visual proofs and demonstrations": ["construction-studio", "nets-explorer", "formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
-  "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
+  "Primary and elementary manipulatives": ["measurement-explorer", "elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
   "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
 };
@@ -24638,7 +24655,10 @@ const curatedRelatedToolSlugs = {
   "area-rearrangement": ["similarity-explorer", "pythagoras-proof", "circles-area-circumference", "area-triangles", "area-rectangles"],
   "circles-area-circumference": ["area-rearrangement", "area-rectangles", "area-triangles"],
   "area-triangles": ["area-rearrangement", "area-rectangles", "circles-area-circumference"],
-  "construction-studio": ["loci-constructions", "parallel-lines-angles", "polygons-angles"],
+  "measurement-explorer": ["conversions-teaching", "construction-studio", "upper-lower-bounds"],
+  "conversions-teaching": ["measurement-explorer", "upper-lower-bounds", "scale-drawing-similar-shapes"],
+  "upper-lower-bounds": ["measurement-explorer", "conversions-teaching"],
+  "construction-studio": ["measurement-explorer", "loci-constructions", "parallel-lines-angles", "polygons-angles"],
   "loci-constructions": ["construction-studio", "transformations", "missing-angles", "circle-theorems", "scale-drawing-similar-shapes"],
   "sampling-methods-bias": ["kaizen-large-data-set", "averages-range", "histograms", "cumulative-frequency-curves"],
   "histograms": ["cumulative-frequency-curves", "averages-range", "kaizen-large-data-set", "sampling-methods-bias"],

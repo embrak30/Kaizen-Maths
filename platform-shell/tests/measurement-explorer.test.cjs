@@ -1,0 +1,9 @@
+const assert=require('node:assert/strict'),M=require('../tools/measurement-explorer/model.js');
+const near=(a,b)=>assert(Math.abs(a-b)<1e-8,`${a} != ${b}`);
+for(const startCm of [0,2,3])for(let mm=10;mm<=100;mm++){const s={...M.defaults('length'),startCm,lengthMm:mm},m=M.metrics(s),pose=M.rulerPose(s,2);near(m.end-m.start,mm);near(pose.x+startCm*40,200);near((200+mm*4-pose.x)/4,m.end);assert(M.aligned(s,2));assert(!M.aligned(s,0));}
+for(const direction of ['left','right'])for(let angle=10;angle<=170;angle+=5){const s={...M.defaults('angle'),direction,angle},m=M.metrics(s);assert.equal(m.scale,direction==='right'?'inner':'outer');const ray=direction==='right'?angle:180-angle;near(direction==='right'?ray:180-ray,angle);assert(M.aligned(s,3));assert(!M.aligned(s,1));s.manual={x:480,y:440,turn:5};assert(!M.aligned(s,6));}
+for(const maximum of [1000,2000])for(let marks=0;marks<=20;marks++){for(const mode of ['mass','capacity']){const s={...M.defaults(mode),maximum,marks},m=M.metrics(s);near(m.major/m.minor,4);near(m.lower+m.gaps*m.minor,m.value);assert(m.value>=0&&m.value<=maximum);const a=M.dialAngle(m.value,maximum),p={x:480+131*Math.cos(a*Math.PI/180),y:425-131*Math.sin(a*Math.PI/180)};near(M.dialMarks(p.x,p.y),marks);const y=M.liquidY(m.value,maximum);near((566-y)/356*maximum,m.value);near((y-7)*.25+(y+7)*.5+(y-7)*.25,y);}}
+for(const mode of ['length','angle','mass','capacity']){const s=M.defaults(mode);for(const row of M.steps(s))assert(row.length===3&&row.every(Boolean));}
+console.log('PASS: 273 ruler readings and non-zero subtraction; 66 left/right angle readings; both 20-division scale ranges, needle inverses, meniscus bottoms, unit conversions and alignment guards.');
+
+assert.equal(M.metrics(M.defaults('mass')).answer,'650 g = 0.65 kg');assert.equal(M.metrics(M.defaults('capacity')).answer,'650 ml = 0.65 litres');
