@@ -43,22 +43,59 @@ function construction(type,n){
  return '<svg viewBox="0 0 440 300" role="img" aria-label="'+(iso?'Isosceles triangle with midpoint construction revealed during the proof':'Triangle with a parallel line constructed through its top vertex')+'"><g stroke="#285d7b" stroke-width="2.2" fill="none"><polygon points="'+base+'" fill="#edf6fa"/>'+extra.replace(/<text[\s\S]*?<\/text>/g,'')+'</g><g fill="#285d7b" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">'+texts+(extra.match(/<text[\s\S]*?<\/text>/g)||[]).join('')+'</g></svg>';
 }
 const lessons=definitions.map(d=>({id:d[0],title:d[1],kind:d[2],depends:d[3],q:['triangle-sum','isosceles-theorem'].includes(d[0])?custom(d[0]):window.KaizenProofModel.create(d[0])}));
-let lesson=lessons[0],step=0,timer=null;
+let lesson=lessons[0],step=0,timer=null,frame=null,shown=0;
+const shape={x:280,y:130};
 $('proof-choice').innerHTML=lessons.map(l=>'<option value="'+l.id+'">'+esc(l.title)+'</option>').join('');
-function pause(){clearInterval(timer);timer=null;$('play').textContent='▶ Play';$('play').setAttribute('aria-pressed','false');}
+const visualWords={
+ 'triangle-sum':['Draw a line parallel to the base.','Move the orange angle to the top.','Move the blue angle into the other gap.','The three colours fill a straight angle.','Change the triangle. The angles still fit.'],
+ 'isosceles-theorem':['Split the triangle down the middle.','The two outer sides are equal.','The base is split into equal lengths.','Fold one half towards the other.','The two halves fit exactly.','Their base angles match too.','Equal sides give equal base angles.'],
+ 'reason_cyclic':['Trace the arc opposite the first angle.','Trace the arc opposite the other angle.','Together, the arcs make a full circle.','Half a full turn is a straight angle.'],
+ 'reason_parallel':['Keep the two lines parallel.','Turn and slide the coloured angle into its matching space.'],
+ 'reason_tangent':['The radius reaches the touching point.','The radius meets the tangent squarely.','The angle at contact is a right angle.'],
+ 'congruence_sas':['Match the first coloured sides.','Match the second coloured sides.','Check the angle between those sides.','Turn or flip the triangle: the whole shape fits.'],
+ 'congruence_asa':['Match the side between the angles.','Match the first angle.','Match the other angle.','The triangles fit exactly.'],
+ 'similarity_aa':['Match the first angle.','Match the second angle.','The shape matches, even when the size changes.'],
+ 'cpctc_conclusion':['Match the first sides.','Match the second sides.','Match the angle between them.','The triangles fit exactly.','The remaining sides must match too.'],
+ 'parallel_triangle_chain':['Notice the parallel lines.','Move the matching angle into the triangle.','The orange angle keeps its size.','The three triangle angles make a straight angle.','Two angles are known. Find the gap.','The remaining angle completes 180°.'],
+ 'isosceles_chain':['Two sides have equal lengths.','Fold the halves to match the base angles.','The three angles make 180°.','Share the remaining angle equally.','Both base angles have the same size.'],
+ 'circle_chain':['Both angles look at the same arc.','The angle at the centre is twice as large.','Double the angle at the edge.'],
+ 'two_column_circle':['All four corners lie on the circle.','Opposite angles share a total of 180°.','One angle is known. Find the remaining part.','The two opposite angles complete 180°.']
+};
+function pause(){if(frame&&window.cancelAnimationFrame)cancelAnimationFrame(frame);frame=null;clearInterval(timer);timer=null;$('play').textContent='▶ Play';$('play').setAttribute('aria-pressed','false');}
 function render(){
  const q=lesson.q,row=q.rows[step-1];$('lesson-title').textContent=lesson.title;$('kind').textContent=lesson.kind;$('dependencies').textContent='Starting facts: '+lesson.depends;
  $('givens').innerHTML=q.givens.map(g=>'<li>'+esc(g)+'</li>').join('');$('goal').textContent=q.prove;
- $('diagram').innerHTML=['triangle-sum','isosceles-theorem'].includes(lesson.id)?construction(lesson.id,step):window.KaizenProofDiagrams.render(q);
+ drawVisual(step); $('shape-controls').hidden=lesson.id!=='triangle-sum';$('motion-position').max=q.rows.length*100;$('motion-position').value=step*100;
  if(row){const names=(row.statement.match(/[A-Z]/g)||[]);$('diagram').querySelectorAll('text').forEach(t=>{if(names.includes(t.textContent.trim()))t.classList.add('focused');});}
- $('stage').textContent=step?'Step '+step+' of '+q.rows.length:'Start with the givens';
- $('current').innerHTML=row?'<strong>'+esc(row.statement)+'</strong><p>'+esc(row.reason)+'</p>':'<strong>What do we know?</strong><p>Read the givens. Locate each fact on the diagram, then identify what we need to prove.</p>';
+ $('stage').textContent=step?'Step '+step+' of '+q.rows.length:'Look at the shape';
+ $('current').innerHTML=row?'<strong>'+esc((visualWords[lesson.id]||[])[step-1]||row.statement)+'</strong><p>'+esc(lesson.id==='triangle-sum'?(step===1?'A parallel line gives us a place to compare the angles.':step<=3?'Alternate angles between parallel lines are equal.':'Angles on a straight line add up to 180°.'):row.reason)+'</p>':'<strong>What can you notice?</strong><p>Look for matching colours. Move through the animation to see how the parts fit.</p>';
  $('chain').innerHTML=q.rows.slice(0,step).map((r,i)=>'<li><span>'+(i+1)+'</span><div>'+esc(r.statement)+'<small>'+esc(r.reason)+'</small></div></li>').join('');
  $('chain').scrollTop=$('chain').scrollHeight;$('conclusion').textContent=step===q.rows.length?'✓ The claim follows from the givens and the reasons above.':'';
  $('back').disabled=step===0;$('restart').disabled=step===0;$('next').disabled=step===q.rows.length;$('count').textContent=step+' / '+q.rows.length;$('progress').max=q.rows.length;$('progress').value=step;
 }
-function move(delta){pause();step=Math.max(0,Math.min(lesson.q.rows.length,step+delta));render();}
-function play(){if(timer){pause();return;}if(step===lesson.q.rows.length)step=0;render();$('play').textContent='Ⅱ Pause';$('play').setAttribute('aria-pressed','true');timer=setInterval(()=>{step++;render();if(step===lesson.q.rows.length)pause();},5500);}
+function drawVisual(n){
+ shown=n;
+ if(lesson.id==='triangle-sum'){const v=window.KaizenProofMotion.triangle(n,shape);$('diagram').innerHTML=v.svg;$('live-sum').textContent=n>=3?v.sum:'Three angles. One straight line.';}
+ else if(lesson.id==='isosceles-theorem'){
+ const svg=construction(lesson.id,Math.floor(n)),t=Math.max(0,Math.min(1,(n-3)/2)),fold=Math.cos(Math.PI*t);
+ const overlay='<g aria-hidden="true"><polygon points="200,50 100,250 200,250" fill="#e88424" fill-opacity=".22"/><polygon points="200,50 300,250 200,250" fill="#198fb2" fill-opacity=".22"/>'+(n>=3?'<g transform="translate(200 0) scale('+fold+' 1) translate(-200 0)"><polygon points="200,50 100,250 200,250" fill="#e88424" fill-opacity=".65" stroke="#d57219" stroke-width="3"/></g>':'')+'</g>';
+ $('diagram').innerHTML=svg.replace('</svg>',overlay+'</svg>');$('live-sum').textContent=n>=5?'The halves match. So do their base angles.':'Two equal sides. Two matching halves.';
+ }else{$('diagram').innerHTML=window.KaizenProofMotion.enhance(window.KaizenProofDiagrams.render(lesson.q),lesson.q,n);$('live-sum').textContent='Follow the matching colours.';}
+}
+function animateTo(from,to){
+ if(frame&&window.cancelAnimationFrame)cancelAnimationFrame(frame);
+ if(!window.requestAnimationFrame||window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){drawVisual(to);return;}
+ drawVisual(from);let start;function tick(now){if(start===undefined)start=now;const p=Math.min(1,(now-start)/1600),ease=p*p*(3-2*p);drawVisual(from+(to-from)*ease);$('motion-position').value=shown*100;if(p<1)frame=requestAnimationFrame(tick);else frame=null;}frame=requestAnimationFrame(tick);
+}
+function move(delta){pause();const from=shown;step=Math.max(0,Math.min(lesson.q.rows.length,step+delta));render();animateTo(from,step);}
+function play(){if(timer){pause();return;}if(step===lesson.q.rows.length)step=0;render();$('play').textContent='Ⅱ Pause';$('play').setAttribute('aria-pressed','true');timer=setInterval(()=>{const from=shown;step++;render();animateTo(from,step);if(step===lesson.q.rows.length){clearInterval(timer);timer=null;$("play").textContent="▶ Play";$("play").setAttribute("aria-pressed","false");}},5500);}
 $('proof-choice').addEventListener('change',e=>{pause();lesson=lessons.find(l=>l.id===e.target.value);step=0;render();});$('next').onclick=()=>move(1);$('back').onclick=()=>move(-1);$('restart').onclick=()=>{pause();step=0;render();};$('play').onclick=play;
+$('motion-position').addEventListener('input',e=>{pause();const n=Number(e.target.value)/100;step=Math.floor(n);render();drawVisual(n);e.target.value=n*100;});
+function reshape(){pause();shape.x=Number($('shape-x').value);shape.y=340-Number($('shape-height').value);drawVisual(step);}
+$('shape-x').oninput=reshape;$('shape-height').oninput=reshape;
+let dragging=false,dragBox=null;
+$('diagram').addEventListener('pointerdown',e=>{if(e.target.id!=='apex-handle')return;e.preventDefault();pause();dragging=true;dragBox=$('diagram').querySelector('svg').getBoundingClientRect();});
+window.addEventListener('pointermove',e=>{if(!dragging)return;const scale=Math.min(dragBox.width/600,dragBox.height/440),ox=dragBox.left+(dragBox.width-600*scale)/2,oy=dragBox.top+(dragBox.height-440*scale)/2;shape.x=Math.max(170,Math.min(420,(e.clientX-ox)/scale));shape.y=Math.max(95,Math.min(220,(e.clientY-oy)/scale));$('shape-x').value=shape.x;$('shape-height').value=340-shape.y;drawVisual(step);});window.addEventListener('pointerup',()=>dragging=false);window.addEventListener('pointercancel',()=>dragging=false);
+$('diagram').addEventListener('keydown',e=>{if(e.target.id!=='apex-handle'||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();e.stopPropagation();pause();shape.x=Math.max(170,Math.min(420,shape.x+(e.key==='ArrowLeft'?-5:e.key==='ArrowRight'?5:0)));shape.y=Math.max(95,Math.min(220,shape.y+(e.key==='ArrowUp'?-5:e.key==='ArrowDown'?5:0)));drawVisual(step);$('apex-handle').focus();});
 document.addEventListener('keydown',e=>{if(/^(SELECT|BUTTON|INPUT|TEXTAREA|SUMMARY)$/.test(e.target.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();move(1);}if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}if(e.code==='Space'){e.preventDefault();play();}});document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});render();
 })();

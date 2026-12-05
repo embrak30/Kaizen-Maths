@@ -1314,12 +1314,12 @@ const tools = [
     status: "Imported",
     description: "Demonstrate geometric proofs one statement and reason at a time: triangle angle sum, isosceles base angles, congruence, similarity, parallel lines and circle theorems.",
     tags: ["geometry", "proof", "formal proof", "statement reason", "theorem chains", "parallel lines", "congruence", "similarity", "circle theorems", "angle facts", "GCSE", "IGCSE", "CSEC", "Common Core", "Geometry"],
-    toolPath: "tools/formal-geometric-proof/explainer.html?v=1",
+    toolPath: "tools/formal-geometric-proof/explainer.html?v=2",
     worksheetSourcePath: "tools/formal-geometric-proof/index.html?v=proof-correct-2",
     imported: true,
     teacherNotes: [
       "Choose one of thirteen demonstrations and keep the givens and goal visible throughout.",
-      "Reveal one statement and reason at a time, move backwards, restart, or play the whole proof.",
+      "Coloured angle pieces move into matching spaces. Scrub, replay, or change the triangle using its draggable vertex and sliders.",
       "Triangle angle sum and isosceles base angles include auxiliary constructions; cyclic angles are derived from the inscribed-angle theorem.",
       "The teacher notes state which results are starting facts. Congruence criteria and circle facts are distinguished from the claims being proved."
     ]
