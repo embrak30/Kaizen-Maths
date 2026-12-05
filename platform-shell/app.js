@@ -989,6 +989,20 @@ const tools = [
     ]
   },
   {
+    slug: "construction-studio",
+    title: "Ruler & Compass Construction Studio",
+    category: "Geometry",
+    level: "Upper Primary / KS3 / GCSE / Geometry",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Animate fourteen exact ruler-and-compass constructions. See every needle placement, opening adjustment, arc, intersection and straightedge stroke, with replay, slow pace and a teacher explanation for each construction.",
+    tags: ["construction", "compass", "straightedge", "ruler", "equilateral triangle", "75 degree angle", "90 degree angle", "angle bisector", "perpendicular bisector", "parallel lines", "hexagon", "square", "visual manipulative"],
+    toolPath: "tools/construction-studio/index.html?v=1",
+    imported: true,
+    teacherNotes: ["Each compass placement, opening, stroke and point marking has a separate step. Play, replay, step forwards or backwards, or scrub the movement.", "The 75° sequence constructs 60° and 90° first, then bisects their 30° gap. No protractor is used.", "Teacher explanations give a reason for the current step, the complete geometric justification and common errors. The ruler is an unmarked straightedge.", "Includes equilateral triangle; perpendicular and angle bisectors; perpendiculars at and from a point; a parallel; 30°, 45°, 60°, 75° and 90°; copying lengths and angles; a regular hexagon and a square."]
+  },
+  {
     slug: "nets-explorer",
     title: "Solid to Net: Folding and Surface Area",
     category: "Geometry",
@@ -2849,6 +2863,7 @@ const subjectToolGroups = {
     "area-triangles": "Area, Perimeter and Circles",
     "circles-area-circumference": "Area, Perimeter and Circles",
     "sectors-arc-length": "Area, Perimeter and Circles",
+    "construction-studio": "Constructions and Loci",
     "nets-explorer": "3D Measures",
     "volume-surface-area-prisms": "3D Measures",
     "cylinders-cones-volume-surface-area": "3D Measures",
@@ -18121,7 +18136,7 @@ function bindToolIndexAccordion() {
 }
 
 const visualProofGroups = {
-  "Visual proofs and demonstrations": ["nets-explorer", "formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
+  "Visual proofs and demonstrations": ["construction-studio", "nets-explorer", "formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
   "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
   "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
@@ -24623,7 +24638,8 @@ const curatedRelatedToolSlugs = {
   "area-rearrangement": ["similarity-explorer", "pythagoras-proof", "circles-area-circumference", "area-triangles", "area-rectangles"],
   "circles-area-circumference": ["area-rearrangement", "area-rectangles", "area-triangles"],
   "area-triangles": ["area-rearrangement", "area-rectangles", "circles-area-circumference"],
-  "loci-constructions": ["transformations", "missing-angles", "circle-theorems", "scale-drawing-similar-shapes"],
+  "construction-studio": ["loci-constructions", "parallel-lines-angles", "polygons-angles"],
+  "loci-constructions": ["construction-studio", "transformations", "missing-angles", "circle-theorems", "scale-drawing-similar-shapes"],
   "sampling-methods-bias": ["kaizen-large-data-set", "averages-range", "histograms", "cumulative-frequency-curves"],
   "histograms": ["cumulative-frequency-curves", "averages-range", "kaizen-large-data-set", "sampling-methods-bias"],
   "cumulative-frequency-curves": ["histograms", "averages-range", "kaizen-large-data-set", "sampling-methods-bias"],
