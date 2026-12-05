@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),M=require('../tools/nets-explorer/model.js'),data=JSON.parse(fs.readFileSync(path.join(__dirname,'../tools/nets-explorer/solids.json')));
+const near=(a,b)=>assert(Math.abs(a-b)<1e-7,`${a} != ${b}`),distance=(a,b)=>M.norm(M.sub(a,b));
+function overlap(a,b){for(const p of [a,b])for(let i=0;i<p.length;i++){const x=p[i],y=p[(i+1)%p.length],n=[x[1]-y[1],y[0]-x[0]],A=a.map(v=>v[0]*n[0]+v[1]*n[1]),B=b.map(v=>v[0]*n[0]+v[1]*n[1]);if(Math.min(Math.max(...A),Math.max(...B))-Math.max(Math.min(...A),Math.min(...B))<1e-7)return false;}return true;}
+assert.equal(data.length,14);let faces=0,tabs=0;
+for(const s of data){assert.equal(s.vertices.length-s.edges.length+s.faces.length,2);assert.equal(s.net.tree.length,s.faces.length-1);assert.equal(s.net.seams.length,s.edges.length-s.faces.length+1);assert.equal(s.net.tabs.length,s.net.seams.length);assert.equal(new Set(s.net.tree.map(h=>h.child)).size,s.faces.length-1);near(s.area,s.areas.reduce((a,b)=>a+b,0));
+ for(const t of [0,.25,.5,.75,1]){const p=M.polygons(s,t);for(let i=0;i<s.faces.length;i++)for(let j=0;j<s.faces[i].length;j++){const k=(j+1)%p[i].length;near(distance(p[i][j],p[i][k]),distance(s.vertices[s.faces[i][j]],s.vertices[s.faces[i][k]]));if(t===0)p[i][j].forEach((x,d)=>near(x,s.vertices[s.faces[i][j]][d]));if(t===1){const flat=M.plane(s,p[i][j]);near(flat[2],0);near(flat[0],s.net.flat[i][j][0]);near(flat[1],s.net.flat[i][j][1]);}}
+ for(const h of s.net.tree)for(const v of h.edge){const a=p[h.parent][s.faces[h.parent].indexOf(v)],b=p[h.child][s.faces[h.child].indexOf(v)];a.forEach((x,i)=>near(x,b[i]));}}
+ for(let i=0;i<s.net.flat.length;i++)for(let j=0;j<i;j++)assert(!overlap(s.net.flat[i],s.net.flat[j]),s.id+' overlapping faces');
+ for(let i=0;i<s.net.tabs.length;i++){const tab=s.net.tabs[i];for(const f of s.net.flat)assert(!overlap(tab.polygon,f),s.id+' tab hits face');for(let j=0;j<i;j++)assert(!overlap(tab.polygon,s.net.tabs[j].polygon),s.id+' overlapping tabs');for(const p of tab.polygon){const orig=M.originalFromFlat(s,tab.face,p),flat=M.plane(s,M.apply(M.transforms(s,1)[tab.face],orig));near(flat[0],p[0]);near(flat[1],p[1]);}}
+ for(const f of Object.values(s.pdfs)){const file=path.join(__dirname,'../assets/nets',f);assert(fs.readFileSync(file).subarray(0,5).equals(Buffer.from('%PDF-')));}
+ faces+=s.faces.length;tabs+=s.net.tabs.length;
+}
+const expected={cube:6,tetrahedron:Math.sqrt(3),octahedron:2*Math.sqrt(3),icosahedron:5*Math.sqrt(3),dodecahedron:15/Math.tan(Math.PI/5)};for(const [id,A]of Object.entries(expected))near(data.find(s=>s.id===id).area,A);
+console.log(`PASS: ${data.length} solids, ${faces} faces, ${tabs} glue flaps; Euler topology, five folding poses, rigid edges, coincident hinges, exact flat nets, non-overlap, tab transforms, Platonic areas and 42 PDF files.`);

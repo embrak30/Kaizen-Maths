@@ -989,6 +989,20 @@ const tools = [
     ]
   },
   {
+    slug: "nets-explorer",
+    title: "Solid to Net: Folding and Surface Area",
+    category: "Geometry",
+    level: "Primary / KS3 / GCSE / Geometry",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Unfold and refold 14 rotatable polyhedra, connect coloured faces to surface area, and print vector nets with numbered glue flaps. Includes all five Platonic solids, prisms, pyramids and mixed-face solids.",
+    tags: ["nets", "solids", "polyhedra", "surface area", "cube", "icosahedron", "dodecahedron", "glue flaps", "folding", "3D", "visual manipulative"],
+    toolPath: "tools/nets-explorer/index.html?v=1",
+    imported: true,
+    teacherNotes: ["Drag to rotate, scrub the fold slider, or animate in either direction. Net view opens the solid and faces the camera directly at the net.", "Click a numbered face to inspect its area. Scaling the shortest edge changes all lengths uniformly and scales areas by the square factor.", "A4 PDFs include optional glue flaps; A3 templates provide larger flaps. Cut solid lines, fold dashed lines and match the S-numbered seams. PDF dimensions are stated separately from on-screen measurements.", "All 14 nets have checked face and flap separation. One valid net is provided for each solid; the simultaneous hinge animation does not prescribe a collision-free card-assembly order."]
+  },
+  {
     slug: "similarity-explorer",
     title: "Similarity: Length, Area and Volume",
     category: "Geometry",
@@ -2835,6 +2849,7 @@ const subjectToolGroups = {
     "area-triangles": "Area, Perimeter and Circles",
     "circles-area-circumference": "Area, Perimeter and Circles",
     "sectors-arc-length": "Area, Perimeter and Circles",
+    "nets-explorer": "3D Measures",
     "volume-surface-area-prisms": "3D Measures",
     "cylinders-cones-volume-surface-area": "3D Measures",
     "pyramids-spheres-volume-surface-area": "3D Measures",
@@ -18106,7 +18121,7 @@ function bindToolIndexAccordion() {
 }
 
 const visualProofGroups = {
-  "Visual proofs and demonstrations": ["formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
+  "Visual proofs and demonstrations": ["nets-explorer", "formal-geometric-proof", "pythagoras-proof", "area-rearrangement", "radians-explainer", "squeeze-theorem"],
   "Primary and elementary manipulatives": ["elementary-manipulatives", "build-add-take-away", "fraction-snap", "bar-models", "area-models", "maths-structure-lab", "multiplication-methods", "number-sense-flexible-calculation", "equation-balance-models", "elementary-maths-playground"],
   "Secondary and advanced visual tools": ["similarity-explorer", "dynamic-classroom-displays", "conic-sections-explorer", "unit-circle-explainer", "cross-section-solids", "revolution-explorer"],
   "Supporting visual explanations": ["concept-explainer", "anchor-charts"]
@@ -24600,6 +24615,9 @@ const curatedRelatedToolSlugs = {
   "odd-one-out": ["number-sense-flexible-calculation", "polygons-angles", "missing-angles"],
   "pythagoras-proof": ["pythagoras-theorem", "area-rearrangement", "radians-explainer"],
   "pythagoras-theorem": ["pythagoras-proof", "trigonometric-ratios", "area-rearrangement"],
+  "volume-surface-area-prisms": ["nets-explorer", "pyramids-spheres-volume-surface-area", "similarity-explorer"],
+  "pyramids-spheres-volume-surface-area": ["nets-explorer", "volume-surface-area-prisms", "pythagoras-theorem"],
+  "nets-explorer": ["volume-surface-area-prisms", "pyramids-spheres-volume-surface-area", "similarity-explorer"],
   "similarity-explorer": ["scale-drawing-similar-shapes", "area-rearrangement", "volume-surface-area-prisms"],
   "scale-drawing-similar-shapes": ["similarity-explorer", "transformations", "area-models"],
   "area-rearrangement": ["similarity-explorer", "pythagoras-proof", "circles-area-circumference", "area-triangles", "area-rectangles"],
