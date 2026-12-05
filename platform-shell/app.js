@@ -998,7 +998,7 @@ const tools = [
     status: "Imported",
     description: "Unfold and refold 14 rotatable polyhedra, connect coloured faces to surface area, and print vector nets with numbered glue flaps. Includes all five Platonic solids, prisms, pyramids and mixed-face solids.",
     tags: ["nets", "solids", "polyhedra", "surface area", "cube", "icosahedron", "dodecahedron", "glue flaps", "folding", "3D", "visual manipulative"],
-    toolPath: "tools/nets-explorer/index.html?v=1",
+    toolPath: "tools/nets-explorer/index.html?v=2",
     imported: true,
     teacherNotes: ["Drag to rotate, scrub the fold slider, or animate in either direction. Net view opens the solid and faces the camera directly at the net.", "Click a numbered face to inspect its area. Scaling the shortest edge changes all lengths uniformly and scales areas by the square factor.", "A4 PDFs include optional glue flaps; A3 templates provide larger flaps. Cut solid lines, fold dashed lines and match the S-numbered seams. PDF dimensions are stated separately from on-screen measurements.", "All 14 nets have checked face and flap separation. One valid net is provided for each solid; the simultaneous hinge animation does not prescribe a collision-free card-assembly order."]
   },

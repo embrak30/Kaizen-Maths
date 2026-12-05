@@ -1,6 +1,6 @@
 """Build convex solids, verified non-overlapping hinge nets and vector PDF templates."""
 from pathlib import Path
-import itertools,math,json,random
+import itertools,math,json,random,colorsys,sys
 import numpy as np
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4,A3
@@ -88,8 +88,8 @@ dodeca=np.array([np.mean(ico[f],axis=0) for f in hull(ico)])
 cubocta=np.array([(cube[a]+cube[b])/2 for a,b in edges(hull(cube))])
 solids=[('cube','Cube',cube),('cuboid','Cuboid',cube*np.array([1.5,1,.7])),('triangular-prism','Triangular prism',prism(3)),('pentagonal-prism','Pentagonal prism',prism(5)),('hexagonal-prism','Hexagonal prism',prism(6)),('square-pyramid','Square-based pyramid',pyramid(4)),('pentagonal-pyramid','Pentagonal pyramid',pyramid(5)),('tetrahedron','Tetrahedron',tetra),('octahedron','Octahedron',octa),('dodecahedron','Dodecahedron',dodeca),('icosahedron','Icosahedron',ico),('cuboctahedron','Cuboctahedron',cubocta),('truncated-tetrahedron','Truncated tetrahedron',trunc(tetra)),('truncated-octahedron','Truncated octahedron',trunc(octa))]
 colours=['#EF8A36','#2696BC','#9A70CA','#51A578','#DC6A86','#D5AD38']
-def pdf(s,size,flaps):
- name=s['id']+'-'+size.lower()+('-flaps' if flaps else '-plain')+'.pdf';file=ROOT/'assets/nets'/name;c=canvas.Canvas(str(file),pagesize=A4 if size=='A4' else A3);W,H=c._pagesize;c.setTitle(s['name']+' net — Kaizen Maths');c.setFont('Helvetica-Bold',18);c.drawString(30,H-40,s['name']+' · net');c.setFont('Helvetica',10);c.drawString(30,H-60,'Solid lines: cut    Dashed lines: fold    Match numbered seams.');c.drawString(30,H-76,('Glue flaps included. ' if flaps else 'No glue flaps. ')+f"{len(s['faces'])} faces · {size} · Print at 100% / actual size.")
+def pdf(s,size,flaps,coloured=False):
+ name=s['id']+'-'+size.lower()+('-flaps' if flaps else '-plain')+('-colour' if coloured else '')+'.pdf';file=ROOT/'assets/nets'/name;c=canvas.Canvas(str(file),pagesize=A4 if size=='A4' else A3);W,H=c._pagesize;c.setTitle(s['name']+' net — Kaizen Maths');c.setFont('Helvetica-Bold',18);c.drawString(30,H-40,s['name']+' · net');c.setFont('Helvetica',10);c.drawString(30,H-60,'Solid lines: cut    Dashed lines: fold    Match numbered seams.');c.drawString(30,H-76,('Glue flaps included. ' if flaps else 'No glue flaps. ')+f"{len(s['faces'])} faces · {size} · Print at 100% / actual size.")
  allp=np.array([p for f in s['net']['flat'] for p in f]+([p for t in s['net']['tabs'] for p in t['polygon']] if flaps else []));lo=allp.min(axis=0);hi=allp.max(axis=0);scale=min((W-70)/(hi[0]-lo[0]),(H-170)/(hi[1]-lo[1]));offset=np.array([(W-(hi[0]-lo[0])*scale)/2,62+(H-170-(hi[1]-lo[1])*scale)/2])-lo*scale
  def poly(points,fill):
   p=c.beginPath();p.moveTo(*(np.array(points[0])*scale+offset))
@@ -98,7 +98,8 @@ def pdf(s,size,flaps):
  def segment(a,b,dashed=False):
   c.setStrokeColorRGB(.15,.22,.28);c.setLineWidth(.65);c.setDash([3,2] if dashed else []);c.line(*(np.array(a)*scale+offset),*(np.array(b)*scale+offset));c.setDash([])
  for i,f in enumerate(s['net']['flat']):
-  poly(f,'#F4F7F9');centre=np.mean(f,axis=0)*scale+offset;c.setFillColorRGB(.2,.3,.35);c.setFont('Helvetica',9);c.drawCentredString(*centre,str(i+1))
+  rgb=colorsys.hls_to_rgb(((i*137.508+18)%360)/360,.66,.64);face_colour='#'+''.join(f'{round(x*255):02x}' for x in rgb) if coloured else '#F4F7F9'
+  poly(f,face_colour);centre=np.mean(f,axis=0)*scale+offset;c.setFillColorRGB(.2,.3,.35);c.setFont('Helvetica',9);c.drawCentredString(*centre,str(i+1))
  if flaps:
   for t in s['net']['tabs']:
    poly(t['polygon'],'#E5EAF0');p=t['polygon']
@@ -114,12 +115,20 @@ def pdf(s,size,flaps):
   for i in seam['faces']:
    f=s['faces'][i];a,b=seam['edge'];p=np.array(s['net']['flat'][i][f.index(a)]);q=np.array(s['net']['flat'][i][f.index(b)]);centre=np.mean(s['net']['flat'][i],axis=0);mid=(p+q)/2;label=mid+(centre-mid)*.16;pos=label*scale+offset;c.setFont('Helvetica-Bold',7);c.setFillColorRGB(.18,.26,.34);c.drawCentredString(*pos,'S'+str(seam['label']))
  c.setFillColorRGB(.25,.32,.36);c.setFont('Helvetica',9);c.drawString(30,37,f"Shortest solid edge when printed: {s['minEdge']*scale*25.4/72:.1f} mm. Surface area excludes glue flaps.");c.setFont('Helvetica',8);c.drawString(30,23,'Kaizen Maths · Permission granted for educational use. Fold all dashed lines before joining seams.');c.save();return name
+if '--colour-only' in sys.argv:
+ out=json.loads((ROOT/'tools/nets-explorer/solids.json').read_text())
+ for s in out:
+  for key,paper,flaps in [('a4flapsColour','A4',True),('a4plainColour','A4',False),('a3flapsColour','A3',True)]:s['pdfs'][key]=pdf(s,paper,flaps,True)
+ (ROOT/'tools/nets-explorer/solids.json').write_text(json.dumps(out,separators=(',',':'))+'\n')
+ (ROOT/'tools/nets-explorer/solids.js').write_text('window.KaizenNetsData='+json.dumps(out,separators=(',',':'))+';\n')
+ print('Added 42 colour PDFs; existing monochrome templates unchanged.');sys.exit()
+
 out=[]
 for index,(slug,name,v) in enumerate(solids):
  faces=hull(v);E=edges(faces);minedge=min(np.linalg.norm(v[a]-v[b]) for a,b in E);v=v/minedge
  net=make_net(v,faces,E,9810+index)
  areas=[area(np.array(f)) for f in net['flat']]
  s={'id':slug,'name':name,'vertices':v.tolist(),'faces':faces,'edges':[list(e) for e in E],'minEdge':1,'areas':areas,'area':sum(areas),'net':net}
- s['pdfs']={'a4flaps':pdf(s,'A4',True),'a4plain':pdf(s,'A4',False),'a3flaps':pdf(s,'A3',True)};out.append(s);print(slug,len(faces),'faces',len(net['tabs']),'non-overlapping flaps',flush=True)
+ s['pdfs']={'a4flaps':pdf(s,'A4',True),'a4plain':pdf(s,'A4',False),'a3flaps':pdf(s,'A3',True),'a4flapsColour':pdf(s,'A4',True,True),'a4plainColour':pdf(s,'A4',False,True),'a3flapsColour':pdf(s,'A3',True,True)};out.append(s);print(slug,len(faces),'faces',len(net['tabs']),'non-overlapping flaps',flush=True)
 (ROOT/'tools/nets-explorer/solids.json').write_text(json.dumps(out,separators=(',',':'))+'\n');(ROOT/'tools/nets-explorer/solids.js').write_text('window.KaizenNetsData='+json.dumps(out,separators=(',',':'))+';\n')
-print('Built',len(out),'verified nets and',len(out)*3,'vector PDFs')
+print('Built',len(out),'verified nets and',len(out)*6,'vector PDFs')

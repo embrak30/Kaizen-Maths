@@ -13,4 +13,4 @@ for solid in solids:
   expected=(841.89,1190.55) if variant.startswith('a3') else (595.28,841.89)
   assert abs(float(page.mediabox.width)-expected[0])<.02 and abs(float(page.mediabox.height)-expected[1])<.02
   doc=pdfium.PdfDocument(path);p=doc[0];p.render(scale=1.2).to_pil().save(out/(path.stem+'.png'));p.close();doc.close()
-print('PASS: 42 single-page A4/A3 PDFs, paper dimensions, seam labels and glyphs; rendered previews in tmp/pdfs/nets-qa.')
+print('PASS: 84 single-page A4/A3 PDFs, paper dimensions, seam labels and glyphs; rendered previews in tmp/pdfs/nets-qa.')

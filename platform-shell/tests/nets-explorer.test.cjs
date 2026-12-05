@@ -11,4 +11,4 @@ for(const s of data){assert.equal(s.vertices.length-s.edges.length+s.faces.lengt
  faces+=s.faces.length;tabs+=s.net.tabs.length;
 }
 const expected={cube:6,tetrahedron:Math.sqrt(3),octahedron:2*Math.sqrt(3),icosahedron:5*Math.sqrt(3),dodecahedron:15/Math.tan(Math.PI/5)};for(const [id,A]of Object.entries(expected))near(data.find(s=>s.id===id).area,A);
-console.log(`PASS: ${data.length} solids, ${faces} faces, ${tabs} glue flaps; Euler topology, five folding poses, rigid edges, coincident hinges, exact flat nets, non-overlap, tab transforms, Platonic areas and 42 PDF files.`);
+console.log(`PASS: ${data.length} solids, ${faces} faces, ${tabs} glue flaps; Euler topology, five folding poses, rigid edges, coincident hinges, exact flat nets, non-overlap, tab transforms, Platonic areas and 84 PDF files.`);
