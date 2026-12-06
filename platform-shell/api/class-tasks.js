@@ -175,17 +175,21 @@ function cleanAnswerTemplate(template) {
   };
 }
 
+// Graph SVGs include many grid lines before the plotted objects and prompt.
+// Keep their markup intact; the old text-sized caps cut valid questions mid-SVG.
+const CLASS_TASK_RICH_CONTENT_LIMIT = 200000;
+
 function cleanQuestion(question, index) {
   const marks = Math.max(0, Math.min(20, Number(question?.marks || 1)));
   const answerTemplate = cleanAnswerTemplate(question?.answer_template || question?.answerTemplate);
   return {
     id: cleanText(question?.id || `q${index + 1}`, 80) || `q${index + 1}`,
-    question: cleanLongText(question?.question || question?.questionText || question?.prompt || question?.equation || "", 24000),
-    diagram: cleanLongText(question?.diagram || question?.diagramHtml || "", 30000),
+    question: cleanLongText(question?.question || question?.questionText || question?.prompt || question?.equation || "", CLASS_TASK_RICH_CONTENT_LIMIT),
+    diagram: cleanLongText(question?.diagram || question?.diagramHtml || "", CLASS_TASK_RICH_CONTENT_LIMIT),
     source_tool_slug: cleanText(question?.source_tool_slug || "", 120),
     answer: cleanLongText(question?.answer || question?.answerText || question?.plainAnswer || "", 12000),
     steps: Array.isArray(question?.steps)
-      ? question.steps.slice(0, 24).map((step) => cleanLongText(step, 12000)).filter(Boolean)
+      ? question.steps.slice(0, 24).map((step) => cleanLongText(step, CLASS_TASK_RICH_CONTENT_LIMIT)).filter(Boolean)
       : [],
     marks,
     instruction: cleanText(question?.instruction || question?.instructionText || "", 600),

@@ -177,7 +177,7 @@ document.getElementById('presentation').onchange=e=>{presentation=e.target.value
 document.getElementById('print').onclick=()=>{const choice=document.getElementById('print-choice').value;document.body.dataset.print=choice;document.getElementById('content').innerHTML=(choice==='all'||choice==='paired'?[renderSection('questions','test'),renderSection('questions','supported'),...(choice==='all'?[renderSection('answers'),renderSection('solutions')]:[])]:[renderSection(choice)]).join('');window.print();};
 window.addEventListener('afterprint',()=>{delete document.body.dataset.print;renderProblems();});syncSkills();generateNewSet();
 </script>
-<script src="../_shared/worksheet-standard.js?v=worksheet-standard-26"></script>
+<script src="../_shared/worksheet-standard.js?v=pupil-graphs-2"></script>
 <script>
 // Keep Worksheet Builder's mixed selection within the short topic questions.
 const worksheetGenerate=window.KaizenWorksheet.generate;

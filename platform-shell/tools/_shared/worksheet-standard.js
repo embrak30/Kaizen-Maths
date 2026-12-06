@@ -537,7 +537,13 @@
         [svg,...svg.querySelectorAll('*')].forEach(node=>{
           if (['style','defs','title','desc'].includes(node.tagName.toLowerCase())) return;
           const style=window.getComputedStyle(node);
+          const parentStyle=node===svg?null:window.getComputedStyle(node.parentElement);
           properties.forEach(property=>{let val=resolve(style.getPropertyValue(property).trim(),node);if(!val||/var\(/.test(val))return;
+            // SVG presentation is inherited: freeze it once at the root and only
+            // store child differences. Repeating every browser default on every
+            // grid line can otherwise push the shape and prompt past storage limits.
+            if(parentStyle && property!=='opacity' && val===resolve(parentStyle.getPropertyValue(property).trim(),node.parentElement) && !node.style.getPropertyValue(property))return;
+            if(property==='opacity' && val==='1' && !node.style.getPropertyValue(property))return;
             // A compact inline snapshot wins over unrelated host-page styles.
             if(node.getAttribute(property)===val&&!node.style.getPropertyValue(property))return;
             node.style.setProperty(property,val);
