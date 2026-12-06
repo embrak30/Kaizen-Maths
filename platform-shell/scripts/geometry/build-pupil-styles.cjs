@@ -1,0 +1,9 @@
+// Legacy tasks still need the source diagram rules; new exports carry inline snapshots.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const {JSDOM}=require(path.join(process.env.KAIZEN_PACK_NODE_MODULES||'/tmp/kaizen-pupil-runtime/node_modules','jsdom')),root=path.resolve(__dirname,'../..'),s=fs.readFileSync(root+'/app.js','utf8'),a=s.indexOf('const tools = ['),tools=vm.runInNewContext(s.slice(a,s.indexOf('\n];',a)+3)+';tools');let out='/* Generated from geometry tool SVG styles. Rebuild with scripts/geometry/build-pupil-styles.cjs. */\n',count=0;
+for(const t of tools.filter(t=>t.category==='Geometry'&&(t.type==='Practice Generator'||t.worksheetSourcePath))){const file=path.join(root,(t.worksheetSourcePath||t.toolPath).split('?')[0]),dom=new JSDOM(fs.readFileSync(file,'utf8')),rules=[...dom.window.document.styleSheets].flatMap(sh=>[...sh.cssRules].filter(r=>r.selectorText&&r.style)),wanted=new Set();
+ for(const r of rules)if(Array.from({length:r.style.length},(_,i)=>r.style[i]).some(p=>/fill|stroke|paint-order/.test(p)))for(const m of r.selectorText.matchAll(/\.([\w-]+)/g))wanted.add(m[1]);
+ for(const r of rules){if(!/svg/.test(r.selectorText)&&![...r.selectorText.matchAll(/\.([\w-]+)/g)].some(m=>wanted.has(m[1])))continue;const decl=Array.from({length:r.style.length},(_,i)=>r.style[i]).filter(p=>/^(?:--|fill|stroke|font-|text-anchor|dominant-baseline|paint-order|opacity|color|vector-effect)/.test(p)).map(p=>`${p}:${r.style.getPropertyValue(p)}`).join(';');if(!decl)continue;out+=r.selectorText.split(',').map(sel=>`[data-pupil-source="${t.slug}"] ${sel.trim()}`).join(',')+'{'+decl+'}\n';count++;}
+ dom.window.close();
+}
+fs.writeFileSync(root+'/assets/site/pupil-geometry.css',out);console.log('Built '+count+' scoped source-geometry presentation rules.');

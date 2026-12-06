@@ -522,6 +522,33 @@
     return `<div class="worksheet-diagram-row"><div class="worksheet-embedded-diagram${extraClass}">${diagram}</div><div class="worksheet-diagram-prompt">${prompt ?? ''}</div></div>`;
   }
 
+  // Freeze SVG presentation in its source tool before moving it to another page.
+  function portableDiagramMarkup(value) {
+    const html = String(value ?? '');
+    if (!/<svg\b/i.test(html) || !document.body) return value;
+    const host = document.createElement('div');
+    host.className = 'problem-item diagram-variant-0';
+    host.style.cssText = 'position:fixed;left:-10000px;top:0;width:1200px;visibility:hidden;pointer-events:none';
+    const content = document.createElement('div');content.className = 'equation';content.innerHTML = html;host.appendChild(content);document.body.appendChild(host);
+    const properties=['fill','fill-opacity','stroke','stroke-width','stroke-opacity','stroke-linecap','stroke-linejoin','stroke-dasharray','font-family','font-size','font-weight','font-style','text-anchor','dominant-baseline','paint-order','opacity'];
+    function resolve(value,node,depth=0){if(depth>5)return value;return value.replace(/var\((--[\w-]+)(?:,\s*([^()]*))?\)/g,(_,name,fallback='')=>{let p=node,v='';while(p&&!v){v=window.getComputedStyle(p).getPropertyValue(name).trim();p=p.parentElement;}return resolve(v||fallback,node,depth+1);});}
+    try {
+      content.querySelectorAll('svg:not([data-kaizen-portable])').forEach(svg=>{
+        [svg,...svg.querySelectorAll('*')].forEach(node=>{
+          if (['style','defs','title','desc'].includes(node.tagName.toLowerCase())) return;
+          const style=window.getComputedStyle(node);
+          properties.forEach(property=>{let val=resolve(style.getPropertyValue(property).trim(),node);if(!val||/var\(/.test(val))return;
+            // A compact inline snapshot wins over unrelated host-page styles.
+            if(node.getAttribute(property)===val&&!node.style.getPropertyValue(property))return;
+            node.style.setProperty(property,val);
+          });
+        });
+        svg.setAttribute('data-kaizen-portable','1');
+      });
+      return content.innerHTML;
+    } finally {host.remove();}
+  }
+
   function normalizeProblem(problem, overrides = {}) {
     const state = getState();
     const raw = problem || {};
@@ -556,7 +583,7 @@
       systemQuestion,
       ''
     );
-    const question = combineDiagramWithQuestion(raw, baseQuestion);
+    const question = portableDiagramMarkup(combineDiagramWithQuestion(raw, baseQuestion));
     const answer = raw.answer ?? raw.answerTeX ?? raw.answerLatex ?? raw.finalAnswer ?? raw.solution ?? raw.derivative ?? '';
     const steps = raw.steps ?? raw.stepsTeX;
     const rawInstruction = raw.instruction ?? raw.setInstruction ?? raw.command ?? '';
@@ -571,7 +598,7 @@
       instructionText: textFromHtml(rawInstruction),
       answer,
       answerText: textFromHtml(answer),
-      steps: normalizeSteps(steps),
+      steps: normalizeSteps(steps).map(portableDiagramMarkup),
       stepText: normalizeSteps(steps).map(textFromHtml),
       badge: raw.badge ?? raw.category ?? '',
       source: raw

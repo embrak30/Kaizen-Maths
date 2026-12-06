@@ -182,6 +182,7 @@ function cleanQuestion(question, index) {
     id: cleanText(question?.id || `q${index + 1}`, 80) || `q${index + 1}`,
     question: cleanLongText(question?.question || question?.questionText || question?.prompt || question?.equation || "", 24000),
     diagram: cleanLongText(question?.diagram || question?.diagramHtml || "", 30000),
+    source_tool_slug: cleanText(question?.source_tool_slug || "", 120),
     answer: cleanLongText(question?.answer || question?.answerText || question?.plainAnswer || "", 12000),
     steps: Array.isArray(question?.steps)
       ? question.steps.slice(0, 24).map((step) => cleanLongText(step, 12000)).filter(Boolean)
@@ -200,6 +201,7 @@ function publicQuestion(question, index) {
     id: question.id || `q${index + 1}`,
     question: question.question || "",
     diagram: question.diagram || "",
+    source_tool_slug: question.source_tool_slug || "",
     marks: Number(question.marks) || 1,
     instruction: question.instruction || "",
     sectionTitle: question.sectionTitle || "",
@@ -470,6 +472,9 @@ function publicPupilSubmissionHistory(task, response, reward = null) {
       return {
         id,
         question: question.question || "",
+        diagram: question.diagram || "",
+        source_tool_slug: question.source_tool_slug || task.source_tool_slug || "",
+        sectionTitle: question.sectionTitle || "",
         submitted: cleanLongText(submittedAnswers[id] ?? submittedAnswers[String(index)] ?? item.submitted ?? "", 3000),
         expected: cleanLongText(item.expected || question.answer || "", 12000),
         correct: Boolean(item.correct),
@@ -626,6 +631,9 @@ function normaliseSuperscripts(value) {
 
 function normaliseUnitNotation(value) {
   return String(value ?? "")
+    .replace(/\^\{?\\circ\}?|\\degree\b/g, "°")
+    .replace(/(\d|\))\s*(?:\\circ\b|[∘˚])/g, "$1°")
+    .replace(/(\d)\s*(?:degrees?|deg)\b/gi, "$1°")
     .replace(/\bpounds?\b|\bgbp\b/gi, "£")
     .replace(/\bdollars?\b|\busd\b/gi, "$")
     .replace(/\beuros?\b|\beur\b/gi, "€")

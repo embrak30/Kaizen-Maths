@@ -19995,6 +19995,9 @@ function classTaskNormaliseSuperscripts(value) {
 
 function classTaskNormaliseUnitNotation(value) {
   return String(value ?? "")
+    .replace(/\^\{?\\circ\}?|\\degree\b/g, "°")
+    .replace(/(\d|\))\s*(?:\\circ\b|[∘˚])/g, "$1°")
+    .replace(/(\d)\s*(?:degrees?|deg)\b/gi, "$1°")
     .replace(/\bpounds?\b|\bgbp\b/gi, "£")
     .replace(/\bdollars?\b|\busd\b/gi, "$")
     .replace(/\beuros?\b|\beur\b/gi, "€")
@@ -20608,6 +20611,7 @@ function classTaskPublicQuestion(question, index) {
     id: question.id || `q${index + 1}`,
     question: question.question || question.questionText || "",
     diagram: question.diagram || question.diagramHtml || "",
+    source_tool_slug: question.source_tool_slug || "",
     instruction: question.instruction || question.instructionText || "",
     marks: Number(question.marks) || 1,
     sectionTitle: question.sectionTitle || "",
@@ -21108,6 +21112,9 @@ function classTaskPupilSubmissionHistory(task, response, reward = null) {
       return {
         id,
         question: question.question || "",
+        diagram: question.diagram || question.diagramHtml || "",
+        source_tool_slug: question.source_tool_slug || task.source_tool_slug || "",
+        sectionTitle: question.sectionTitle || "",
         submitted: String(submittedAnswers[id] ?? submittedAnswers[String(index)] ?? item.submitted ?? "").trim(),
         expected: String(item.expected || question.answer || "").trim(),
         correct: Boolean(item.correct),
@@ -21942,6 +21949,7 @@ function classTaskSerialiseQuestion(problem, index, defaults = {}) {
     steps: Array.isArray(problem.steps) ? problem.steps.slice(0, 24).map(classTaskDisplayMarkup) : [],
     marks: defaults.marks,
     instruction: problem.instruction || problem.instructionText || defaults.instruction || "",
+    source_tool_slug: defaults.toolSlug || problem.source_tool_slug || "",
     sectionTitle: defaults.sectionTitle || "",
     sectionType: defaults.sectionType || "",
     ...(answerTemplate ? { answer_template: answerTemplate } : {})
@@ -22333,7 +22341,7 @@ function classTaskResponseDetailHtml(response, task) {
               <span class="${partial ? "is-partial" : item.correct ? "is-correct" : item.markable ? "is-incorrect" : ""}">${escapeHtml(status)}</span>
             </div>
             ${feedbackMessage ? `<p class="class-task-response-note">${escapeHtml(feedbackMessage)}</p>` : ""}
-            ${question.question ? `<div class="class-task-response-prompt">${worksheetContentHtml(question.question)}</div>` : ""}
+            ${question.question ? `<div class="class-task-response-prompt">${pupilQuestionBodyHtml(question, task.source_tool_slug)}</div>` : ""}
             <div class="class-task-response-grid">
               <div>
                 <span>Final answer</span>
@@ -23474,6 +23482,7 @@ function pupilMathToolbarHtml(extraClass = "") {
     { name: "Cube", kind: "power", label: "x³", power: "3", token: "³", title: "Insert cubed" },
     { name: "Power", kind: "power", label: "xⁿ", power: "n", token: "^()", cursor: "2", title: "Insert a power template" },
     { name: "Root", kind: "root", label: "√", token: "√()", cursor: "2", title: "Insert a square root template" },
+    { name: "Degrees", label: "°", token: "°", title: "Insert degree sign" },
     { name: "Point", label: "(x, y)", token: "(, )", cursor: "1", title: "Insert coordinate brackets" },
     { name: "Equals", label: "=", token: " = ", title: "Insert equals sign" },
     { name: "Less equal", label: "≤", token: "≤", title: "Insert less than or equal to" },
@@ -23492,6 +23501,9 @@ function pupilMathToolbarHtml(extraClass = "") {
 
 function pupilCleanMathEntry(value) {
   return String(value ?? "")
+    .replace(/\^\{?\\circ\}?|\\degree\b/g, "°")
+    .replace(/(\d|\))\s*(?:\\circ\b|[∘˚])/g, "$1°")
+    .replace(/(\d)\s*(?:degrees?|deg)\b/gi, "$1°")
     .replace(/\\dfrac/g, "\\frac")
     .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, "($1)/($2)")
     .replace(/\bsqrt\s*\(([^()]*)\)/gi, "√($1)")
@@ -23535,6 +23547,7 @@ function pupilMathPreviewHtml(value, emptyLabel = "Preview appears here") {
       template.content.appendChild(worksheetMathFragment(displayLine));
     }
   });
+  pupilKeepCoordinatesTogether(template.content);
   return template.innerHTML;
 }
 
@@ -23547,7 +23560,7 @@ function pupilStructuredTemplate(question = {}) {
 }
 
 function pupilStructuredAnswerHint(template) {
-  if (!template) return "Use the maths tools for fractions, powers, roots, coordinates, and equations.";
+  if (!template) return "Use the maths tools for degrees (°), fractions, powers, roots, coordinates, and equations.";
   if (template.type === "column_vector") return "Enter one component in each row of the column vector.";
   return `Enter each entry in the ${template.rows} by ${template.cols} matrix.`;
 }
@@ -23636,6 +23649,39 @@ function pupilIdentityFieldHtml(task, savedAlias, savedCode) {
   `;
 }
 
+let pupilQuestionViewSerial = 0;
+let pupilQuestionViewerBound = false;
+function pupilKeepCoordinatesTogether(root) {
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(node){return node.parentElement?.closest('svg,.katex,.pupil-coordinate,script,style,textarea')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}}),nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  const coordinate=/\(\s*[+−-]?(?:\d+(?:\.\d+)?|[A-Za-z])\s*,\s*[+−-]?(?:\d+(?:\.\d+)?|[A-Za-z])\s*\)/g;
+  nodes.forEach(node=>{let last=0,m,found=false;const out=document.createDocumentFragment(),text=node.nodeValue;coordinate.lastIndex=0;while((m=coordinate.exec(text))){found=true;out.appendChild(document.createTextNode(text.slice(last,m.index)));const span=document.createElement('span');span.className='pupil-coordinate';span.textContent=m[0];out.appendChild(span);last=m.index+m[0].length;}if(found){out.appendChild(document.createTextNode(text.slice(last)));node.replaceWith(out);}});
+}
+function pupilBindQuestionViewer() {
+  if(pupilQuestionViewerBound)return;pupilQuestionViewerBound=true;
+  document.addEventListener('click',event=>{const trigger=event.target.closest('[data-pupil-expand-question]');if(!trigger)return;
+    const source=document.getElementById(trigger.dataset.pupilExpandQuestion);if(!source)return;
+    let dialog=document.getElementById('pupilLargeQuestion');
+    if(!dialog){dialog=document.createElement('dialog');dialog.id='pupilLargeQuestion';dialog.className='pupil-large-question';dialog.setAttribute('aria-label','Larger question view');dialog.innerHTML='<div class="pupil-large-question-head"><strong>Question · larger view</strong><button type="button" data-pupil-close-question aria-label="Close larger question">Close ✕</button></div><div class="pupil-large-question-body"></div>';document.body.appendChild(dialog);dialog.querySelector('[data-pupil-close-question]').onclick=()=>dialog.close();}
+    const clone=source.cloneNode(true);clone.removeAttribute('id');dialog.querySelector('.pupil-large-question-body').replaceChildren(clone);dialog.onclose=()=>trigger.focus();dialog.showModal();
+  });
+}
+function pupilQuestionSourceSlug(question = {}, fallback = '') {
+  return question.source_tool_slug||fallback||state.pupilTask?.source_tool_slug||tools.find(t=>t.title===question.sectionTitle)?.slug||'';
+}
+function pupilWorkedStepsHtml(steps, question = {}) {
+  const slug=pupilQuestionSourceSlug(question);
+  return `<div class="pupil-rich-question-body" data-pupil-source="${escapeHtml(slug)}"><div class="diagram-variant-0">${worksheetStepsHtml(steps)}</div></div>`;
+}
+function pupilQuestionBodyHtml(question = {}, sourceTool = '') {
+  const slug=pupilQuestionSourceSlug(question,sourceTool);
+  const id='pupil-question-view-'+(++pupilQuestionViewSerial),template=document.createElement('template');
+  const questionHtml=worksheetContentHtml(question.question||'');
+  template.innerHTML=(question.diagram&&!/<svg\b/i.test(questionHtml)?`<div class="pupil-question-diagram">${worksheetContentHtml(question.diagram)}</div>`:'')+`<div class="pupil-question-text">${questionHtml}</div>`;
+  pupilKeepCoordinatesTogether(template.content);pupilBindQuestionViewer();
+  return `<div class="pupil-rich-question"><button type="button" class="pupil-expand-question" data-pupil-expand-question="${id}">Larger view ↗</button><div class="pupil-rich-question-body" id="${id}" data-pupil-source="${escapeHtml(slug)}"><div class="diagram-variant-0">${template.innerHTML}</div></div></div>`;
+}
+
 function pupilQuestionHtml(question, index) {
   const questionId = question.id || `q${index + 1}`;
   const safeQuestionId = escapeHtml(questionId);
@@ -23646,8 +23692,7 @@ function pupilQuestionHtml(question, index) {
       <div class="pupil-question-main">
         <div class="pupil-question-content">
           ${question.instruction ? `<p class="pupil-question-instruction">${escapeHtml(question.instruction)}</p>` : ""}
-          ${question.diagram ? `<div class="pupil-question-diagram">${worksheetContentHtml(question.diagram)}</div>` : ""}
-          <div class="pupil-question-text">${worksheetContentHtml(question.question || "")}</div>
+          ${pupilQuestionBodyHtml(question)}
         </div>
         <div class="pupil-response-grid">
           <div class="pupil-answer-stack">
@@ -23746,7 +23791,7 @@ function pupilSubmissionHtml(task) {
                 <div>
                   <div class="pupil-review-status">${escapeHtml(status)}</div>
                   ${feedbackMessage ? `<p class="pupil-review-message">${escapeHtml(feedbackMessage)}</p>` : ""}
-                  <div class="pupil-review-question">${worksheetContentHtml(question.question || "")}</div>
+                  <div class="pupil-review-question">${pupilQuestionBodyHtml(question)}</div>
                   <div class="pupil-review-grid">
                     <div>
                       <span>Your answer</span>
@@ -23772,7 +23817,7 @@ function pupilSubmissionHtml(task) {
                   ${showWorking ? `
                     <details class="pupil-worked-solution">
                       <summary>Show working out</summary>
-                      ${worksheetStepsHtml(steps)}
+                      ${pupilWorkedStepsHtml(steps,question)}
                     </details>
                   ` : ""}
                 </div>
@@ -23860,7 +23905,7 @@ function pupilProgressQuestionReviewHtml(question, index) {
       <div>
         <div class="pupil-review-status">${escapeHtml(status)}</div>
         ${question.feedback_message ? `<p class="pupil-review-message">${escapeHtml(question.feedback_message)}</p>` : ""}
-        <div class="pupil-review-question">${worksheetContentHtml(question.question || "")}</div>
+        <div class="pupil-review-question">${pupilQuestionBodyHtml(question)}</div>
         <div class="pupil-review-grid">
           <div>
             <span>Your answer</span>
@@ -23880,7 +23925,7 @@ function pupilProgressQuestionReviewHtml(question, index) {
         ${!question.correct && Array.isArray(question.steps) && question.steps.length ? `
           <details class="pupil-worked-solution">
             <summary>Show working out</summary>
-            ${worksheetStepsHtml(question.steps)}
+            ${pupilWorkedStepsHtml(question.steps,question)}
           </details>
         ` : ""}
       </div>
@@ -24268,8 +24313,8 @@ function setupPupilHandwritingPads() {
     function point(event) {
       const box = canvas.getBoundingClientRect();
       return {
-        x: event.clientX - box.left,
-        y: event.clientY - box.top
+        x: (event.clientX - box.left) * cssWidth / (box.width || cssWidth),
+        y: (event.clientY - box.top) * cssHeight / (box.height || cssHeight)
       };
     }
 
