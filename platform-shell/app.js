@@ -752,20 +752,20 @@ const tools = [
   },
   {
     slug: "decimals-practice-lab",
-    title: "Decimal Place Value and Operations",
+    title: "Decimal Calculations and Problem Solving",
     category: "Numbers",
     level: "KS3 / GCSE",
     type: "Practice Generator",
     access: "Free",
     status: "Imported",
-    description: "Generate decimal fluency practice covering place value, comparing and ordering, rounding, terminating fractions, operations, multi-step contexts, and error spotting.",
+    description: "Practise decimal addition, subtraction, multiplication and division with detailed worked steps, plus multi-step speed, unit-price and measurement problems. Includes place value and rounding.",
     tags: ["numbers", "decimals", "place value", "rounding", "operations", "fractions", "word problems"],
-    toolPath: "tools/decimals-practice-lab/index.html?v=decimal-column-1",
+    toolPath: "tools/decimals-practice-lab/index.html?v=decimal-calculations-1",
     imported: true,
     teacherNotes: [
       "Level 1 covers decimal foundations: place value, comparison, ordering, rounding, fraction conversion, and expanded form.",
-      "Level 2 covers decimal operations, including add/subtract, powers of 10, multiplication, and division by whole numbers.",
-      "Level 3 applies decimal reasoning through multi-step expressions, money contexts, and error analysis."
+      "Level 2 covers all four operations with 1–3 decimal places, including whole numbers divided by decimals, exact division and division with explicit rounding.",
+      "Level 3 covers multi-step calculations, speed, unit prices, capacity, area, and error analysis with units and full worked solutions."
     ]
   },
   {
