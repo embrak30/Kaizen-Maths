@@ -1,0 +1,31 @@
+/* Portable mechanics schematics: setup and force diagrams are deliberately separate. */
+(function(root){
+ 'use strict';
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),r=a=>a*Math.PI/180,n=v=>Number(v.toFixed(3)),P=(x,y)=>[x,y];
+ function line(a,b,{color='#263b4d',width=2,dash=''}={}){return `<line x1="${n(a[0])}" y1="${n(a[1])}" x2="${n(b[0])}" y2="${n(b[1])}" stroke="${color}" stroke-width="${width}"${dash?' stroke-dasharray="'+dash+'"':''}/>`;}
+ function text(x,y,label,anchor='middle',color='#263b4d'){return `<text x="${n(x)}" y="${n(y)}" text-anchor="${anchor}" font-family="Arial,sans-serif" font-size="17" fill="${color}" style="font-weight:500;paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round">${esc(label)}</text>`;}
+ function arrow(a,b,label,dx=0,dy=-9,dash=''){const t=Math.atan2(b[1]-a[1],b[0]-a[0]),color=dash?'#657887':'#273d51';return `<g data-vector="${esc(label)}" data-start="${a.join(',')}" data-end="${b.join(',')}">`+line(a,b,{color,dash})+`<path d="M ${n(b[0]-11*Math.cos(t-.4))} ${n(b[1]-11*Math.sin(t-.4))} L ${n(b[0])} ${n(b[1])} L ${n(b[0]-11*Math.cos(t+.4))} ${n(b[1]-11*Math.sin(t+.4))}" fill="none" stroke="${color}" stroke-width="2"/>`+(label?text(b[0]+dx,b[1]+dy,label):'')+'</g>';}
+ const wrap=(body,kind,label)=>`<div class="mechanics-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="${esc(label)}" data-mechanics-kind="${kind}">${body}</svg></div>`;
+ function incline(spec={}){
+  const angle=spec.angle||30,t=r(angle),u=P(Math.cos(t),-Math.sin(t)),normal=P(-Math.sin(t),-Math.cos(t)),foot=P(82,334),end=P(442,334-360*Math.tan(t)),surface=P(foot[0]+205*u[0],foot[1]+205*u[1]),c=P(surface[0]+21*normal[0],surface[1]+21*normal[1]);
+  let s=line(foot,end,{width:3})+line(foot,P(510,334),{color:'#9aabb8',width:1,dash:'5 4'});
+  for(let distance=10;distance<360/Math.cos(t)-5;distance+=16){const a=P(foot[0]+distance*u[0],foot[1]+distance*u[1]);s+=line(a,P(a[0]-7*normal[0]-4*u[0],a[1]-7*normal[1]-4*u[1]),{width:1,color:spec.rough?'#536879':'#c4ced6'});}
+  s+=`<path d="M ${foot[0]+48} ${foot[1]} A 48 48 0 0 0 ${n(foot[0]+48*Math.cos(t))} ${n(foot[1]-48*Math.sin(t))}" fill="none" stroke="#263b4d" stroke-width="1.5"/>`+text(foot[0]+74*Math.cos(t/2),foot[1]-74*Math.sin(t/2)+4,spec.angleLabel===undefined?angle+'°':spec.angleLabel);
+  s+=`<rect x="${n(c[0]-35)}" y="${n(c[1]-21)}" width="70" height="42" transform="rotate(${-angle} ${n(c[0])} ${n(c[1])})" fill="#fff" stroke="#263b4d" stroke-width="2"/>`;
+  if(spec.forces){
+   s+=arrow(c,P(c[0],c[1]+91),'mg',18,7)+arrow(c,P(c[0]+normal[0]*96,c[1]+normal[1]*96),'R',-8,-10);
+   if(spec.rough){const sign=spec.up?-1:1;s+=arrow(c,P(c[0]+sign*u[0]*98,c[1]+sign*u[1]*98),spec.limiting?'F = μR':'F',sign*12,sign>0?-9:18);}
+   if(spec.up)s+=arrow(c,P(c[0]+u[0]*110,c[1]+u[1]*110),'P',16,-10);
+   s+=`<circle cx="${n(c[0])}" cy="${n(c[1])}" r="3" fill="#263b4d"/>`+text(430,375,'Force diagram — forces not to scale');
+  }else{s+=text(c[0],c[1]+5,spec.labels===false?'':spec.mass?spec.mass+' kg':'m kg');if(spec.up)s+=arrow(P(c[0]+u[0]*43,c[1]+u[1]*43),P(c[0]+u[0]*126,c[1]+u[1]*126),'P',14,-10);s+=text(445,375,spec.labels===false?'':spec.rough?(spec.mu===undefined?'rough plane':'μ = '+spec.mu):'smooth plane');}
+  return wrap(s,'incline',`${spec.rough?'Rough':'Smooth'} inclined plane, block aligned with the slope${spec.forces?', with weight vertical, reaction normal to plane and friction opposing motion':''}`);
+ }
+ function support(x1,x2,y){let s=line(P(x1,y),P(x2,y),{width:3});for(let x=x1;x<x2;x+=15)s+=line(P(x,y),P(x+10,y-12),{width:1});return s;}
+ const pulley=(x,y,radius)=>`<circle cx="${x}" cy="${y}" r="${radius}" fill="white" stroke="#263b4d" stroke-width="2"/><circle cx="${x}" cy="${y}" r="4" fill="#263b4d"/>`;
+ const mass=(x,y,label)=>`<rect x="${x-32}" y="${y}" width="64" height="48" fill="white" stroke="#263b4d" stroke-width="2"/>`+text(x,y+29,label);
+ function hanging(spec={}){const x=300,y=100,R=35;let s=support(210,390,32)+line(P(x,32),P(x,y-R))+pulley(x,y,R);s+=`<path d="M ${x-R} 265 V ${y} A ${R} ${R} 0 0 1 ${x+R} ${y} V 305" fill="none" stroke="#263b4d" stroke-width="2"/>`+mass(x-R,265,spec.labels===false?'':'A')+mass(x+R,305,spec.labels===false?'':'B');if(spec.labels!==false)s+=text(300,375,'Light, inextensible string; smooth fixed pulley');return wrap(s,'fixed-pulley','Two hanging particles connected by a continuous string tangent to a smooth fixed pulley');}
+ function table(spec={}){let s=line(P(65,215),P(432,215),{width:3})+line(P(75,215),P(75,347))+line(P(430,215),P(430,347))+pulley(450,192,23)+line(P(430,215),P(450,192));s+=`<rect x="155" y="158" width="86" height="56" fill="white" stroke="#263b4d" stroke-width="2"/>`+`<path d="M 241 169 H 450 A 23 23 0 0 1 473 192 V 295" fill="none" stroke="#263b4d" stroke-width="2"/>`+mass(473,295,spec.labels===false?'':'B');if(spec.labels!==false)s+=text(198,193,'A')+text(250,375,'String horizontal on table; vertical beyond pulley');return wrap(s,'table-pulley','Block on a horizontal table connected over a smooth fixed pulley to a hanging particle; string tangent to the rim');}
+ function movable(spec={}){let s=support(200,440,32)+pulley(365,104,32)+line(P(365,32),P(365,72))+pulley(301,230,32);s+=`<path d="M 269 32 V 230 A 32 32 0 0 0 333 230 V 104 A 32 32 0 0 1 397 104 V 290" fill="none" stroke="#263b4d" stroke-width="2"/>`+line(P(301,262),P(301,303))+mass(301,303,spec.labels===false?'':'A')+mass(397,290,spec.labels===false?'':'B');if(spec.labels!==false)s+=text(430,84,'fixed')+text(214,233,'movable')+text(300,381,'One continuous string; two strands support the movable pulley');return wrap(s,'movable-pulley','One end fixed to the support, string passes beneath a movable pulley and over a fixed pulley to the free hanging mass');}
+ function attach(problem,spec){const setup=incline(spec),forces=incline({...spec,forces:true});return {...problem,equation:`<div class="mechanics-question">${setup}<div class="mechanics-prompt">${problem.equation}</div></div>`,steps:[{type:"diagram",text:forces},...problem.steps]};}
+ root.KaizenMechanicsDiagrams={incline,hanging,table,movable,attach};
+})(typeof window==='undefined'?globalThis:window);

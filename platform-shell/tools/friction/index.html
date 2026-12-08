@@ -30,7 +30,14 @@
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
-</head>
+<style>
+    .problem-list{grid-template-columns:minmax(0,1fr)!important}.problem-item{min-width:0;width:100%}
+    .mechanics-question{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:18px;align-items:center}
+    .mechanics-diagram{width:100%;min-width:0;background:white;padding:8px}
+    .mechanics-diagram svg{display:block;width:100%;height:auto;max-height:360px}
+    .mechanics-prompt{line-height:1.55}.problem-left,.equation{min-width:0;width:100%}.problem-left{flex:1}.solution-steps .mechanics-diagram{max-width:620px;margin:0 auto 14px}
+    @media(max-width:800px){.mechanics-question{grid-template-columns:1fr}}
+  </style></head>
 <body>
   <div class="teacher-tab" onclick="toggleSidebar()">TEACHER INSTRUCTIONS</div>
   <div class="sidebar-overlay" onclick="closeSidebar()"></div>
@@ -108,6 +115,7 @@
     </div>
   </div>
 
+  <script src="../_shared/mechanics-diagrams.js?v=exam-mechanics-1"></script>
   <script>
     let currentLevel = 1;
     let currentType = "select";
@@ -406,7 +414,7 @@
     function makeSlopeAboutToSlideDown() {
       const angle = choice([15, 20, 25, 30, 35, 40]);
       const mu = tan(angle);
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A block is just on the point of sliding down a rough plane inclined at ${angle}&deg; to the horizontal. Find the coefficient of friction.`,
         answer: `&mu; = ${fmt(mu)}`,
         steps: [
@@ -418,7 +426,7 @@
           calc(`&mu; = tan ${angle}&deg;`),
           answerLine(`&mu; = ${fmt(mu)}`)
         ]
-      };
+      }, {angle,rough:true,limiting:true});
     }
 
     function makeSlopeAccelerationDown() {
@@ -430,7 +438,7 @@
       const F = mu * R;
       const a = (down - F) / m;
       if (a <= 0) return makeSlopeAccelerationDown();
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A block of mass ${m} kg slides down a rough plane inclined at ${angle}&deg;. The coefficient of friction is ${mu}. Find its acceleration. Take g = ${g} ${unitAcceleration()}.`,
         answer: quantity(a, unitAcceleration()),
         steps: [
@@ -444,7 +452,7 @@
           calc(`a = ${frac(fmt(down - F), m)}`),
           answerLine(`a = ${quantity(a, unitAcceleration())}`)
         ]
-      };
+      }, {mass:m,angle,rough:true,mu});
     }
 
     function makeForceUpSlopeConstantSpeed() {
@@ -455,7 +463,7 @@
       const F = mu * R;
       const component = m * g * sin(angle);
       const P = component + F;
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A block of mass ${m} kg is pulled up a rough plane inclined at ${angle}&deg; at constant speed. The coefficient of friction is ${mu}. Find the pulling force parallel to the plane. Take g = ${g} ${unitAcceleration()}.`,
         answer: quantity(P, "N"),
         steps: [
@@ -468,13 +476,13 @@
           calc(`P = ${fmt(component)} + ${fmt(F)}`),
           answerLine(`P = ${quantity(P, "N")}`)
         ]
-      };
+      }, {mass:m,angle,rough:true,mu,up:true});
     }
 
     function makeSlopeLimitingAngle() {
       const mu = choice(coefficients);
       const angle = atan(mu);
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A block rests on a rough plane. The coefficient of friction is ${mu}. Find the greatest angle the plane can make with the horizontal before the block begins to slide.`,
         answer: `${fmt(angle, 1)}&deg;`,
         steps: [
@@ -485,7 +493,7 @@
           calc(`&theta; = tan<sup>-1</sup>(${mu})`),
           answerLine(`&theta; = ${fmt(angle, 1)}&deg;`)
         ]
-      };
+      }, {angle:30,angleLabel:'θ',rough:true,mu,limiting:true});
     }
 
     const generators = {

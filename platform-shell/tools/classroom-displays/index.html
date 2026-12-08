@@ -42,7 +42,7 @@
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
-</head>
+<style>.display-stage>.mechanics-diagram{width:100%;height:100%}.mechanics-diagram svg{width:100%;height:100%}</style></head>
 <body>
   <main class="app">
     <header class="topbar">
@@ -83,6 +83,7 @@
     </section>
   </main>
 
+  <script src="../_shared/mechanics-diagrams.js?v=exam-mechanics-1"></script>
   <script>
     const categories = {
       grids: {
@@ -330,12 +331,7 @@
     }
 
     function renderInclinedPlane() {
-      stage.innerHTML = fittedSvg(
-        '<path class="shape-line" d="M160 570 H900 L330 230 Z"/>' +
-        '<rect x="485" y="315" width="135" height="92" rx="6" fill="white" stroke="#1a365d" stroke-width="5" transform="rotate(-31 552.5 361)"/>' +
-        '<path class="shape-line" d="M330 230 L900 570"/>',
-        { scale: 0.84 }
-      );
+      stage.innerHTML = KaizenMechanicsDiagrams.incline({angle:30,rough:true,angleLabel:labelsVisible?'θ':'',labels:labelsVisible});
     }
 
     function renderProjectileTemplate() {
@@ -350,42 +346,15 @@
     }
 
     function renderPulleySystem() {
-      stage.innerHTML = fittedSvg(
-        '<path class="shape-line" d="M250 110 H790 M520 110 V185"/>' +
-        '<circle cx="520" cy="225" r="50" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<circle cx="520" cy="225" r="8" fill="#1a365d"/>' +
-        '<circle cx="520" cy="410" r="50" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<circle cx="520" cy="410" r="8" fill="#1a365d"/>' +
-        '<path class="shape-line" d="M470 225 V410 M570 225 V410 M570 225 H700 V520"/>' +
-        '<rect x="650" y="520" width="100" height="100" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<path class="shape-line" d="M520 460 V555"/>' +
-        '<rect x="470" y="555" width="100" height="90" fill="white" stroke="#1a365d" stroke-width="5"/>',
-        { scale: 0.82 }
-      );
+      stage.innerHTML = KaizenMechanicsDiagrams.movable({labels:labelsVisible});
     }
 
     function renderPulleyTable() {
-      stage.innerHTML = fittedSvg(
-        '<path class="shape-line" d="M170 360 H760 M170 360 V585 M760 360 V585"/>' +
-        '<rect x="285" y="255" width="150" height="95" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<circle cx="760" cy="300" r="55" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<circle cx="760" cy="300" r="8" fill="#1a365d"/>' +
-        '<path class="shape-line" d="M435 302 H760 M815 300 V505"/>' +
-        '<rect x="765" y="505" width="100" height="100" fill="white" stroke="#1a365d" stroke-width="5"/>',
-        { scale: 0.84 }
-      );
+      stage.innerHTML = KaizenMechanicsDiagrams.table({labels:labelsVisible});
     }
 
     function renderVerticalPulley() {
-      stage.innerHTML = fittedSvg(
-        '<path class="shape-line" d="M290 115 H750 M520 115 V190"/>' +
-        '<circle cx="520" cy="245" r="58" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<circle cx="520" cy="245" r="8" fill="#1a365d"/>' +
-        '<path class="shape-line" d="M462 245 V520 M578 245 V520"/>' +
-        '<rect x="412" y="520" width="100" height="100" fill="white" stroke="#1a365d" stroke-width="5"/>' +
-        '<rect x="528" y="520" width="100" height="100" fill="white" stroke="#1a365d" stroke-width="5"/>',
-        { scale: 0.82 }
-      );
+      stage.innerHTML = KaizenMechanicsDiagrams.hanging({labels:labelsVisible});
     }
 
     function earthLabel(text, x, y, anchor = "middle", size = 30) {

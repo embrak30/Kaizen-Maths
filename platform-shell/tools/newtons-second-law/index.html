@@ -30,7 +30,14 @@
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
-</head>
+<style>
+    .problem-list{grid-template-columns:minmax(0,1fr)!important}.problem-item{min-width:0;width:100%}
+    .mechanics-question{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:18px;align-items:center}
+    .mechanics-diagram{width:100%;min-width:0;background:white;padding:8px}
+    .mechanics-diagram svg{display:block;width:100%;height:auto;max-height:360px}
+    .mechanics-prompt{line-height:1.55}.problem-left,.equation{min-width:0;width:100%}.problem-left{flex:1}.solution-steps .mechanics-diagram{max-width:620px;margin:0 auto 14px}
+    @media(max-width:800px){.mechanics-question{grid-template-columns:1fr}}
+  </style></head>
 <body>
   <div class="teacher-tab" onclick="toggleSidebar()">TEACHER INSTRUCTIONS</div>
   <div class="sidebar-overlay" onclick="closeSidebar()"></div>
@@ -107,6 +114,7 @@
     </div>
   </div>
 
+  <script src="../_shared/mechanics-diagrams.js?v=exam-mechanics-1"></script>
   <script>
     let currentLevel = 1;
     let currentType = "select";
@@ -421,7 +429,7 @@
       const m = choice([2, 3, 4, 5, 6, 8, 10]);
       const angle = choice(angles);
       const a = g * sin(angle);
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A particle of mass ${m} kg slides down a smooth plane inclined at ${deg(angle)} to the horizontal. Find its acceleration. Take g = 9.8 m s<sup>-2</sup>.`,
         answer: quantity(a, unitAcceleration(), 2),
         steps: [
@@ -435,7 +443,7 @@
           calc(`a = 9.8 &times; sin ${deg(angle)} = ${fmt(a, 2)} ${unitAcceleration()}`),
           answerLine(`Acceleration = ${quantity(a, unitAcceleration(), 2)}.`)
         ]
-      };
+      }, {mass:m,angle,rough:false});
     }
 
     function makeInclinedPlaneFriction() {
@@ -446,7 +454,7 @@
       const reaction = m * g * cos(angle);
       const friction = mu * reaction;
       const a = (downComponent - friction) / m;
-      return {
+      return KaizenMechanicsDiagrams.attach({
         equation: `A particle of mass ${m} kg slides down a rough plane inclined at ${deg(angle)} to the horizontal. The coefficient of friction is ${mu}. Find its acceleration. Take g = 9.8 m s<sup>-2</sup>.`,
         answer: quantity(a, unitAcceleration(), 2),
         steps: [
@@ -463,7 +471,7 @@
           calc(`a = ${frac(fmt(downComponent - friction, 2), m)} = ${fmt(a, 2)} ${unitAcceleration()}`),
           answerLine(`Acceleration = ${quantity(a, unitAcceleration(), 2)}.`)
         ]
-      };
+      }, {mass:m,angle,rough:true,mu});
     }
 
     function generateProblem() {
