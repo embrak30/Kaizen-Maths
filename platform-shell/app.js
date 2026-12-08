@@ -1225,6 +1225,24 @@ const tools = [
     ]
   },
   {
+    slug: "three-dimensional-trigonometry",
+    title: "3D Trigonometry, Elevation and Depression",
+    category: "Geometry",
+    level: "GCSE / IGCSE / CSEC",
+    type: "Practice Generator",
+    access: "Free",
+    status: "Imported",
+    description: "Two large diagram questions per set: angles of elevation and depression, cuboid diagonals, angles with a plane or vertical edge, and multi-step observation problems with detailed worked solutions.",
+    tags: ["geometry", "trigonometry", "3D", "cuboid", "elevation", "depression", "right triangles", "multi-step", "diagrams"],
+    toolPath: "tools/three-dimensional-trigonometry/index.html?v=spatial-trig-1",
+    imported: true,
+    teacherNotes: [
+      "Elevation and depression are measured from horizontal lines. Parallel horizontals connect depression to elevation.",
+      "For cuboids, find the base diagonal first, then use the highlighted right triangle. Distinguish an angle with a plane from an angle with a vertical edge.",
+      "Multi-step practice includes observer eye height and two observation points. Use degree mode and round only final answers to two decimal places."
+    ]
+  },
+  {
     slug: "bearings",
     title: "Bearings",
     category: "Geometry",
@@ -2886,6 +2904,7 @@ const subjectToolGroups = {
     "pythagoras-theorem": "Trigonometry and Bearings",
     "pythagoras-proof": "Trigonometry and Bearings",
     "trigonometric-ratios": "Trigonometry and Bearings",
+    "three-dimensional-trigonometry": "Trigonometry and Bearings",
     "sine-cosine-rule": "Trigonometry and Bearings",
     "bearings": "Trigonometry and Bearings",
     "earth-geometry": "Trigonometry and Bearings",
