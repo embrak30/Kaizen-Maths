@@ -851,15 +851,15 @@ const tools = [
     type: "Practice Generator",
     access: "Free",
     status: "Imported",
-    description: "Generate practice for addition, subtraction, multiplication, and division from single-digit fluency through larger calculations and real-world contexts.",
+    description: "Practise whole-number calculations and varied word problems: all four operations, mixed sets, two- and three-step challenges, missing starting amounts and remainders in context.",
     tags: ["numbers", "addition", "subtraction", "multiplication", "division", "arithmetic", "word problems"],
-    toolPath: "tools/four-operations/index.html?v=four-operations-wordproblem-2",
+    toolPath: "tools/four-operations/index.html?v=whole-word-problems-1",
     imported: true,
     teacherNotes: [
       "Level 1 builds single-digit operation fluency and related multiplication or division facts.",
       "Level 2 moves into two-digit addition, subtraction, multiplication by a single digit, and division by a single digit.",
       "Level 3 focuses on larger multiplication and division with estimation and checking.",
-      "Level 4 applies operation choice to shopping, measurement, and everyday word problems."
+      "Level 4 offers focused and mixed whole-number word problems across all four operations. Level 5 adds two- and three-step problems, reverse reasoning and interpretation of remainders."
     ]
   },
   {

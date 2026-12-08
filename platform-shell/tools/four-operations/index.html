@@ -35,6 +35,18 @@
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
+<style>
+    .sidebar:not(.open){left:0!important;transform:translateX(-100%)}.sidebar.open{left:0!important;transform:none}
+    .tabs{flex-wrap:wrap}.tab{flex:1 1 160px}
+    .problem-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .problem-list>.problem-set-header{grid-column:1/-1;margin:0}
+    .problem-item{margin:0;min-width:0}.problem-header{flex-wrap:wrap;align-items:flex-start}
+    .word-problem{font-size:1.25em;line-height:1.55;font-family:var(--math-font,"Cambria Math",serif)}
+    .step{line-height:1.6;overflow-wrap:break-word}.problem-answer{margin:8px 0 0 45px;max-width:100%}
+    .type-dropdown{min-width:0;width:min(580px,100%);max-width:100%}.level-info{min-width:0;flex:1}
+    .problem-list:has(>.problem-item:only-of-type){grid-template-columns:minmax(0,1fr)}
+    @media(max-width:800px){.problem-list{grid-template-columns:1fr}.tab{flex-basis:30%;font-size:.9em;padding:12px 6px}.word-problem{font-size:1.15em}}
+  </style>
 </head>
 <body>
   <div class="teacher-tab" onclick="toggleSidebar()">TEACHER INSTRUCTIONS</div>
@@ -49,7 +61,7 @@
         <li><strong>Level 1:</strong> Single-digit facts and related division facts.</li>
         <li><strong>Level 2:</strong> Two-digit operations and standard written methods.</li>
         <li><strong>Level 3:</strong> Larger multiplication and division with estimation and checking.</li>
-        <li><strong>Level 4:</strong> Shopping, measurement, and everyday word problems.</li>
+        <li><strong>Level 4:</strong> Addition, subtraction, multiplication and division word problems, with mixed practice.</li><li><strong>Level 5:</strong> Two- and three-step problems, missing starting amounts and remainders in context.</li>
       </ul>
       <h3>Teaching Focus</h3>
       <ul>
@@ -71,6 +83,7 @@
       <button class="tab" onclick="switchLevel(2)">Level 2: Two Digits</button>
       <button class="tab" onclick="switchLevel(3)">Level 3: Large Numbers</button>
       <button class="tab" onclick="switchLevel(4)">Level 4: Real-World Problems</button>
+    <button class="tab" onclick="switchLevel(5)">Level 5: Multi-Step</button>
     </div>
     <div class="controls">
       <div class="level-info">
@@ -112,15 +125,18 @@
     </div>
   </div>
 
+  <script src="model.js?v=whole-word-problems-1"></script>
   <script>
     let currentLevel=1,currentType='select',timerInterval=null,timeRemaining=0,timerActive=false,problems=[],answersVisible=false,stepsVisible=false;
     const levelConfigs={
       1:{title:'Level 1: Single Digits',description:'Basic operations with single digit numbers',types:['add_subtract_single','multiply_single','divide_single']},
       2:{title:'Level 2: Two Digits',description:'Operations with two-digit numbers',types:['add_subtract_double','multiply_double_single','divide_double_single']},
       3:{title:'Level 3: Large Numbers',description:'Multiplication and division with large numbers',types:['multiply_large','divide_large','mixed_large']},
-      4:{title:'Level 4: Real-World Problems',description:'Applied mathematics in everyday contexts',types:['shopping_problems','measurement_problems','real_world_scenarios']}
+      4:{title:'Level 4: Whole-Number Word Problems',description:'Choose an operation: totals, differences, equal groups, sharing and mixed practice',types:['word_addition','word_subtraction','word_multiplication','word_division','word_mixed']},
+      5:{title:'Level 5: Multi-Step Challenges',description:'Plan each step: two-step, three-step, missing amounts and meaningful remainders',types:['two_step','three_step','reverse_problems','remainder_problems','multi_step_mixed']}
     };
     const typeDisplayNames={
+      word_addition:'Addition word problems',word_subtraction:'Subtraction word problems',word_multiplication:'Multiplication word problems',word_division:'Division word problems',word_mixed:'Mixed word problems — all four operations',two_step:'Two-step problems',three_step:'Three-step problems',reverse_problems:'Find the missing starting amount',remainder_problems:'Interpret a remainder',multi_step_mixed:'Mixed multi-step challenges',
       add_subtract_single:'Addition and subtraction of single digits',
       multiply_single:'Multiplication of single digits',
       divide_single:'Division of single digits',
@@ -180,33 +196,9 @@
       const isMult=Math.random()<.5;if(isMult){const a=random(234,9999),b=random(23,87),res=a*b,ones=b%10,tens=Math.floor(b/10)*10;return {badge:'multiplication',calculation:`${numWrap(a)} ${opWrap('×')} ${numWrap(b)}`,answer:addCommas(res),steps:['Step 1: Identify the operation','This is a multiplication problem.','Step 2: Estimate first',`Roughly ${Math.round(a/100)*100} × ${Math.round(b/10)*10}`,'Step 3: Break down the multiplier',`${b} = ${tens} + ${ones}`,'Step 4: Multiply by each part',`${addCommas(a)} × ${tens} = ${addCommas(a*tens)}`,`${addCommas(a)} × ${ones} = ${addCommas(a*ones)}`,'Step 5: Add the partial products',`${addCommas(a*tens)} + ${addCommas(a*ones)} = ${addCommas(res)}`,equation(`${addCommas(a)} × ${b} = ${addCommas(res)}`)]}}else{const b=random(15,89),res=random(345,8765),a=b*res;return {badge:'division',calculation:`${numWrap(a)} ${opWrap('÷')} ${numWrap(b)}`,answer:addCommas(res),steps:['Step 1: Identify the operation','This is a division problem.','Step 2: Estimate first',`Roughly ${Math.round(a/1000)*1000} ÷ ${Math.round(b/10)*10}`,'Step 3: Check the inverse multiplication',`${addCommas(res)} × ${b} = ${addCommas(a)}`,'Step 4: Write the quotient',equation(`${addCommas(a)} ÷ ${b} = ${addCommas(res)}`)]}}
     }
 
-    function makeWordProblem(type){
-      const names=['Emma','Jake','Lily','Ben','Maya','Alex','Sophie','Ryan','Zoe','Oliver'], name=names[random(0,names.length-1)];
-      if(type==='shopping_problems'){
-        const kind=random(1,3);
-        if(kind===1){const price=random(3,15),qty=random(4,12),ans=price*qty;return {badge:'shopping',wordProblem:`A shop sells apples for £${price} per bag. If you buy ${qty} bags, how much will it cost?`,answer:`£${ans}`,steps:['Step 1: Identify the operation','Cost per bag × number of bags = total cost','Step 2: Substitute the values',`£${price} × ${qty}`,'Step 3: Calculate',equation(`£${price} × ${qty} = £${ans}`)]}}
-        if(kind===2){const price=random(4,18),items=random(5,25),total=price*items;return {badge:'shopping',wordProblem:`${name} has £${total} to spend. If each item costs £${price}, how many items can be bought?`,answer:`${items} items`,steps:['Step 1: Identify the operation','Total money ÷ cost per item = number of items','Step 2: Substitute the values',`£${total} ÷ £${price}`,'Step 3: Calculate',equation(`£${total} ÷ £${price} = ${items} items`)]}}
-        const a=random(25,85),b=random(15,65),ans=a+b;return {badge:'shopping',wordProblem:`A family spends £${a} on groceries and £${b} on clothes. What is their total spending?`,answer:`£${ans}`,steps:['Step 1: Identify the operation','Groceries + clothes = total spending','Step 2: Calculate',equation(`£${a} + £${b} = £${ans}`)]};
-      }
-      if(type==='measurement_problems'){
-        const kind=random(1,3);
-        if(kind===1){const l=random(8,25),w=random(6,18),ans=l*w;return {badge:'measurement',wordProblem:`A rectangular garden is ${l}m long and ${w}m wide. What is the area?`,answer:`${ans}m²`,steps:['Step 1: Choose the formula','Rectangle area = length × width','Step 2: Substitute the values',`${l} × ${w}`,'Step 3: Calculate',equation(`${l} × ${w} = ${ans}m²`)]}}
-        if(kind===2){const h=random(3,8),speed=random(45,85),dist=h*speed;return {badge:'measurement',wordProblem:`A journey takes ${h} hours and covers ${dist}km. What is the average speed per hour?`,answer:`${speed}km/h`,steps:['Step 1: Choose the operation','Average speed = distance ÷ time','Step 2: Substitute the values',`${dist} ÷ ${h}`,'Step 3: Calculate',equation(`${dist} ÷ ${h} = ${speed}km/h`)]}}
-        const people=random(4,8),per=random(25,75),flour=people*per,newPeople=random(6,16),ans=per*newPeople;return {badge:'measurement',wordProblem:`A recipe serves ${people} people and needs ${flour}g of flour. How much flour for ${newPeople} people?`,answer:`${ans}g`,steps:['Step 1: Find flour per person',`${flour}g ÷ ${people} = ${per}g per person`,'Step 2: Scale up to the new number of people',`${per}g × ${newPeople}`,equation(`${per} × ${newPeople} = ${ans}g`)]};
-      }
-      const scenarios=[
-        () => {const c=random(4,12),s=random(18,32),ans=c*s;return {q:`A school has ${c} classes with ${s} students each. How many students in total?`,a:`${ans} students`,work:`${c} × ${s} = ${ans} students`,op:'multiplication'}},
-        () => {const rows=random(6,14),per=random(12,28),occ=random(20,80),total=rows*per,ans=total-occ;return {q:`A car park has ${rows} rows with ${per} spaces per row. If ${occ} spaces are occupied, how many are free?`,a:`${ans} spaces`,work:`${total} - ${occ} = ${ans} spaces`,op:'subtraction'}},
-        () => {const packs=random(6,15),need=packs*random(8,30),ans=need/packs;return {q:`A builder needs ${need} bricks. They come in packs of ${packs}. How many packs are needed?`,a:`${ans} packs`,work:`${need} ÷ ${packs} = ${ans} packs`,op:'division'}},
-        () => {const daily=random(2,9),days=random(7,30),ans=daily*days;return {q:`${name} completes ${daily} puzzles each day for ${days} days. How many puzzles is that?`,a:`${ans} puzzles`,work:`${daily} × ${days} = ${ans} puzzles`,op:'multiplication'}}
-      ];
-      const s=scenarios[random(0,scenarios.length-1)]();
-      return {badge:'real-world',wordProblem:s.q,answer:s.a,steps:['Step 1: Identify the operation needed',`This is a ${s.op} problem.`,'Step 2: Set up the calculation',s.work.split('=')[0].trim(),'Step 3: Evaluate',equation(s.work)]};
-    }
-
     function generateProblem(){
       const config=levelConfigs[currentLevel];let types=config.types;if(currentType!=='all'&&currentType!=='select')types=[currentType];const type=types[Math.floor(Math.random()*types.length)];
-      const problem=(type.includes('problems')||type==='real_world_scenarios')?makeWordProblem(type):makeArithmetic(type);
+      const problem=KaizenWholeNumberProblems.generate(type)||makeArithmetic(type);
       problem.question=problem.wordProblem||problem.calculation||'';
       return problem;
     }
@@ -215,10 +207,7 @@
       currentLevel=level;currentType='select';document.querySelectorAll('.tab').forEach((tab,index)=>tab.classList.toggle('active',index+1===level));
       const config=levelConfigs[level];document.getElementById('level-title').textContent=config.title;document.getElementById('level-description').textContent=config.description;
       const dropdown=document.getElementById('type-dropdown');document.getElementById('dropdown-container').classList.add('visible');
-      if(level===1){dropdown.innerHTML='<option value="select">Select Problem Type</option><option value="add_subtract_single">Type 1: Addition and subtraction of single digits</option><option value="multiply_single">Type 2: Multiplication of single digits</option><option value="divide_single">Type 3: Division of single digits</option>'}
-      else if(level===2){dropdown.innerHTML='<option value="select">Select Problem Type</option><option value="add_subtract_double">Type 1: Addition and subtraction of two-digit numbers</option><option value="multiply_double_single">Type 2: Multiplication of two-digit by single digit</option><option value="divide_double_single">Type 3: Division of two-digit by single digit</option>'}
-      else if(level===3){dropdown.innerHTML='<option value="select">Select Problem Type</option><option value="multiply_large">Type 1: Multiplication of large numbers by two-digit numbers</option><option value="divide_large">Type 2: Division of large numbers by two-digit numbers</option><option value="mixed_large">Type 3: Mixed multiplication and division problems</option>'}
-      else{dropdown.innerHTML='<option value="select">Select Problem Type</option><option value="shopping_problems">Type 1: Shopping and money problems</option><option value="measurement_problems">Type 2: Time and measurement problems</option><option value="real_world_scenarios">Type 3: Everyday scenarios</option>'}
+      dropdown.innerHTML='<option value="select">Select Problem Type</option>'+config.types.map(type=>`<option value="${type}">${typeDisplayNames[type]}</option>`).join('');
       dropdown.value='select';showBlankPage();
     }
     function typeChanged(){currentType=document.getElementById('type-dropdown').value;if(currentType==='select')showBlankPage();else generateNewSet()}
@@ -226,7 +215,7 @@
     function generateNewSet(){if(currentType==='select'){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;for(let i=0;i<5;i++)problems.push(generateProblem());renderProblems()}
     function renderProblems(){
       const container=document.getElementById('problem-list');container.innerHTML='';if(!problems.length)return;
-      const names={addition:'Addition Problems',subtraction:'Subtraction Problems',multiplication:'Multiplication Problems',division:'Division Problems',shopping:'Shopping & Money Problems',measurement:'Measurement Problems','real-world':'Real-World Problems'};
+      const names={addition:'Addition Problems',subtraction:'Subtraction Problems',multiplication:'Multiplication Problems',division:'Division Problems',shopping:'Shopping & Money Problems',measurement:'Measurement Problems','real-world':'Real-World Problems',word:currentLevel===5?'Multi-Step Word Problems':'Whole-Number Word Problems'};
       const header=document.createElement('div');header.className=`problem-set-header ${problems[0].badge}`;header.textContent=names[problems[0].badge]||'Mathematics Problems';container.appendChild(header);
       problems.forEach((problem,index)=>{
         const li=document.createElement('li');li.className='problem-item';
