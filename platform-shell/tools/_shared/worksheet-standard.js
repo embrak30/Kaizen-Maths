@@ -1026,6 +1026,8 @@
     }
 
     function defaultMixedPracticeCount() {
+      const configured = Number(document.documentElement.dataset.kaizenPracticeCount);
+      if (Number.isInteger(configured) && configured >= 1 && configured <= 10) return configured;
       const source = String(originalGenerateNewSet || '');
       const match = source.match(/i\s*<\s*(\d+)/);
       const count = Number(match?.[1]);
@@ -1036,7 +1038,9 @@
       const generator = getGenerator();
       const level = currentLevelValue();
       const requestedMixedType = readBinding('currentType', MIXED_TYPE_ID);
-      const mixedProblems = generateMixedRawProblems(generator, level, count, requestedMixedType);
+      let mixedProblems = generateMixedRawProblems(generator, level, count, requestedMixedType);
+      const diagramCount = Number(document.documentElement.dataset.kaizenDiagramCount);
+      if (Number.isInteger(diagramCount) && diagramCount > 0 && mixedProblems.some(p => /<svg\b/i.test(p.question || p.equation || p.diagram || ''))) mixedProblems = mixedProblems.slice(0, diagramCount);
       if (!mixedProblems.length) return false;
 
       writeBinding('currentType', requestedMixedType);

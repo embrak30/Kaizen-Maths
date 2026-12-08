@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -544,6 +544,7 @@
       const used = new Set();
       problems = [];
       for (let i = 0; i < defaultCountForType(); i += 1) problems.push(generateUniqueProblem(used));
+      if (problems.some(p => /<svg\b/i.test(p.equation || p.question || ""))) problems = problems.slice(0, 2);
       renderProblems();
     }
 
@@ -654,7 +655,7 @@
 
     switchLevel(1);
   </script>
-  <script src="../_shared/worksheet-standard.js?v=pupil-graphs-2"></script>
+  <script src="../_shared/worksheet-standard.js?v=mechanics-diagram-count-1"></script>
   <script src="../_shared/classroom-standard.js?v=classroom-standard-3"></script>
 </body>
 </html>

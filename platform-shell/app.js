@@ -1695,7 +1695,7 @@ const tools = [
     status: "Imported",
     description: "Generate mechanics practice on F = ma, resultant force, acceleration, weight, friction, tension, connected particles, lifts, and inclined planes.",
     tags: ["mechanics", "forces", "Newton's second law", "F = ma", "resultant force", "mass", "acceleration", "weight", "friction", "tension", "connected particles", "inclined planes"],
-    toolPath: "tools/newtons-second-law/index.html?v=exam-mechanics-1",
+    toolPath: "tools/newtons-second-law/index.html?v=mechanics-diagram-count-1",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on direct use of F = ma, including resultant force, acceleration, mass, and weight.",
@@ -1714,7 +1714,7 @@ const tools = [
     status: "Imported",
     description: "Generate mechanics practice on friction, normal reaction, coefficient of friction, limiting equilibrium, rough horizontal motion, pulling at an angle, and rough inclined planes.",
     tags: ["mechanics", "friction", "rough surfaces", "coefficient of friction", "limiting friction", "normal reaction", "inclined planes", "rough planes", "Newton's second law", "work-energy"],
-    toolPath: "tools/friction/index.html?v=exam-mechanics-1",
+    toolPath: "tools/friction/index.html?v=mechanics-diagram-count-1",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on normal reaction, limiting friction, coefficient of friction, static friction, and angle of friction.",
