@@ -644,6 +644,11 @@
   }
 
   function generateMixedRawProblems(generator, level, count, restoreType = MIXED_TYPE_ID) {
+    const customMixed = readBinding('generateMixedPractice', null);
+    if (typeof customMixed === 'function') {
+      const customProblems = customMixed(count);
+      if (Array.isArray(customProblems) && customProblems.length === count) return customProblems;
+    }
     const typePool = mixedSourceTypesForLevel(level);
     const problems = [];
     if (!generator || typePool.length < 2) return problems;

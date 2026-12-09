@@ -844,6 +844,24 @@ const tools = [
     ]
   },
   {
+    slug: "missing-number-boxes",
+    title: "Missing Number Boxes",
+    category: "Numbers",
+    level: "Primary / KS2 / KS3",
+    type: "Practice Generator",
+    access: "Free",
+    status: "Imported",
+    description: "Find the missing number in addition, subtraction, multiplication and division statements. Choose the box position, practise whole numbers, decimals or fractions, and download 50- or 100-question papers with writable boxes and answer keys.",
+    tags: ["numbers", "missing numbers", "boxes", "inverse operations", "addition", "subtraction", "multiplication", "division", "decimals", "fractions", "starter", "quiz"],
+    toolPath: "tools/missing-number-boxes/index.html?v=missing-boxes-1",
+    imported: true,
+    teacherNotes: [
+      "Choose the operation and whether the first number, second number or result is missing. Mixed practice includes all four operations.",
+      "Five levels cover whole numbers to 20, 100 and 1,000, followed by exact decimal and fraction calculations.",
+      "Use five questions as a classroom starter or one example for modelling. Download longer practice papers with 20, 50 or 100 questions and an optional separate answer key."
+    ]
+  },
+  {
     slug: "four-operations",
     title: "Addition, Subtraction, Multiplication and Division",
     category: "Numbers",
@@ -2875,6 +2893,7 @@ const algebraGroupOrder = [
 const subjectToolGroups = {
   Numbers: {
     "four-operations": "Number Fluency and Operations",
+    "missing-number-boxes": "Number Fluency and Operations",
     "order-of-operations": "Number Fluency and Operations",
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
