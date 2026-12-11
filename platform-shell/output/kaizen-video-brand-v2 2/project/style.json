@@ -1,0 +1,98 @@
+{
+  "title": "Kaizen Maths reusable video opening and closing",
+  "style": "Swiss precision with Kaizen purple and teal, genuine classroom screenshots and deliberate readable holds",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "voice": false,
+  "palette": {
+    "ink": "#192235",
+    "paper": "#f6f7fb",
+    "purple": "#6f4cc3",
+    "teal": "#13b8b5"
+  },
+  "fonts": {
+    "regular": "Arial",
+    "bold": "Arial Bold"
+  },
+  "type_scale": {
+    "headline": 78,
+    "brand": 104,
+    "url": 46,
+    "support": 25
+  },
+  "motion": {
+    "easing": "cubic ease out",
+    "screenshot_zoom": "1.8 percent per second",
+    "cuts": "clean meaning-led cuts",
+    "brand_reveal": 0.7
+  },
+  "opening_beats": [
+    {
+      "start": 0,
+      "end": 2,
+      "visual": "Kaizen Maths, Explore. Teach. Practise., www.kaizenmaths.com"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "visual": "Fraction Snap original and combined"
+    },
+    {
+      "start": 4,
+      "end": 5.5,
+      "visual": "Pythagoras"
+    },
+    {
+      "start": 5.5,
+      "end": 7,
+      "visual": "Circle area"
+    },
+    {
+      "start": 7,
+      "end": 9,
+      "visual": "Dodecahedron solid then net"
+    },
+    {
+      "start": 9,
+      "end": 10.5,
+      "visual": "Counting stars"
+    },
+    {
+      "start": 10.5,
+      "end": 12,
+      "visual": "Unit circle and graphs"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "visual": "Question sheet and worked solutions"
+    },
+    {
+      "start": 14,
+      "end": 16,
+      "visual": "Matching brand and website"
+    }
+  ],
+  "closing": {
+    "duration": 3,
+    "visual": "Matching brand and URL",
+    "audio": "Original resolving version of the opening theme"
+  },
+  "exclusions": [
+    "No avatar",
+    "No voice",
+    "No stock product mockups",
+    "No personal or admin account details in final crops",
+    "No fabricated tool interfaces"
+  ],
+  "audio": {
+    "original": true,
+    "method": "Original upbeat D-major plucked synth, syncopated chords, bass, kick, clap and hi-hats; all synthesized in Python",
+    "tempo": 120,
+    "samples": "None; all synthesized in render.py"
+  },
+  "version": 2
+}

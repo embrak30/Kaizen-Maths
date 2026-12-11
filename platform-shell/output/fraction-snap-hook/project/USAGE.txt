@@ -1,0 +1,19 @@
+FRACTION SNAP — MATHEMATICAL HOOK
+
+A six-second cold open to use BEFORE the Kaizen branded opening.
+Sequence: mathematical hook -> Kaizen opening -> Fraction Snap teaching video -> Kaizen closing.
+
+On-screen problem: 3/4 + 5/8, typeset as stacked fractions.
+Question: Why a common denominator?
+Prompt: Watch what happens to the pieces.
+
+The answer is deliberately left for the tutorial. This hook is specific to Fraction Snap; use a different mathematical question for each new tutorial. The branded opening and closing stay reusable.
+
+Visuals: original live-site Fraction Snap screenshot captured 11 December 2026, from https://www.kaizenmaths.com/#/classroom/fraction-snap . Same-sized whole bars are preserved; no fabricated interface. See the sibling kaizen-video-brand-v2/captures/fraction-original.jpg.
+Sound: original programmatically synthesized upbeat instrumental from the matching ident. No voice, samples or external music licence needed.
+Output: 1920x1080, 30fps, H.264/AAC MP4, 6 seconds.
+
+Rebuild with Python 3.9+ and pillow, numpy, imageio-ffmpeg:
+python project/render-hook.py
+The sibling kaizen-video-brand-v2 project must remain available.
+The existing opening and closing videos have not been modified.

@@ -1,0 +1,14 @@
+[
+  {
+    "file": "kaizen-maths-opening.mp4",
+    "duration": 16,
+    "frames": 480,
+    "audio_peak": 0.83
+  },
+  {
+    "file": "kaizen-maths-closing.mp4",
+    "duration": 3,
+    "frames": 90,
+    "audio_peak": 0.83
+  }
+]

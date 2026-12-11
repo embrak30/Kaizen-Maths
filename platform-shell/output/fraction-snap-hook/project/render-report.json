@@ -1,0 +1,12 @@
+{
+  "duration": 6,
+  "fps": 30,
+  "frames": 180,
+  "size": [
+    1920,
+    1080
+  ],
+  "voice": false,
+  "audio_peak": 0.83,
+  "decode": "passed"
+}
