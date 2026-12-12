@@ -1,6 +1,6 @@
 """Grade 4 Number pilot: structured books assembled from reviewed Kaizen topic packs."""
 from pathlib import Path
-import sys,json,io,hashlib,shutil
+import sys,json,io,hashlib,shutil,importlib.util
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'scripts'))
 import practice_pack_style as style
 from reportlab.pdfgen import canvas
@@ -48,29 +48,10 @@ def heading(c,title,kicker,page,teacher):
  para(c,title,L,H-73,size=25,bold=True);footer(c,page,teacher);return H-122
 
 def cover(c,teacher):
- c.setFillColor(HexColor(TEAL));c.rect(0,H-12,W,12,fill=1,stroke=0)
- c.setFillColor(HexColor(PALE));c.rect(0,H-450,W,438,fill=1,stroke=0)
- text(c,'KAIZEN MATHEMATICS',L,H-55,12,True,TEAL)
- text(c,'GRADE 4',L,H-105,14,True,MUTED)
- text(c,'Number',L,H-165,49,True)
- text(c,'Teacher Edition' if teacher else 'Practice Workbook',L,H-205,27,True,TEAL)
- text(c,'PILOT EDITION 1',L,H-240,11,True,MUTED)
- para(c,'Eight topics. Eighty questions.<br/>Small sections, clear working and mathematical reasoning.',L,H-272,size=16)
- # Exact equal partitions, with straight edges: a mathematical motif, not decoration inside questions.
- x=L;y=H-415;cell=WIDTH/8
- for i in range(8):
-  c.setFillColor(HexColor(TEAL if i<3 else '#ffffff'));c.setStrokeColor(HexColor('#163f42'));c.rect(x+i*cell,y,cell,38,fill=1,stroke=1)
- text(c,'Number skills  /  Fractions  /  Decimals and money',L,y-24,12,True,TEAL)
- y=H-492
- if teacher:
-  y=para(c,'Includes the student questions, quick answers, worked solutions and suggested marks.',L,y,size=15)
-  y=para(c,'Use this pilot to review the sequence, level of challenge and space for working before wider school use.',L,y-24,size=13)
- else:
-  text(c,'Name',L,y,12,True);c.setStrokeColor(HexColor(LINE));c.line(L+58,y-3,W-L,y-3)
-  text(c,'Class',L,y-44,12,True);c.line(L+58,y-47,W-L,y-47)
-  para(c,'Work through one topic at a time. Show how you know, and ask for help when you need it.',L,y-82,size=15)
- para(c,'Selected Grade 4 Number practice. This is not a complete Grade 4 course or an official assessment paper.',L,112,size=11,color=MUTED)
- footer(c,1,teacher);c.showPage()
+ spec_cover=importlib.util.spec_from_file_location('kaizen_workbook_covers',ROOT/'scripts/workbooks/workbook_covers.py')
+ shared=importlib.util.module_from_spec(spec_cover);spec_cover.loader.exec_module(shared)
+ shared.draw_cover(c,'grade-4-number',teacher)
+ c.showPage()
 
 def contents(c,teacher,locations):
  y=heading(c,'Your route through Number' if not teacher else 'Contents & page guide','Eight topics | Ten questions per topic',2,teacher)
@@ -147,12 +128,13 @@ def build(teacher):
  writer.add_outline_item('Cover',0);writer.add_outline_item('Contents',1)
  if teacher:writer.add_outline_item('Teaching & review notes',2)
  for role in (['student','teacher'] if teacher else ['student']):
-  parent=writer.add_outline_item('Topic Practice' if role=='student' else 'Answers & worked solutions',len(writer.pages))
+  parent=None;block_start=len(writer.pages)
   for i,p in enumerate(packs,1):
    file=ROOT/p[role];r=PdfReader(file);start=len(writer.pages)+1
    assert start==locations[i-1]['questions' if role=='student' else 'solutions']
-   writer.add_outline_item(f'{i:02} '+p['bookTitle'],start-1,parent=parent)
    for page in r.pages:writer.add_page(overlay(page,len(writer.pages)+1,teacher,i))
+   if parent is None:parent=writer.add_outline_item('Topic Practice' if role=='student' else 'Answers & worked solutions',block_start)
+   writer.add_outline_item(f'{i:02} '+p['bookTitle'],start-1,parent=parent)
    sources.append({'id':p['id'],'role':role,'path':p[role],'pages':len(r.pages),'startPage':start,'sha256':hashlib.sha256(file.read_bytes()).hexdigest()})
  if not teacher:
   end=TMP/'reflection.pdf';c=canvas.Canvas(str(end),pagesize=(W,H),invariant=1);reflection(c);c.save();writer.append_pages_from_reader(PdfReader(end));writer.add_outline_item('My review',18)

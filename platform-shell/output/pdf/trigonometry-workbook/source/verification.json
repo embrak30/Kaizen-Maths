@@ -9,5 +9,7 @@
   "visual_review": "All 100 pages reviewed; revised 3D diagrams re-rendered and inspected at higher resolution.",
   "text_verification": "All prompts and teacher solution descriptions present on their matching pages.",
   "formula_rendering": "450 dpi mathematical typesetting with stacked fractions and radical bars.",
-  "deployment_assets_match": true
+  "deployment_assets_match": true,
+  "cover_design": "Classroom workbook collection, revision 2",
+  "cover_refresh": "Only page 1 replaced; interior page streams and text preserved."
 }

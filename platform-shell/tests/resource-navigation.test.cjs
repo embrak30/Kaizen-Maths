@@ -30,9 +30,27 @@ go('#/collections/geometry');assert(doc.querySelector('.sidebar [href="#/teachin
 go('#/worksheet-generator');assert(doc.querySelector('.sidebar .resource-nav [href="#/worksheet-generator"]').classList.contains('active'));
 for(const file of ['pricing/index.html','our-story/index.html','guides/make-a-worksheet/index.html']){const staticDoc=new JSDOM(fs.readFileSync(root+'/'+file,'utf8')).window.document;assert.equal(staticDoc.querySelectorAll('.resource-nav').length,2);assert.equal(staticDoc.querySelectorAll('.resource-nav a[href="#/collections/visual-proofs"]').length,2);}
 
-go('#/workbooks');assert.equal(doc.querySelector('h1').textContent,'Workbooks');assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));assert.equal(doc.querySelectorAll('.reusable-card-downloads a').length,12);for(const a of doc.querySelectorAll('.reusable-card-downloads a')){assert(a.hasAttribute('download'));assert(fs.statSync(path.join(root,a.getAttribute('href'))).size>1000);}assert(fs.existsSync(path.join(root,doc.querySelector('.reusable-card-preview img').getAttribute('src'))));
-
-assert(doc.querySelector('#trigonometry .reusable-card-downloads a[href="assets/workbooks/trigonometry-student.pdf"]'));assert(doc.querySelector('#trigonometry a[href="#/tools/three-dimensional-trigonometry"]'));assert(fs.existsSync(path.join(root,doc.querySelector('#trigonometry img').getAttribute('src'))));
-assert(doc.querySelector('#transformations .reusable-card-downloads a[href="assets/workbooks/transformations-student.pdf"]'));assert(doc.querySelector('#transformations a[href="#/tools/transformations"]'));assert(fs.existsSync(path.join(root,doc.querySelector('#transformations img').getAttribute('src'))));
-assert(doc.querySelector('#algebra .reusable-card-downloads a[href="assets/workbooks/algebra-student.pdf"]'));assert(doc.querySelector('#algebra a[href="#/tools/algebraic-fractions"]'));assert(fs.existsSync(path.join(root,doc.querySelector('#algebra img').getAttribute('src'))));
-dom.window.close();console.log('PASS: resource destinations, 26-link visual directory, reciprocal tool links, desktop/mobile parity, public-page navigation, search, active navigation and shared sidebar.');
+go('#/workbooks');
+assert.equal(doc.querySelector('h1').textContent,'Workbooks');
+assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));
+assert.equal(doc.querySelectorAll('.workbook-card').length,5);
+assert.equal(doc.querySelectorAll('.workbook-cover img').length,5);
+assert.equal(doc.querySelectorAll('.workbook-details[open]').length,0);
+assert.equal(doc.querySelectorAll('.workbook-downloads a').length,15);
+for(const link of doc.querySelectorAll('.workbook-downloads a')) {
+  assert(link.hasAttribute('download'));
+  assert(fs.statSync(path.join(root,link.getAttribute('href').split('?')[0])).size>1000);
+}
+for(const img of doc.querySelectorAll('.workbook-cover img')) {
+  assert(fs.statSync(path.join(root,img.getAttribute('src').split('?')[0])).size>1000);
+}
+for(const id of ['angles','trigonometry','transformations','algebra','grade-4-number']) {
+  assert.equal(doc.querySelectorAll(`#${id} .workbook-downloads a`).length,3);
+  assert(doc.querySelector(`#${id} .workbook-details summary`));
+}
+assert(doc.querySelector('#trigonometry a[href="#/tools/three-dimensional-trigonometry"]'));
+assert(doc.querySelector('#transformations a[href="#/tools/transformations"]'));
+assert(doc.querySelector('#algebra a[href="#/tools/algebraic-fractions"]'));
+assert(doc.querySelector('#grade-4-number').textContent.includes('Pilot'));
+assert(doc.querySelector('#grade-4-number').textContent.includes('19 pages'));
+dom.window.close();console.log('PASS: resource navigation, shared sidebar, five-workbook gallery, downloadable assets, collapsed topic details and reciprocal tool links.');

@@ -157,28 +157,10 @@ def checklist(c,y):
  for x,label in [(32,'Independent'),(194,'Needed a reminder'),(390,'Need help')]:
   box(c,x,y-2,9,9);text(c,x+15,y,label,9.2)
 def cover(c,teacher):
- c.setFillColor(TEAL);c.rect(0,H-238,W,238,fill=1,stroke=0)
- text(c,40,H-51,'KAIZEN MATHEMATICS',12,True,white)
- text(c,40,H-121,'ANGLES',54,True,white)
- text(c,42,H-161,'From Facts to Reasoning',25,True,white,True)
- text(c,42,H-205,'EXPANDED EDITION  |  '+('TEACHER SOLUTIONS' if teacher else 'STUDENT WORKBOOK'),10,True,white)
- # Decorative geometry, rather than a sample question, gives the cover its own identity.
- centre=(W/2,410);vertices=[C.polar(22.5+j*45,134,centre) for j in range(8)]
- for j in range(8):
-  path=c.beginPath();path.moveTo(*centre);path.lineTo(*vertices[j]);path.lineTo(*vertices[(j+1)%8]);path.close()
-  c.setFillColor(HexColor(['#e4f0ef','#f0ebf6','#fff1d9','#f4f7f8'][j%4]));c.drawPath(path,fill=1,stroke=0)
- for j in range(8):C.seg(c,vertices[j],vertices[(j+1)%8],1.7,TEAL)
- for j,k in [(0,3),(0,5),(2,6)]:C.seg(c,vertices[j],vertices[k],1.2,PURPLE)
- for v in vertices:c.setFillColor(TEAL);c.circle(*v,2.5,fill=1,stroke=0)
- text(c,75,261,'ANGLE FACTS  /  CONNECTIONS  /  INDEPENDENT THINKING',9,True,PURPLE)
- text(c,40,232,'Notice. Connect. Justify.',19,True,TEAL)
- wrap(c,'101 practice tasks. Worked examples. Self-assessment checkouts.',40,202,W-80,12,18,serif=True)
- if teacher:
-  wrap(c,'Matching page numbers, complete reasoning and guidance for checking pupil understanding.',40,153,W-80,12,18,serif=True)
- else:
-  for y,label in [(148,'Name'),(116,'Class / group')]:text(c,40,y,label,11,serif=True);line(c,130,y-3,W-170)
- wrap(c,'Original Kaizen practice, not an official examination paper. Permission granted to print and copy for educational use. © Kaizen Mathematics.',40,76,W-80,8,11,color=GREY)
- M.footer(c,1,teacher)
+ spec_cover=importlib.util.spec_from_file_location('kaizen_workbook_covers',ROOT/'scripts/workbooks/workbook_covers.py')
+ shared=importlib.util.module_from_spec(spec_cover);spec_cover.loader.exec_module(shared)
+ shared.draw_cover(c,'angles',teacher)
+
 def contents(c,pg,teacher):
  heading(c,pg,teacher);y=H-138
  groups=[('Starting check',4,5)]+[(x['title'],x['revisit'],x['page']) for x in CHECKOUTS]+[('Mixed retrieval',36,39),('Final independent check',40,42),('Optional circle-theorem extension',43,46),('Checkout answer keys',47,48),('Progress and next steps',49,50)]

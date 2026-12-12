@@ -31627,82 +31627,34 @@ function renderReadyMadeResources() {
 }
 
 function renderWorkbooks() {
-  app.innerHTML = pageHeader("Workbooks", "Printable student workbooks with separate worked teacher solutions.") + `
-    <section class="resource-overview reusable-cards-page" aria-label="Download workbooks">
-      <a class="resource-choice-secondary" href="#/ready-made-resources">← Ready-Made Resources</a>
-      <article class="reusable-card-pack" id="angles">
-        <a class="reusable-card-preview" href="assets/workbooks/angles-expanded-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Angles student workbook">
-          <img src="assets/workbooks/angles-expanded-preview.jpg" alt="Cover of Angles: From Facts to Reasoning" width="595" height="842">
-        </a>
-        <div class="reusable-card-details">
-          <p class="reusable-card-meta">50 A4 pages · 101 practice tasks · 10 worked examples</p>
-          <h2>Angles: From Facts to Reasoning</h2>
-          <p class="reusable-card-meta">Expanded edition · Self-assessment checkouts · Matching teacher solutions</p>
-          <p>Build from core angle facts through triangles, quadrilaterals, parallel lines and polygons to algebra and connected angle challenges. The expanded edition includes a diagnostic, six self-assessment checkouts with answer keys and revisit pages, mixed review, a final assessment and an optional circle-theorem extension.</p>
-          <nav class="reusable-card-downloads" aria-label="Angles workbook downloads">
-            <a class="resource-choice-action" href="assets/workbooks/angles-expanded-student.pdf" download>Student Workbook PDF ↓</a>
-            <a class="resource-choice-action" href="assets/workbooks/angles-expanded-teacher.pdf" download>Teacher Solutions PDF ↓</a>
-            <a class="resource-choice-secondary" href="assets/workbooks/angles-expanded-complete.zip" download>Download both (ZIP) ↓</a>
+  const edition = "cover-collection-2";
+  const books = [
+    {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
+    {id:"trigonometry", title:"Trigonometry", image:"trigonometry-preview.jpg", student:"trigonometry-student.pdf", teacher:"trigonometry-teacher.pdf", zip:"trigonometry-complete.zip", meta:"50 pages · 77 tasks", tone:"blue", topics:"Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D problems, exact values and quadrant signs.", tools:[["Pythagoras","#/tools/pythagoras-theorem"],["Right-angled trig","#/tools/trigonometric-ratios"],["Sine & cosine rules","#/tools/sine-cosine-rule"],["3D trigonometry","#/tools/three-dimensional-trigonometry"],["Unit circle","#/tools/unit-circle-explainer"]]},
+    {id:"transformations", title:"Transformations", image:"transformations-preview.jpg", student:"transformations-student.pdf", teacher:"transformations-teacher.pdf", zip:"transformations-complete.zip", meta:"50 pages · 77 tasks", tone:"lilac", topics:"Translations, reflections, rotations, positive, fractional and negative enlargements, inverses, combined transformations and area changes.", tools:[["Transformations","#/tools/transformations"],["Similarity & scale","#/tools/similarity-explorer"]]},
+    {id:"algebra", title:"Algebra", image:"algebra-preview.jpg", student:"algebra-student.pdf", teacher:"algebra-teacher.pdf", zip:"algebra-complete.zip", meta:"50 pages · 154 tasks", tone:"coral", topics:"Like terms, substitution, indices, expanding, factorising, equations, inequalities, sequences, formulae, simultaneous equations, quadratics and algebraic fractions.", tools:[["Expanding brackets","#/tools/bracket-expansion"],["Linear equations","#/tools/linear-equations"],["Simultaneous equations","#/tools/simultaneous-equations"],["Quadratics","#/tools/quadratic-equations"],["Algebraic fractions","#/tools/algebraic-fractions"]]},
+    {id:"grade-4-number", title:"Grade 4 Number", image:"grade-4-number-preview.jpg", student:"grade-4-number-student-workbook.pdf", teacher:"grade-4-number-teacher-edition.pdf", zip:"grade-4-number-complete.zip", meta:"80 questions · Pilot", tone:"gold", topics:"Eight primary number topics: place value, whole-number operations, sets, fractions, decimals and money. Selected practice, not a complete Grade 4 course. Student: 19 pages; teacher: 52 pages.", tools:[["Primary practice packs","#/primary-topic-packs"]]}
+  ];
+  const asset = file => `assets/workbooks/${file}?v=${edition}`;
+  app.innerHTML = `<section class="workbook-gallery" aria-labelledby="workbooks-heading">
+    <a class="workbook-back" href="#/ready-made-resources">← Ready-Made Resources</a>
+    <header class="workbook-heading"><div><h1 id="workbooks-heading">Workbooks</h1><p>Student and teacher PDFs, ready to print.</p></div><span class="workbook-count">${books.length} workbooks</span></header>
+    <div class="workbook-grid">${books.map(book => `
+      <article class="workbook-card workbook-tone-${book.tone}" id="${book.id}" aria-labelledby="${book.id}-workbook-title">
+        <a class="workbook-cover" href="${asset(book.student)}" target="_blank" rel="noopener" aria-label="Preview ${book.title} student workbook PDF"><img src="${asset(book.image)}" alt="${book.title} workbook cover" width="595" height="842"></a>
+        <div class="workbook-card-body">
+          <h2 id="${book.id}-workbook-title">${book.title}</h2>
+          <p class="workbook-meta">${book.meta}</p>
+          <nav class="reusable-card-downloads workbook-downloads" aria-label="${book.title} workbook downloads">
+            <a href="${asset(book.student)}" download aria-label="${book.title}: Student Workbook PDF">Student PDF <span aria-hidden="true">↓</span></a>
+            <a href="${asset(book.teacher)}" download aria-label="${book.title}: Worked Teacher Solutions PDF">Teacher PDF <span aria-hidden="true">↓</span></a>
+            <a class="workbook-zip" href="${asset(book.zip)}" download>Both PDFs (ZIP) ↓</a>
           </nav>
-          <p>Print at actual size on A4. Student and teacher page numbers match, with worked solutions and reasons in the teacher edition. Permission is granted for educational printing and copying.</p>
-          <p><a href="#/reusable-practice-cards">Reusable angle practice cards →</a> · <a href="#/collections/geometry">Geometry teaching tools →</a></p>
+          <details class="workbook-details"><summary>Topics &amp; tools</summary><p>${book.topics}</p><p class="workbook-tools">${book.tools.map(([name,href]) => `<a href="${href}">${name}</a>`).join(" · ")}</p></details>
         </div>
-      </article>
-      <article class="reusable-card-pack" id="trigonometry" aria-labelledby="trigonometry-workbook-title">
-        <a class="reusable-card-preview" href="assets/workbooks/trigonometry-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Trigonometry student workbook">
-          <img src="assets/workbooks/trigonometry-preview.jpg" alt="Cover of Trigonometry: From Triangles to Spatial Reasoning" width="595" height="842">
-        </a>
-        <div class="reusable-card-details">
-          <p class="reusable-card-meta">50 A4 pages · 77 practice tasks · 9 worked examples</p>
-          <h2 id="trigonometry-workbook-title">Trigonometry: From Triangles to Spatial Reasoning</h2>
-          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
-          <p>Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D trigonometry, exact values and finding one trig ratio from another. Includes quadrant signs, the ambiguous sine-rule case, mixed review and a final assessment.</p>
-          <nav class="reusable-card-downloads" aria-label="Trigonometry workbook downloads">
-            <a class="resource-choice-action" href="assets/workbooks/trigonometry-student.pdf" download>Student Workbook PDF ↓</a>
-            <a class="resource-choice-action" href="assets/workbooks/trigonometry-teacher.pdf" download>Teacher Solutions PDF ↓</a>
-            <a class="resource-choice-secondary" href="assets/workbooks/trigonometry-complete.zip" download>Download both (ZIP) ↓</a>
-          </nav>
-          <p>Two diagram questions per page, with space for written working. Student and teacher page numbers match. Print at actual size on A4; permission is granted for educational printing and copying.</p>
-          <p>Teaching tools: <a href="#/tools/pythagoras-theorem">Pythagoras</a> · <a href="#/tools/trigonometric-ratios">Right-angled trigonometry</a> · <a href="#/tools/sine-cosine-rule">Sine and cosine rules</a> · <a href="#/tools/three-dimensional-trigonometry">3D trigonometry</a> · <a href="#/tools/unit-circle-explainer">Unit circle</a></p>
-        </div>
-      </article>
-      <article class="reusable-card-pack" id="transformations" aria-labelledby="transformations-workbook-title">
-        <a class="reusable-card-preview" href="assets/workbooks/transformations-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Transformations student workbook">
-          <img src="assets/workbooks/transformations-preview.jpg" alt="Cover of Transformations: From Coordinates to Confident Reasoning" width="595" height="842">
-        </a>
-        <div class="reusable-card-details">
-          <p class="reusable-card-meta">50 A4 pages · 77 practice tasks · 9 worked examples</p>
-          <h2 id="transformations-workbook-title">Transformations: From Coordinates to Confident Reasoning</h2>
-          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
-          <p>Translations, reflections, rotations, positive, fractional and negative enlargements, complete descriptions, inverse and combined transformations, and changes in length and area. Includes off-origin centres, varied shapes, mixed review and a final assessment.</p>
-          <nav class="reusable-card-downloads" aria-label="Transformations workbook downloads">
-            <a class="resource-choice-action" href="assets/workbooks/transformations-student.pdf" download>Student Workbook PDF ↓</a>
-            <a class="resource-choice-action" href="assets/workbooks/transformations-teacher.pdf" download>Teacher Solutions PDF ↓</a>
-            <a class="resource-choice-secondary" href="assets/workbooks/transformations-complete.zip" download>Download both (ZIP) ↓</a>
-          </nav>
-          <p>Two coordinate-grid questions per page, with space for working. Teacher solutions show plotted images and exact coordinates; student and teacher page numbers match. Print at actual size on A4. Permission is granted for educational printing and copying.</p>
-          <p>Teaching tools: <a href="#/tools/transformations">Transformations</a> · <a href="#/tools/similarity-explorer">Similar shapes, area and volume</a></p>
-        </div>
-      </article>
-      <article class="reusable-card-pack" id="algebra" aria-labelledby="algebra-workbook-title">
-        <a class="reusable-card-preview" href="assets/workbooks/algebra-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Algebra student workbook">
-          <img src="assets/workbooks/algebra-preview.jpg" alt="Cover of Algebra: From Expressions to Confident Reasoning" width="595" height="842">
-        </a>
-        <div class="reusable-card-details">
-          <p class="reusable-card-meta">50 A4 pages · 154 practice tasks · 9 worked examples</p>
-          <h2 id="algebra-workbook-title">Algebra: From Expressions to Confident Reasoning</h2>
-          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
-          <p>Like terms, substitution and indices, expanding, factorising, linear equations and inequalities, sequences and formulae, simultaneous equations, quadratics and algebraic fractions. Includes error-spotting, word problems, exact answers and excluded values.</p>
-          <nav class="reusable-card-downloads" aria-label="Algebra workbook downloads">
-            <a class="resource-choice-action" href="assets/workbooks/algebra-student.pdf" download>Student Workbook PDF ↓</a>
-            <a class="resource-choice-action" href="assets/workbooks/algebra-teacher.pdf" download>Teacher Solutions PDF ↓</a>
-            <a class="resource-choice-secondary" href="assets/workbooks/algebra-complete.zip" download>Download both (ZIP) ↓</a>
-          </nav>
-          <p>Four questions on practice pages; three-question checkouts include a space to explain a checking method. Student and teacher page numbers match. Print at actual size on A4. Permission is granted for educational printing and copying.</p>
-          <p>Teaching tools: <a href="#/tools/bracket-expansion">Expanding brackets</a> · <a href="#/tools/linear-equations">Linear equations</a> · <a href="#/tools/simultaneous-equations">Simultaneous equations</a> · <a href="#/tools/quadratic-equations">Quadratics</a> · <a href="#/tools/algebraic-fractions">Algebraic fractions</a></p>
-        </div>
-      </article>
-    </section>`;
+      </article>`).join("")}</div>
+    <p class="workbook-gallery-note">A4 print-ready PDFs · Separate worked teacher editions · Educational printing and copying permitted</p>
+  </section>`;
 }
 
 function renderReusablePracticeCards(pack = "") {

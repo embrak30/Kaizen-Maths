@@ -74,3 +74,63 @@ body[data-route="teaching-tools"] .tool-index-group[open],body[data-route="colle
 .reusable-card-tools a{color:#176d61;text-underline-offset:3px}
 .reusable-cards-page a:focus-visible{outline:3px solid #b08733;outline-offset:4px}
 @media(max-width:700px){.reusable-card-pack{grid-template-columns:1fr;gap:18px;padding:18px}.reusable-card-preview{max-width:260px;justify-self:center}.reusable-card-details{grid-row:1}.reusable-card-downloads{flex-direction:column;align-items:flex-start}}
+
+/* Workbook bookshelf: the whole current collection is visible together. */
+body[data-route="workbooks"] #app{padding:20px 24px}
+.workbook-gallery{max-width:1540px;margin:0 auto}
+.workbook-back{display:inline-block;margin-bottom:12px;color:#52657a;font-size:12px;text-decoration:none}
+.workbook-back:hover{text-decoration:underline}
+.workbook-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}
+.workbook-heading h1{margin:0;font-size:30px;line-height:1.15;letter-spacing:-.035em;color:#172e40}
+.workbook-heading p{margin:7px 0 0;font-size:14px;line-height:1.5;color:#607184}
+.workbook-count{flex-shrink:0;padding:6px 10px;border:1px solid #d8e3e8;border-radius:20px;color:#52657a;font-size:12px;background:#fff}
+.workbook-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+.workbook-card{--book-accent:#247e78;--book-wash:#e9f3ef;min-width:0;border:1px solid #d8e2e7;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 3px 12px #18374708;transition:box-shadow .18s ease,border-color .18s ease}
+.workbook-card:hover{border-color:#a6bac6;box-shadow:0 6px 20px #18374712}
+.workbook-tone-blue{--book-accent:#326b99;--book-wash:#eaf2f9}.workbook-tone-lilac{--book-accent:#7354a3;--book-wash:#f0ecf8}.workbook-tone-coral{--book-accent:#aa5944;--book-wash:#fcf0e9}.workbook-tone-gold{--book-accent:#856522;--book-wash:#f7f2e4}
+.workbook-cover{display:flex;align-items:center;justify-content:center;height:208px;padding:15px;background:var(--book-wash);border-bottom:1px solid #e0e7eb}
+.workbook-cover img{display:block;height:178px;width:auto;max-width:100%;object-fit:contain;box-shadow:3px 6px 10px #182e3a2b;border-radius:1px}
+.workbook-card-body{padding:13px 11px 4px}
+.workbook-card h2{margin:0;color:#1c3547;font-size:18px;line-height:1.25;letter-spacing:-.025em;white-space:nowrap}
+.workbook-meta{margin:6px 0 9px;color:#697c8c;font-size:12px;line-height:1.4;min-height:17px}
+.workbook-downloads.reusable-card-downloads{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0;margin:0;border:0}
+.workbook-downloads.reusable-card-downloads a{display:flex;align-items:center;justify-content:center;gap:4px;min-height:36px;border:1px solid #d9e4e7;border-radius:5px;padding:4px 3px;color:#235f61;font-size:11.5px;font-weight:700;line-height:1.15;text-decoration:none;text-align:center;white-space:nowrap}
+.workbook-downloads.reusable-card-downloads a:hover{background:#f0f7f6;border-color:#94bcb4}
+.workbook-downloads.reusable-card-downloads .workbook-zip{grid-column:1/-1;min-height:28px;padding:4px;background:none;border:0;font-size:11.5px;font-weight:500;color:#667684;text-decoration:underline;text-underline-offset:3px}
+.workbook-details{border-top:1px solid #e8edef;margin-top:1px}
+.workbook-details summary{display:flex;align-items:center;justify-content:space-between;min-height:34px;color:var(--book-accent);font-size:12px;font-weight:650;cursor:pointer;list-style:none}
+.workbook-details summary::-webkit-details-marker{display:none}.workbook-details summary::after{content:'+';font-size:17px;font-weight:400}.workbook-details[open] summary::after{content:'−'}
+.workbook-details p{margin:0 0 11px;font-size:12px;line-height:1.5;color:#607184}
+.workbook-tools a{color:#236c6a;text-underline-offset:3px}
+.workbook-gallery-note{margin:14px 0 0;color:#6a7c8b;font-size:12px;line-height:1.5;text-align:center}
+.workbook-gallery a:focus-visible,.workbook-gallery summary:focus-visible{outline:3px solid #b08733;outline-offset:3px}
+@media(min-width:1200px) and (max-height:760px){.workbook-cover{height:176px;padding:10px}.workbook-cover img{height:154px}.workbook-heading{margin-bottom:13px}}
+@media(min-width:701px) and (max-width:1199px){.workbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.workbook-card{display:grid;grid-template-columns:70px minmax(0,1fr);padding:10px;gap:10px}.workbook-cover{height:auto;padding:0;background:none;border:0;align-self:start}.workbook-cover img{height:auto;width:65px;max-width:100%}.workbook-card-body{padding:0}.workbook-card h2{font-size:17px}.workbook-meta{margin:3px 0 6px}.workbook-details summary{min-height:30px}.workbook-gallery-note{margin-top:10px}}
+@media(max-width:700px){body[data-route="workbooks"] #app{padding:16px}.workbook-heading{align-items:flex-start;margin-bottom:12px;gap:8px}.workbook-heading h1{font-size:27px}.workbook-heading p{font-size:12px;max-width:265px}.workbook-count{padding:5px 7px;font-size:10px}.workbook-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.workbook-cover{height:112px;padding:10px}.workbook-cover img{height:92px}.workbook-card-body{padding:10px 9px 0}.workbook-card h2{font-size:15px}.workbook-meta{font-size:10.5px;margin:4px 0 6px}.workbook-downloads.reusable-card-downloads a{font-size:10.5px;min-height:44px;gap:2px}.workbook-downloads.reusable-card-downloads .workbook-zip{min-height:30px;font-size:11px}.workbook-details summary{min-height:40px;font-size:11px}.workbook-gallery-note{font-size:11px;text-align:left}}
+@media(prefers-reduced-motion:reduce){.workbook-card{transition:none}}
+/* Keep both download controls inside narrow laptop cards. */
+.workbook-downloads.reusable-card-downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+.workbook-downloads.reusable-card-downloads a{min-width:0;white-space:normal}
+/* On a phone, use a compact list so every subject can be discovered quickly. */
+@media(max-width:700px){
+ .workbook-grid{grid-template-columns:1fr;gap:8px}
+ .workbook-card{position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;padding:10px;overflow:visible}
+ .workbook-cover{height:auto;padding:0;background:none;border:0;align-self:start}
+ .workbook-cover img{width:50px;height:auto;max-width:100%}
+ .workbook-card-body{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 5px;padding:0}
+ .workbook-card h2{font-size:15px;line-height:19px}
+ .workbook-meta{margin:0;min-height:0;font-size:9.5px;white-space:nowrap}
+ .workbook-downloads.reusable-card-downloads{grid-column:1/-1;margin-top:1px}
+ .workbook-downloads.reusable-card-downloads a{font-size:11.5px;white-space:nowrap}
+ .workbook-downloads.reusable-card-downloads .workbook-zip{position:absolute;top:79px;right:10px;width:105px;min-height:38px;padding:6px 0;margin:0;font-size:11px}
+ .workbook-details{grid-column:1/-1;margin-top:0;border:0;align-self:start}
+ .workbook-details summary{width:calc(100% - 112px);min-height:38px;font-size:11px}
+ .workbook-details p{font-size:12px;line-height:1.5}
+ .workbook-gallery-note{margin-top:12px}
+}
+@media(max-width:700px){
+ .workbook-grid{gap:6px}
+ .workbook-card{padding:8px}
+ .workbook-details summary{min-height:32px}
+ .workbook-downloads.reusable-card-downloads .workbook-zip{top:76px;right:8px;width:96px;min-height:32px}
+}

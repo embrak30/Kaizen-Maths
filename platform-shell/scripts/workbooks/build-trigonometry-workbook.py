@@ -372,22 +372,10 @@ def heading(c,pg,teacher):
  while M.pdfmetrics.stringWidth(pg['title'],'Bold',size)>W-64:size-=.5
  text(c,32,H-66,pg['title'],size,True);wrap(c,pg['goal'],32,H-88,W-64,10.2,14,color=GREY);footer(c,pg['page'],teacher)
 def cover(c,teacher):
- c.setFillColor(TEAL);c.rect(0,H-238,W,238,fill=1,stroke=0)
- text(c,40,H-51,'KAIZEN MATHEMATICS',12,True,white)
- text(c,39,H-119,'TRIGONOMETRY',35,True,white)
- text(c,40,H-160,'From Triangles to Spatial Reasoning',20,True,white,True)
- text(c,42,H-205,'50-PAGE EDITION  |  '+('TEACHER SOLUTIONS' if teacher else 'STUDENT WORKBOOK'),10,True,white)
- a=(120,304);b=(480,304);t=(360,530);path=c.beginPath();path.moveTo(*a);path.lineTo(*b);path.lineTo(*t);path.close();c.setFillColor(HexColor('#e6f0ef'));c.drawPath(path,fill=1,stroke=0)
- path=c.beginPath();path.moveTo(*a);path.lineTo(360,304);path.lineTo(*t);path.close();c.setFillColor(HexColor('#eee8f5'));c.drawPath(path,fill=1,stroke=0)
- for p,q in [(a,b),(b,t),(t,a)]:edge(c,p,q,color=TEAL,width=1.9)
- edge(c,(360,304),t,dash=True,color=PURPLE);rightmark(c,(360,304),a,t);anglemark(c,a,b,t,'θ')
- text(c,65,265,'LENGTHS  /  ANGLES  /  EXACT VALUES  /  THREE DIMENSIONS',9,True,PURPLE)
- text(c,40,232,'Choose. Connect. Explain.',19,True,TEAL)
- wrap(c,'77 practice tasks. 9 worked examples. 9 self-assessment checkouts.',40,202,W-80,11.6,18,serif=True)
- if teacher:wrap(c,'Complete step-by-step solutions with matching student page numbers, exact forms and clear rounding.',40,154,W-80,11.5,17,serif=True)
- else:
-  for y,s in [(148,'Name'),(116,'Class / group')]:text(c,40,y,s,11,serif=True);line(c,130,y-3,W-170)
- wrap(c,'Original Kaizen Mathematics practice, not an official examination paper. Permission granted to print and copy for educational use. © Kaizen Mathematics.',40,76,W-80,8,11,color=GREY);footer(c,1,teacher)
+ spec_cover=importlib.util.spec_from_file_location('kaizen_workbook_covers',ROOT/'scripts/workbooks/workbook_covers.py')
+ shared=importlib.util.module_from_spec(spec_cover);spec_cover.loader.exec_module(shared)
+ shared.draw_cover(c,'trigonometry',teacher)
+
 def contents(c,pg,teacher):
  heading(c,pg,teacher);y=H-136
  rows=[('Starting check','4-5')]+[(ch['title'],f'{ch["revisit"]}-{ch["page"]}') for ch in CHECKS]+[('Mixed retrieval','42-43'),('Final independent check','44-46'),('Checkout answer keys','47-48'),('Progress and next steps','49-50')]

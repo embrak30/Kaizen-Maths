@@ -49,7 +49,7 @@
   "student": {
     "path": "assets/workbooks/grade-4-number-student-workbook.pdf",
     "pages": 19,
-    "sha256": "212a6e56273416b9c6891fa87e351bff5f92804a7eeaadfaf47f8fdc9af1f923",
+    "sha256": "4d3d410d291ed44c34634133f9e6945d16f6d96fc5f21f26bb1f5cdfa2e18fd0",
     "contents": [
       {
         "id": "P4-place-value",
@@ -170,7 +170,7 @@
   "teacher": {
     "path": "assets/workbooks/grade-4-number-teacher-edition.pdf",
     "pages": 52,
-    "sha256": "659339b55e4df66c123898dff7a4617612309f01f8af59e529c2faa41cf7457b",
+    "sha256": "e4ad09c035385d3b61792c075a3fbba6797133f73e235c7a1d40deeebe6eefb4",
     "contents": [
       {
         "id": "P4-place-value",

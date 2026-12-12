@@ -272,16 +272,10 @@ def header(c,pg,teacher):
  while M.pdfmetrics.stringWidth(pg['title'],'Bold',size)>W-64:size-=.5
  text(c,32,H-66,pg['title'],size,True);wrap(c,pg['goal'],32,H-88,W-64,10.2,14,color=GREY);footer(c,pg['page'],teacher)
 def cover(c,teacher):
- c.setFillColor(TEAL);c.rect(0,H-238,W,238,fill=1,stroke=0);text(c,40,H-51,'KAIZEN MATHEMATICS',12,True,white);text(c,39,H-119,'TRANSFORMATIONS',29,True,white);text(c,40,H-160,'From Coordinates to Confident Reasoning',19,True,white,True);text(c,42,H-205,'50-PAGE EDITION | '+('TEACHER SOLUTIONS' if teacher else 'STUDENT WORKBOOK'),10,True,white)
- # Graphic transformation motif, distinct from a question grid.
- for dx,dy,color in [(0,0,TEAL),(160,65,PURPLE)]:
-  pts=[(105+dx,340+dy),(220+dx,340+dy),(135+dx,470+dy)];path=c.beginPath();path.moveTo(*pts[0]);[path.lineTo(*q) for q in pts[1:]];path.close();c.setFillColor(HexColor('#e4f0ef') if dx==0 else HexColor('#eee8f5'));c.setStrokeColor(color);c.setLineWidth(2);c.drawPath(path,fill=1,stroke=1)
- for a,b in [((105,340),(265,405)),((220,340),(380,405)),((135,470),(295,535))]:c.setStrokeColor(PALE);c.setDash(3,3);c.line(*a,*b);c.setDash()
- text(c,60,265,'MOVE / REFLECT / TURN / SCALE / CONNECT',10,True,PURPLE);text(c,40,232,'Draw. Describe. Justify.',19,True,TEAL);wrap(c,'77 practice tasks. 9 worked examples. 9 self-assessment checkouts.',40,202,W-80,11.6,18,serif=True)
- if teacher:wrap(c,'Complete worked solutions, matching page numbers and clearly plotted image coordinates.',40,154,W-80,11.5,17,serif=True)
- else:
-  for y,s in [(148,'Name'),(116,'Class / group')]:text(c,40,y,s,11,serif=True);line(c,130,y-3,W-170)
- wrap(c,'Original Kaizen Mathematics practice, not an official examination paper. Permission granted to print and copy for educational use. © Kaizen Mathematics.',40,76,W-80,8,11,color=GREY);footer(c,1,teacher)
+ spec_cover=importlib.util.spec_from_file_location('kaizen_workbook_covers',ROOT/'scripts/workbooks/workbook_covers.py')
+ shared=importlib.util.module_from_spec(spec_cover);spec_cover.loader.exec_module(shared)
+ shared.draw_cover(c,'transformations',teacher)
+
 def contents(c,pg,teacher):
  header(c,pg,teacher);y=H-137
  for label,pages in [('Starting check','4-5')]+[(ch['title'],f'{ch["revisit"]}-{ch["page"]}') for ch in CHECKS]+[('Mixed retrieval','42-43'),('Final independent check','44-46'),('Answer keys','47-48'),('Progress and next steps','49-50')]:

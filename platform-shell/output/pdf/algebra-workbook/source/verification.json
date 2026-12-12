@@ -8,5 +8,7 @@
   "visual_review": "All 100 pages reviewed; revised example labels, grouping steps, cover and answer-key spacing re-rendered and inspected.",
   "text_checks": "All question prompts and teacher solution descriptions appear on matching pages.",
   "formula_rendering": "450 dpi mathematical notation; implicit coefficient multiplication, stacked fractions and proportional indices.",
-  "deployment_assets_match": true
+  "deployment_assets_match": true,
+  "cover_design": "Classroom workbook collection, revision 2",
+  "cover_refresh": "Only page 1 replaced; interior page streams and text preserved."
 }

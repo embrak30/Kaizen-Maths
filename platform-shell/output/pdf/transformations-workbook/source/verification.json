@@ -11,5 +11,7 @@
   "existing_workbooks_unchanged": true,
   "visual_review": "All 100 pages reviewed; revised shapes, grids, worked explanations and keys inspected.",
   "text_checks": "Every prompt and teacher solution step present on the matching page.",
-  "deployment_assets_match": true
+  "deployment_assets_match": true,
+  "cover_design": "Classroom workbook collection, revision 2",
+  "cover_refresh": "Only page 1 replaced; interior page streams and text preserved."
 }

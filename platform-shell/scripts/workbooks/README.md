@@ -13,3 +13,18 @@ The eight topics and 80 questions are selected from the existing Grade 4 Number 
 The script removes only the source pack footer text at its known absolute baselines before applying book footers. QA compares every question and solution body against the sources, checks all page numbers and contents destinations, hashes the sources, and renders every page. Rebuild the workbook after changing a source pack, then rerun QA and review the layouts.
 
 Deployable PDFs and a provenance manifest are in `assets/workbooks`; delivery copies are in `output/pdf/workbooks`. The two download links appear on Primary Practice Packs when Grade 4 / Number is selected and no search is active. Other grades and strands retain their existing topic-pack presentation.
+
+## Shared workbook covers and gallery
+
+`workbook_covers.py` supplies the vector cover design for the current Angles,
+Trigonometry, Transformations, Algebra and Grade 4 Number editions. Each builder
+uses this shared design; the workbook questions and solutions retain their own layouts.
+
+To refresh covers on existing books without rebuilding their interiors, run
+`python scripts/workbooks/refresh-workbook-covers.py` with ReportLab and pypdf.
+The script replaces only page 1, verifies the interior content streams and text,
+refreshes deployment/delivery copies and ZIPs, and updates the Grade 4 manifest.
+Grade 4 outline bookmarks are rebuilt from its verified contents destinations.
+The gallery is at `#/workbooks`; all five books have direct student/teacher downloads
+and collapsed topic/teaching-tool details. Render page 1 of each published student
+PDF to refresh its corresponding `assets/workbooks/*preview.jpg` after a cover edit.

@@ -292,14 +292,10 @@ def header(c,pg,teacher):
  while M.pdfmetrics.stringWidth(pg['title'],'Bold',size)>W-64:size-=.5
  text(c,32,H-66,pg['title'],size,True);wrap(c,pg['goal'],32,H-88,W-64,10.2,14,color=GREY);footer(c,pg['page'],teacher)
 def cover(c,teacher):
- c.setFillColor(TEAL);c.rect(0,H-238,W,238,fill=1,stroke=0);text(c,40,H-51,'KAIZEN MATHEMATICS',12,True,white);text(c,40,H-121,'ALGEBRA',48,True,white);text(c,40,H-162,'From Expressions to Confident Reasoning',19,True,white,True);text(c,42,H-205,'50-PAGE EDITION | '+('TEACHER SOLUTIONS' if teacher else 'STUDENT WORKBOOK'),10,True,white)
- c.setFillColor(HexColor('#e4f0ef'));c.rect(60,348,210,145,fill=1,stroke=0);c.setFillColor(HexColor('#eee8f5'));c.rect(325,388,210,145,fill=1,stroke=0)
- mathdraw(c,r'(x+2)(x+3)',80,430,21,170);mathdraw(c,r'x^2+5x+6',344,470,21,170);text(c,286,432,'=',25,True,PURPLE)
- text(c,60,275,'STRUCTURE / EQUIVALENCE / CONFIDENT METHODS',9.5,True,PURPLE);text(c,40,232,'Simplify. Solve. Explain.',19,True,TEAL);wrap(c,'154 practice tasks. 9 worked examples. 9 self-assessment checkouts.',40,202,W-80,11.6,18,serif=True)
- if teacher:wrap(c,'Matching page numbers, exact answers and worked methods from expressions to quadratics and algebraic fractions.',40,154,W-80,11.5,17,serif=True)
- else:
-  for yy,s in [(148,'Name'),(116,'Class / group')]:text(c,40,yy,s,11,serif=True);line(c,130,yy-3,W-170)
- wrap(c,'Original Kaizen Mathematics practice, not an official examination paper. Permission granted to print and copy for educational use. © Kaizen Mathematics.',40,76,W-80,8,11,color=GREY);footer(c,1,teacher)
+ spec_cover=importlib.util.spec_from_file_location('kaizen_workbook_covers',ROOT/'scripts/workbooks/workbook_covers.py')
+ shared=importlib.util.module_from_spec(spec_cover);spec_cover.loader.exec_module(shared)
+ shared.draw_cover(c,'algebra',teacher)
+
 def contents(c,pg,teacher):
  header(c,pg,teacher);yy=H-137
  for label,pages in [('Starting check','4-5')]+[(ch['title'],f'{ch["revisit"]}-{ch["page"]}') for ch in CHECKS]+[('Mixed retrieval','42-43'),('Final independent check','44-46'),('Answer keys','47-48'),('Progress and next steps','49-50')]:
