@@ -1,0 +1,4497 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Trigonometry",
+    "kind": "cover",
+    "items": []
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "kind": "contents",
+    "items": []
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "kind": "how",
+    "items": []
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "diagnostic",
+        "id": "Q001",
+        "p": {
+          "title": "Find a hypotenuse",
+          "prompt": "A right triangle has legs 7 cm and 24 cm. Find h. Give a reason for your method.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                24,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "sides": {
+              "01": "24",
+              "02": "7",
+              "12": "h"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The marked angle is 90°.",
+              "math": "h^2=7^2+24^2=625"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "h=25"
+            }
+          ],
+          "answer": "25 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "diagnostic",
+        "id": "Q002",
+        "p": {
+          "title": "Choose a ratio",
+          "prompt": "A 10 m wire makes 30° with level ground. Find its vertical reach h to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8.660254037844386,
+                0
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "sides": {
+              "12": "10",
+              "02": "h"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use sine: the unknown is opposite the marked angle.",
+              "math": "\\sin30^\\circ=\\frac{h}{10}"
+            },
+            {
+              "text": "Multiply by 10.",
+              "math": "h=10\\sin30^\\circ=5"
+            }
+          ],
+          "answer": "5.00 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose a method",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "diagnostic",
+        "id": "Q003",
+        "p": {
+          "title": "Find an inclination",
+          "prompt": "A slope rises 8 m over a horizontal distance of 15 m. Find its inclination x to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "sides": {
+              "01": "15",
+              "02": "8"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the opposite and adjacent sides.",
+              "math": "\\tan x=\\frac{8}{15}"
+            },
+            {
+              "text": "Use inverse tangent in degree mode.",
+              "math": "x=\\tan^{-1}\\left(\\frac8{15}\\right)=28.1^\\circ"
+            }
+          ],
+          "answer": "28.1°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "diagnostic",
+        "id": "Q004",
+        "p": {
+          "title": "Match opposite pairs",
+          "prompt": "Triangle ABC has A = 50°, B = 70° and a = 9 cm. Find b to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10.174642873624224,
+                0
+              ],
+              [
+                7.0964615836932055,
+                8.457233587073175
+              ]
+            ],
+            "sides": {
+              "12": "9",
+              "02": "b"
+            },
+            "angles": {
+              "0": "50°",
+              "1": "70°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match a with angle A and b with B.",
+              "math": "\\frac{b}{\\sin70^\\circ}=\\frac9{\\sin50^\\circ}"
+            },
+            {
+              "text": "Rearrange.",
+              "math": "b=\\frac{9\\sin70^\\circ}{\\sin50^\\circ}=11.0"
+            }
+          ],
+          "answer": "11.0 cm",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "section": "01 · PYTHAGORAS",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E01",
+        "p": {
+          "title": "A right triangle",
+          "prompt": "Find the hypotenuse h. All lengths are in cm. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                6
+              ]
+            ],
+            "sides": {
+              "01": "8",
+              "02": "6",
+              "12": "h"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "h^2=6^2+8^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "h=\\sqrt{100}=10.0"
+            },
+            {
+              "text": "h = 10.0 cm.",
+              "math": null
+            }
+          ],
+          "answer": "10.0 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q005",
+        "p": {
+          "title": "A ladder",
+          "prompt": "A 13 m ladder reaches 5 m up a vertical wall. Find the horizontal distance d from its foot to the wall. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12.0,
+                0
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "sides": {
+              "01": "d",
+              "02": "5",
+              "12": "13"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "d^2=13^2-5^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "d=\\sqrt{144}=12.0"
+            },
+            {
+              "text": "d = 12.0 m.",
+              "math": null
+            }
+          ],
+          "answer": "12.0 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "section": "01 · PYTHAGORAS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q006",
+        "p": {
+          "title": "A rectangular screen",
+          "prompt": "A rectangular screen measures 9 cm by 12 cm. Find its diagonal d. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                0,
+                9
+              ]
+            ],
+            "sides": {
+              "01": "12",
+              "02": "9",
+              "12": "d"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": -12
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "d^2=9^2+12^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "d=\\sqrt{225}=15.0"
+            },
+            {
+              "text": "d = 15.0 cm.",
+              "math": null
+            }
+          ],
+          "answer": "15.0 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q007",
+        "p": {
+          "title": "A ramp support",
+          "prompt": "A ramp is 25 m long and rises 7 m vertically. Find its horizontal run r. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                24.0,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "sides": {
+              "01": "r",
+              "02": "7",
+              "12": "25"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "r^2=25^2-7^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "r=\\sqrt{576}=24.0"
+            },
+            {
+              "text": "r = 24.0 m.",
+              "math": null
+            }
+          ],
+          "answer": "24.0 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "section": "01 · PYTHAGORAS",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q008",
+        "p": {
+          "title": "A square diagonal",
+          "prompt": "A square has side length 11 cm. Find its diagonal d. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                0,
+                11
+              ]
+            ],
+            "sides": {
+              "01": "11",
+              "02": "11",
+              "12": "d"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "d^2=11^2+11^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "d=\\sqrt{242}=15.6"
+            },
+            {
+              "text": "d = 15.6 cm.",
+              "math": null
+            }
+          ],
+          "answer": "15.6 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q009",
+        "p": {
+          "title": "A cable",
+          "prompt": "A taut 7.5 m cable runs from the top of a 4.5 m pole to level ground. Find the distance d from pole to anchor. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6.0,
+                0
+              ],
+              [
+                0,
+                4.5
+              ]
+            ],
+            "sides": {
+              "01": "d",
+              "02": "4.5",
+              "12": "7.5"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "d^2=7.5^2-4.5^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "d=\\sqrt{36}=6.00"
+            },
+            {
+              "text": "d = 6.00 m.",
+              "math": null
+            }
+          ],
+          "answer": "6.00 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "section": "01 · PYTHAGORAS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q010",
+        "p": {
+          "title": "A route across a field",
+          "prompt": "A walker goes 15 m east then 20 m north. Find the direct distance d from the starting point. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "sides": {
+              "01": "20",
+              "02": "15",
+              "12": "d"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": -12
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "d^2=15^2+20^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "d=\\sqrt{625}=25.0"
+            },
+            {
+              "text": "d = 25.0 m.",
+              "math": null
+            }
+          ],
+          "answer": "25.0 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q011",
+        "p": {
+          "title": "A frame",
+          "prompt": "A right-triangular frame has hypotenuse 17 cm and one leg 8 cm. Find its other leg b. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15.0,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "sides": {
+              "01": "b",
+              "02": "8",
+              "12": "17"
+            },
+            "angles": {},
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Identify the longest side: it is opposite the right angle.",
+              "math": null
+            },
+            {
+              "text": "Use the square relation; subtract when a shorter side is unknown.",
+              "math": "b^2=17^2-8^2"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "b=\\sqrt{225}=15.0"
+            },
+            {
+              "text": "b = 15.0 cm.",
+              "math": null
+            }
+          ],
+          "answer": "15.0 cm",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "section": "02 · RIGHT-TRIANGLE LENGTHS",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E02",
+        "p": {
+          "title": "A support wire",
+          "prompt": "A support wire makes 32° with level ground. Its length is 12 m. Find its vertical reach x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10.176577153877112,
+                0
+              ],
+              [
+                0,
+                6.359031170798459
+              ]
+            ],
+            "sides": {
+              "01": "",
+              "02": "x",
+              "12": "12"
+            },
+            "angles": {
+              "1": "32°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Relative to 32°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the sin ratio.",
+              "math": "\\sin 32^\\circ=\\frac{x}{12}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=12\\,sin\\,32^\\circ"
+            },
+            {
+              "text": "x = 6.36 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "6.36 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q012",
+        "p": {
+          "title": "A roof brace",
+          "prompt": "A roof brace of length 8 m makes 41° with a horizontal beam. Find its horizontal reach x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6.037676641782176,
+                0
+              ],
+              [
+                0,
+                5.248472231924058
+              ]
+            ],
+            "sides": {
+              "01": "x",
+              "02": "",
+              "12": "8"
+            },
+            "angles": {
+              "1": "41°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Relative to 41°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the cos ratio.",
+              "math": "\\cos 41^\\circ=\\frac{x}{8}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=8\\,cos\\,41^\\circ"
+            },
+            {
+              "text": "x = 6.04 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "6.04 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "section": "02 · RIGHT-TRIANGLE LENGTHS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q013",
+        "p": {
+          "title": "A loading ramp",
+          "prompt": "A ramp rises 2.4 m at 18° to the horizontal. Find its horizontal run x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                7.386440489220608,
+                0
+              ],
+              [
+                0,
+                2.4
+              ]
+            ],
+            "sides": {
+              "01": "x",
+              "02": "2.4",
+              "12": ""
+            },
+            "angles": {
+              "1": "18°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Relative to 18°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the tan ratio.",
+              "math": "\\tan 18^\\circ=\\frac{2.4}{x}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=\\frac{2.4}{\\tan\\,18^\\circ}"
+            },
+            {
+              "text": "x = 7.39 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "7.39 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q014",
+        "p": {
+          "title": "A kite line",
+          "prompt": "A kite is 18 m vertically above its anchor. Its line makes 54° with level ground. Find the taut line length x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                13.077765504096496,
+                0
+              ],
+              [
+                0,
+                18.0
+              ]
+            ],
+            "sides": {
+              "01": "",
+              "02": "18",
+              "12": "x"
+            },
+            "angles": {
+              "1": "54°"
+            },
+            "right": 0,
+            "rot": -8
+          },
+          "steps": [
+            {
+              "text": "Relative to 54°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the sin ratio.",
+              "math": "\\sin 54^\\circ=\\frac{18}{x}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=\\frac{18}{\\sin\\,54^\\circ}"
+            },
+            {
+              "text": "x = 22.2 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "22.2 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "section": "02 · RIGHT-TRIANGLE LENGTHS",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q015",
+        "p": {
+          "title": "A sloping path",
+          "prompt": "A sloping path has horizontal reach 35 m and inclination 27°. Find its length x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                35.0,
+                0
+              ],
+              [
+                0,
+                17.83339073230501
+              ]
+            ],
+            "sides": {
+              "01": "35",
+              "02": "",
+              "12": "x"
+            },
+            "angles": {
+              "1": "27°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Relative to 27°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the cos ratio.",
+              "math": "\\cos 27^\\circ=\\frac{35}{x}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=\\frac{35}{\\cos\\,27^\\circ}"
+            },
+            {
+              "text": "x = 39.3 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "39.3 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q016",
+        "p": {
+          "title": "A tree shadow",
+          "prompt": "A tree casts a 9 m shadow on level ground. The sun elevation is 38°. Find the tree height x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                9.0,
+                0
+              ],
+              [
+                0,
+                7.031570638560457
+              ]
+            ],
+            "sides": {
+              "01": "9",
+              "02": "x",
+              "12": ""
+            },
+            "angles": {
+              "1": "38°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Relative to 38°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the tan ratio.",
+              "math": "\\tan 38^\\circ=\\frac{x}{9}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=9\\,tan\\,38^\\circ"
+            },
+            {
+              "text": "x = 7.03 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "7.03 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "section": "02 · RIGHT-TRIANGLE LENGTHS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q017",
+        "p": {
+          "title": "A roof rise",
+          "prompt": "A roof rises at 24° over a horizontal run of 6.5 m. Find its rise x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6.5,
+                0
+              ],
+              [
+                0,
+                2.893986454505485
+              ]
+            ],
+            "sides": {
+              "01": "6.5",
+              "02": "x",
+              "12": ""
+            },
+            "angles": {
+              "1": "24°"
+            },
+            "right": 0,
+            "rot": 12
+          },
+          "steps": [
+            {
+              "text": "Relative to 24°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the tan ratio.",
+              "math": "\\tan 24^\\circ=\\frac{x}{6.5}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=6.5\\,tan\\,24^\\circ"
+            },
+            {
+              "text": "x = 2.89 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "2.89 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q018",
+        "p": {
+          "title": "A diving board brace",
+          "prompt": "A brace is 4.8 m long at 36° to a horizontal board. Find its horizontal reach x. Give x to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                3.8832815729997474,
+                0
+              ],
+              [
+                0,
+                2.821369211003871
+              ]
+            ],
+            "sides": {
+              "01": "x",
+              "02": "",
+              "12": "4.8"
+            },
+            "angles": {
+              "1": "36°"
+            },
+            "right": 0,
+            "rot": -12
+          },
+          "steps": [
+            {
+              "text": "Relative to 36°, identify opposite, adjacent and hypotenuse.",
+              "math": null
+            },
+            {
+              "text": "Use the cos ratio.",
+              "math": "\\cos 36^\\circ=\\frac{x}{4.8}"
+            },
+            {
+              "text": "Rearrange before calculating.",
+              "math": "x=4.8\\,cos\\,36^\\circ"
+            },
+            {
+              "text": "x = 3.88 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "3.88 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "section": "03 · RIGHT-TRIANGLE ANGLES",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E03",
+        "p": {
+          "title": "A ladder inclination",
+          "prompt": "A ladder reaches 5 m up a wall; its foot is 12 m from the wall. Find its angle x to level ground. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "sides": {
+              "01": "12",
+              "02": "5"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\tan x=\\frac{5}{12}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\tan^{-1}\\left(\\frac{5}{12}\\right)=22.6^\\circ"
+            }
+          ],
+          "answer": "22.6°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q019",
+        "p": {
+          "title": "A roof pitch",
+          "prompt": "A roof brace is 25 m long and rises 7 m. Find its angle x to the horizontal. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                24.0,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "sides": {
+              "02": "7",
+              "12": "25"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 10
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\sin x=\\frac{7}{25}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\sin^{-1}\\left(\\frac{7}{25}\\right)=16.3^\\circ"
+            }
+          ],
+          "answer": "16.3°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "section": "03 · RIGHT-TRIANGLE ANGLES",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q020",
+        "p": {
+          "title": "A support strut",
+          "prompt": "A 15 m strut has horizontal reach 9 m. Find its angle x to the horizontal. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                0,
+                12.0
+              ]
+            ],
+            "sides": {
+              "01": "9",
+              "12": "15"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": -8
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\cos x=\\frac{9}{15}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\cos^{-1}\\left(\\frac{9}{15}\\right)=53.1^\\circ"
+            }
+          ],
+          "answer": "53.1°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q021",
+        "p": {
+          "title": "A wheelchair ramp",
+          "prompt": "A ramp rises 1.2 m over a horizontal run of 8 m. Find its inclination x. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                1.2
+              ]
+            ],
+            "sides": {
+              "01": "8",
+              "02": "1.2"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\tan x=\\frac{1.2}{8}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\tan^{-1}\\left(\\frac{1.2}{8}\\right)=8.5^\\circ"
+            }
+          ],
+          "answer": "8.5°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "section": "03 · RIGHT-TRIANGLE ANGLES",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q022",
+        "p": {
+          "title": "A flight path",
+          "prompt": "An aircraft is 3.5 km high and 8.2 km in a straight line from a ground station. Find its elevation x. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                7.415524256584964,
+                0
+              ],
+              [
+                0,
+                3.5
+              ]
+            ],
+            "sides": {
+              "02": "3.5",
+              "12": "8.2"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\sin x=\\frac{3.5}{8.2}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\sin^{-1}\\left(\\frac{3.5}{8.2}\\right)=25.3^\\circ"
+            }
+          ],
+          "answer": "25.3°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q023",
+        "p": {
+          "title": "A sloping beam",
+          "prompt": "A beam is 6.5 m long with horizontal reach 4.8 m. Find its inclination x. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4.8,
+                0
+              ],
+              [
+                0,
+                4.382921400162226
+              ]
+            ],
+            "sides": {
+              "01": "4.8",
+              "12": "6.5"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 14
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\cos x=\\frac{4.8}{6.5}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\cos^{-1}\\left(\\frac{4.8}{6.5}\\right)=42.4^\\circ"
+            }
+          ],
+          "answer": "42.4°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "section": "03 · RIGHT-TRIANGLE ANGLES",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q024",
+        "p": {
+          "title": "A steep trail",
+          "prompt": "A trail rises 12 m over a horizontal distance of 7 m. Find its angle x. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "sides": {
+              "01": "7",
+              "02": "12"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": -10
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\tan x=\\frac{12}{7}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\tan^{-1}\\left(\\frac{12}{7}\\right)=59.7^\\circ"
+            }
+          ],
+          "answer": "59.7°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q025",
+        "p": {
+          "title": "An error in calculator use",
+          "prompt": "A pupil takes the sine of the side ratio instead of using inverse sine. Explain the error and find the correct x. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15.0,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "sides": {
+              "02": "8",
+              "12": "17"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use degree mode. Identify the side pair relative to x.",
+              "math": null
+            },
+            {
+              "text": "Write the trig ratio.",
+              "math": "\\sin x=\\frac{8}{17}"
+            },
+            {
+              "text": "Use the inverse function, not the reciprocal.",
+              "math": "x=\\sin^{-1}\\left(\\frac{8}{17}\\right)=28.1^\\circ"
+            }
+          ],
+          "answer": "28.1°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "section": "04 · ELEVATION & DEPRESSION",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E04",
+        "p": {
+          "title": "A flagpole",
+          "prompt": "From level ground, the elevation of the top is 28°. The horizontal distance to its base is 14 m. Find the total vertical height h. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 14,
+            "h": 7.443932043260703,
+            "eye": 0,
+            "angle": 28,
+            "typ": "height",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "The elevation is measured from the horizontal.",
+              "math": "\\tan 28^\\circ=\\frac{r}{14}"
+            },
+            {
+              "text": "Find the vertical rise above the observation level.",
+              "math": "r=14\\tan 28^\\circ=7.44"
+            },
+            {
+              "text": "h = 7.44 m.",
+              "math": null
+            },
+            {
+              "text": "Answer: 7.44 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "7.44 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q026",
+        "p": {
+          "title": "A boat from a cliff",
+          "prompt": "From a 42 m high cliff, a coastguard sees a boat at depression 36°. Find the horizontal distance d from the cliff to the boat. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 57.808040659789285,
+            "h": 42,
+            "eye": 0,
+            "angle": 36,
+            "typ": "distance",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "Parallel horizontals make the angle of elevation equal to the depression.",
+              "math": null
+            },
+            {
+              "text": "The opposite side is the vertical height.",
+              "math": "\\tan 36^\\circ=\\frac{42}{d}"
+            },
+            {
+              "text": "Rearrange.",
+              "math": "d=\\frac{42}{\\tan 36^\\circ}=57.8"
+            },
+            {
+              "text": "Answer: 57.8 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "57.8 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "section": "04 · ELEVATION & DEPRESSION",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q027",
+        "p": {
+          "title": "A surveyor and a tower",
+          "prompt": "From an eye height of 1.6 m, the elevation of the top is 31°. The horizontal distance to its base is 25 m. Find the total vertical height h. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 25,
+            "h": 15.021515475689007,
+            "eye": 1.6,
+            "angle": 31,
+            "typ": "height",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "The elevation is measured from the horizontal.",
+              "math": "\\tan 31^\\circ=\\frac{r}{25}"
+            },
+            {
+              "text": "Find the vertical rise above the observation level.",
+              "math": "r=25\\tan 31^\\circ=15.0"
+            },
+            {
+              "text": "Add the eye height only after finding the rise.",
+              "math": "h=r+1.6=16.6"
+            },
+            {
+              "text": "Answer: 16.6 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "16.6 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q028",
+        "p": {
+          "title": "A drone above a marker",
+          "prompt": "A drone hovers 30 m above level ground. The depression to a marker is 52°. Find the horizontal distance d to the marker. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 23.438568795201522,
+            "h": 30,
+            "eye": 0,
+            "angle": 52,
+            "typ": "distance",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "Parallel horizontals make the angle of elevation equal to the depression.",
+              "math": null
+            },
+            {
+              "text": "The opposite side is the vertical height.",
+              "math": "\\tan 52^\\circ=\\frac{30}{d}"
+            },
+            {
+              "text": "Rearrange.",
+              "math": "d=\\frac{30}{\\tan 52^\\circ}=23.4"
+            },
+            {
+              "text": "Answer: 23.4 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "23.4 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "section": "04 · ELEVATION & DEPRESSION",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q029",
+        "p": {
+          "title": "A camera and a balcony",
+          "prompt": "From an eye height of 1.5 m, the elevation of the top is 24°. The horizontal distance to its base is 18 m. Find the total vertical height h. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 18,
+            "h": 8.01411633555365,
+            "eye": 1.5,
+            "angle": 24,
+            "typ": "height",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "The elevation is measured from the horizontal.",
+              "math": "\\tan 24^\\circ=\\frac{r}{18}"
+            },
+            {
+              "text": "Find the vertical rise above the observation level.",
+              "math": "r=18\\tan 24^\\circ=8.01"
+            },
+            {
+              "text": "Add the eye height only after finding the rise.",
+              "math": "h=r+1.5=9.51"
+            },
+            {
+              "text": "Answer: 9.51 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "9.51 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q030",
+        "p": {
+          "title": "Two observation points",
+          "prompt": "Two observation points are 12 m apart on level ground, on the same side of a tower. The elevations are 32° at the farther point and 49° at the nearer point. Find the tower height h. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 14.269164039627986,
+            "h": 16.41479550864215,
+            "eye": 0,
+            "angle": 32,
+            "typ": "two",
+            "nearangle": 49,
+            "gap": 12
+          },
+          "steps": [
+            {
+              "text": "Let d be the nearer horizontal distance.",
+              "math": "h=d\\tan 49^\\circ=(d+12)\\tan 32^\\circ"
+            },
+            {
+              "text": "Collect the terms in d.",
+              "math": "d=\\frac{12\\tan 32^\\circ}{\\tan 49^\\circ-\\tan 32^\\circ}"
+            },
+            {
+              "text": "Use the nearer triangle, retaining the unrounded distance.",
+              "math": "h=d\\tan 49^\\circ=16.4"
+            },
+            {
+              "text": "Answer: 16.4 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "16.4 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "section": "04 · ELEVATION & DEPRESSION",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q031",
+        "p": {
+          "title": "A lighthouse",
+          "prompt": "A lighthouse viewing point is 65 m above sea level. The depression to a buoy is 41°. Find the horizontal distance d to the buoy. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 74.77394646936563,
+            "h": 65,
+            "eye": 0,
+            "angle": 41,
+            "typ": "distance",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "Parallel horizontals make the angle of elevation equal to the depression.",
+              "math": null
+            },
+            {
+              "text": "The opposite side is the vertical height.",
+              "math": "\\tan 41^\\circ=\\frac{65}{d}"
+            },
+            {
+              "text": "Rearrange.",
+              "math": "d=\\frac{65}{\\tan 41^\\circ}=74.8"
+            },
+            {
+              "text": "Answer: 74.8 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "74.8 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q032",
+        "p": {
+          "title": "A building from a park",
+          "prompt": "From level ground, the elevation of the top is 35°. The horizontal distance to its base is 22 m. Find the total vertical height h. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 22,
+            "h": 15.404565840613614,
+            "eye": 0,
+            "angle": 35,
+            "typ": "height",
+            "nearangle": null,
+            "gap": 0
+          },
+          "steps": [
+            {
+              "text": "The elevation is measured from the horizontal.",
+              "math": "\\tan 35^\\circ=\\frac{r}{22}"
+            },
+            {
+              "text": "Find the vertical rise above the observation level.",
+              "math": "r=22\\tan 35^\\circ=15.4"
+            },
+            {
+              "text": "h = 15.4 m.",
+              "math": null
+            },
+            {
+              "text": "Answer: 15.4 m (3 s.f.).",
+              "math": null
+            }
+          ],
+          "answer": "15.4 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "section": "05 · SINE RULE",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E05",
+        "p": {
+          "title": "Sine rule: b",
+          "prompt": "A triangular plot has A = 38°, B = 67° and a = 12 m. Find side b. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                18.827083356706094,
+                0
+              ],
+              [
+                14.138309814834805,
+                11.046058241429284
+              ]
+            ],
+            "sides": {
+              "12": "12",
+              "02": "b",
+              "01": ""
+            },
+            "angles": {
+              "0": "38°",
+              "1": "67°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match each side with its opposite angle.",
+              "math": null
+            },
+            {
+              "text": "Use the sine rule.",
+              "math": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
+            },
+            {
+              "text": "Rearrange for b.",
+              "math": "b=\\frac{12\\sin 67^\\circ}{\\sin 38^\\circ}=17.9"
+            },
+            {
+              "text": "Answer: 17.9 m.",
+              "math": null
+            }
+          ],
+          "answer": "17.9 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q033",
+        "p": {
+          "title": "Sine rule: b",
+          "prompt": "Two paths meet at C. A triangular route has A = 47°, B = 78° and BC = 18 m. Find AC. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20.160883529485044,
+                0
+              ],
+              [
+                16.41847309476538,
+                17.606656813208506
+              ]
+            ],
+            "sides": {
+              "12": "18",
+              "02": "b",
+              "01": ""
+            },
+            "angles": {
+              "0": "47°",
+              "1": "78°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match each side with its opposite angle.",
+              "math": null
+            },
+            {
+              "text": "Use the sine rule.",
+              "math": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
+            },
+            {
+              "text": "Rearrange for b.",
+              "math": "b=\\frac{18\\sin 78^\\circ}{\\sin 47^\\circ}=24.1"
+            },
+            {
+              "text": "Answer: 24.1 m.",
+              "math": null
+            }
+          ],
+          "answer": "24.1 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "section": "05 · SINE RULE",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q034",
+        "p": {
+          "title": "Choose the valid angle",
+          "prompt": "In triangle ABC, A = 42°, a = 13 cm and b = 16 cm. B is acute. Find B to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                19.264572647902067,
+                0
+              ],
+              [
+                11.890317207638308,
+                10.706089701741732
+              ]
+            ],
+            "sides": {
+              "12": "13",
+              "02": "16"
+            },
+            "angles": {
+              "0": "42°",
+              "1": "B°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Pair a with A, and b with B.",
+              "math": "\\sin B=\\frac{16\\sin 42^\\circ}{13}"
+            },
+            {
+              "text": "Find the principal angle.",
+              "math": "B_0=\\sin^{-1}\\left(\\frac{16\\sin 42^\\circ}{13}\\right)=55.4^\\circ"
+            },
+            {
+              "text": "Use the stated angle type.",
+              "math": "B=B_0=55.4^\\circ"
+            }
+          ],
+          "answer": "55.4°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q035",
+        "p": {
+          "title": "Sine rule: c",
+          "prompt": "A triangular sail has angles A = 64° and B = 49°, with BC = 25 cm. Find AB. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                25.60388715420037,
+                0
+              ],
+              [
+                9.202411429437685,
+                18.867739505569304
+              ]
+            ],
+            "sides": {
+              "12": "25",
+              "02": "",
+              "01": "c"
+            },
+            "angles": {
+              "0": "64°",
+              "1": "49°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match each side with its opposite angle.",
+              "math": null
+            },
+            {
+              "text": "Use the sine rule.",
+              "math": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
+            },
+            {
+              "text": "Find the third angle.",
+              "math": "C=180^\\circ-64^\\circ-49^\\circ=67^\\circ"
+            },
+            {
+              "text": "Calculate the required side.",
+              "math": "c=\\frac{25\\sin 67^\\circ}{\\sin 64^\\circ}=25.6"
+            },
+            {
+              "text": "Answer: 25.6 cm.",
+              "math": null
+            }
+          ],
+          "answer": "25.6 cm",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "section": "05 · SINE RULE",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q036",
+        "p": {
+          "title": "Sine rule: b",
+          "prompt": "A triangle has A = 35°, B = 92° and a = 16 cm. A pupil reverses the sine ratio when finding b. Write the correct formula and find b. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                22.278056333778785,
+                0
+              ],
+              [
+                22.836448281018807,
+                15.990253232305536
+              ]
+            ],
+            "sides": {
+              "12": "16",
+              "02": "b",
+              "01": ""
+            },
+            "angles": {
+              "0": "35°",
+              "1": "92°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match each side with its opposite angle.",
+              "math": null
+            },
+            {
+              "text": "Use the sine rule.",
+              "math": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
+            },
+            {
+              "text": "Rearrange for b.",
+              "math": "b=\\frac{16\\sin 92^\\circ}{\\sin 35^\\circ}=27.9"
+            },
+            {
+              "text": "Answer: 27.9 cm.",
+              "math": null
+            }
+          ],
+          "answer": "27.9 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q037",
+        "p": {
+          "title": "Two possible triangles",
+          "prompt": "In triangle ABC, A = 30°, a = 8 cm and b = 12 cm. Find both possible values of B to 1 decimal place. Explain why both are valid.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15.683807467542445,
+                0
+              ],
+              [
+                10.392304845413264,
+                5.999999999999999
+              ]
+            ],
+            "sides": {
+              "12": "8",
+              "02": "12"
+            },
+            "angles": {
+              "0": "30°",
+              "1": "B°"
+            },
+            "right": null,
+            "rot": 0,
+            "note": "One possible configuration; do not infer angle type from the sketch."
+          },
+          "steps": [
+            {
+              "text": "Use the sine rule.",
+              "math": "\\sin B=\\frac{12\\sin30^\\circ}{8}=0.75"
+            },
+            {
+              "text": "Find the principal angle and its supplement.",
+              "math": "B_1=48.6^\\circ,\\quad B_2=180^\\circ-B_1=131.4^\\circ"
+            },
+            {
+              "text": "Both give A + B < 180°, so both leave a positive third angle.",
+              "math": null
+            }
+          ],
+          "answer": "48.6° or 131.4°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "section": "05 · SINE RULE",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q038",
+        "p": {
+          "title": "Choose the valid angle",
+          "prompt": "In triangle ABC, A = 35°, a = 12 cm and b = 18 cm. B is obtuse. Find B to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8.628589053829526,
+                0
+              ],
+              [
+                14.744736797201849,
+                10.324375854318827
+              ]
+            ],
+            "sides": {
+              "12": "12",
+              "02": "18"
+            },
+            "angles": {
+              "0": "35°",
+              "1": "B°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Pair a with A, and b with B.",
+              "math": "\\sin B=\\frac{18\\sin 35^\\circ}{12}"
+            },
+            {
+              "text": "Find the principal angle.",
+              "math": "B_0=\\sin^{-1}\\left(\\frac{18\\sin 35^\\circ}{12}\\right)=59.4^\\circ"
+            },
+            {
+              "text": "Use the stated angle type.",
+              "math": "B=180^\\circ-B_0=120.6^\\circ"
+            }
+          ],
+          "answer": "120.6°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q039",
+        "p": {
+          "title": "Sine rule: perimeter",
+          "prompt": "A triangular garden has A = 72°, B = 43° and BC = 14 m. Find its perimeter. Give your answer to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                13.34127762242825,
+                0
+              ],
+              [
+                3.1023257997598614,
+                9.547977040874978
+              ]
+            ],
+            "sides": {
+              "12": "14",
+              "02": "b",
+              "01": ""
+            },
+            "angles": {
+              "0": "72°",
+              "1": "43°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Match each side with its opposite angle.",
+              "math": null
+            },
+            {
+              "text": "Use the sine rule.",
+              "math": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
+            },
+            {
+              "text": "Rearrange for b.",
+              "math": "b=\\frac{14\\sin 43^\\circ}{\\sin 72^\\circ}=10.0"
+            },
+            {
+              "text": "Find the third angle, then side c.",
+              "math": "C=65^\\circ,\\quad c=\\frac{14\\sin 65^\\circ}{\\sin 72^\\circ}=13.3"
+            },
+            {
+              "text": "Add all three unrounded sides.",
+              "math": "P=a+b+c=37.4"
+            },
+            {
+              "text": "Answer: 37.4 m.",
+              "math": null
+            }
+          ],
+          "answer": "37.4 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "section": "06 · COSINE RULE & AREA",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E06",
+        "p": {
+          "title": "Cosine rule: a missing side",
+          "prompt": "Two paths of lengths 8 m and 11 m, meeting at 52°. Find the distance c between their other ends. Give c to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8.754631936448508,
+                0
+              ],
+              [
+                7.632735522911051,
+                7.920943658257633
+              ]
+            ],
+            "sides": {
+              "12": "8",
+              "02": "11",
+              "01": "c"
+            },
+            "angles": {
+              "2": "52°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The included angle is known; the triangle is not right-angled.",
+              "math": "c^2=a^2+b^2-2ab\\cos C"
+            },
+            {
+              "text": "Substitute all three known values.",
+              "math": "c^2=8^2+11^2-2\\times 8\\times 11\\cos 52^\\circ"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "c=\\sqrt{76.643580}=8.75"
+            },
+            {
+              "text": "c = 8.75 m.",
+              "math": null
+            }
+          ],
+          "answer": "8.75 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q040",
+        "p": {
+          "title": "Cosine rule: a missing side",
+          "prompt": "Two metal struts of lengths 14 m and 19 m, meeting at 108°. Find the distance c between their other ends. Give c to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                26.85883543654624,
+                0
+              ],
+              [
+                16.50103265090509,
+                9.418912965611494
+              ]
+            ],
+            "sides": {
+              "12": "14",
+              "02": "19",
+              "01": "c"
+            },
+            "angles": {
+              "2": "108°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The included angle is known; the triangle is not right-angled.",
+              "math": "c^2=a^2+b^2-2ab\\cos C"
+            },
+            {
+              "text": "Substitute all three known values.",
+              "math": "c^2=14^2+19^2-2\\times 14\\times 19\\cos 108^\\circ"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "c=\\sqrt{721.397041}=26.9"
+            },
+            {
+              "text": "c = 26.9 m.",
+              "math": null
+            }
+          ],
+          "answer": "26.9 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "section": "06 · COSINE RULE & AREA",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q041",
+        "p": {
+          "title": "Find an angle from three sides",
+          "prompt": "Triangle ABC has a = 7 cm, b = 9 cm and c = 13 cm. Find angle C to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                13,
+                0
+              ],
+              [
+                7.73076923076923,
+                4.608167434088276
+              ]
+            ],
+            "sides": {
+              "12": "7",
+              "02": "9",
+              "01": "13"
+            },
+            "angles": {
+              "2": "C°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "All three sides are known: use the cosine rule.",
+              "math": null
+            },
+            {
+              "text": "Rearrange to isolate the cosine.",
+              "math": "\\cos C=\\frac{7^2+9^2-13^2}{2\\times 7\\times 9}"
+            },
+            {
+              "text": "Use the inverse cosine.",
+              "math": "C=\\cos^{-1}\\left(\\frac{-39}{126}\\right)=108.0^\\circ"
+            }
+          ],
+          "answer": "108.0°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q042",
+        "p": {
+          "title": "Area and an included angle",
+          "prompt": "Two sides of a triangular sail are 9 m and 13 m, with included angle 37°. Find its area. Give answers to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                7.9447649838704155,
+                0
+              ],
+              [
+                9.510620575670787,
+                8.862736387009804
+              ]
+            ],
+            "sides": {
+              "12": "9",
+              "02": "13"
+            },
+            "angles": {
+              "2": "37°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The given angle lies between the two known sides.",
+              "math": "K=\\frac{1}{2}ab\\sin C"
+            },
+            {
+              "text": "Substitute without rounding intermediate values.",
+              "math": "K=\\frac{1}{2}\\times 9\\times 13\\sin 37^\\circ=35.2"
+            },
+            {
+              "text": "35.2 m²",
+              "math": null
+            }
+          ],
+          "answer": "35.2 m²",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "section": "06 · COSINE RULE & AREA",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q043",
+        "p": {
+          "title": "Cosine rule: a missing side",
+          "prompt": "A triangular frame has sides 12 m and 17 m with included angle 64°. Explain why Pythagoras cannot be used directly, then find the third side c. Give c to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15.941912435779354,
+                0
+              ],
+              [
+                12.518716738596346,
+                11.501379535463899
+              ]
+            ],
+            "sides": {
+              "12": "12",
+              "02": "17",
+              "01": "c"
+            },
+            "angles": {
+              "2": "64°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The included angle is known; the triangle is not right-angled.",
+              "math": "c^2=a^2+b^2-2ab\\cos C"
+            },
+            {
+              "text": "Substitute all three known values.",
+              "math": "c^2=12^2+17^2-2\\times 12\\times 17\\cos 64^\\circ"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "c=\\sqrt{254.144572}=15.9"
+            },
+            {
+              "text": "c = 15.9 m.",
+              "math": null
+            }
+          ],
+          "answer": "15.9 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q044",
+        "p": {
+          "title": "Cosine rule: a missing side",
+          "prompt": "A pupil incorrectly omits the cosine term. Two sides have lengths 15 m and 22 m, meeting at 118°. Find the distance c between their other ends. Give c to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                31.919449109260768,
+                0
+              ],
+              [
+                20.01681211766193,
+                9.12837513724227
+              ]
+            ],
+            "sides": {
+              "12": "15",
+              "02": "22",
+              "01": "c"
+            },
+            "angles": {
+              "2": "118°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The included angle is known; the triangle is not right-angled.",
+              "math": "c^2=a^2+b^2-2ab\\cos C"
+            },
+            {
+              "text": "Substitute all three known values.",
+              "math": "c^2=15^2+22^2-2\\times 15\\times 22\\cos 118^\\circ"
+            },
+            {
+              "text": "Take the positive square root.",
+              "math": "c=\\sqrt{1018.851231}=31.9"
+            },
+            {
+              "text": "c = 31.9 m.",
+              "math": null
+            }
+          ],
+          "answer": "31.9 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "section": "06 · COSINE RULE & AREA",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q045",
+        "p": {
+          "title": "Find an angle from three sides",
+          "prompt": "Triangle ABC has a = 8 cm, b = 11 cm and c = 14 cm. Find angle C to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                9.035714285714286,
+                6.273425487478017
+              ]
+            ],
+            "sides": {
+              "12": "8",
+              "02": "11",
+              "01": "14"
+            },
+            "angles": {
+              "2": "C°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "All three sides are known: use the cosine rule.",
+              "math": null
+            },
+            {
+              "text": "Rearrange to isolate the cosine.",
+              "math": "\\cos C=\\frac{8^2+11^2-14^2}{2\\times 8\\times 11}"
+            },
+            {
+              "text": "Use the inverse cosine.",
+              "math": "C=\\cos^{-1}\\left(\\frac{-11}{176}\\right)=93.6^\\circ"
+            }
+          ],
+          "answer": "93.6°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q046",
+        "p": {
+          "title": "Area and an included angle",
+          "prompt": "Two sides of a triangular plot are 16 m and 21 m, with included angle 73°. Find its area and perimeter. Give answers to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                22.372443193051602,
+                0
+              ],
+              [
+                15.320772266822217,
+                14.362239976694832
+              ]
+            ],
+            "sides": {
+              "12": "16",
+              "02": "21"
+            },
+            "angles": {
+              "2": "73°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The given angle lies between the two known sides.",
+              "math": "K=\\frac{1}{2}ab\\sin C"
+            },
+            {
+              "text": "Substitute without rounding intermediate values.",
+              "math": "K=\\frac{1}{2}\\times 16\\times 21\\sin 73^\\circ=161"
+            },
+            {
+              "text": "Use the cosine rule for the third side.",
+              "math": "c=\\sqrt{16^2+21^2-2\\times 16\\times 21\\cos 73^\\circ}=22.4"
+            },
+            {
+              "text": "Add all three sides.",
+              "math": "P=16+21+c=59.4"
+            },
+            {
+              "text": "161 m²; perimeter 59.4 m",
+              "math": null
+            }
+          ],
+          "answer": "161 m²; perimeter 59.4 m",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "section": "07 · THREE DIMENSIONS",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E07",
+        "p": {
+          "title": "A cuboid: diagonal",
+          "prompt": "ABCDEFGH is a cuboid. AB = 9 cm, BC = 12 cm and CG = 8 cm. Find the space diagonal AG. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 9,
+            "w": 12,
+            "h": 8,
+            "target": "diagonal"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{9^2+12^2}=15.0"
+            },
+            {
+              "text": "Then use the right triangle ACG.",
+              "math": "AG=\\sqrt{AC^2+8^2}=17.0"
+            },
+            {
+              "text": "17.0 cm",
+              "math": null
+            }
+          ],
+          "answer": "17.0 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q047",
+        "p": {
+          "title": "A cuboid: angle",
+          "prompt": "ABCDEFGH is a cuboid. AB = 8 cm, BC = 15 cm and CG = 10 cm. Find the angle between AG and the base plane ABCD. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 8,
+            "w": 15,
+            "h": 10,
+            "target": "angle"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{8^2+15^2}=17.0"
+            },
+            {
+              "text": "The projection of AG onto the base is AC: the required angle is GAC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{10}{AC}\\right)=30.5^\\circ"
+            },
+            {
+              "text": "30.5°",
+              "math": null
+            }
+          ],
+          "answer": "30.5°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "section": "07 · THREE DIMENSIONS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q048",
+        "p": {
+          "title": "A cuboid: vertical",
+          "prompt": "ABCDEFGH is a cuboid. AB = 6 cm, BC = 8 cm and CG = 12 cm. Find angle AGC, between the space diagonal AG and the vertical edge GC. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 6,
+            "w": 8,
+            "h": 12,
+            "target": "vertical"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{6^2+8^2}=10.0"
+            },
+            {
+              "text": "At G, the opposite side is AC and the adjacent side is GC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{AC}{12}\\right)=39.8^\\circ"
+            },
+            {
+              "text": "39.8°",
+              "math": null
+            }
+          ],
+          "answer": "39.8°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q049",
+        "p": {
+          "title": "A right square-based pyramid",
+          "prompt": "A right square-based pyramid has base side 12 cm and perpendicular height SO = 8 cm. O is the centre of the square. Find the angle between the sloping face and the base, measured in triangle SOM. M is the midpoint of AB. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "pyramid",
+            "side": 12,
+            "h": 8,
+            "target": "face",
+            "note": "SO = 8 cm. The base is a square. Not drawn to scale."
+          },
+          "steps": [
+            {
+              "text": "The perpendicular from S meets the centre O of the square.",
+              "math": null
+            },
+            {
+              "text": "Find the horizontal distance in the correct vertical section.",
+              "math": "OM=\\frac{12}{2}=6"
+            },
+            {
+              "text": "Use tangent in the highlighted right triangle.",
+              "math": "\\tan\\theta=\\frac{8}{6.000000}"
+            },
+            {
+              "text": "Use the unrounded horizontal distance.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{8}{6.000000}\\right)=53.1^\\circ"
+            }
+          ],
+          "answer": "53.1°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "section": "07 · THREE DIMENSIONS",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q050",
+        "p": {
+          "title": "A cuboid: angle",
+          "prompt": "ABCDEFGH is a cuboid. AB = 7 cm, BC = 24 cm and CG = 18 cm. Find the angle between AG and the base plane ABCD. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 7,
+            "w": 24,
+            "h": 18,
+            "target": "angle"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{7^2+24^2}=25.0"
+            },
+            {
+              "text": "The projection of AG onto the base is AC: the required angle is GAC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{18}{AC}\\right)=35.8^\\circ"
+            },
+            {
+              "text": "35.8°",
+              "math": null
+            }
+          ],
+          "answer": "35.8°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q051",
+        "p": {
+          "title": "A right square-based pyramid",
+          "prompt": "A right square-based pyramid has base side 10 cm and perpendicular height SO = 12 cm. O is the centre of the square. Find the angle between edge SA and the base, measured in triangle SOA. Give the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "pyramid",
+            "side": 10,
+            "h": 12,
+            "target": "edge",
+            "note": "SO = 12 cm. The base is a square. Not drawn to scale."
+          },
+          "steps": [
+            {
+              "text": "The perpendicular from S meets the centre O of the square.",
+              "math": null
+            },
+            {
+              "text": "Find the horizontal distance in the correct vertical section.",
+              "math": "OA=\\frac{10\\sqrt{2}}{2}=7.07"
+            },
+            {
+              "text": "Use tangent in the highlighted right triangle.",
+              "math": "\\tan\\theta=\\frac{12}{7.071068}"
+            },
+            {
+              "text": "Use the unrounded horizontal distance.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{12}{7.071068}\\right)=59.5^\\circ"
+            }
+          ],
+          "answer": "59.5°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "section": "07 · THREE DIMENSIONS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q052",
+        "p": {
+          "title": "A cuboid: diagonal",
+          "prompt": "ABCDEFGH is a cuboid. AB = 10 cm, BC = 6 cm and CG = 9 cm. Find the space diagonal AG. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 10,
+            "w": 6,
+            "h": 9,
+            "target": "diagonal"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{10^2+6^2}=11.7"
+            },
+            {
+              "text": "Then use the right triangle ACG.",
+              "math": "AG=\\sqrt{AC^2+9^2}=14.7"
+            },
+            {
+              "text": "14.7 cm",
+              "math": null
+            }
+          ],
+          "answer": "14.7 cm",
+          "formula": null
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q053",
+        "p": {
+          "title": "A cuboid: both",
+          "prompt": "ABCDEFGH is a cuboid. AB = 5 cm, BC = 12 cm and CG = 7 cm. Find AG, then the angle between AG and the base plane ABCD. Give lengths to 3 significant figures and angles to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 5,
+            "w": 12,
+            "h": 7,
+            "target": "both"
+          },
+          "steps": [
+            {
+              "text": "First work in the base rectangle ABCD.",
+              "math": "AC=\\sqrt{5^2+12^2}=13.0"
+            },
+            {
+              "text": "Then use the right triangle ACG.",
+              "math": "AG=\\sqrt{AC^2+7^2}=14.8"
+            },
+            {
+              "text": "The projection of AG onto the base is AC: the required angle is GAC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{7}{AC}\\right)=28.3^\\circ"
+            },
+            {
+              "text": "AG = 14.8 cm; angle 28.3°",
+              "math": null
+            }
+          ],
+          "answer": "AG = 14.8 cm; angle 28.3°",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "section": "08 · EXACT VALUES",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E08",
+        "p": {
+          "title": "Use the 45° triangle",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "1",
+              "02": "1",
+              "12": "√2"
+            },
+            "angles": {
+              "1": "45°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin45^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\frac{1}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{\\sqrt{2}}{2}",
+          "formula": "\\sin45^\\circ"
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q054",
+        "p": {
+          "title": "Use the 30° triangle",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\cos30^\\circ=\\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{\\sqrt{3}}{2}",
+          "formula": "\\cos30^\\circ"
+        }
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "section": "08 · EXACT VALUES",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q055",
+        "p": {
+          "title": "Compare two ratios",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\frac{\\frac12}{\\frac12}=1"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "1",
+          "formula": "\\frac{\\sin30^\\circ}{\\cos60^\\circ}"
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q056",
+        "p": {
+          "title": "Combine exact values",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "2\\times\\frac{\\sqrt{3}}2-\\frac{\\sqrt{3}}2=\\frac{\\sqrt{3}}2"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{\\sqrt{3}}{2}",
+          "formula": "2\\sin60^\\circ-\\cos30^\\circ"
+        }
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "section": "08 · EXACT VALUES",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q057",
+        "p": {
+          "title": "Use a tangent ratio",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}3"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{\\sqrt{3}}{3}",
+          "formula": "\\tan30^\\circ"
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q058",
+        "p": {
+          "title": "An exact missing length",
+          "prompt": "A 12 cm cable makes 45° with a horizontal beam. Find its horizontal reach exactly; do not use a decimal approximation.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8.48528137423857,
+                0
+              ],
+              [
+                0,
+                8.48528137423857
+              ]
+            ],
+            "sides": {
+              "01": "x",
+              "12": "12 cm"
+            },
+            "angles": {
+              "1": "45°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin45^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "12\\times\\frac{\\sqrt{2}}2=6\\sqrt{2}"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "6 \\sqrt{2}\\ \\mathrm{cm}",
+          "formula": "12\\cos45^\\circ"
+        }
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "section": "08 · EXACT VALUES",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q059",
+        "p": {
+          "title": "Spot the approximation",
+          "prompt": "A pupil replaces both factors below by 0.87 before multiplying. Explain why this loses exactness, then calculate the exact value.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\frac{\\sqrt{3}}2\\times\\frac{\\sqrt{3}}2=\\frac34"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{3}{4}",
+          "formula": "\\sin60^\\circ\\cos30^\\circ"
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q060",
+        "p": {
+          "title": "Keep the answer exact",
+          "prompt": "Evaluate the expression below exactly, without a calculator. Give a simplified surd or fraction.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1.7320508075688772,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sides": {
+              "01": "√3",
+              "02": "1",
+              "12": "2"
+            },
+            "angles": {
+              "1": "30°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the special right triangles, retaining exact ratios.",
+              "math": "\\sin30^\\circ=\\frac12,\\quad\\cos30^\\circ=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Substitute the exact values and simplify.",
+              "math": "\\sqrt{3}+\\frac{\\sqrt{3}}3=\\frac{4\\sqrt{3}}3"
+            },
+            {
+              "text": "A surd or exact fraction is required; a rounded decimal is not an exact answer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{4 \\sqrt{3}}{3}",
+          "formula": "\\tan60^\\circ+\\tan30^\\circ"
+        }
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "section": "09 · CONNECTING RATIOS",
+    "title": "Model it, then try it",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "worked",
+        "id": "E09",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and x is acute, find sin x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2.23606797749979
+              ]
+            ],
+            "sides": {
+              "01": "2",
+              "02": "?",
+              "12": "3"
+            },
+            "angles": {
+              "1": "x"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the Pythagorean identity.",
+              "math": "\\sin^2x+\\cos^2x=1"
+            },
+            {
+              "text": "Substitute and subtract.",
+              "math": "\\sin^2x=1-\\left(\\frac{2}{3}\\right)^2=\\frac{5}{9}"
+            },
+            {
+              "text": "Take a square root, then use the stated domain for the sign.",
+              "math": "\\sin x=\\frac{\\sqrt{5}}{3}"
+            }
+          ],
+          "answer": "\\frac{\\sqrt{5}}{3}",
+          "formula": "\\cos x=\\frac{2}{3}"
+        }
+      },
+      {
+        "mode": "guided",
+        "id": "Q061",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and x is acute, find sin x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                12.0
+              ]
+            ],
+            "sides": {
+              "01": "5",
+              "02": "?",
+              "12": "13"
+            },
+            "angles": {
+              "1": "x"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the Pythagorean identity.",
+              "math": "\\sin^2x+\\cos^2x=1"
+            },
+            {
+              "text": "Substitute and subtract.",
+              "math": "\\sin^2x=1-\\left(\\frac{5}{13}\\right)^2=\\frac{144}{169}"
+            },
+            {
+              "text": "Take a square root, then use the stated domain for the sign.",
+              "math": "\\sin x=\\frac{12}{13}"
+            }
+          ],
+          "answer": "\\frac{12}{13}",
+          "formula": "\\cos x=\\frac{5}{13}"
+        }
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "section": "09 · CONNECTING RATIOS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q062",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and x is acute, find cos x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4.0,
+                0
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "sides": {
+              "01": "?",
+              "02": "3",
+              "12": "5"
+            },
+            "angles": {
+              "1": "x"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the identity and choose the correct sign.",
+              "math": "\\cos x=\\sqrt{1-\\left(\\frac{3}{5}\\right)^2}=\\frac{4}{5}"
+            }
+          ],
+          "answer": "\\frac{4}{5}",
+          "formula": "\\sin x=\\frac{3}{5}"
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q063",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and 90° < x < 180°, find cos x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                24.0,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "sides": {
+              "01": "?",
+              "02": "7",
+              "12": "25"
+            },
+            "angles": {
+              "1": "α"
+            },
+            "right": 0,
+            "rot": 0,
+            "note": "Reference triangle: positive lengths, not signed coordinates."
+          },
+          "steps": [
+            {
+              "text": "Use the identity and choose the correct sign.",
+              "math": "\\cos x=-\\sqrt{1-\\left(\\frac{7}{25}\\right)^2}=- \\frac{24}{25}"
+            }
+          ],
+          "answer": "- \\frac{24}{25}",
+          "formula": "\\sin x=\\frac{7}{25}"
+        }
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "section": "09 · CONNECTING RATIOS",
+    "title": "Choose the next step",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "independent",
+        "id": "Q064",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and 270° < x < 360°, find sin x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                3.0
+              ]
+            ],
+            "sides": {
+              "01": "4",
+              "02": "?",
+              "12": "5"
+            },
+            "angles": {
+              "1": "α"
+            },
+            "right": 0,
+            "rot": 0,
+            "note": "Reference triangle: positive lengths, not signed coordinates."
+          },
+          "steps": [
+            {
+              "text": "Use the Pythagorean identity.",
+              "math": "\\sin^2x+\\cos^2x=1"
+            },
+            {
+              "text": "Substitute and subtract.",
+              "math": "\\sin^2x=1-\\left(\\frac{4}{5}\\right)^2=\\frac{9}{25}"
+            },
+            {
+              "text": "Take a square root, then use the stated domain for the sign.",
+              "math": "\\sin x=- \\frac{3}{5}"
+            }
+          ],
+          "answer": "- \\frac{3}{5}",
+          "formula": "\\cos x=\\frac{4}{5}"
+        }
+      },
+      {
+        "mode": "independent",
+        "id": "Q065",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "x is acute. Given the ratio below, find both sin x and cos x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "sides": {
+              "01": "4",
+              "02": "3",
+              "12": "?"
+            },
+            "angles": {
+              "1": "x"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use a right triangle with opposite 3 and adjacent 4.",
+              "math": "h=\\sqrt{3^2+4^2}=5"
+            },
+            {
+              "text": "Write each ratio using the hypotenuse.",
+              "math": "\\sin x=\\frac35,\\quad\\cos x=\\frac45"
+            }
+          ],
+          "answer": "\\sin x=\\frac35,\\quad\\cos x=\\frac45",
+          "formula": "\\tan x=\\frac34"
+        }
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "section": "09 · CONNECTING RATIOS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "mode": "checkout",
+        "id": "Q066",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and 0° < x < 360°, find sin x exactly. Give both possible values and explain why the sign is not fixed.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2.23606797749979
+              ]
+            ],
+            "sides": {
+              "01": "2",
+              "02": "?",
+              "12": "3"
+            },
+            "angles": {
+              "1": "α"
+            },
+            "right": 0,
+            "rot": 0,
+            "note": "Reference triangle: positive lengths, not signed coordinates."
+          },
+          "steps": [
+            {
+              "text": "Use the Pythagorean identity.",
+              "math": "\\sin^2x+\\cos^2x=1"
+            },
+            {
+              "text": "Substitute and subtract.",
+              "math": "\\sin^2x=1-\\left(\\frac{2}{3}\\right)^2=\\frac{5}{9}"
+            },
+            {
+              "text": "Take a square root, then use the stated domain for the sign.",
+              "math": "\\sin x=\\pm \\frac{\\sqrt{5}}{3}"
+            },
+            {
+              "text": "Cosine is positive in quadrants I and IV, where sine has opposite signs.",
+              "math": null
+            }
+          ],
+          "answer": "\\pm \\frac{\\sqrt{5}}{3}",
+          "formula": "\\cos x=\\frac{2}{3}"
+        }
+      },
+      {
+        "mode": "checkout",
+        "id": "Q067",
+        "p": {
+          "title": "Recover another trig ratio",
+          "prompt": "Given the ratio below and x is acute, find tan x exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                15.0,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "sides": {
+              "01": "?",
+              "02": "8",
+              "12": "17"
+            },
+            "angles": {
+              "1": "x"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the identity and choose the correct sign.",
+              "math": "\\cos x=\\sqrt{1-\\left(\\frac{8}{17}\\right)^2}=\\frac{15}{17}"
+            },
+            {
+              "text": "Divide sine by cosine.",
+              "math": "\\tan x=\\frac{\\sin x}{\\cos x}=\\frac{8}{15}"
+            }
+          ],
+          "answer": "\\frac{8}{15}",
+          "formula": "\\sin x=\\frac{8}{17}"
+        }
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "review",
+        "id": "Q068",
+        "p": {
+          "title": "A cable across a rectangular base",
+          "prompt": "A cuboid frame has AB = 12 m, BC = 9 m and CG = 4 m. Find the cable length AG and its angle to the base plane. Give the length to 3 significant figures and the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 12,
+            "w": 9,
+            "h": 4,
+            "target": "both"
+          },
+          "steps": [
+            {
+              "text": "Find the base diagonal first.",
+              "math": "AC=\\sqrt{12^2+9^2}=15.0"
+            },
+            {
+              "text": "Find the space diagonal in right triangle ACG.",
+              "math": "AG=\\sqrt{AC^2+4^2}=15.5"
+            },
+            {
+              "text": "The angle to the plane is GAC, using its horizontal projection AC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{4}{AC}\\right)=14.9^\\circ"
+            }
+          ],
+          "answer": "15.5 m; 14.9°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "review",
+        "id": "Q069",
+        "p": {
+          "title": "Two jobs, two formulas",
+          "prompt": "A triangular plot has sides 10 m and 14 m with included angle 68°. Find its third side and its area, both to 3 significant figures. Explain why the two methods differ.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                13.824259612852495,
+                0
+              ],
+              [
+                10.384286822008775,
+                9.389706448992687
+              ]
+            ],
+            "sides": {
+              "12": "10",
+              "02": "14",
+              "01": "c"
+            },
+            "angles": {
+              "2": "68°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the cosine rule for the opposite side.",
+              "math": "c=\\sqrt{10^2+14^2-2\\times 10\\times 14\\cos 68^\\circ}=13.8"
+            },
+            {
+              "text": "Use the included angle and the two given sides for area.",
+              "math": "K=\\frac12\\times 10\\times 14\\sin 68^\\circ=64.9"
+            },
+            {
+              "text": "One calculation finds a length; the other measures area.",
+              "math": null
+            }
+          ],
+          "answer": "13.8 m; 64.9 m²",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "review",
+        "id": "Q070",
+        "p": {
+          "title": "An observer is not at ground level",
+          "prompt": "An observer has eye height 1.55 m. The top of a vertical tower is at elevation 34°, with horizontal distance 26 m to its base. Find the total tower height to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 26,
+            "h": 17.537221437903096,
+            "eye": 1.55,
+            "angle": 34,
+            "typ": "height"
+          },
+          "steps": [
+            {
+              "text": "The opposite side is the rise above eye level, not the whole tower.",
+              "math": "r=26\\tan 34^\\circ"
+            },
+            {
+              "text": "Add the eye height using the unrounded rise.",
+              "math": "h=26\\tan 34^\\circ+1.55=19.1"
+            }
+          ],
+          "answer": "19.1 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "review",
+        "id": "Q071",
+        "p": {
+          "title": "Can the sign be assumed?",
+          "prompt": "A pupil makes the claim below. Explain the missing assumption. Give the correct sine value if 270° < x < 360°.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "sides": {
+              "01": "3",
+              "02": "4",
+              "12": "5"
+            },
+            "angles": {
+              "1": "α"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The identity determines the magnitude, not the sign.",
+              "math": "\\sin^2x=1-\\frac9{25}=\\frac{16}{25}"
+            },
+            {
+              "text": "In quadrant IV, sine is negative.",
+              "math": "\\sin x=-\\frac45"
+            },
+            {
+              "text": "The positive answer is correct for an acute x, but not for every x.",
+              "math": null
+            }
+          ],
+          "answer": "-\\frac45",
+          "formula": "\\cos x=\\frac35\\quad\\Rightarrow\\quad\\sin x=\\frac45"
+        }
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "review",
+        "id": "Q072",
+        "p": {
+          "title": "A cable across a rectangular base",
+          "prompt": "A cuboid frame has AB = 16 m, BC = 12 m and CG = 9 m. Find the cable length AG and its angle to the base plane. Give the length to 3 significant figures and the angle to 1 decimal place.",
+          "diagram": {
+            "kind": "cuboid",
+            "l": 16,
+            "w": 12,
+            "h": 9,
+            "target": "both"
+          },
+          "steps": [
+            {
+              "text": "Find the base diagonal first.",
+              "math": "AC=\\sqrt{16^2+12^2}=20.0"
+            },
+            {
+              "text": "Find the space diagonal in right triangle ACG.",
+              "math": "AG=\\sqrt{AC^2+9^2}=21.9"
+            },
+            {
+              "text": "The angle to the plane is GAC, using its horizontal projection AC.",
+              "math": "\\theta=\\tan^{-1}\\left(\\frac{9}{AC}\\right)=24.2^\\circ"
+            }
+          ],
+          "answer": "21.9 m; 24.2°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "review",
+        "id": "Q073",
+        "p": {
+          "title": "Two jobs, two formulas",
+          "prompt": "A triangular plot has sides 13 m and 20 m with included angle 112°. Find its third side and its area, both to 3 significant figures. Explain why the two methods differ.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                27.636849107238586,
+                0
+              ],
+              [
+                17.99762745594105,
+                8.722694879287983
+              ]
+            ],
+            "sides": {
+              "12": "13",
+              "02": "20",
+              "01": "c"
+            },
+            "angles": {
+              "2": "112°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Use the cosine rule for the opposite side.",
+              "math": "c=\\sqrt{13^2+20^2-2\\times 13\\times 20\\cos 112^\\circ}=27.6"
+            },
+            {
+              "text": "Use the included angle and the two given sides for area.",
+              "math": "K=\\frac12\\times 13\\times 20\\sin 112^\\circ=121"
+            },
+            {
+              "text": "One calculation finds a length; the other measures area.",
+              "math": null
+            }
+          ],
+          "answer": "27.6 m; 121 m²",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "review",
+        "id": "Q074",
+        "p": {
+          "title": "An observer is not at ground level",
+          "prompt": "An observer has eye height 1.7 m. The top of a vertical tower is at elevation 29°, with horizontal distance 32 m to its base. Find the total tower height to 3 significant figures.",
+          "diagram": {
+            "kind": "elevation",
+            "d": 32,
+            "h": 17.737889646488608,
+            "eye": 1.7,
+            "angle": 29,
+            "typ": "height"
+          },
+          "steps": [
+            {
+              "text": "The opposite side is the rise above eye level, not the whole tower.",
+              "math": "r=32\\tan 29^\\circ"
+            },
+            {
+              "text": "Add the eye height using the unrounded rise.",
+              "math": "h=32\\tan 29^\\circ+1.7=19.4"
+            }
+          ],
+          "answer": "19.4 m",
+          "formula": null
+        }
+      },
+      {
+        "mode": "review",
+        "id": "Q075",
+        "p": {
+          "title": "A non-right triangle",
+          "prompt": "A triangular sail has A = 35°, B = 80° and BC = 12 cm. Find angle C and side AC. Give the side to 3 significant figures.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                18.96119288586595,
+                0
+              ],
+              [
+                16.877414753862784,
+                11.817693036146494
+              ]
+            ],
+            "sides": {
+              "12": "12",
+              "02": "b"
+            },
+            "angles": {
+              "0": "35°",
+              "1": "80°"
+            },
+            "right": null,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "Find the third angle.",
+              "math": "C=180^\\circ-35^\\circ-80^\\circ=65^\\circ"
+            },
+            {
+              "text": "Pair opposite sides and angles.",
+              "math": "b=\\frac{12\\sin80^\\circ}{\\sin35^\\circ}=20.6"
+            }
+          ],
+          "answer": "65°; 20.6 cm",
+          "formula": null
+        }
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "kind": "questions",
+    "items": [
+      {
+        "mode": "review",
+        "id": "Q076",
+        "p": {
+          "title": "A ladder: length and angle",
+          "prompt": "A ladder reaches 7 m up a wall. Its foot is 25 m from the wall on level ground. Find its length to 3 significant figures and its inclination to 1 decimal place.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                25,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "sides": {
+              "01": "25",
+              "02": "7",
+              "12": "L"
+            },
+            "angles": {
+              "1": "x°"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The wall and ground are perpendicular.",
+              "math": "L=\\sqrt{7^2+25^2}=26.0"
+            },
+            {
+              "text": "Use tangent for the angle to the ground.",
+              "math": "x=\\tan^{-1}\\left(\\frac7{25}\\right)=15.6^\\circ"
+            }
+          ],
+          "answer": "26.0 m; 15.6°",
+          "formula": null
+        }
+      },
+      {
+        "mode": "review",
+        "id": "Q077",
+        "p": {
+          "title": "Ratios and exact values",
+          "prompt": "Given the ratio below and 90° < x < 180°, find sin x and tan x exactly. Then evaluate 2 sin 30° + cos 60° exactly.",
+          "diagram": {
+            "kind": "triangle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "sides": {
+              "01": "3",
+              "02": "4",
+              "12": "5"
+            },
+            "angles": {
+              "1": "α"
+            },
+            "right": 0,
+            "rot": 0
+          },
+          "steps": [
+            {
+              "text": "The reference triangle gives magnitudes; the quadrant gives signs.",
+              "math": "\\sin x=+\\sqrt{1-\\frac9{25}}=\\frac45"
+            },
+            {
+              "text": "Cosine is negative in quadrant II.",
+              "math": "\\tan x=\\frac{\\sin x}{\\cos x}=-\\frac43"
+            },
+            {
+              "text": "Use the exact special-angle values.",
+              "math": "2\\sin30^\\circ+\\cos60^\\circ=2\\times\\frac12+\\frac12=\\frac32"
+            }
+          ],
+          "answer": "\\sin x=\\frac45,\\quad\\tan x=-\\frac43;\\quad\\frac32",
+          "formula": "\\cos x=-\\frac35"
+        }
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "kind": "keys",
+    "items": []
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "kind": "finalkeys",
+    "items": []
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "kind": "progress",
+    "items": []
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "kind": "reflection",
+    "items": []
+  }
+]

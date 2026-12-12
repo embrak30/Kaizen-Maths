@@ -31123,7 +31123,7 @@ function updateRouteSeo(parts) {
     },
     "workbooks": {
       title: routeTitle("Workbooks"),
-      description: "Download the Angles workbook and matching worked teacher solutions: from angle facts to connected reasoning."
+      description: "Download Angles and Trigonometry workbooks with matching worked teacher solutions, independent practice and self-assessment checkouts."
     },
     "reusable-practice-cards": {
       title: routeTitle(parts[1] === "angles-challenge" ? "Angle Challenge Cards" : "Reusable Practice Cards"),
@@ -31646,6 +31646,24 @@ function renderWorkbooks() {
           </nav>
           <p>Print at actual size on A4. Student and teacher page numbers match, with worked solutions and reasons in the teacher edition. Permission is granted for educational printing and copying.</p>
           <p><a href="#/reusable-practice-cards">Reusable angle practice cards →</a> · <a href="#/collections/geometry">Geometry teaching tools →</a></p>
+        </div>
+      </article>
+      <article class="reusable-card-pack" id="trigonometry" aria-labelledby="trigonometry-workbook-title">
+        <a class="reusable-card-preview" href="assets/workbooks/trigonometry-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Trigonometry student workbook">
+          <img src="assets/workbooks/trigonometry-preview.jpg" alt="Cover of Trigonometry: From Triangles to Spatial Reasoning" width="595" height="842">
+        </a>
+        <div class="reusable-card-details">
+          <p class="reusable-card-meta">50 A4 pages · 77 practice tasks · 9 worked examples</p>
+          <h2 id="trigonometry-workbook-title">Trigonometry: From Triangles to Spatial Reasoning</h2>
+          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
+          <p>Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D trigonometry, exact values and finding one trig ratio from another. Includes quadrant signs, the ambiguous sine-rule case, mixed review and a final assessment.</p>
+          <nav class="reusable-card-downloads" aria-label="Trigonometry workbook downloads">
+            <a class="resource-choice-action" href="assets/workbooks/trigonometry-student.pdf" download>Student Workbook PDF ↓</a>
+            <a class="resource-choice-action" href="assets/workbooks/trigonometry-teacher.pdf" download>Teacher Solutions PDF ↓</a>
+            <a class="resource-choice-secondary" href="assets/workbooks/trigonometry-complete.zip" download>Download both (ZIP) ↓</a>
+          </nav>
+          <p>Two diagram questions per page, with space for written working. Student and teacher page numbers match. Print at actual size on A4; permission is granted for educational printing and copying.</p>
+          <p>Teaching tools: <a href="#/tools/pythagoras-theorem">Pythagoras</a> · <a href="#/tools/trigonometric-ratios">Right-angled trigonometry</a> · <a href="#/tools/sine-cosine-rule">Sine and cosine rules</a> · <a href="#/tools/three-dimensional-trigonometry">3D trigonometry</a> · <a href="#/tools/unit-circle-explainer">Unit circle</a></p>
         </div>
       </article>
     </section>`;

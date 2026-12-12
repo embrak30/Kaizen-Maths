@@ -1,0 +1,13 @@
+{
+  "pages_per_edition": 50,
+  "practice_tasks": 77,
+  "worked_examples": 9,
+  "checkouts": 9,
+  "numeric_checks": "passed",
+  "numeric_triangle_labels_checked": 168,
+  "existing_workbooks_unchanged": true,
+  "visual_review": "All 100 pages reviewed; revised 3D diagrams re-rendered and inspected at higher resolution.",
+  "text_verification": "All prompts and teacher solution descriptions present on their matching pages.",
+  "formula_rendering": "450 dpi mathematical typesetting with stacked fractions and radical bars.",
+  "deployment_assets_match": true
+}

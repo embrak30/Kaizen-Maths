@@ -1,0 +1,6 @@
+Trigonometry: From Triangles to Spatial Reasoning. 50 A4 pages per edition.
+77 practice tasks, 9 worked examples and 9 paper self-assessment checkouts.
+Student and teacher page numbers match. Scientific calculator in degree mode unless an exact answer is requested.
+Lengths to 3 significant figures and angles to 1 decimal place unless stated otherwise. Keep intermediate calculator values unrounded.
+Regenerate using scripts/workbooks/build-trigonometry-workbook.py with reportlab, Pillow, pypdf, matplotlib and sympy. Formula images are generated at 450 dpi; diagrams are vector-drawn.
+Permission granted for educational printing and copying. Original Kaizen practice, not an official examination paper.
