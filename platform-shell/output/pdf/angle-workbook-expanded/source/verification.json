@@ -1,0 +1,11 @@
+{
+  "pages_per_edition": 50,
+  "practice_tasks": 101,
+  "worked_examples": 10,
+  "checkout_sections": 6,
+  "geometry_checks": "passed",
+  "original_edition_unchanged": true,
+  "visual_review": "All 100 pages reviewed; amended cover, final check and circle pages re-rendered and reviewed.",
+  "solution_text_checks": "Every teacher solution step present on its matching question page.",
+  "site_assets_match": true
+}

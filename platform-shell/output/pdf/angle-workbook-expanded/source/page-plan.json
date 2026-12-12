@@ -1,0 +1,1469 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Angles",
+    "kind": "cover",
+    "items": []
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "kind": "contents",
+    "items": []
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "kind": "how",
+    "items": []
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "answer": "x = 107°",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "x = 180 - 73 = 107°."
+        ]
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "answer": "x = 135°",
+        "steps": [
+          "Angles at a point total 360°.",
+          "x = 360 - 82 - 143 = 135°."
+        ]
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "answer": "x = 55°",
+        "steps": [
+          "Triangle angles total 180°.",
+          "x = 180 - 54 - 71 = 55°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Look for structure",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "answer": "x = 66°",
+        "steps": [
+          "Equal sides give equal base angles.",
+          "2x + 48 = 180, so x = 66°."
+        ]
+      },
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "answer": "x = 61°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 61°."
+        ]
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "answer": "x = 120°",
+        "steps": [
+          "The hexagon interior sum is (6 - 2) × 180 = 720°.",
+          "The six equal angles each measure 720 ÷ 6 = 120°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "section": "01 · CORE FACTS",
+    "title": "A straight line gives a total",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "answer": "x = 132°",
+        "steps": [
+          "Angles on a straight line sum to 180°.",
+          "x + 48 = 180",
+          "x = 180 - 48 = 132°"
+        ]
+      },
+      {
+        "id": "Q007",
+        "mode": "guided",
+        "answer": "x = 80°",
+        "steps": [
+          "The three adjacent angles make a straight angle.",
+          "35 + 65 + x = 180",
+          "x = 180 - 100 = 80°"
+        ]
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "section": "01 · CORE FACTS",
+    "title": "Recognise the fact when it turns",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q008",
+        "mode": "independent",
+        "answer": "x = 63°",
+        "steps": [
+          "Rotation does not change the angle fact.",
+          "x + 117 = 180",
+          "x = 63°"
+        ]
+      },
+      {
+        "id": "Q009",
+        "mode": "independent",
+        "answer": "x = 68°",
+        "steps": [
+          "Vertically opposite angles are equal.",
+          "x = 68°"
+        ]
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "section": "01 · CORE FACTS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q010",
+        "mode": "independent",
+        "answer": "x = 101°",
+        "steps": [
+          "Angles on a straight line total 180°. ",
+          "x = 180 - 32 - 47 = 101°."
+        ]
+      },
+      {
+        "id": "Q011",
+        "mode": "independent",
+        "answer": "x = 156°",
+        "steps": [
+          "The square marks 90°. Angles at a point total 360°.",
+          "x = 360 - 90 - 43 - 71 = 156°."
+        ]
+      },
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "answer": "x = 44°",
+        "steps": [
+          "Vertically opposite angles are equal.",
+          "x = 44°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "section": "01 · CORE FACTS",
+    "title": "Choose the angle fact",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "answer": "x = 60°",
+        "steps": [
+          "The two angles form a right angle.",
+          "x = 90 - 30 = 60°."
+        ]
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "answer": "x = 85°",
+        "steps": [
+          "Angles on a straight line total 180°. ",
+          "x = 180 - 44 - 51 = 85°."
+        ]
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "answer": "x = 136°",
+        "steps": [
+          "The square marks 90°. Angles at a point total 360°.",
+          "x = 360 - 90 - 55 - 79 = 136°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "section": "01 · CORE FACTS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "review",
+        "answer": "x = 56°",
+        "steps": [
+          "Vertically opposite angles are equal.",
+          "x = 56°."
+        ]
+      },
+      {
+        "id": "Q017",
+        "mode": "review",
+        "answer": "x = 52°",
+        "steps": [
+          "The two angles form a right angle.",
+          "x = 90 - 38 = 52°."
+        ]
+      },
+      {
+        "id": "Q018",
+        "mode": "review",
+        "answer": "x = 69°",
+        "steps": [
+          "Angles on a straight line total 180°. ",
+          "x = 180 - 56 - 55 = 69°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Build a triangle argument",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "answer": "x = 65°",
+        "steps": [
+          "Interior angles of a triangle sum to 180°.",
+          "47 + 68 + x = 180",
+          "x = 65°"
+        ]
+      },
+      {
+        "id": "Q019",
+        "mode": "guided",
+        "answer": "x = 56°",
+        "steps": [
+          "The square marks a right angle, 90°.",
+          "90 + 34 + x = 180",
+          "x = 56°"
+        ]
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Four angles, one total",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "answer": "x = 85°",
+        "steps": [
+          "The square marks 90°. Quadrilateral angles total 360°.",
+          "75 + x + 110 + 90 = 360",
+          "x = 85°"
+        ]
+      },
+      {
+        "id": "Q020",
+        "mode": "guided",
+        "answer": "x = 68°",
+        "steps": [
+          "Interior angles of a quadrilateral sum to 360°.",
+          "x + 68 + 112 + 112 = 360",
+          "x = 68°"
+        ]
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q021",
+        "mode": "independent",
+        "answer": "x = 81°",
+        "steps": [
+          "Interior angles of a triangle total 180°.",
+          "x = 180 - 34 - 65 = 81°."
+        ]
+      },
+      {
+        "id": "Q022",
+        "mode": "independent",
+        "answer": "x = 57°",
+        "steps": [
+          "The square marks a 90° angle.",
+          "x = 180 - 90 - 33 = 57°."
+        ]
+      },
+      {
+        "id": "Q023",
+        "mode": "independent",
+        "answer": "x = 82°",
+        "steps": [
+          "The equal sides give two base angles of 49°.",
+          "x = 180 - 2 × 49 = 82°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Choose the angle fact",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q024",
+        "mode": "independent",
+        "answer": "x = 114°",
+        "steps": [
+          "A quadrilateral has an interior-angle total of 360°.",
+          "x = 360 - 71 - 96 - 79 = 114°."
+        ]
+      },
+      {
+        "id": "Q025",
+        "mode": "independent",
+        "answer": "x = 77°",
+        "steps": [
+          "Interior angles of a triangle total 180°.",
+          "x = 180 - 42 - 61 = 77°."
+        ]
+      },
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "answer": "x = 49°",
+        "steps": [
+          "The square marks a 90° angle.",
+          "x = 180 - 90 - 41 = 49°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q027",
+        "mode": "review",
+        "answer": "x = 74°",
+        "steps": [
+          "The equal sides give two base angles of 53°.",
+          "x = 180 - 2 × 53 = 74°."
+        ]
+      },
+      {
+        "id": "Q028",
+        "mode": "review",
+        "answer": "x = 110°",
+        "steps": [
+          "A quadrilateral has an interior-angle total of 360°.",
+          "x = 360 - 75 - 100 - 75 = 110°."
+        ]
+      },
+      {
+        "id": "Q029",
+        "mode": "review",
+        "answer": "x = 73°",
+        "steps": [
+          "Interior angles of a triangle total 180°.",
+          "x = 180 - 50 - 57 = 73°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "section": "03 · PARALLEL LINES",
+    "title": "Match positions across parallel lines",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "answer": "x = 57°",
+        "steps": [
+          "The marked lines are parallel.",
+          "Corresponding angles are equal.",
+          "x = 57°"
+        ]
+      },
+      {
+        "id": "Q030",
+        "mode": "guided",
+        "answer": "x = 64°",
+        "steps": [
+          "The two labelled angles lie between the parallel lines,",
+          "on opposite sides of the transversal.",
+          "Alternate interior angles are equal: x = 64°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "section": "03 · PARALLEL LINES",
+    "title": "Equal or supplementary?",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "answer": "x = 72°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "108 + x = 180",
+          "x = 72°"
+        ]
+      },
+      {
+        "id": "Q031",
+        "mode": "guided",
+        "answer": "x = 63°; y = 117°",
+        "steps": [
+          "Corresponding angles give x = 63°.",
+          "The angle corresponding to y is adjacent to 63°.",
+          "y + 63 = 180, so y = 117°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "section": "03 · PARALLEL LINES",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "answer": "x = 41°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 41°."
+        ]
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "answer": "x = 44°",
+        "steps": [
+          "Alternate interior angles are equal because the lines are parallel.",
+          "x = 44°."
+        ]
+      },
+      {
+        "id": "Q034",
+        "mode": "independent",
+        "answer": "x = 47°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "x = 180 - 133 = 47°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "section": "03 · PARALLEL LINES",
+    "title": "Choose the angle fact",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q035",
+        "mode": "independent",
+        "answer": "x = 50°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 50°."
+        ]
+      },
+      {
+        "id": "Q036",
+        "mode": "independent",
+        "answer": "x = 53°",
+        "steps": [
+          "Alternate interior angles are equal because the lines are parallel.",
+          "x = 53°."
+        ]
+      },
+      {
+        "id": "Q037",
+        "mode": "independent",
+        "answer": "x = 56°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "x = 180 - 124 = 56°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "section": "03 · PARALLEL LINES",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q038",
+        "mode": "review",
+        "answer": "x = 59°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 59°."
+        ]
+      },
+      {
+        "id": "Q039",
+        "mode": "review",
+        "answer": "x = 62°",
+        "steps": [
+          "Alternate interior angles are equal because the lines are parallel.",
+          "x = 62°."
+        ]
+      },
+      {
+        "id": "Q040",
+        "mode": "review",
+        "answer": "x = 65°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "x = 180 - 115 = 65°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "section": "04 · POLYGONS",
+    "title": "Interior and exterior have different totals",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "answer": "x = 108°",
+        "steps": [
+          "Sum of interior angles = (5 - 2) × 180 = 540°.",
+          "All five angles are equal in a regular pentagon.",
+          "x = 540 ÷ 5 = 108°."
+        ]
+      },
+      {
+        "id": "Q041",
+        "mode": "guided",
+        "answer": "x = 60°",
+        "steps": [
+          "One exterior angle at each vertex totals 360°.",
+          "The six exterior angles are equal.",
+          "x = 360 ÷ 6 = 60°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "section": "04 · POLYGONS",
+    "title": "A diagonal creates a smaller problem",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "answer": "x = 90°",
+        "steps": [
+          "Each hexagon interior angle = (6 - 2) × 180 ÷ 6 = 120°.",
+          "AB = BC, so triangle ABC is isosceles.",
+          "Angle BAC = (180 - 120) ÷ 2 = 30°.",
+          "x = angle BAF - angle BAC = 120 - 30 = 90°."
+        ]
+      },
+      {
+        "id": "Q042",
+        "mode": "guided",
+        "answer": "x = 112.5°",
+        "steps": [
+          "Each octagon interior angle = (8 - 2) × 180 ÷ 8 = 135°.",
+          "AB = BC, so angle BAC = (180 - 135) ÷ 2 = 22.5°.",
+          "x = angle BAH - angle BAC = 135 - 22.5 = 112.5°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "section": "04 · POLYGONS",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "answer": "x = 108°",
+        "steps": [
+          "The interior-angle total is (5 - 2) × 180 = 540°.",
+          "Each angle is 540 ÷ 5 = 108°."
+        ]
+      },
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "answer": "x = 60°",
+        "steps": [
+          "One exterior angle at every vertex gives a total of 360°.",
+          "Each exterior angle is 360 ÷ 6 = 60°."
+        ]
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "answer": "8 sides",
+        "steps": [
+          "Exterior angles of a regular polygon total 360°.",
+          "The number of sides is 360 ÷ 45 = 8."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "section": "04 · POLYGONS",
+    "title": "Choose the angle fact",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "answer": "x = 140°",
+        "steps": [
+          "The interior-angle total is (9 - 2) × 180 = 1260°.",
+          "Each angle is 1260 ÷ 9 = 140°."
+        ]
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "answer": "x = 36°",
+        "steps": [
+          "One exterior angle at every vertex gives a total of 360°.",
+          "Each exterior angle is 360 ÷ 10 = 36°."
+        ]
+      },
+      {
+        "id": "Q048",
+        "mode": "independent",
+        "answer": "12 sides",
+        "steps": [
+          "Exterior angles of a regular polygon total 360°.",
+          "The number of sides is 360 ÷ 30 = 12."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "section": "04 · POLYGONS",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q049",
+        "mode": "review",
+        "answer": "x = 120°",
+        "steps": [
+          "The interior-angle total is (6 - 2) × 180 = 720°.",
+          "Each angle is 720 ÷ 6 = 120°."
+        ]
+      },
+      {
+        "id": "Q050",
+        "mode": "review",
+        "answer": "x = 45°",
+        "steps": [
+          "One exterior angle at every vertex gives a total of 360°.",
+          "Each exterior angle is 360 ÷ 8 = 45°."
+        ]
+      },
+      {
+        "id": "Q051",
+        "mode": "review",
+        "answer": "12 sides",
+        "steps": [
+          "Exterior angles of a regular polygon total 360°.",
+          "The number of sides is 360 ÷ 30 = 12."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Find x, then interpret it",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "answer": "x = 30",
+        "steps": [
+          "Adjacent angles on the line sum to 180°.",
+          "2x + 10 + 110 = 180",
+          "2x = 60, so x = 30",
+          "The labelled angle is 2(30) + 10 = 70°."
+        ]
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "answer": "x = 20; y = 65°",
+        "steps": [
+          "Angle ABC = angle BCQ = (3x + 5)° (alternate interior angles).",
+          "Triangle ABC: (2x + 10) + (3x + 5) + (4x - 15) = 180.",
+          "9x = 180, so x = 20.",
+          "y = 4(20) - 15 = 65°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Spot the error",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q053",
+        "mode": "error",
+        "answer": "x = 25",
+        "steps": [
+          "The equation correctly uses the quadrilateral angle sum.",
+          "Subtracting 135 gives 9x = 225, not x = 225.",
+          "Divide both sides by 9: x = 25.",
+          "The three variable angles are 50°, 75° and 100°."
+        ]
+      },
+      {
+        "id": "Q054",
+        "mode": "error",
+        "answer": "x = 58°",
+        "steps": [
+          "The marked angles are co-interior, not alternate.",
+          "Co-interior angles sum to 180°.",
+          "x = 180 - 122 = 58°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Practise and explain",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "answer": "x = 22 (angle expressions are in degrees)",
+        "steps": [
+          "Triangle angles total 180°.",
+          "x + 2x + 114 = 180.",
+          "3x = 66, so x = 22.",
+          "The angle labelled 2x° is 44°."
+        ]
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "answer": "x = 23 (angle expressions are in degrees)",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "3x + 111 = 180.",
+          "3x = 69, so x = 23."
+        ]
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "answer": "x = 24 (angle expressions are in degrees)",
+        "steps": [
+          "Quadrilateral angles total 360°.",
+          "2x + 3x + 152 + 88 = 360.",
+          "5x = 120, so x = 24."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Choose the angle fact",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "answer": "x = 25 (angle expressions are in degrees)",
+        "steps": [
+          "Triangle angles total 180°.",
+          "x + 2x + 105 = 180.",
+          "3x = 75, so x = 25.",
+          "The angle labelled 2x° is 50°."
+        ]
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "answer": "x = 26 (angle expressions are in degrees)",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "3x + 102 = 180.",
+          "3x = 78, so x = 26."
+        ]
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "answer": "x = 27 (angle expressions are in degrees)",
+        "steps": [
+          "Quadrilateral angles total 360°.",
+          "2x + 3x + 137 + 88 = 360.",
+          "5x = 135, so x = 27."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q061",
+        "mode": "review",
+        "answer": "x = 28 (angle expressions are in degrees)",
+        "steps": [
+          "Triangle angles total 180°.",
+          "x + 2x + 96 = 180.",
+          "3x = 84, so x = 28.",
+          "The angle labelled 2x° is 56°."
+        ]
+      },
+      {
+        "id": "Q062",
+        "mode": "review",
+        "answer": "x = 29 (angle expressions are in degrees)",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "3x + 93 = 180.",
+          "3x = 87, so x = 29."
+        ]
+      },
+      {
+        "id": "Q063",
+        "mode": "review",
+        "answer": "x = 30 (angle expressions are in degrees)",
+        "steps": [
+          "Quadrilateral angles total 360°.",
+          "2x + 3x + 122 + 88 = 360.",
+          "5x = 150, so x = 30."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "One result unlocks the next",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "answer": "x = 30°",
+        "steps": [
+          "AB = BC, so angle BCA = angle BAC = 50°.",
+          "Angle ABC = 180 - 50 - 50 = 80° (triangle sum).",
+          "AD = BD, so angle ABD = angle BAD = 50°.",
+          "x = 80 - 50 = 30° (angle ABC is split by BD)."
+        ]
+      },
+      {
+        "id": "Q064",
+        "mode": "guided",
+        "answer": "x = 16°",
+        "steps": [
+          "Angle BAH = 180 - 90 - 42 = 48° (right triangle ABH).",
+          "AD bisects the 64° angle BAC, so angle BAD = 32°.",
+          "x = angle BAH - angle BAD = 48 - 32 = 16°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Decide which triangle to use",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q065",
+        "mode": "independent",
+        "answer": "x = 23°",
+        "steps": [
+          "OA = OC, so angle ACO = angle CAO = 67° (isosceles triangle).",
+          "Angle AOC = 180 - 67 - 67 = 46° (triangle sum).",
+          "Angle COB = 180 - 46 = 134° (straight line AOB).",
+          "OC = OB, so x = (180 - 134) ÷ 2 = 23°."
+        ]
+      },
+      {
+        "id": "Q066",
+        "mode": "independent",
+        "answer": "x = 125°",
+        "steps": [
+          "Angle DAB = 50 + 20 = 70°.",
+          "Angle ABC = 180 - 70 = 110° (co-interior angles).",
+          "BE bisects ABC, so angle ABE = 110 ÷ 2 = 55°.",
+          "DE is parallel to AB. The co-interior angles DEB and ABE sum to 180°.",
+          "x = 180 - 55 = 125°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Build a chain of reasons",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q067",
+        "mode": "independent",
+        "answer": "x = 117°",
+        "steps": [
+          "Angles ABC + ACB = 180 - 54 = 126°.",
+          "Bisecting both gives angle IBC + ICB = 126 ÷ 2 = 63°.",
+          "In triangle BIC, x = 180 - 63 = 117°."
+        ]
+      },
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "answer": "x = 67°",
+        "steps": [
+          "Angles ABC + ACB = 180 - 46 = 134°.",
+          "Their adjacent exterior angles sum to 360 - 134 = 226°.",
+          "BJ and CJ halve those exterior angles, so angles JBC + BCJ = 113°.",
+          "In triangle BJC, x = 180 - 113 = 67°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Build a chain of reasons",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "answer": "x = 36°",
+        "steps": [
+          "Angle ADC = 180 - 72 = 108° (co-interior angles on AD).",
+          "AD = DC, so triangle ADC has equal base angles at A and C.",
+          "Angle DAC = (180 - 108) ÷ 2 = 36°.",
+          "x = angle DAB - angle DAC = 72 - 36 = 36°."
+        ]
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "answer": "x = 192°",
+        "steps": [
+          "Each pentagon interior angle = (5 - 2) × 180 ÷ 5 = 108°.",
+          "Angle ABT = 60° because ABT is equilateral.",
+          "The remaining reflex angle at B completes a full turn.",
+          "x = 360 - 108 - 60 = 192°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Section checkout",
+    "kind": "checkout",
+    "items": [
+      {
+        "id": "Q071",
+        "mode": "review",
+        "answer": "x = 59°",
+        "steps": [
+          "In triangle AOB, angle AOB = 180 - 47 - 75 = 58°.",
+          "Angle COD = 58° because vertically opposite angles are equal.",
+          "In triangle COD, x = 180 - 58 - 63 = 59°."
+        ]
+      },
+      {
+        "id": "Q072",
+        "mode": "review",
+        "answer": "x = 55°",
+        "steps": [
+          "AC bisects angle DAB in a rhombus.",
+          "Angle DAB = 2 × 35 = 70°.",
+          "Angle ABC = 180 - 70 = 110° (adjacent parallelogram angles).",
+          "BD bisects angle ABC, so x = 110 ÷ 2 = 55°."
+        ]
+      },
+      {
+        "id": "Q073",
+        "mode": "review",
+        "answer": "x = 86°",
+        "steps": [
+          "In isosceles triangle ABD, angle ABD = (180 - 76) ÷ 2 = 52°.",
+          "In isosceles triangle CBD, angle DBC = (180 - 112) ÷ 2 = 34°.",
+          "The whole angle ABC is the sum: x = 52 + 34 = 86°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "section": "07 · MIXED RETRIEVAL",
+    "title": "Mixed practice 1",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q074",
+        "mode": "review",
+        "answer": "x = 116°",
+        "steps": [
+          "The square marks 90°. Angles at a point total 360°.",
+          "x = 360 - 90 - 67 - 87 = 116°."
+        ]
+      },
+      {
+        "id": "Q075",
+        "mode": "review",
+        "answer": "x = 66°",
+        "steps": [
+          "The equal sides give two base angles of 57°.",
+          "x = 180 - 2 × 57 = 66°."
+        ]
+      },
+      {
+        "id": "Q076",
+        "mode": "review",
+        "answer": "x = 74°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "x = 180 - 106 = 74°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "section": "07 · MIXED RETRIEVAL",
+    "title": "Mixed practice 2",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q077",
+        "mode": "review",
+        "answer": "x = 69°",
+        "steps": [
+          "Interior angles of a triangle total 180°.",
+          "x = 180 - 58 - 53 = 69°."
+        ]
+      },
+      {
+        "id": "Q078",
+        "mode": "review",
+        "answer": "x = 80°",
+        "steps": [
+          "Alternate interior angles are equal because the lines are parallel.",
+          "x = 80°."
+        ]
+      },
+      {
+        "id": "Q079",
+        "mode": "review",
+        "answer": "12 sides",
+        "steps": [
+          "Exterior angles of a regular polygon total 360°.",
+          "The number of sides is 360 ÷ 30 = 12."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "section": "07 · MIXED RETRIEVAL",
+    "title": "Mixed practice 3",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q080",
+        "mode": "review",
+        "answer": "x = 86°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 86°."
+        ]
+      },
+      {
+        "id": "Q081",
+        "mode": "review",
+        "answer": "x = 45°",
+        "steps": [
+          "One exterior angle at every vertex gives a total of 360°.",
+          "Each exterior angle is 360 ÷ 8 = 45°."
+        ]
+      },
+      {
+        "id": "Q082",
+        "mode": "review",
+        "answer": "x = 26 (angle expressions are in degrees)",
+        "steps": [
+          "Quadrilateral angles total 360°.",
+          "2x + 3x + 142 + 88 = 360.",
+          "5x = 130, so x = 26."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "section": "07 · MIXED RETRIEVAL",
+    "title": "Mixed practice 4",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q083",
+        "mode": "review",
+        "answer": "x = 108°",
+        "steps": [
+          "The interior-angle total is (5 - 2) × 180 = 540°.",
+          "Each angle is 540 ÷ 5 = 108°."
+        ]
+      },
+      {
+        "id": "Q084",
+        "mode": "review",
+        "answer": "x = 28 (angle expressions are in degrees)",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "3x + 96 = 180.",
+          "3x = 84, so x = 28."
+        ]
+      },
+      {
+        "id": "Q085",
+        "mode": "review",
+        "answer": "x = 83°",
+        "steps": [
+          "Angles on a straight line total 180°. ",
+          "x = 180 - 43 - 54 = 83°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "review",
+        "answer": "x = 67°",
+        "steps": [
+          "Angles on a straight line total 180°. ",
+          "x = 180 - 55 - 58 = 67°."
+        ]
+      },
+      {
+        "id": "Q087",
+        "mode": "review",
+        "answer": "x = 52°",
+        "steps": [
+          "The square marks a 90° angle.",
+          "x = 180 - 90 - 38 = 52°."
+        ]
+      },
+      {
+        "id": "Q088",
+        "mode": "review",
+        "answer": "x = 119°",
+        "steps": [
+          "Co-interior angles between parallel lines total 180°.",
+          "x = 180 - 61 = 119°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q089",
+        "mode": "review",
+        "answer": "x = 108°",
+        "steps": [
+          "The interior-angle total is (5 - 2) × 180 = 540°.",
+          "Each angle is 540 ÷ 5 = 108°."
+        ]
+      },
+      {
+        "id": "Q090",
+        "mode": "review",
+        "answer": "x = 24 (angle expressions are in degrees)",
+        "steps": [
+          "Angles on a straight line total 180°.",
+          "3x + 108 = 180.",
+          "3x = 72, so x = 24."
+        ]
+      },
+      {
+        "id": "Q091",
+        "mode": "review",
+        "answer": "x = 44°",
+        "steps": [
+          "The square marks a 90° angle.",
+          "x = 180 - 90 - 46 = 44°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q092",
+        "mode": "review",
+        "answer": "x = 131°",
+        "steps": [
+          "Corresponding angles are equal because the lines are parallel.",
+          "x = 131°."
+        ]
+      },
+      {
+        "id": "Q093",
+        "mode": "review",
+        "answer": "x = 36°",
+        "steps": [
+          "One exterior angle at every vertex gives a total of 360°.",
+          "Each exterior angle is 360 ÷ 10 = 36°."
+        ]
+      },
+      {
+        "id": "Q094",
+        "mode": "review",
+        "answer": "x = 28 (angle expressions are in degrees)",
+        "steps": [
+          "Quadrilateral angles total 360°.",
+          "2x + 3x + 132 + 88 = 360.",
+          "5x = 140, so x = 28."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "section": "OPTIONAL · CIRCLE THEOREMS",
+    "title": "A circle fact opens the problem",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "E10",
+        "mode": "worked",
+        "answer": "x = 58°",
+        "steps": [
+          "Opposite angles of a cyclic quadrilateral total 180°.",
+          "Angle ABC = 180 - 116 = 64°.",
+          "AB = BC, so triangle ABC has equal angles at A and C.",
+          "x = (180 - 64) ÷ 2 = 58°."
+        ]
+      },
+      {
+        "id": "Q095",
+        "mode": "independent",
+        "answer": "x = 104°",
+        "steps": [
+          "Angle ACB = 38° (alternate segment theorem, tangent AQ and chord AB).",
+          "AB = AC, so angle ABC = angle ACB = 38°.",
+          "In triangle ABC, x = 180 - 38 - 38 = 104°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "section": "OPTIONAL · CIRCLE THEOREMS",
+    "title": "Transfer angles around the circle",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "answer": "x = 125°",
+        "steps": [
+          "Angle ACB = 90° (angle in a semicircle).",
+          "Angle ABC = 180 - 90 - 35 = 55° (triangle sum).",
+          "BC and BE form a straight line, so x = 180 - 55 = 125°."
+        ]
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "answer": "x = 109°",
+        "steps": [
+          "Angle ABP = angle ABD = angle ACD = 40° (same segment, chord AD).",
+          "Angle BAP = angle BAC = angle BDC = 31° (same segment, chord BC).",
+          "In triangle ABP, x = 180 - 40 - 31 = 109°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "section": "OPTIONAL · CIRCLE THEOREMS",
+    "title": "Connect a centre and a bisector",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "answer": "x = 66°",
+        "steps": [
+          "Angle ADC = 180 - 104 = 76° (opposite cyclic angles).",
+          "Angle EDC = 76 ÷ 2 = 38° (DE is a bisector).",
+          "In triangle ADC, angle DCA = 180 - 76 - 28 = 76°.",
+          "E lies on AC, so angle DCE = 76°.",
+          "In triangle DEC, x = 180 - 38 - 76 = 66°."
+        ]
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "answer": "x = 59°",
+        "steps": [
+          "OA = OB (radii), so angle OBA = angle OAB = 28°.",
+          "Angle AOB = 180 - 28 - 28 = 124°.",
+          "Angle ACB = 124 ÷ 2 = 62° (centre angle is twice the circumference angle).",
+          "D lies on CB, so angle ACD = 62°.",
+          "CA = CD, so x = (180 - 62) ÷ 2 = 59°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "section": "OPTIONAL · CIRCLE THEOREMS",
+    "title": "Circle-theorem challenge",
+    "kind": "questions",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "answer": "x = 22; y = 82°",
+        "steps": [
+          "Opposite cyclic angles: (3x + 12) + (5x - 8) = 180.",
+          "8x + 4 = 180, so x = 22.",
+          "Angle ADC = 5(22) - 8 = 102°; angle EDC = 51°.",
+          "In triangle ADC, angle DCA = 180 - 102 - 31 = 47°.",
+          "In triangle DEC, y = 180 - 51 - 47 = 82°."
+        ]
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "answer": "x = 61°",
+        "steps": [
+          "Angle ACB = 32° (alternate segment theorem for tangent AQ and chord AB).",
+          "Angle ABC = 90° (angle in a semicircle, diameter AC).",
+          "Angle BAC = 180 - 32 - 90 = 58°.",
+          "AD bisects BAC, so angle BAD = 29°.",
+          "In triangle ABD, x = 180 - 90 - 29 = 61°."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "kind": "keys",
+    "items": []
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "kind": "finalkeys",
+    "items": []
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "kind": "progress",
+    "items": []
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "kind": "reflection",
+    "items": []
+  }
+]

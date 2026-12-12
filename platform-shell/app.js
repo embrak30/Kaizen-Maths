@@ -31631,17 +31631,18 @@ function renderWorkbooks() {
     <section class="resource-overview reusable-cards-page" aria-label="Download workbooks">
       <a class="resource-choice-secondary" href="#/ready-made-resources">← Ready-Made Resources</a>
       <article class="reusable-card-pack" id="angles">
-        <a class="reusable-card-preview" href="assets/workbooks/angles-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Angles student workbook">
-          <img src="assets/workbooks/angles-preview.jpg" alt="Cover of Angles: From Facts to Reasoning" width="595" height="842">
+        <a class="reusable-card-preview" href="assets/workbooks/angles-expanded-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Angles student workbook">
+          <img src="assets/workbooks/angles-expanded-preview.jpg" alt="Cover of Angles: From Facts to Reasoning" width="595" height="842">
         </a>
         <div class="reusable-card-details">
-          <p class="reusable-card-meta">32 A4 pages · 50 practice tasks · 12 worked examples</p>
+          <p class="reusable-card-meta">50 A4 pages · 101 practice tasks · 10 worked examples</p>
           <h2>Angles: From Facts to Reasoning</h2>
-          <p>Build from core angle facts through triangles, quadrilaterals, parallel lines and polygons to algebra and connected angle challenges. Includes a diagnostic, mixed review and an optional circle-theorem extension.</p>
+          <p class="reusable-card-meta">Expanded edition · Self-assessment checkouts · Matching teacher solutions</p>
+          <p>Build from core angle facts through triangles, quadrilaterals, parallel lines and polygons to algebra and connected angle challenges. The expanded edition includes a diagnostic, six self-assessment checkouts with answer keys and revisit pages, mixed review, a final assessment and an optional circle-theorem extension.</p>
           <nav class="reusable-card-downloads" aria-label="Angles workbook downloads">
-            <a class="resource-choice-action" href="assets/workbooks/angles-student.pdf" download>Student Workbook PDF ↓</a>
-            <a class="resource-choice-action" href="assets/workbooks/angles-teacher-solutions.pdf" download>Teacher Solutions PDF ↓</a>
-            <a class="resource-choice-secondary" href="assets/workbooks/angles-complete.zip" download>Download both (ZIP) ↓</a>
+            <a class="resource-choice-action" href="assets/workbooks/angles-expanded-student.pdf" download>Student Workbook PDF ↓</a>
+            <a class="resource-choice-action" href="assets/workbooks/angles-expanded-teacher.pdf" download>Teacher Solutions PDF ↓</a>
+            <a class="resource-choice-secondary" href="assets/workbooks/angles-expanded-complete.zip" download>Download both (ZIP) ↓</a>
           </nav>
           <p>Print at actual size on A4. Student and teacher page numbers match, with worked solutions and reasons in the teacher edition. Permission is granted for educational printing and copying.</p>
           <p><a href="#/reusable-practice-cards">Reusable angle practice cards →</a> · <a href="#/collections/geometry">Geometry teaching tools →</a></p>

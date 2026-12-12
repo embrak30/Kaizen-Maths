@@ -1,0 +1,5 @@
+Expanded Angles workbook: 50 A4 pages per edition. 101 practice tasks and 10 worked examples.
+Print student and teacher PDFs separately; page numbers match. Checkouts are paper self-assessment, not online submissions.
+The original 32-page edition and reusable practice cards remain unchanged.
+Regenerate with scripts/workbooks/build-angle-workbook-expanded.py using the bundled Python runtime.
+Original Kaizen Mathematics practice. Permission granted for educational printing and copying.
