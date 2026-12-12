@@ -1,0 +1,12 @@
+{
+  "pages_per_edition": 50,
+  "practice_tasks": 154,
+  "worked_examples": 9,
+  "checkouts": 9,
+  "symbolic_checks": 194,
+  "existing_workbooks_unchanged": true,
+  "visual_review": "All 100 pages reviewed; revised example labels, grouping steps, cover and answer-key spacing re-rendered and inspected.",
+  "text_checks": "All question prompts and teacher solution descriptions appear on matching pages.",
+  "formula_rendering": "450 dpi mathematical notation; implicit coefficient multiplication, stacked fractions and proportional indices.",
+  "deployment_assets_match": true
+}

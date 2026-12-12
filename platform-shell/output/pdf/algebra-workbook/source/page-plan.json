@@ -1,0 +1,4657 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Algebra",
+    "goal": "From Expressions to Confident Reasoning",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Simplify, solve and explain your choices.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Write one clear algebraic step per line. E labels mark worked examples; Q labels mark practice.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to show what needs revisiting.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify.",
+          "formula": "2x+3x",
+          "steps": [
+            {
+              "text": "Group terms with the same variable part.",
+              "math": null
+            },
+            {
+              "text": "Add or subtract their coefficients.",
+              "math": "5 x"
+            }
+          ],
+          "answer": "5 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Substitute values",
+          "prompt": "Evaluate for x = 4.",
+          "formula": "2 x - 1",
+          "steps": [
+            {
+              "text": "Substitute, using brackets for negative values.",
+              "math": "2 (4) - 1"
+            },
+            {
+              "text": "Evaluate in order.",
+              "math": "7"
+            }
+          ],
+          "answer": "7",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "2(x+3)",
+          "steps": [
+            {
+              "text": "Multiply every term inside the brackets.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "2 x + 6"
+            }
+          ],
+          "answer": "2 x + 6",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Solve an equation",
+          "prompt": "Solve and check in the original equation.",
+          "formula": "x + 7=12",
+          "steps": [
+            {
+              "text": "Clear denominators or expand brackets as needed.",
+              "math": "x + 7=12"
+            },
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "x=5"
+            },
+            {
+              "text": "Divide by the coefficient.",
+              "math": "x=5"
+            },
+            {
+              "text": "Substitution checks the original equality.",
+              "math": null
+            }
+          ],
+          "answer": "x=5",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose a method",
+    "goal": "Try independently. Use your working to show what needs revisiting.",
+    "items": [
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise completely, then check by expansion.",
+          "formula": "x^{2} + 5 x + 6",
+          "steps": [
+            {
+              "text": "Extract a common factor first, if there is one.",
+              "math": null
+            },
+            {
+              "text": "Factor the remaining quadratic.",
+              "math": "\\left(x + 2\\right) \\left(x + 3\\right)"
+            },
+            {
+              "text": "Expanding returns the given expression.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x + 2\\right) \\left(x + 3\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Find an nth term",
+          "prompt": "Find the nth-term rule and term 10.",
+          "formula": "4,\\ 7,\\ 10,\\ 13,\\ldots",
+          "steps": [
+            {
+              "text": "The common difference is 3.",
+              "math": null
+            },
+            {
+              "text": "Compare with 3n.",
+              "math": "T_n=3n+1"
+            },
+            {
+              "text": "Substitute n = 10.",
+              "math": "T_{10}=31"
+            }
+          ],
+          "answer": "T_n=3n+1,\\quad T_{10}=31",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Solve simultaneously",
+          "prompt": "Find x and y. Check both equations.",
+          "formula": "x+y=7,\\quad x-y=1",
+          "steps": [
+            {
+              "text": "Express y from the first equation.",
+              "math": "y=7 - x"
+            },
+            {
+              "text": "Substitute into the second; simplify.",
+              "math": "2 x=8"
+            },
+            {
+              "text": "Solve for x, then recover y.",
+              "math": "x=4,\\quad y=3"
+            },
+            {
+              "text": "Both original equations are satisfied.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q008",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve exactly. Give all real solutions.",
+          "formula": "x^{2} - 7 x + 10=0",
+          "steps": [
+            {
+              "text": "Factorise if possible, or use the quadratic formula.",
+              "math": "\\left(x - 5\\right) \\left(x - 2\\right)=0"
+            },
+            {
+              "text": "Give every real root.",
+              "math": "x=2,\\quad x=5"
+            }
+          ],
+          "answer": "x=2,\\quad x=5",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · EXPRESSIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "3x+5x",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "3x+5x=8 x"
+            }
+          ],
+          "answer": "8 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "guided",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "7x+3y-2x+y",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "7x+3y-2x+y=5 x + 4 y"
+            }
+          ],
+          "answer": "5 x + 4 y",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q010",
+        "mode": "guided",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "A pupil says the expression is 7a. Identify the error and simplify correctly.",
+          "formula": "5a-2a+4",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "5a-2a+4=3 a + 4"
+            },
+            {
+              "text": "The constant 4 is not an a-term; it cannot be added to the coefficient of a.",
+              "math": null
+            }
+          ],
+          "answer": "3 a + 4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "guided",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "3x^2+2x-x^2+4x",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "3x^2+2x-x^2+4x=2 x^{2} + 6 x"
+            }
+          ],
+          "answer": "2 x^{2} + 6 x",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · EXPRESSIONS",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "p": {
+          "title": "An algebraic perimeter",
+          "prompt": "A rectangle has adjacent sides (2x + y) cm and x cm. Write and simplify an expression for its perimeter. Assume the side lengths are positive.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add twice the length and twice the width.",
+              "math": "P=2(2x+y)+2x"
+            },
+            {
+              "text": "Expand and collect like terms.",
+              "math": "P=4x+2y+2x=6x+2y"
+            }
+          ],
+          "answer": "6x+2y\\ \\mathrm{cm}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "2ab+3ab-a",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "2ab+3ab-a=5 a b - a"
+            }
+          ],
+          "answer": "5 a b - a",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Two groups contribute the amounts shown below. Simplify the total after the adjustment.",
+          "formula": "6x+4-2x-9",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "6x+4-2x-9=4 x - 5"
+            }
+          ],
+          "answer": "4 x - 5",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "5p-2q+3p+q",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "5p-2q+3p+q=8 p - q"
+            }
+          ],
+          "answer": "8 p - q",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · EXPRESSIONS",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "4x+2y-7x+5y",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "4x+2y-7x+5y=- 3 x + 7 y"
+            }
+          ],
+          "answer": "- 3 x + 7 y",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q017",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "3x^2+4x-2x^2-x",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "3x^2+4x-2x^2-x=x^{2} + 3 x"
+            }
+          ],
+          "answer": "x^{2} + 3 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "2(x+y)+3x",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "2(x+y)+3x=5 x + 2 y"
+            }
+          ],
+          "answer": "5 x + 2 y",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "independent",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "6ab-2ab+3a",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "6ab-2ab+3a=4 a b + 3 a"
+            }
+          ],
+          "answer": "4 a b + 3 a",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · EXPRESSIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "checkout",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "8p+2q-3p-6q",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "8p+2q-3p-6q=5 p - 4 q"
+            }
+          ],
+          "answer": "5 p - 4 q",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "checkout",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "4x^2+3x-2x^2+7x",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "4x^2+3x-2x^2+7x=2 x^{2} + 10 x"
+            }
+          ],
+          "answer": "2 x^{2} + 10 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q022",
+        "mode": "checkout",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify by collecting like terms.",
+          "formula": "5a+2b-3a+4b",
+          "steps": [
+            {
+              "text": "Only terms with the same variable part can be combined.",
+              "math": null
+            },
+            {
+              "text": "Group the coefficients of each variable part; keep constants separate.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "5a+2b-3a+4b=2 a + 6 b"
+            }
+          ],
+          "answer": "2 a + 6 b",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · SUBSTITUTION & INDICES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when x = 5. Show how you handle negative values.",
+          "formula": "3 x + 4",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "3 x + 4\\;\\longrightarrow\\;19"
+            }
+          ],
+          "answer": "19",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "guided",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when x = -3. Show how you handle negative values.",
+          "formula": "x^{2} - 2 x",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "x^{2} - 2 x\\;\\longrightarrow\\;15"
+            }
+          ],
+          "answer": "15",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q024",
+        "mode": "guided",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when a = -2, b = 5. Show how you handle negative values.",
+          "formula": "2 a^{2} + b",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "2 a^{2} + b\\;\\longrightarrow\\;13"
+            }
+          ],
+          "answer": "13",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "guided",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when x = 7, y = 11. Show how you handle negative values.",
+          "formula": "\\frac{x}{2} + \\frac{y}{2}",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "\\frac{x}{2} + \\frac{y}{2}\\;\\longrightarrow\\;9"
+            }
+          ],
+          "answer": "9",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · SUBSTITUTION & INDICES",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when a = -3, b = 4. Show how you handle negative values.",
+          "formula": "a b - 2 b",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "a b - 2 b\\;\\longrightarrow\\;-20"
+            }
+          ],
+          "answer": "-20",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Substitute carefully",
+          "prompt": "Evaluate when p = 6, q = -2. Show how you handle negative values.",
+          "formula": "p^{2} - q^{2}",
+          "steps": [
+            {
+              "text": "Replace each letter with its value, using brackets around negative numbers.",
+              "math": null
+            },
+            {
+              "text": "Apply powers before multiplication, then add or subtract.",
+              "math": null
+            },
+            {
+              "text": "Evaluate.",
+              "math": "p^{2} - q^{2}\\;\\longrightarrow\\;32"
+            }
+          ],
+          "answer": "32",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "x^3x^4",
+          "steps": [
+            {
+              "text": "For multiplication, add indices of the same base; for division, subtract them.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "x^3x^4=x^{7}"
+            }
+          ],
+          "answer": "x^{7}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "\\frac{a^8}{a^3}",
+          "steps": [
+            {
+              "text": "For multiplication, add indices of the same base; for division, subtract them.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "\\frac{a^8}{a^3}=a^{5}"
+            }
+          ],
+          "answer": "a^{5}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · SUBSTITUTION & INDICES",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "(2x^3)^2",
+          "steps": [
+            {
+              "text": "Raise the numerical coefficient to the power and multiply the variable indices.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "(2x^3)^2=4 x^{6}"
+            }
+          ],
+          "answer": "4 x^{6}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q031",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "x^0",
+          "steps": [
+            {
+              "text": "Any non-zero base to power zero is 1.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "x^0=1"
+            }
+          ],
+          "answer": "1",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "3x^2\\times4x^3",
+          "steps": [
+            {
+              "text": "For multiplication, add indices of the same base; for division, subtract them.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "3x^2\\times4x^3=12 x^{5}"
+            }
+          ],
+          "answer": "12 x^{5}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "a^{-2}",
+          "steps": [
+            {
+              "text": "A negative index indicates a reciprocal, not a negative answer.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "a^{-2}=\\frac{1}{a^{2}}"
+            }
+          ],
+          "answer": "\\frac{1}{a^{2}}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · SUBSTITUTION & INDICES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "checkout",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "(x^2y)^3",
+          "steps": [
+            {
+              "text": "Raise the numerical coefficient to the power and multiply the variable indices.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "(x^2y)^3=x^{6} y^{3}"
+            }
+          ],
+          "answer": "x^{6} y^{3}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "checkout",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "\\frac{12a^5}{3a^2}",
+          "steps": [
+            {
+              "text": "For multiplication, add indices of the same base; for division, subtract them.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "\\frac{12a^5}{3a^2}=4 a^{3}"
+            }
+          ],
+          "answer": "4 a^{3}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      },
+      {
+        "id": "Q036",
+        "mode": "checkout",
+        "p": {
+          "title": "Use index laws",
+          "prompt": "Simplify using index laws. Assume any variable in a denominator or with a zero or negative index is non-zero.",
+          "formula": "2x^3\\times5x^2",
+          "steps": [
+            {
+              "text": "For multiplication, add indices of the same base; for division, subtract them.",
+              "math": null
+            },
+            {
+              "text": "Write the simplified form.",
+              "math": "2x^3\\times5x^2=10 x^{5}"
+            }
+          ],
+          "answer": "10 x^{5}",
+          "note": "Assume any variable in a denominator or with a zero or negative index is non-zero."
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · EXPANDING",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "3(x+4)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "3(x+4)=3 x + 12"
+            }
+          ],
+          "answer": "3 x + 12",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "guided",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "-2(x-5)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "-2(x-5)=10 - 2 x"
+            }
+          ],
+          "answer": "10 - 2 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q038",
+        "mode": "guided",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "4x(2x+3)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "4x(2x+3)=8 x^{2} + 12 x"
+            }
+          ],
+          "answer": "8 x^{2} + 12 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "guided",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(x+3)(x+5)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Write all four products.",
+              "math": "x^2+5x+3x+15"
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x+3)(x+5)=x^{2} + 8 x + 15"
+            }
+          ],
+          "answer": "x^{2} + 8 x + 15",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · EXPANDING",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q040",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(x-4)(x+2)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x-4)(x+2)=x^{2} - 2 x - 8"
+            }
+          ],
+          "answer": "x^{2} - 2 x - 8",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(2x+1)(x-3)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(2x+1)(x-3)=2 x^{2} - 5 x - 3"
+            }
+          ],
+          "answer": "2 x^{2} - 5 x - 3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "A pupil writes (x + 6) squared as x squared + 36. Explain the missing term, then expand correctly.",
+          "formula": "(x+6)^2",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Squaring a bracket means multiplying it by itself.",
+              "math": "(x+6)(x+6)=x^2+6x+6x+36"
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x+6)^2=x^{2} + 12 x + 36"
+            }
+          ],
+          "answer": "x^{2} + 12 x + 36",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(x-5)^2",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Keep the signs in each product.",
+              "math": "(x-5)(x-5)=x^2-5x-5x+25"
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x-5)^2=x^{2} - 10 x + 25"
+            }
+          ],
+          "answer": "x^{2} - 10 x + 25",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · EXPANDING",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(3x-2)(2x+5)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(3x-2)(2x+5)=6 x^{2} + 11 x - 10"
+            }
+          ],
+          "answer": "6 x^{2} + 11 x - 10",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand. Explain why the two x-terms cancel.",
+          "formula": "(x+4)(x-4)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x+4)(x-4)=x^{2} - 16"
+            }
+          ],
+          "answer": "x^{2} - 16",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "5(2x-1)-3(x+2)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "5(2x-1)-3(x+2)=7 x - 11"
+            }
+          ],
+          "answer": "7 x - 11",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(2x-3)^2",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Include both cross-products.",
+              "math": "(2x-3)(2x-3)=4x^2-6x-6x+9"
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(2x-3)^2=4 x^{2} - 12 x + 9"
+            }
+          ],
+          "answer": "4 x^{2} - 12 x + 9",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · EXPANDING",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(x+2)(x^2-2x+4)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(x+2)(x^2-2x+4)=x^{3} + 8"
+            }
+          ],
+          "answer": "x^{3} + 8",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(3x+2)(x-4)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "(3x+2)(x-4)=3 x^{2} - 10 x - 8"
+            }
+          ],
+          "answer": "3 x^{2} - 10 x - 8",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q050",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "2(x+5)-4(2x-1)",
+          "steps": [
+            {
+              "text": "Multiply every term in one bracket by every term in the other, or distribute the outside factor.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "2(x+5)-4(2x-1)=14 - 6 x"
+            }
+          ],
+          "answer": "14 - 6 x",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · FACTORISING",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "6 x + 12",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "6 x + 12=6 \\left(x + 2\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "6 \\left(x + 2\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "8 x^{2} - 4 x",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Factor any common factor first, then find a pair whose product is ac and whose sum is b.",
+              "math": null
+            },
+            {
+              "text": "Extract the numerical common factor first.",
+              "math": "8 x^{2} - 4 x=4(2 x^{2} - x)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "8 x^{2} - 4 x=4 x \\left(2 x - 1\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "4 x \\left(2 x - 1\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "3 a b + 6 a",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "3 a b + 6 a=3 a \\left(b + 2\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "3 a \\left(b + 2\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "x^{2} + 7 x + 12",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Choose two numbers whose product is 12 and whose sum is 7.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "x^{2} + 7 x + 12=\\left(x + 3\\right) \\left(x + 4\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x + 3\\right) \\left(x + 4\\right)",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · FACTORISING",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q054",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "x^{2} - x - 12",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Choose two numbers whose product is -12 and whose sum is -1.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "x^{2} - x - 12=\\left(x - 4\\right) \\left(x + 3\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x - 4\\right) \\left(x + 3\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "x^{2} - 25",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Choose two numbers whose product is -25 and whose sum is 0.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "x^{2} - 25=\\left(x - 5\\right) \\left(x + 5\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x - 5\\right) \\left(x + 5\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "2 x^{2} + 7 x + 3",
+          "steps": [
+            {
+              "text": "Use 1 and 6: product 6, sum 7.",
+              "math": null
+            },
+            {
+              "text": "Split the middle term of the remaining quadratic.",
+              "math": "2 x^{2}+x+6 x+3"
+            },
+            {
+              "text": "Factor the two groups; the bracket is common.",
+              "math": "x(2 x + 1)+3(2 x + 1)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "2 x^{2} + 7 x + 3=\\left(x + 3\\right) \\left(2 x + 1\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x + 3\\right) \\left(2 x + 1\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "A pupil stops at 3x(x - 4). Decide whether this is fully factorised, and justify your answer.",
+          "formula": "3 x^{2} - 12 x",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Factor any common factor first, then find a pair whose product is ac and whose sum is b.",
+              "math": null
+            },
+            {
+              "text": "Extract the numerical common factor first.",
+              "math": "3 x^{2} - 12 x=3(x^{2} - 4 x)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "3 x^{2} - 12 x=3 x \\left(x - 4\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            },
+            {
+              "text": "Yes. The linear factor x - 4 cannot be factored further over integers.",
+              "math": null
+            }
+          ],
+          "answer": "3 x \\left(x - 4\\right)",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · FACTORISING",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "x^{2} - 10 x + 25",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Choose two numbers whose product is 25 and whose sum is -10.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "x^{2} - 10 x + 25=\\left(x - 5\\right)^{2}"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x - 5\\right)^{2}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "6 x^{2} + x - 2",
+          "steps": [
+            {
+              "text": "Use -3 and 4: product -12, sum 1.",
+              "math": null
+            },
+            {
+              "text": "Split the middle term of the remaining quadratic.",
+              "math": "6 x^{2}- 3 x+4 x-2"
+            },
+            {
+              "text": "Factor the two groups; the bracket is common.",
+              "math": "3 x(2 x - 1)+2(2 x - 1)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "6 x^{2} + x - 2=\\left(2 x - 1\\right) \\left(3 x + 2\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(2 x - 1\\right) \\left(3 x + 2\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "4 x^{2} - 9",
+          "steps": [
+            {
+              "text": "Use -6 and 6: product -36, sum 0.",
+              "math": null
+            },
+            {
+              "text": "Split the middle term of the remaining quadratic.",
+              "math": "4 x^{2}- 6 x+6 x-9"
+            },
+            {
+              "text": "Factor the two groups; the bracket is common.",
+              "math": "2 x(2 x - 3)+3(2 x - 3)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "4 x^{2} - 9=\\left(2 x - 3\\right) \\left(2 x + 3\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(2 x - 3\\right) \\left(2 x + 3\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "2 x^{2} - 8 x + 8",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Factor any common factor first, then find a pair whose product is ac and whose sum is b.",
+              "math": null
+            },
+            {
+              "text": "Extract the numerical common factor first.",
+              "math": "2 x^{2} - 8 x + 8=2(x^{2} - 4 x + 4)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "2 x^{2} - 8 x + 8=2 \\left(x - 2\\right)^{2}"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "2 \\left(x - 2\\right)^{2}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · FACTORISING",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "5 x^{2} + 15 x",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Factor any common factor first, then find a pair whose product is ac and whose sum is b.",
+              "math": null
+            },
+            {
+              "text": "Extract the numerical common factor first.",
+              "math": "5 x^{2} + 15 x=5(x^{2} + 3 x)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "5 x^{2} + 15 x=5 x \\left(x + 3\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "5 x \\left(x + 3\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "x^{2} + 2 x - 15",
+          "steps": [
+            {
+              "text": "Look first for a common factor.",
+              "math": null
+            },
+            {
+              "text": "Choose two numbers whose product is -15 and whose sum is 2.",
+              "math": null
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "x^{2} + 2 x - 15=\\left(x - 3\\right) \\left(x + 5\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x - 3\\right) \\left(x + 5\\right)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q064",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise fully. Do not solve an equation unless one is given.",
+          "formula": "3 x^{2} - 5 x - 2",
+          "steps": [
+            {
+              "text": "Use -6 and 1: product -6, sum -5.",
+              "math": null
+            },
+            {
+              "text": "Split the middle term of the remaining quadratic.",
+              "math": "3 x^{2}- 6 x+x-2"
+            },
+            {
+              "text": "Factor the two groups; the bracket is common.",
+              "math": "3 x(x - 2)+1(x - 2)"
+            },
+            {
+              "text": "Write the complete factorisation.",
+              "math": "3 x^{2} - 5 x - 2=\\left(x - 2\\right) \\left(3 x + 1\\right)"
+            },
+            {
+              "text": "Expand the factors to check that the original expression returns.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(x - 2\\right) \\left(3 x + 1\\right)",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · EQUATIONS & INEQUALITIES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "2x+5=17",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "2 x + 5=17"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "2 x=12"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=6"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=6",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "5x-7=18",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "5 x - 7=18"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "5 x=25"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=5"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=5",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q066",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "3(x-2)=21",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "3 x - 6=21"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "3 x=27"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=9"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=9",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "4x+3=2x+15",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "4 x + 3=2 x + 15"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "2 x=12"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=6"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=6",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · EQUATIONS & INEQUALITIES",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "\\frac{x-3}{4}=5",
+          "steps": [
+            {
+              "text": "Multiply both sides by 4 to clear denominators.",
+              "math": "x - 3=20"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "x=23"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=23"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=23",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "\\frac{x}{3}+\\frac{x}{2}=10",
+          "steps": [
+            {
+              "text": "Multiply both sides by 6 to clear denominators.",
+              "math": "5 x=60"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "5 x=60"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=12"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=12",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "7-2x=19",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "7 - 2 x=19"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "- 2 x=12"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=-6"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=-6",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "2(x+4)=5x-7",
+          "steps": [
+            {
+              "text": "Simplify or expand both sides.",
+              "math": "2 x + 8=5 x - 7"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "- 3 x=-15"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=5"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=5",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · EQUATIONS & INEQUALITIES",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "\\frac{3x}{5}=9",
+          "steps": [
+            {
+              "text": "Multiply both sides by 5 to clear denominators.",
+              "math": "3 x=45"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "3 x=45"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=15"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=15",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a linear equation",
+          "prompt": "Solve. Show balanced operations on both sides.",
+          "formula": "\\frac{x+6}{2}=2x-3",
+          "steps": [
+            {
+              "text": "Multiply both sides by 2 to clear denominators.",
+              "math": "x + 6=4 x - 6"
+            },
+            {
+              "text": "Collect the x-terms on one side and constants on the other.",
+              "math": "- 3 x=-12"
+            },
+            {
+              "text": "Divide by the coefficient of x.",
+              "math": "x=4"
+            },
+            {
+              "text": "Substitute the answer into the original equation to check.",
+              "math": null
+            }
+          ],
+          "answer": "x=4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q074",
+        "mode": "independent",
+        "p": {
+          "title": "Solve an inequality",
+          "prompt": "Solve the inequality. State a boundary value that is not included, if there is one.",
+          "formula": "3 x + 2<14",
+          "steps": [
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "3 x<12"
+            },
+            {
+              "text": "Divide by the positive coefficient; keep the inequality direction.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "x < 4"
+            },
+            {
+              "text": "The boundary 4 is excluded.",
+              "math": null
+            }
+          ],
+          "answer": "x < 4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "independent",
+        "p": {
+          "title": "Solve an inequality",
+          "prompt": "Solve the inequality. State a boundary value that is not included, if there is one.",
+          "formula": "5 - 2 x\\leq13",
+          "steps": [
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "- 2 x\\leq8"
+            },
+            {
+              "text": "Dividing by a negative number reverses the inequality sign.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "-4 \\leq x"
+            },
+            {
+              "text": "The boundary -4 is included.",
+              "math": null
+            }
+          ],
+          "answer": "-4 \\leq x",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · EQUATIONS & INEQUALITIES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve an inequality",
+          "prompt": "Solve the inequality. State a boundary value that is not included, if there is one.",
+          "formula": "4 x - 1>11",
+          "steps": [
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "4 x>12"
+            },
+            {
+              "text": "Divide by the positive coefficient; keep the inequality direction.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "3 < x"
+            },
+            {
+              "text": "The boundary 3 is excluded.",
+              "math": null
+            }
+          ],
+          "answer": "3 < x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve an inequality",
+          "prompt": "Solve the inequality. State a boundary value that is not included, if there is one.",
+          "formula": "7 - 3 x\\geq-2",
+          "steps": [
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "- 3 x\\geq-9"
+            },
+            {
+              "text": "Dividing by a negative number reverses the inequality sign.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "x \\leq 3"
+            },
+            {
+              "text": "The boundary 3 is included.",
+              "math": null
+            }
+          ],
+          "answer": "x \\leq 3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q078",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve an inequality",
+          "prompt": "Solve the inequality. State a boundary value that is not included, if there is one.",
+          "formula": "2 x - 2<x + 5",
+          "steps": [
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "x<7"
+            },
+            {
+              "text": "Divide by the positive coefficient; keep the inequality direction.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "x < 7"
+            },
+            {
+              "text": "The boundary 7 is excluded.",
+              "math": null
+            }
+          ],
+          "answer": "x < 7",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · SEQUENCES & FORMULAE",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Use an nth-term rule",
+          "prompt": "Find term 7 of the sequence defined below.",
+          "formula": "T_n=3 n + 2",
+          "steps": [
+            {
+              "text": "Replace n by the required positive whole number.",
+              "math": "T_{7}=3 (7) + 2"
+            },
+            {
+              "text": "Evaluate the powers and products before adding or subtracting.",
+              "math": "T_{7}=23"
+            }
+          ],
+          "answer": "23",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q079",
+        "mode": "guided",
+        "p": {
+          "title": "Find the nth term",
+          "prompt": "Find a rule for the nth term of this arithmetic sequence. Then find term 6.",
+          "formula": "1,\\ 6,\\ 11,\\ 16,\\ldots",
+          "steps": [
+            {
+              "text": "Find the constant difference.",
+              "math": "d=5"
+            },
+            {
+              "text": "Compare with the multiples of that difference.",
+              "math": "T_n=5 n - 4"
+            },
+            {
+              "text": "Substitute the required term number.",
+              "math": "T_{6}=26"
+            }
+          ],
+          "answer": "T_n=5 n - 4,\\quad T_{6}=26",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q080",
+        "mode": "guided",
+        "p": {
+          "title": "Use an nth-term rule",
+          "prompt": "Find term 8 of the sequence defined below.",
+          "formula": "T_n=2 n + 9",
+          "steps": [
+            {
+              "text": "Replace n by the required positive whole number.",
+              "math": "T_{8}=2 (8) + 9"
+            },
+            {
+              "text": "Evaluate the powers and products before adding or subtracting.",
+              "math": "T_{8}=25"
+            }
+          ],
+          "answer": "25",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q081",
+        "mode": "guided",
+        "p": {
+          "title": "Find the nth term",
+          "prompt": "Find a rule for the nth term of this arithmetic sequence. Then find term 5.",
+          "formula": "5,\\ 3,\\ 1,\\ -1,\\ldots",
+          "steps": [
+            {
+              "text": "Find the constant difference.",
+              "math": "d=-2"
+            },
+            {
+              "text": "Compare with the multiples of that difference.",
+              "math": "T_n=7 - 2 n"
+            },
+            {
+              "text": "Substitute the required term number.",
+              "math": "T_{5}=-3"
+            }
+          ],
+          "answer": "T_n=7 - 2 n,\\quad T_{5}=-3",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · SEQUENCES & FORMULAE",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q082",
+        "mode": "independent",
+        "p": {
+          "title": "Use an nth-term rule",
+          "prompt": "Find term 6 of the sequence defined below.",
+          "formula": "T_n=n^{2} + 1",
+          "steps": [
+            {
+              "text": "Replace n by the required positive whole number.",
+              "math": "T_{6}=(6)^{2} + 1"
+            },
+            {
+              "text": "Evaluate the powers and products before adding or subtracting.",
+              "math": "T_{6}=37"
+            }
+          ],
+          "answer": "37",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q083",
+        "mode": "independent",
+        "p": {
+          "title": "Find the nth term",
+          "prompt": "Find a rule for the nth term of this arithmetic sequence. Then find term 10.",
+          "formula": "1,\\ 5,\\ 9,\\ 13,\\ldots",
+          "steps": [
+            {
+              "text": "Find the constant difference.",
+              "math": "d=4"
+            },
+            {
+              "text": "Compare with the multiples of that difference.",
+              "math": "T_n=4 n - 3"
+            },
+            {
+              "text": "Substitute the required term number.",
+              "math": "T_{10}=37"
+            }
+          ],
+          "answer": "T_n=4 n - 3,\\quad T_{10}=37",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q084",
+        "mode": "independent",
+        "p": {
+          "title": "Work backwards in a sequence",
+          "prompt": "The nth term is shown below. Which term equals 59?",
+          "formula": "T_n=6 n + 5",
+          "steps": [
+            {
+              "text": "Set the rule equal to the target.",
+              "math": "6 n + 5=59"
+            },
+            {
+              "text": "Subtract the constant.",
+              "math": "6 n=54"
+            },
+            {
+              "text": "Divide by 6.",
+              "math": "n=9"
+            }
+          ],
+          "answer": "n=9",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q085",
+        "mode": "independent",
+        "p": {
+          "title": "Use an nth-term rule",
+          "prompt": "Find term 7 of the sequence defined below.",
+          "formula": "T_n=n^{2} - 2 n",
+          "steps": [
+            {
+              "text": "Replace n by the required positive whole number.",
+              "math": "T_{7}=(7)^{2} - 2 (7)"
+            },
+            {
+              "text": "Evaluate the powers and products before adding or subtracting.",
+              "math": "T_{7}=35"
+            }
+          ],
+          "answer": "35",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · SEQUENCES & FORMULAE",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "independent",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make x the subject.",
+          "formula": "y=3x+5",
+          "steps": [
+            {
+              "text": "Subtract 5 from both sides.",
+              "math": "y-5=3x"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=\\frac{y-5}{3}"
+            }
+          ],
+          "answer": "x=\\frac{y}{3} - \\frac{5}{3}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q087",
+        "mode": "independent",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make a the subject. Assume t is non-zero.",
+          "formula": "v=u+at",
+          "steps": [
+            {
+              "text": "Subtract u from both sides.",
+              "math": "v-u=at"
+            },
+            {
+              "text": "Divide by t.",
+              "math": "a=\\frac{v-u}{t}"
+            }
+          ],
+          "answer": "a=\\frac{- u + v}{t}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q088",
+        "mode": "independent",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make b the subject.",
+          "formula": "p=2a+2b",
+          "steps": [
+            {
+              "text": "Subtract 2a.",
+              "math": "p-2a=2b"
+            },
+            {
+              "text": "Divide by 2.",
+              "math": "b=\\frac{p-2a}{2}"
+            }
+          ],
+          "answer": "b=- a + \\frac{p}{2}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q089",
+        "mode": "independent",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make x the subject.",
+          "formula": "y=\\frac{x}{4}-3",
+          "steps": [
+            {
+              "text": "Add 3.",
+              "math": "y+3=\\frac{x}{4}"
+            },
+            {
+              "text": "Multiply by 4.",
+              "math": "x=4(y+3)"
+            }
+          ],
+          "answer": "x=4 y + 12",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · SEQUENCES & FORMULAE",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q090",
+        "mode": "checkout",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make x the subject. Assume x and y are non-zero.",
+          "formula": "y=\\frac{a}{x}",
+          "steps": [
+            {
+              "text": "Multiply by x.",
+              "math": "xy=a"
+            },
+            {
+              "text": "Divide by y.",
+              "math": "x=\\frac{a}{y}"
+            }
+          ],
+          "answer": "x=\\frac{a}{y}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q091",
+        "mode": "checkout",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make x the subject.",
+          "formula": "p=3(x-2)",
+          "steps": [
+            {
+              "text": "Divide by 3.",
+              "math": "\\frac{p}{3}=x-2"
+            },
+            {
+              "text": "Add 2.",
+              "math": "x=\\frac{p}{3}+2"
+            }
+          ],
+          "answer": "x=\\frac{p}{3} + 2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q092",
+        "mode": "checkout",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make x the subject.",
+          "formula": "y=5-2x",
+          "steps": [
+            {
+              "text": "Subtract y and rearrange.",
+              "math": "2x=5-y"
+            },
+            {
+              "text": "Divide by 2.",
+              "math": "x=\\frac{5-y}{2}"
+            }
+          ],
+          "answer": "x=\\frac{5}{2} - \\frac{y}{2}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · SIMULTANEOUS EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "x + y=9,\\qquad x - y=3",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + y=9,\\quad x - y=3"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "2 x=12"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=6"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=3"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=6,\\quad y=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q093",
+        "mode": "guided",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "2 x + y=11,\\qquad x - y=1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=11,\\quad x - y=1"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "3 x=12"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=4"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=3"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q094",
+        "mode": "guided",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "3 x + 2 y=16,\\qquad x - 2 y=0",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "6 x + 4 y=32,\\quad 2 x - 4 y=0"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "8 x=32"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=4"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=2"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q095",
+        "mode": "guided",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "2 x + 3 y=19,\\qquad 4 x - y=3",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + 3 y=19,\\quad 12 x - 3 y=9"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "14 x=28"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=2"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=5"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=2,\\quad y=5",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · SIMULTANEOUS EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "x + 2 y=11,\\qquad 3 x - y=5",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + 2 y=11,\\quad 6 x - 2 y=10"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "7 x=21"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=3"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=4"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=3,\\quad y=4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "4 x + y=17,\\qquad 2 x - y=1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "4 x + y=17,\\quad 2 x - y=1"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "6 x=18"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=3"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=5"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=3,\\quad y=5",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "3 x - y=7,\\qquad 2 x + y=8",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "3 x - y=7,\\quad 2 x + y=8"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "5 x=15"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=3"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=2"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=3,\\quad y=2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "2 x + 5 y=23,\\qquad 3 x - 2 y=6",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "4 x + 10 y=46,\\quad 15 x - 10 y=30"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "19 x=76"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=4"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=3"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=3",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · SIMULTANEOUS EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "A shop sells 14 items: pens cost $2 and notebooks cost $3, for a total of $34. Let x and y be the numbers of pens and notebooks. Solve the model below.",
+          "formula": "x + y=14,\\qquad 2 x + 3 y=34",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "3 x + 3 y=42,\\quad 2 x + 3 y=34"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "x=8"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=8"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=6"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=8,\\quad y=6",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "2 x + y=13,\\qquad x + 3 y=14",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "6 x + 3 y=39,\\quad x + 3 y=14"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "5 x=25"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=5"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=3"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=5,\\quad y=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q102",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "3 x + 4 y=25,\\qquad 2 x - y=2",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "3 x + 4 y=25,\\quad 8 x - 4 y=8"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "11 x=33"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=3"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=4"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=3,\\quad y=4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q103",
+        "mode": "independent",
+        "p": {
+          "title": "Two unknowns, two equations",
+          "prompt": "Solve the simultaneous equations. Check both values in both original equations.",
+          "formula": "5 x + 2 y=24,\\qquad 3 x - 2 y=8",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "10 x + 4 y=48,\\quad 6 x - 4 y=16"
+            },
+            {
+              "text": "Subtract or add to eliminate y.",
+              "math": "16 x=64"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=4"
+            },
+            {
+              "text": "Substitute x into an original equation and solve for y.",
+              "math": "y=2"
+            },
+            {
+              "text": "Check both original totals.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=2",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · SIMULTANEOUS EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q104",
+        "mode": "checkout",
+        "p": {
+          "title": "A line and a quadratic",
+          "prompt": "Solve the simultaneous equations. Give both coordinate pairs.",
+          "formula": "y=2x+1,\\qquad y=x^2-2",
+          "steps": [
+            {
+              "text": "Substitute the linear expression for y.",
+              "math": "2x+1=x^2-2"
+            },
+            {
+              "text": "Rearrange and factorise.",
+              "math": "x^2-2x-3=(x-3)(x+1)=0"
+            },
+            {
+              "text": "Solve for x, then substitute each into y = 2x + 1.",
+              "math": "(x,y)=(-1,-1)\\ \\mathrm{or}\\ (3,7)"
+            }
+          ],
+          "answer": "(x,y)=(-1,-1)\\ \\mathrm{or}\\ (3,7)",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q105",
+        "mode": "checkout",
+        "p": {
+          "title": "No solution",
+          "prompt": "Decide whether the system has a unique solution, no solution or infinitely many solutions. Explain.",
+          "formula": "2x+y=5,\\qquad4x+2y=13",
+          "steps": [
+            {
+              "text": "Double the first equation.",
+              "math": "4x+2y=10"
+            },
+            {
+              "text": "The second equation demands a different total for the same expression.",
+              "math": "10\\ne13"
+            },
+            {
+              "text": "The equations are inconsistent: no solution.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ solution}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q106",
+        "mode": "checkout",
+        "p": {
+          "title": "Dependent equations",
+          "prompt": "Decide whether the system has a unique solution, no solution or infinitely many solutions. Explain.",
+          "formula": "2x+y=5,\\qquad4x+2y=10",
+          "steps": [
+            {
+              "text": "The second equation is exactly twice the first.",
+              "math": null
+            },
+            {
+              "text": "There is just one independent condition.",
+              "math": "y=5-2x"
+            },
+            {
+              "text": "Every real x with y = 5 - 2x works: infinitely many solutions.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{infinitely\\ many\\ solutions}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · QUADRATIC EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 5 x + 6=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 3\\right) \\left(x - 2\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=2,\\quad x=3"
+            }
+          ],
+          "answer": "x=2,\\quad x=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q107",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} + x - 12=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 3\\right) \\left(x + 4\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-4,\\quad x=3"
+            }
+          ],
+          "answer": "x=-4,\\quad x=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q108",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "2 x^{2} + 5 x - 3=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x + 3\\right) \\left(2 x - 1\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-3,\\quad x=\\frac{1}{2}"
+            }
+          ],
+          "answer": "x=-3,\\quad x=\\frac{1}{2}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q109",
+        "mode": "guided",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 16=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 4\\right) \\left(x + 4\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-4,\\quad x=4"
+            }
+          ],
+          "answer": "x=-4,\\quad x=4",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · QUADRATIC EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q110",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 6 x + 9=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 3\\right)^{2}=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=3"
+            }
+          ],
+          "answer": "x=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q111",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve without dividing by x. Explain why dividing by x could lose a solution.",
+          "formula": "3 x^{2} - 12 x=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "3 x \\left(x - 4\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=0,\\quad x=4"
+            },
+            {
+              "text": "x = 0 is a valid root; dividing by x would remove it.",
+              "math": null
+            }
+          ],
+          "answer": "x=0,\\quad x=4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q112",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} + 4 x - 1=0",
+          "steps": [
+            {
+              "text": "Identify the coefficients.",
+              "math": "a=1,\\quad b=4,\\quad c=-1"
+            },
+            {
+              "text": "Use the quadratic formula.",
+              "math": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+            },
+            {
+              "text": "Substitute, including the sign of b.",
+              "math": "x=\\frac{-(4)\\pm\\sqrt{(4)^2-4(1)(-1)}}{2(1)}"
+            },
+            {
+              "text": "Simplify exactly and give both roots.",
+              "math": "x=-2 + \\sqrt{5},\\quad x=- \\sqrt{5} - 2"
+            }
+          ],
+          "answer": "x=-2 + \\sqrt{5},\\quad x=- \\sqrt{5} - 2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q113",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "2 x^{2} - 3 x - 4=0",
+          "steps": [
+            {
+              "text": "Identify the coefficients.",
+              "math": "a=2,\\quad b=-3,\\quad c=-4"
+            },
+            {
+              "text": "Use the quadratic formula.",
+              "math": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+            },
+            {
+              "text": "Substitute, including the sign of b.",
+              "math": "x=\\frac{-(-3)\\pm\\sqrt{(-3)^2-4(2)(-4)}}{2(2)}"
+            },
+            {
+              "text": "Simplify exactly and give both roots.",
+              "math": "x=\\frac{3}{4} - \\frac{\\sqrt{41}}{4},\\quad x=\\frac{3}{4} + \\frac{\\sqrt{41}}{4}"
+            }
+          ],
+          "answer": "x=\\frac{3}{4} - \\frac{\\sqrt{41}}{4},\\quad x=\\frac{3}{4} + \\frac{\\sqrt{41}}{4}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · QUADRATIC EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q114",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 8 x + 7=0",
+          "steps": [
+            {
+              "text": "Complete the square.",
+              "math": "x^2-8x+7=(x-4)^2-9"
+            },
+            {
+              "text": "Set the square equal to 9.",
+              "math": "(x-4)^2=9"
+            },
+            {
+              "text": "Take both square roots.",
+              "math": "x-4=\\pm3"
+            },
+            {
+              "text": "Solve both cases.",
+              "math": "x=1,\\quad x=7"
+            }
+          ],
+          "answer": "x=1,\\quad x=7",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q115",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "A rectangle has width x cm and length (x + 2) cm; its area is 8 square cm. Solve the model below and state the physically valid width.",
+          "formula": "x^{2} + 2 x - 8=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 2\\right) \\left(x + 4\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-4,\\quad x=2"
+            },
+            {
+              "text": "A width must be positive, so x = 2 cm is the physically valid value.",
+              "math": null
+            }
+          ],
+          "answer": "x=-4,\\quad x=2;\\ \\mathrm{width}=2\\ \\mathrm{cm}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q116",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "4 x^{2} - 25=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(2 x - 5\\right) \\left(2 x + 5\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=- \\frac{5}{2},\\quad x=\\frac{5}{2}"
+            }
+          ],
+          "answer": "x=- \\frac{5}{2},\\quad x=\\frac{5}{2}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q117",
+        "mode": "independent",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 3 x - 10=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 5\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-2,\\quad x=5"
+            }
+          ],
+          "answer": "x=-2,\\quad x=5",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · QUADRATIC EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q118",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 2 x - 2=0",
+          "steps": [
+            {
+              "text": "Identify the coefficients.",
+              "math": "a=1,\\quad b=-2,\\quad c=-2"
+            },
+            {
+              "text": "Use the quadratic formula.",
+              "math": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+            },
+            {
+              "text": "Substitute, including the sign of b.",
+              "math": "x=\\frac{-(-2)\\pm\\sqrt{(-2)^2-4(1)(-2)}}{2(1)}"
+            },
+            {
+              "text": "Simplify exactly and give both roots.",
+              "math": "x=1 - \\sqrt{3},\\quad x=1 + \\sqrt{3}"
+            }
+          ],
+          "answer": "x=1 - \\sqrt{3},\\quad x=1 + \\sqrt{3}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q119",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "3 x^{2} + 2 x - 1=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x + 1\\right) \\left(3 x - 1\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=-1,\\quad x=\\frac{1}{3}"
+            }
+          ],
+          "answer": "x=-1,\\quad x=\\frac{1}{3}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q120",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve the equation. Give all real solutions exactly.",
+          "formula": "x^{2} - 10 x + 21=0",
+          "steps": [
+            {
+              "text": "Factorise the quadratic.",
+              "math": "\\left(x - 7\\right) \\left(x - 3\\right)=0"
+            },
+            {
+              "text": "A product is zero only when at least one factor is zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor equation.",
+              "math": "x=3,\\quad x=7"
+            }
+          ],
+          "answer": "x=3,\\quad x=7",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · ALGEBRAIC FRACTIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own steps.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{3 x}{6}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{3 x}{6}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{x}{2}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "\\mathrm{all\\ real}\\ x"
+            }
+          ],
+          "answer": "\\frac{x}{2},\\quad \\mathrm{all\\ real}\\ x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q121",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{6 x^{2}}{9 x}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{6 x^{2}}{9 x}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{2 x}{3}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne0"
+            }
+          ],
+          "answer": "\\frac{2 x}{3},\\quad x\\ne0",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q122",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{x^{2} - 9}{x + 3}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{\\left(x - 3\\right) \\left(x + 3\\right)}{x + 3}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "x - 3"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne-3"
+            }
+          ],
+          "answer": "x - 3,\\quad x\\ne-3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q123",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{x^{2} + 5 x + 6}{x + 2}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{\\left(x + 2\\right) \\left(x + 3\\right)}{x + 2}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "x + 3"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne-2"
+            }
+          ],
+          "answer": "x + 3,\\quad x\\ne-2",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · ALGEBRAIC FRACTIONS",
+    "title": "Practise and explain",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q124",
+        "mode": "independent",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{2 x + 4}{4 x + 8}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{2 \\left(x + 2\\right)}{4 \\left(x + 2\\right)}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{1}{2}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne-2"
+            }
+          ],
+          "answer": "\\frac{1}{2},\\quad x\\ne-2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q125",
+        "mode": "independent",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{x^{2} - 4}{x^{2} + x - 6}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{\\left(x - 2\\right) \\left(x + 2\\right)}{\\left(x - 2\\right) \\left(x + 3\\right)}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{x + 2}{x + 3}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne-3,\\ x\\ne2"
+            }
+          ],
+          "answer": "\\frac{x + 2}{x + 3},\\quad x\\ne-3,\\ x\\ne2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q126",
+        "mode": "independent",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{x^{2} - 5 x + 6}{x^{2} - 9}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{\\left(x - 3\\right) \\left(x - 2\\right)}{\\left(x - 3\\right) \\left(x + 3\\right)}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{x - 2}{x + 3}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne-3,\\ x\\ne3"
+            }
+          ],
+          "answer": "\\frac{x - 2}{x + 3},\\quad x\\ne-3,\\ x\\ne3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q127",
+        "mode": "independent",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{3 x + 6}{6 x}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{3 \\left(x + 2\\right)}{6 x}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "\\frac{x + 2}{2 x}"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne0"
+            }
+          ],
+          "answer": "\\frac{x + 2}{2 x},\\quad x\\ne0",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · ALGEBRAIC FRACTIONS",
+    "title": "Choose the next step",
+    "goal": "Keep equivalent expressions and balanced equations clear.",
+    "items": [
+      {
+        "id": "Q128",
+        "mode": "independent",
+        "p": {
+          "title": "Simplify an algebraic fraction",
+          "prompt": "Simplify fully and state all excluded values of x.",
+          "formula": "\\frac{x^{2} - 1}{x - 1}",
+          "steps": [
+            {
+              "text": "Factor the numerator and denominator.",
+              "math": "\\frac{\\left(x - 1\\right) \\left(x + 1\\right)}{x - 1}"
+            },
+            {
+              "text": "Cancel common factors, not separate terms.",
+              "math": "x + 1"
+            },
+            {
+              "text": "Keep every restriction from the original denominator.",
+              "math": "x\\ne1"
+            }
+          ],
+          "answer": "x + 1,\\quad x\\ne1",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q129",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac1x+\\frac2x",
+          "steps": [
+            {
+              "text": "Use a common denominator before combining numerators.",
+              "math": null
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{3}{x}"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "x\\ne0"
+            }
+          ],
+          "answer": "\\frac{3}{x},\\quad x\\ne0",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q130",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac1x+\\frac1{x+1}",
+          "steps": [
+            {
+              "text": "Use a common denominator before combining numerators.",
+              "math": null
+            },
+            {
+              "text": "Build the common denominator.",
+              "math": "\\frac{x+1}{x(x+1)}+\\frac{x}{x(x+1)}"
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{2 x + 1}{x \\left(x + 1\\right)}"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "x\\ne0,\\ x\\ne-1"
+            }
+          ],
+          "answer": "\\frac{2 x + 1}{x \\left(x + 1\\right)},\\quad x\\ne0,\\ x\\ne-1",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q131",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac{x}{3}+\\frac{x}{4}",
+          "steps": [
+            {
+              "text": "Use a common denominator before combining numerators.",
+              "math": null
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{7 x}{12}"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "\\mathrm{all\\ real}\\ x"
+            }
+          ],
+          "answer": "\\frac{7 x}{12},\\quad \\mathrm{all\\ real}\\ x",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · ALGEBRAIC FRACTIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q132",
+        "mode": "checkout",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac{x+1}{x}\\times\\frac{2x}{x+1}",
+          "steps": [
+            {
+              "text": "Multiply factors, or change division into multiplication by a reciprocal.",
+              "math": null
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "2"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "x\\ne0,\\ x\\ne-1"
+            }
+          ],
+          "answer": "2,\\quad x\\ne0,\\ x\\ne-1",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q133",
+        "mode": "checkout",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac{x^2-4}{x+2}\\div(x-2)",
+          "steps": [
+            {
+              "text": "Multiply factors, or change division into multiplication by a reciprocal.",
+              "math": null
+            },
+            {
+              "text": "The divisor must also be non-zero.",
+              "math": "\\frac{(x-2)(x+2)}{x+2}\\times\\frac1{x-2}"
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "1"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "x\\ne-2,\\ x\\ne2"
+            }
+          ],
+          "answer": "1,\\quad x\\ne-2,\\ x\\ne2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q134",
+        "mode": "checkout",
+        "p": {
+          "title": "Calculate with algebraic fractions",
+          "prompt": "Simplify as a single expression and state excluded values.",
+          "formula": "\\frac1{x-1}-\\frac1{x+1}",
+          "steps": [
+            {
+              "text": "Use a common denominator before combining numerators.",
+              "math": null
+            },
+            {
+              "text": "Keep the subtraction bracket around the second numerator.",
+              "math": "\\frac{(x+1)-(x-1)}{(x-1)(x+1)}"
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{2}{x^{2} - 1}"
+            },
+            {
+              "text": "Retain the original restrictions.",
+              "math": "x\\ne1,\\ x\\ne-1"
+            }
+          ],
+          "answer": "\\frac{2}{x^{2} - 1},\\quad x\\ne1,\\ x\\ne-1",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose your own method. Check signs, factors and restrictions.",
+    "items": [
+      {
+        "id": "Q135",
+        "mode": "review",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify.",
+          "formula": "3a+2b-a+5b",
+          "steps": [
+            {
+              "text": "Group terms with the same variable part.",
+              "math": null
+            },
+            {
+              "text": "Add or subtract their coefficients.",
+              "math": "2 a + 7 b"
+            }
+          ],
+          "answer": "2 a + 7 b",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q136",
+        "mode": "review",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(x-2)(x+7)",
+          "steps": [
+            {
+              "text": "Multiply every term inside the brackets.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "x^{2} + 5 x - 14"
+            }
+          ],
+          "answer": "x^{2} + 5 x - 14",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q137",
+        "mode": "review",
+        "p": {
+          "title": "Solve an equation",
+          "prompt": "Solve and check in the original equation.",
+          "formula": "3 x - 4=2 x + 9",
+          "steps": [
+            {
+              "text": "Clear denominators or expand brackets as needed.",
+              "math": "3 x - 4=2 x + 9"
+            },
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "x=13"
+            },
+            {
+              "text": "Divide by the coefficient.",
+              "math": "x=13"
+            },
+            {
+              "text": "Substitution checks the original equality.",
+              "math": null
+            }
+          ],
+          "answer": "x=13",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q138",
+        "mode": "review",
+        "p": {
+          "title": "Change the subject",
+          "prompt": "Make a the subject.",
+          "formula": "h=2a+3",
+          "steps": [
+            {
+              "text": "Subtract 3.",
+              "math": "h-3=2a"
+            },
+            {
+              "text": "Divide by 2.",
+              "math": "a=\\frac{h-3}{2}"
+            }
+          ],
+          "answer": "a=\\frac{h-3}{2}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose your own method. Check signs, factors and restrictions.",
+    "items": [
+      {
+        "id": "Q139",
+        "mode": "review",
+        "p": {
+          "title": "Simplify and restrict",
+          "prompt": "Simplify and state the excluded values.",
+          "formula": "\\frac{x^{2} - 16}{x - 4}",
+          "steps": [
+            {
+              "text": "Factor numerator and denominator.",
+              "math": "\\frac{\\left(x - 4\\right) \\left(x + 4\\right)}{x - 4}"
+            },
+            {
+              "text": "Cancel common factors.",
+              "math": "x + 4"
+            },
+            {
+              "text": "Keep all original excluded values.",
+              "math": "x\\ne4"
+            }
+          ],
+          "answer": "x + 4,\\quad x\\ne4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q140",
+        "mode": "review",
+        "p": {
+          "title": "Solve simultaneously",
+          "prompt": "Find x and y. Check both equations.",
+          "formula": "x+2y=12,\\quad2x-y=4",
+          "steps": [
+            {
+              "text": "Express y from the first equation.",
+              "math": "y=6 - \\frac{x}{2}"
+            },
+            {
+              "text": "Substitute into the second; simplify.",
+              "math": "\\frac{5 x}{2}=10"
+            },
+            {
+              "text": "Solve for x, then recover y.",
+              "math": "x=4,\\quad y=4"
+            },
+            {
+              "text": "Both original equations are satisfied.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q141",
+        "mode": "review",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve exactly. Give all real solutions.",
+          "formula": "x^{2} - 9 x + 20=0",
+          "steps": [
+            {
+              "text": "Factorise if possible, or use the quadratic formula.",
+              "math": "\\left(x - 5\\right) \\left(x - 4\\right)=0"
+            },
+            {
+              "text": "Give every real root.",
+              "math": "x=4,\\quad x=5"
+            }
+          ],
+          "answer": "x=4,\\quad x=5",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q142",
+        "mode": "review",
+        "p": {
+          "title": "Reverse the inequality?",
+          "prompt": "Solve. Explain whether the inequality sign reverses.",
+          "formula": "4-2x>10",
+          "steps": [
+            {
+              "text": "Move the constant term first.",
+              "math": "- 2 x>6"
+            },
+            {
+              "text": "Divide by the negative coefficient, so reverse the sign.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "x < -3"
+            }
+          ],
+          "answer": "x < -3",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give exact answers unless told otherwise.",
+    "items": [
+      {
+        "id": "Q143",
+        "mode": "review",
+        "p": {
+          "title": "Collect like terms",
+          "prompt": "Simplify.",
+          "formula": "2x^2+3x-x^2+5x",
+          "steps": [
+            {
+              "text": "Group terms with the same variable part.",
+              "math": null
+            },
+            {
+              "text": "Add or subtract their coefficients.",
+              "math": "x^{2} + 8 x"
+            }
+          ],
+          "answer": "x^{2} + 8 x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q144",
+        "mode": "review",
+        "p": {
+          "title": "Substitute values",
+          "prompt": "Evaluate for x = -2, y = 5.",
+          "formula": "- 2 x^{2} + 3 y",
+          "steps": [
+            {
+              "text": "Substitute, using brackets for negative values.",
+              "math": "- 2 (-2)^{2} + 3 (5)"
+            },
+            {
+              "text": "Evaluate in order.",
+              "math": "7"
+            }
+          ],
+          "answer": "7",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q145",
+        "mode": "review",
+        "p": {
+          "title": "Expand brackets",
+          "prompt": "Expand and simplify.",
+          "formula": "(2x-1)(x+4)",
+          "steps": [
+            {
+              "text": "Multiply every term inside the brackets.",
+              "math": null
+            },
+            {
+              "text": "Collect like terms.",
+              "math": "2 x^{2} + 7 x - 4"
+            }
+          ],
+          "answer": "2 x^{2} + 7 x - 4",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q146",
+        "mode": "review",
+        "p": {
+          "title": "Factorise fully",
+          "prompt": "Factorise completely, then check by expansion.",
+          "formula": "3 x^{2} + 12 x + 9",
+          "steps": [
+            {
+              "text": "Extract a common factor first, if there is one.",
+              "math": null
+            },
+            {
+              "text": "Factor the remaining quadratic.",
+              "math": "3 \\left(x + 1\\right) \\left(x + 3\\right)"
+            },
+            {
+              "text": "Expanding returns the given expression.",
+              "math": null
+            }
+          ],
+          "answer": "3 \\left(x + 1\\right) \\left(x + 3\\right)",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give exact answers unless told otherwise.",
+    "items": [
+      {
+        "id": "Q147",
+        "mode": "review",
+        "p": {
+          "title": "Solve an equation",
+          "prompt": "Solve and check in the original equation.",
+          "formula": "\\frac{x}{5}+\\frac{x}{2}=7",
+          "steps": [
+            {
+              "text": "Clear denominators or expand brackets as needed.",
+              "math": "7 x=70"
+            },
+            {
+              "text": "Collect variable terms and constants.",
+              "math": "7 x=70"
+            },
+            {
+              "text": "Divide by the coefficient.",
+              "math": "x=10"
+            },
+            {
+              "text": "Substitution checks the original equality.",
+              "math": null
+            }
+          ],
+          "answer": "x=10",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q148",
+        "mode": "review",
+        "p": {
+          "title": "Reverse the inequality?",
+          "prompt": "Solve. Explain whether the inequality sign reverses.",
+          "formula": "-3x+4\\leq16",
+          "steps": [
+            {
+              "text": "Move the constant term first.",
+              "math": "- 3 x\\leq12"
+            },
+            {
+              "text": "Divide by the negative coefficient, so reverse the sign.",
+              "math": null
+            },
+            {
+              "text": "Write the solution set.",
+              "math": "-4 \\leq x"
+            }
+          ],
+          "answer": "-4 \\leq x",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q149",
+        "mode": "review",
+        "p": {
+          "title": "Work backwards from a term",
+          "prompt": "Which term of this sequence equals 48?",
+          "formula": "T_n=5n-2",
+          "steps": [
+            {
+              "text": "Set the nth term equal to 48.",
+              "math": "5n-2=48"
+            },
+            {
+              "text": "Add 2 and divide by 5.",
+              "math": "5n=50,\\quad n=10"
+            }
+          ],
+          "answer": "n=10",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q150",
+        "mode": "review",
+        "p": {
+          "title": "Rearrange an area formula",
+          "prompt": "Make b the subject. Assume h is non-zero.",
+          "formula": "A=\\frac{bh}{2}",
+          "steps": [
+            {
+              "text": "Multiply by 2.",
+              "math": "2A=bh"
+            },
+            {
+              "text": "Divide by h.",
+              "math": "b=\\frac{2A}{h}"
+            }
+          ],
+          "answer": "b=\\frac{2A}{h}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give exact answers unless told otherwise.",
+    "items": [
+      {
+        "id": "Q151",
+        "mode": "review",
+        "p": {
+          "title": "Solve simultaneously",
+          "prompt": "Find x and y. Check both equations.",
+          "formula": "2x+3y=17,\\quad3x-y=9",
+          "steps": [
+            {
+              "text": "Express y from the first equation.",
+              "math": "y=\\frac{17}{3} - \\frac{2 x}{3}"
+            },
+            {
+              "text": "Substitute into the second; simplify.",
+              "math": "\\frac{11 x}{3}=\\frac{44}{3}"
+            },
+            {
+              "text": "Solve for x, then recover y.",
+              "math": "x=4,\\quad y=3"
+            },
+            {
+              "text": "Both original equations are satisfied.",
+              "math": null
+            }
+          ],
+          "answer": "x=4,\\quad y=3",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q152",
+        "mode": "review",
+        "p": {
+          "title": "Solve a quadratic",
+          "prompt": "Solve exactly. Give all real solutions.",
+          "formula": "x^{2} - 4 x - 3=0",
+          "steps": [
+            {
+              "text": "Factorise if possible, or use the quadratic formula.",
+              "math": "x^{2} - 4 x - 3=0"
+            },
+            {
+              "text": "Use both signs in the quadratic formula.",
+              "math": "x=\\frac{-(-4)\\pm\\sqrt{(-4)^2-4(1)(-3)}}{2(1)}"
+            },
+            {
+              "text": "Give every real root.",
+              "math": "x=2 - \\sqrt{7},\\quad x=2 + \\sqrt{7}"
+            }
+          ],
+          "answer": "x=2 - \\sqrt{7},\\quad x=2 + \\sqrt{7}",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q153",
+        "mode": "review",
+        "p": {
+          "title": "Simplify and restrict",
+          "prompt": "Simplify and state the excluded values.",
+          "formula": "\\frac{x^{2} - x - 6}{x^{2} - 4}",
+          "steps": [
+            {
+              "text": "Factor numerator and denominator.",
+              "math": "\\frac{\\left(x - 3\\right) \\left(x + 2\\right)}{\\left(x - 2\\right) \\left(x + 2\\right)}"
+            },
+            {
+              "text": "Cancel common factors.",
+              "math": "\\frac{x - 3}{x - 2}"
+            },
+            {
+              "text": "Keep all original excluded values.",
+              "math": "x\\ne-2,\\ x\\ne2"
+            }
+          ],
+          "answer": "\\frac{x - 3}{x - 2},\\quad x\\ne-2,\\ x\\ne2",
+          "note": ""
+        }
+      },
+      {
+        "id": "Q154",
+        "mode": "review",
+        "p": {
+          "title": "A quadratic model",
+          "prompt": "A rectangle is x cm wide and (x + 5) cm long. Its area is 84 square cm. Solve the model and give the valid dimensions.",
+          "formula": "x^{2} + 5 x - 84=0",
+          "steps": [
+            {
+              "text": "Factorise if possible, or use the quadratic formula.",
+              "math": "\\left(x - 7\\right) \\left(x + 12\\right)=0"
+            },
+            {
+              "text": "Give every real root.",
+              "math": "x=-12,\\quad x=7"
+            },
+            {
+              "text": "Only positive lengths are possible: width 7 cm and length 12 cm.",
+              "math": null
+            }
+          ],
+          "answer": "x=-12,\\quad x=7;\\ 7\\ \\mathrm{cm}\\ \\mathrm{by}\\ 12\\ \\mathrm{cm}",
+          "note": ""
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Compare methods with the teacher edition.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "A correct result and a valid method both matter.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]

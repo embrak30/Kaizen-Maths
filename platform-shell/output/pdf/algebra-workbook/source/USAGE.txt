@@ -1,0 +1,6 @@
+Algebra: From Expressions to Confident Reasoning. 50 A4 pages per edition.
+154 practice tasks, 9 worked examples, 9 three-question paper self-assessment checkouts. Matching student and teacher page numbers.
+Four tasks on ordinary practice pages. Later sections include higher-demand algebra; select practice to suit the pupil.
+Accept equivalent exact answers and valid alternative methods. Keep original algebraic-fraction restrictions.
+Rebuild with scripts/workbooks/build-algebra-workbook.py using reportlab, Pillow, pypdf, matplotlib and sympy. Formula images render at 450 dpi; prose uses embedded fonts.
+Original Kaizen Mathematics practice; educational printing and copying permitted. Not an official examination paper.

@@ -31123,7 +31123,7 @@ function updateRouteSeo(parts) {
     },
     "workbooks": {
       title: routeTitle("Workbooks"),
-      description: "Download Angles, Trigonometry and Transformations workbooks with matching teacher solutions, independent practice and self-assessment checkouts."
+      description: "Download Algebra, Angles, Trigonometry and Transformations workbooks with matching teacher solutions, independent practice and self-assessment checkouts."
     },
     "reusable-practice-cards": {
       title: routeTitle(parts[1] === "angles-challenge" ? "Angle Challenge Cards" : "Reusable Practice Cards"),
@@ -31682,6 +31682,24 @@ function renderWorkbooks() {
           </nav>
           <p>Two coordinate-grid questions per page, with space for working. Teacher solutions show plotted images and exact coordinates; student and teacher page numbers match. Print at actual size on A4. Permission is granted for educational printing and copying.</p>
           <p>Teaching tools: <a href="#/tools/transformations">Transformations</a> · <a href="#/tools/similarity-explorer">Similar shapes, area and volume</a></p>
+        </div>
+      </article>
+      <article class="reusable-card-pack" id="algebra" aria-labelledby="algebra-workbook-title">
+        <a class="reusable-card-preview" href="assets/workbooks/algebra-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Algebra student workbook">
+          <img src="assets/workbooks/algebra-preview.jpg" alt="Cover of Algebra: From Expressions to Confident Reasoning" width="595" height="842">
+        </a>
+        <div class="reusable-card-details">
+          <p class="reusable-card-meta">50 A4 pages · 154 practice tasks · 9 worked examples</p>
+          <h2 id="algebra-workbook-title">Algebra: From Expressions to Confident Reasoning</h2>
+          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
+          <p>Like terms, substitution and indices, expanding, factorising, linear equations and inequalities, sequences and formulae, simultaneous equations, quadratics and algebraic fractions. Includes error-spotting, word problems, exact answers and excluded values.</p>
+          <nav class="reusable-card-downloads" aria-label="Algebra workbook downloads">
+            <a class="resource-choice-action" href="assets/workbooks/algebra-student.pdf" download>Student Workbook PDF ↓</a>
+            <a class="resource-choice-action" href="assets/workbooks/algebra-teacher.pdf" download>Teacher Solutions PDF ↓</a>
+            <a class="resource-choice-secondary" href="assets/workbooks/algebra-complete.zip" download>Download both (ZIP) ↓</a>
+          </nav>
+          <p>Four questions on practice pages; three-question checkouts include a space to explain a checking method. Student and teacher page numbers match. Print at actual size on A4. Permission is granted for educational printing and copying.</p>
+          <p>Teaching tools: <a href="#/tools/bracket-expansion">Expanding brackets</a> · <a href="#/tools/linear-equations">Linear equations</a> · <a href="#/tools/simultaneous-equations">Simultaneous equations</a> · <a href="#/tools/quadratic-equations">Quadratics</a> · <a href="#/tools/algebraic-fractions">Algebraic fractions</a></p>
         </div>
       </article>
     </section>`;
