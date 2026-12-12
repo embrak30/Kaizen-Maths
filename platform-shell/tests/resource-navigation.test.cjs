@@ -33,10 +33,10 @@ for(const file of ['pricing/index.html','our-story/index.html','guides/make-a-wo
 go('#/workbooks');
 assert.equal(doc.querySelector('h1').textContent,'Workbooks');
 assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));
-assert.equal(doc.querySelectorAll('.workbook-card').length,5);
-assert.equal(doc.querySelectorAll('.workbook-cover img').length,5);
+assert.equal(doc.querySelectorAll('.workbook-card').length,6);
+assert.equal(doc.querySelectorAll('.workbook-cover img').length,6);
 assert.equal(doc.querySelectorAll('.workbook-details[open]').length,0);
-assert.equal(doc.querySelectorAll('.workbook-downloads a').length,15);
+assert.equal(doc.querySelectorAll('.workbook-downloads a').length,18);
 for(const link of doc.querySelectorAll('.workbook-downloads a')) {
   assert(link.hasAttribute('download'));
   assert(fs.statSync(path.join(root,link.getAttribute('href').split('?')[0])).size>1000);
@@ -44,7 +44,7 @@ for(const link of doc.querySelectorAll('.workbook-downloads a')) {
 for(const img of doc.querySelectorAll('.workbook-cover img')) {
   assert(fs.statSync(path.join(root,img.getAttribute('src').split('?')[0])).size>1000);
 }
-for(const id of ['angles','trigonometry','transformations','algebra','grade-4-number']) {
+for(const id of ['angles','trigonometry','transformations','algebra','fractions-proportion','grade-4-number']) {
   assert.equal(doc.querySelectorAll(`#${id} .workbook-downloads a`).length,3);
   assert(doc.querySelector(`#${id} .workbook-details summary`));
 }
@@ -53,4 +53,4 @@ assert(doc.querySelector('#transformations a[href="#/tools/transformations"]'));
 assert(doc.querySelector('#algebra a[href="#/tools/algebraic-fractions"]'));
 assert(doc.querySelector('#grade-4-number').textContent.includes('Pilot'));
 assert(doc.querySelector('#grade-4-number').textContent.includes('19 pages'));
-dom.window.close();console.log('PASS: resource navigation, shared sidebar, five-workbook gallery, downloadable assets, collapsed topic details and reciprocal tool links.');
+dom.window.close();console.log('PASS: resource navigation, shared sidebar, six-workbook gallery, downloadable assets, collapsed topic details and reciprocal tool links.');

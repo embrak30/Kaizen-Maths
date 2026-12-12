@@ -134,3 +134,14 @@ body[data-route="workbooks"] #app{padding:20px 24px}
  .workbook-details summary{min-height:32px}
  .workbook-downloads.reusable-card-downloads .workbook-zip{top:76px;right:8px;width:96px;min-height:32px}
 }
+
+@media(min-width:1200px){
+ .workbook-grid-expanded{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .workbook-grid-expanded .workbook-card{display:grid;grid-template-columns:65px minmax(0,1fr);padding:12px;gap:12px}
+ .workbook-grid-expanded .workbook-cover{height:auto;padding:0;background:none;border:0;align-self:start}
+ .workbook-grid-expanded .workbook-cover img{height:auto;width:65px;max-width:100%}
+ .workbook-grid-expanded .workbook-card-body{padding:0}
+ .workbook-grid-expanded .workbook-card h2{font-size:18px}
+ .workbook-grid-expanded .workbook-meta{margin:4px 0 8px}
+ .workbook-grid-expanded .workbook-details summary{min-height:30px}
+}

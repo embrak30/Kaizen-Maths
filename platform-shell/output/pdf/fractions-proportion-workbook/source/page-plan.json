@@ -1,0 +1,4190 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Fractions to Proportion",
+    "goal": "Connect the forms. Choose the whole.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Move from core number skills to linked problems.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Show the unit or whole you are using, then write one clear calculation per line.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Equivalent fractions",
+          "prompt": "Simplify the fraction.",
+          "formula": "\\frac{12}{18}",
+          "steps": [
+            {
+              "text": "Divide both parts by 6.",
+              "math": "\\frac{12}{18}=\\frac23"
+            }
+          ],
+          "answer": "\\frac23",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Add fractions",
+          "prompt": "Calculate exactly.",
+          "formula": "\\frac14+\\frac38",
+          "steps": [
+            {
+              "text": "Rename quarters as eighths.",
+              "math": "\\frac28+\\frac38=\\frac58"
+            }
+          ],
+          "answer": "\\frac58",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Decimal division",
+          "prompt": "Calculate.",
+          "formula": "4.8\\div0.6",
+          "steps": [
+            {
+              "text": "Multiply both numbers by 10.",
+              "math": "48\\div6=8"
+            }
+          ],
+          "answer": "8",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Different forms",
+          "prompt": "Write 0.2 as a simplest fraction and a percentage.",
+          "formula": "0.2",
+          "steps": [
+            {
+              "text": "Read it as two tenths.",
+              "math": "\\frac2{10}=\\frac15"
+            },
+            {
+              "text": "There are 20 hundredths in 0.2.",
+              "math": "0.2=20\\%"
+            }
+          ],
+          "answer": "\\frac15,\\quad20\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose the reference amount",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A percentage of a quantity",
+          "prompt": "Find 10% of 250.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Ten percent is one tenth.",
+              "math": "250\\div10=25"
+            }
+          ],
+          "answer": "25",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Share a ratio",
+          "prompt": "Share 50 counters in the ratio 3 : 2.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "There are five parts.",
+              "math": "50\\div5=10"
+            },
+            {
+              "text": "Scale each entry.",
+              "math": "3\\times10=30,\\quad2\\times10=20"
+            }
+          ],
+          "answer": "30,\\quad20",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Use a unit price",
+          "prompt": "Three pens cost $6. Find the cost of five identical pens.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the cost per pen.",
+              "math": "6\\div3=2"
+            },
+            {
+              "text": "Scale to five.",
+              "math": "2\\times5=10"
+            }
+          ],
+          "answer": "\\$10.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q008",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Recover a price",
+          "prompt": "A sale price of $45 is 90% of the original. Find the original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide by the retained multiplier.",
+              "math": "45\\div0.9=50"
+            }
+          ],
+          "answer": "\\$50.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · FRACTION FOUNDATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Equivalent fractions",
+          "prompt": "Write the fraction in simplest form. Explain why its value stays the same.",
+          "formula": "\\frac{6}{8}",
+          "steps": [
+            {
+              "text": "Divide numerator and denominator by the same common factor.",
+              "math": "\\frac{6}{8}=\\frac{6\\div2}{8\\div2}"
+            },
+            {
+              "text": "Use the highest common factor for a simplest fraction.",
+              "math": "\\frac{3}{4}"
+            }
+          ],
+          "answer": "\\frac{3}{4}",
+          "note": "",
+          "visual": {
+            "kind": "bar",
+            "n": 6,
+            "d": 8
+          }
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "guided",
+        "p": {
+          "title": "Equivalent fractions",
+          "prompt": "Write the fraction in simplest form. Explain why its value stays the same.",
+          "formula": "\\frac{18}{24}",
+          "steps": [
+            {
+              "text": "Divide numerator and denominator by the same common factor.",
+              "math": "\\frac{18}{24}=\\frac{18\\div6}{24\\div6}"
+            },
+            {
+              "text": "Use the highest common factor for a simplest fraction.",
+              "math": "\\frac{3}{4}"
+            }
+          ],
+          "answer": "\\frac{3}{4}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q010",
+        "mode": "guided",
+        "p": {
+          "title": "Equivalent fractions",
+          "prompt": "Write the fraction in simplest form. Explain why its value stays the same.",
+          "formula": "\\frac{21}{35}",
+          "steps": [
+            {
+              "text": "Divide numerator and denominator by the same common factor.",
+              "math": "\\frac{21}{35}=\\frac{21\\div7}{35\\div7}"
+            },
+            {
+              "text": "Use the highest common factor for a simplest fraction.",
+              "math": "\\frac{3}{5}"
+            }
+          ],
+          "answer": "\\frac{3}{5}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "guided",
+        "p": {
+          "title": "Equivalent fractions",
+          "prompt": "Write the fraction in simplest form. Explain why its value stays the same.",
+          "formula": "\\frac{42}{56}",
+          "steps": [
+            {
+              "text": "Divide numerator and denominator by the same common factor.",
+              "math": "\\frac{42}{56}=\\frac{42\\div14}{56\\div14}"
+            },
+            {
+              "text": "Use the highest common factor for a simplest fraction.",
+              "math": "\\frac{3}{4}"
+            }
+          ],
+          "answer": "\\frac{3}{4}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · FRACTION FOUNDATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "p": {
+          "title": "Compare equal-sized wholes",
+          "prompt": "Compare using < or >. Show a common denominator.",
+          "formula": "\\frac{3}{4}\\quad\\mathrm{?}\\quad\\frac{5}{8}",
+          "steps": [
+            {
+              "text": "Rename both fractions in the same unit.",
+              "math": "\\frac{6}{8},\\quad \\frac{5}{8}"
+            },
+            {
+              "text": "Compare the numerators.",
+              "math": "\\frac{3}{4}>\\frac{5}{8}"
+            }
+          ],
+          "answer": "\\frac{3}{4}>\\frac{5}{8}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Compare equal-sized wholes",
+          "prompt": "Compare using < or >. Show a common denominator.",
+          "formula": "\\frac{7}{12}\\quad\\mathrm{?}\\quad\\frac{5}{9}",
+          "steps": [
+            {
+              "text": "Rename both fractions in the same unit.",
+              "math": "\\frac{21}{36},\\quad \\frac{20}{36}"
+            },
+            {
+              "text": "Compare the numerators.",
+              "math": "\\frac{7}{12}>\\frac{5}{9}"
+            }
+          ],
+          "answer": "\\frac{7}{12}>\\frac{5}{9}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "Compare equal-sized wholes",
+          "prompt": "Compare using < or >. Show a common denominator.",
+          "formula": "\\frac{4}{7}\\quad\\mathrm{?}\\quad\\frac{3}{5}",
+          "steps": [
+            {
+              "text": "Rename both fractions in the same unit.",
+              "math": "\\frac{20}{35},\\quad \\frac{21}{35}"
+            },
+            {
+              "text": "Compare the numerators.",
+              "math": "\\frac{4}{7}<\\frac{3}{5}"
+            }
+          ],
+          "answer": "\\frac{4}{7}<\\frac{3}{5}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Order three fractions",
+          "prompt": "Put the fractions in ascending order. Show your common unit.",
+          "formula": "\\frac23,\\ \\frac58,\\ \\frac7{12}",
+          "steps": [
+            {
+              "text": "Use denominator 24.",
+              "math": "\\frac{16}{24},\\ \\frac{15}{24},\\ \\frac{14}{24}"
+            },
+            {
+              "text": "Read from the smallest numerator.",
+              "math": "\\frac7{12}<\\frac58<\\frac23"
+            }
+          ],
+          "answer": "\\frac7{12},\\ \\frac58,\\ \\frac23",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · FRACTION FOUNDATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "An improper fraction",
+          "prompt": "Write as a mixed number.",
+          "formula": "\\frac{17}{5}",
+          "steps": [
+            {
+              "text": "Divide the numerator by the denominator.",
+              "math": "17=3\\times 5+2"
+            },
+            {
+              "text": "Keep the remainder over the original denominator.",
+              "math": "3\\frac{2}{5}"
+            }
+          ],
+          "answer": "3\\frac{2}{5}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q017",
+        "mode": "independent",
+        "p": {
+          "title": "An improper fraction",
+          "prompt": "Write as a mixed number.",
+          "formula": "\\frac{23}{6}",
+          "steps": [
+            {
+              "text": "Divide the numerator by the denominator.",
+              "math": "23=3\\times 6+5"
+            },
+            {
+              "text": "Keep the remainder over the original denominator.",
+              "math": "3\\frac{5}{6}"
+            }
+          ],
+          "answer": "3\\frac{5}{6}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "independent",
+        "p": {
+          "title": "Parts must be equal",
+          "prompt": "A bar has 3 equal shaded parts and 5 equal unshaded parts. A pupil says the shaded fraction is 3/5. Explain the error and give the correct fraction.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The whole has 3 + 5 = 8 equal parts.",
+              "math": null
+            },
+            {
+              "text": "Use all the parts in the denominator.",
+              "math": "\\frac38"
+            }
+          ],
+          "answer": "\\frac38",
+          "note": "",
+          "visual": {
+            "kind": "bar",
+            "n": 3,
+            "d": 8
+          }
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "independent",
+        "p": {
+          "title": "Find the missing numerator",
+          "prompt": "Complete the equivalent fraction.",
+          "formula": "\\frac{5}{6}=\\frac{\\mathrm{?}}{42}",
+          "steps": [
+            {
+              "text": "Find the scale factor on the denominator.",
+              "math": "42\\div 6=7"
+            },
+            {
+              "text": "Multiply the numerator by the same factor.",
+              "math": "5\\times 7=35"
+            }
+          ],
+          "answer": "35",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · FRACTION FOUNDATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "checkout",
+        "p": {
+          "title": "Find the missing numerator",
+          "prompt": "Complete the equivalent fraction.",
+          "formula": "\\frac{7}{9}=\\frac{\\mathrm{?}}{54}",
+          "steps": [
+            {
+              "text": "Find the scale factor on the denominator.",
+              "math": "54\\div 9=6"
+            },
+            {
+              "text": "Multiply the numerator by the same factor.",
+              "math": "7\\times 6=42"
+            }
+          ],
+          "answer": "42",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "checkout",
+        "p": {
+          "title": "Reason about the size",
+          "prompt": "Without calculating a decimal, decide whether the fraction is less than, equal to or greater than 1. Explain.",
+          "formula": "\\frac{29}{24}",
+          "steps": [
+            {
+              "text": "The numerator is greater than the denominator.",
+              "math": null
+            },
+            {
+              "text": "It is more than one whole.",
+              "math": "\\frac{29}{24}>1"
+            }
+          ],
+          "answer": "\\frac{29}{24}>1",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q022",
+        "mode": "checkout",
+        "p": {
+          "title": "Compare before subtracting",
+          "prompt": "Which fraction is closer to 1? Show the gap from each fraction to 1.",
+          "formula": "\\frac78,\\qquad\\frac56",
+          "steps": [
+            {
+              "text": "Find the two gaps.",
+              "math": "1-\\frac78=\\frac18,\\quad1-\\frac56=\\frac16"
+            },
+            {
+              "text": "An eighth is smaller than a sixth, so seven eighths is closer.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac78",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · FRACTION CALCULATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{3}{4}+\\frac{5}{8}",
+          "steps": [
+            {
+              "text": "Rename in a common fractional unit.",
+              "math": "\\frac{6}{8}+\\frac{5}{8}"
+            },
+            {
+              "text": "Combine numerators; keep the denominator.",
+              "math": "\\frac{11}{8}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "\\frac{11}{8}"
+            }
+          ],
+          "answer": "\\frac{11}{8}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{7}{10}-\\frac{1}{4}",
+          "steps": [
+            {
+              "text": "Rename in a common fractional unit.",
+              "math": "\\frac{14}{20}-\\frac{5}{20}"
+            },
+            {
+              "text": "Combine numerators; keep the denominator.",
+              "math": "\\frac{9}{20}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "\\frac{9}{20}"
+            }
+          ],
+          "answer": "\\frac{9}{20}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q024",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "A pupil adds the numerators and denominators separately. Explain why that is incorrect, then calculate in a common unit.",
+          "formula": "\\frac{2}{3}+\\frac{5}{6}",
+          "steps": [
+            {
+              "text": "Rename in a common fractional unit.",
+              "math": "\\frac{4}{6}+\\frac{5}{6}"
+            },
+            {
+              "text": "Combine numerators; keep the denominator.",
+              "math": "\\frac{9}{6}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "\\frac{3}{2}"
+            }
+          ],
+          "answer": "\\frac{3}{2}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{11}{12}-\\frac{3}{8}",
+          "steps": [
+            {
+              "text": "Rename in a common fractional unit.",
+              "math": "\\frac{22}{24}-\\frac{9}{24}"
+            },
+            {
+              "text": "Combine numerators; keep the denominator.",
+              "math": "\\frac{13}{24}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "\\frac{13}{24}"
+            }
+          ],
+          "answer": "\\frac{13}{24}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · FRACTION CALCULATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{3}{5}\\times\\frac{10}{9}",
+          "steps": [
+            {
+              "text": "Multiply numerators and denominators; cancel common factors first if useful.",
+              "math": "\\frac{30}{45}"
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{2}{3}"
+            }
+          ],
+          "answer": "\\frac{2}{3}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{5}{6}\\div\\frac{1}{4}",
+          "steps": [
+            {
+              "text": "Multiply by the reciprocal of the divisor.",
+              "math": "\\frac{5}{6}\\times\\frac{4}{1}"
+            },
+            {
+              "text": "Multiply, then simplify.",
+              "math": "\\frac{10}{3}"
+            }
+          ],
+          "answer": "\\frac{10}{3}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{7}{8}\\times\\frac{4}{7}",
+          "steps": [
+            {
+              "text": "Multiply numerators and denominators; cancel common factors first if useful.",
+              "math": "\\frac{28}{56}"
+            },
+            {
+              "text": "Simplify the result.",
+              "math": "\\frac{1}{2}"
+            }
+          ],
+          "answer": "\\frac{1}{2}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with fractions",
+          "prompt": "Calculate exactly. Give a simplest fraction or mixed number.",
+          "formula": "\\frac{3}{4}\\div\\frac{3}{10}",
+          "steps": [
+            {
+              "text": "Multiply by the reciprocal of the divisor.",
+              "math": "\\frac{3}{4}\\times\\frac{10}{3}"
+            },
+            {
+              "text": "Multiply, then simplify.",
+              "math": "\\frac{5}{2}"
+            }
+          ],
+          "answer": "\\frac{5}{2}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · FRACTION CALCULATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "A fraction of a quantity",
+          "prompt": "Find the fraction of 84 shown below.",
+          "formula": "\\frac{3}{7}\\times84",
+          "steps": [
+            {
+              "text": "Find one denominator-sized part.",
+              "math": "84\\div 7=12"
+            },
+            {
+              "text": "Multiply by the numerator.",
+              "math": "12\\times 3=36"
+            }
+          ],
+          "answer": "36",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q031",
+        "mode": "independent",
+        "p": {
+          "title": "A fraction of a quantity",
+          "prompt": "Find the fraction of 72 shown below.",
+          "formula": "\\frac{5}{8}\\times72",
+          "steps": [
+            {
+              "text": "Find one denominator-sized part.",
+              "math": "72\\div 8=9"
+            },
+            {
+              "text": "Multiply by the numerator.",
+              "math": "9\\times 5=45"
+            }
+          ],
+          "answer": "45",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "p": {
+          "title": "Work back to the whole",
+          "prompt": "Three fifths of a class attended a trip: 42 pupils. How many pupils are in the class?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The given amount represents the numerator count of equal parts.",
+              "math": "\\mathrm{one\\ part}=42\\div 3=14"
+            },
+            {
+              "text": "Find all the denominator parts.",
+              "math": "\\mathrm{whole}=14\\times 5=70"
+            }
+          ],
+          "answer": "70\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "p": {
+          "title": "Work back to the whole",
+          "prompt": "A tank is seven ninths full and contains 63 litres. What is its full capacity?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The given amount represents the numerator count of equal parts.",
+              "math": "\\mathrm{one\\ part}=63\\div 7=9"
+            },
+            {
+              "text": "Find all the denominator parts.",
+              "math": "\\mathrm{whole}=9\\times 9=81"
+            }
+          ],
+          "answer": "81\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · FRACTION CALCULATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "checkout",
+        "p": {
+          "title": "Work back to the whole",
+          "prompt": "Five eighths of a ribbon is 45 cm. Find the full length.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The given amount represents the numerator count of equal parts.",
+              "math": "\\mathrm{one\\ part}=45\\div 5=9"
+            },
+            {
+              "text": "Find all the denominator parts.",
+              "math": "\\mathrm{whole}=9\\times 8=72"
+            }
+          ],
+          "answer": "72\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "checkout",
+        "p": {
+          "title": "A fraction of what remains",
+          "prompt": "A library has 96 new books. Three eighths go to one class. One fifth of the remaining books go to another class. How many books remain?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the first allocation.",
+              "math": "96\\times\\frac38=36"
+            },
+            {
+              "text": "Find the new whole before taking the next fraction.",
+              "math": "96-36=60"
+            },
+            {
+              "text": "Remove one fifth of the remainder.",
+              "math": "60-\\frac15\\times60=48"
+            }
+          ],
+          "answer": "48\\ \\mathrm{books}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q036",
+        "mode": "checkout",
+        "p": {
+          "title": "Reverse a fraction remaining",
+          "prompt": "After two fifths of a stock is sold, 72 items remain. How many items were there originally?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The remaining fraction is three fifths.",
+              "math": "1-\\frac25=\\frac35"
+            },
+            {
+              "text": "Recover one fifth, then all five fifths.",
+              "math": "72\\div3=24,\\quad24\\times5=120"
+            }
+          ],
+          "answer": "120\\ \\mathrm{items}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · DECIMALS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "2.75+0.8",
+          "steps": [
+            {
+              "text": "Align equal place values; add zeros if needed.",
+              "math": null
+            },
+            {
+              "text": "Calculate in columns, keeping the decimal point aligned.",
+              "math": "2.75+0.8=3.55"
+            }
+          ],
+          "answer": "3.55",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "8.04-2.675",
+          "steps": [
+            {
+              "text": "Align equal place values; add zeros if needed.",
+              "math": null
+            },
+            {
+              "text": "Calculate in columns, keeping the decimal point aligned.",
+              "math": "8.04-2.675=5.365"
+            }
+          ],
+          "answer": "5.365",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q038",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "3.6\\times0.45",
+          "steps": [
+            {
+              "text": "Multiply the corresponding whole numbers.",
+              "math": "36\\times45=1620"
+            },
+            {
+              "text": "There are 3 decimal places in the two factors altogether.",
+              "math": "3.6\\times0.45=1.62"
+            }
+          ],
+          "answer": "1.62",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "guided",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "287.5\\div2.5",
+          "steps": [
+            {
+              "text": "Scale dividend and divisor by the same power of ten.",
+              "math": "287.5\\div2.5=2875\\div25"
+            },
+            {
+              "text": "Divide, then check by multiplying.",
+              "math": "\\mathrm{answer}=115"
+            },
+            {
+              "text": "Multiplication recovers the original dividend.",
+              "math": "115\\times2.5=287.5"
+            }
+          ],
+          "answer": "115",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · DECIMALS",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q040",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "18\\div0.24",
+          "steps": [
+            {
+              "text": "Scale dividend and divisor by the same power of ten.",
+              "math": "18\\div0.24=1800\\div24"
+            },
+            {
+              "text": "Divide, then check by multiplying.",
+              "math": "\\mathrm{answer}=75"
+            },
+            {
+              "text": "Multiplication recovers the original dividend.",
+              "math": "75\\times0.24=18"
+            }
+          ],
+          "answer": "75",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "0.84\\div0.07",
+          "steps": [
+            {
+              "text": "Scale dividend and divisor by the same power of ten.",
+              "math": "0.84\\div0.07=84\\div7"
+            },
+            {
+              "text": "Divide, then check by multiplying.",
+              "math": "\\mathrm{answer}=12"
+            },
+            {
+              "text": "Multiplication recovers the original dividend.",
+              "math": "12\\times0.07=0.84"
+            }
+          ],
+          "answer": "12",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "12.5\\times0.36",
+          "steps": [
+            {
+              "text": "Multiply the corresponding whole numbers.",
+              "math": "125\\times36=4500"
+            },
+            {
+              "text": "There are 3 decimal places in the two factors altogether.",
+              "math": "12.5\\times0.36=4.5"
+            }
+          ],
+          "answer": "4.5",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "6.003+0.78",
+          "steps": [
+            {
+              "text": "Align equal place values; add zeros if needed.",
+              "math": null
+            },
+            {
+              "text": "Calculate in columns, keeping the decimal point aligned.",
+              "math": "6.003+0.78=6.783"
+            }
+          ],
+          "answer": "6.783",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · DECIMALS",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "4.5\\div0.06",
+          "steps": [
+            {
+              "text": "Scale dividend and divisor by the same power of ten.",
+              "math": "4.5\\div0.06=450\\div6"
+            },
+            {
+              "text": "Divide, then check by multiplying.",
+              "math": "\\mathrm{answer}=75"
+            },
+            {
+              "text": "Multiplication recovers the original dividend.",
+              "math": "75\\times0.06=4.5"
+            }
+          ],
+          "answer": "75",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "p": {
+          "title": "Calculate with decimals",
+          "prompt": "Calculate. Keep the answer exact.",
+          "formula": "9.2-0.375",
+          "steps": [
+            {
+              "text": "Align equal place values; add zeros if needed.",
+              "math": null
+            },
+            {
+              "text": "Calculate in columns, keeping the decimal point aligned.",
+              "math": "9.2-0.375=8.825"
+            }
+          ],
+          "answer": "8.825",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "p": {
+          "title": "Decimal ordering",
+          "prompt": "Put the numbers in ascending order.",
+          "formula": "0.6,\\quad0.56,\\quad0.605,\\quad0.065",
+          "steps": [
+            {
+              "text": "Compare using three decimal places.",
+              "math": "0.600,\\quad0.560,\\quad0.605,\\quad0.065"
+            },
+            {
+              "text": "Read from the smallest value.",
+              "math": "0.065<0.56<0.6<0.605"
+            }
+          ],
+          "answer": "0.065,\\ 0.56,\\ 0.6,\\ 0.605",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "p": {
+          "title": "A shopping total",
+          "prompt": "Fruit costs $4.75 per kg. Find the cost of 2.4 kg.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply price per kg by mass.",
+              "math": "4.75\\times2.4=11.4"
+            },
+            {
+              "text": "Write a money amount to two decimal places.",
+              "math": null
+            }
+          ],
+          "answer": "\\$11.40",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · DECIMALS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "checkout",
+        "p": {
+          "title": "Whole lengths from a reel",
+          "prompt": "A 27.6 m reel is cut into lengths of 1.2 m. How many complete lengths can be made?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide the total by the size of each piece.",
+              "math": "27.6\\div1.2=276\\div12=23"
+            }
+          ],
+          "answer": "23\\ \\mathrm{lengths}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "checkout",
+        "p": {
+          "title": "An answer must fit the context",
+          "prompt": "A container holds 18.9 litres. Each bottle needs 0.6 litres. How many bottles can be filled completely, and how much liquid remains?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The numerical quotient is 31.5.",
+              "math": "18.9\\div0.6=31.5"
+            },
+            {
+              "text": "Only 31 bottles can be completely filled.",
+              "math": null
+            },
+            {
+              "text": "Subtract the liquid used.",
+              "math": "18.9-31(0.6)=0.3"
+            }
+          ],
+          "answer": "31\\ \\mathrm{bottles};\\ 0.3\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q050",
+        "mode": "checkout",
+        "p": {
+          "title": "Average speed",
+          "prompt": "A vehicle travels 287.5 km in 3.5 hours. Find its average speed to 1 decimal place.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide distance by time.",
+              "math": "287.5\\div3.5=2875\\div35"
+            },
+            {
+              "text": "Round only the final result.",
+              "math": "82.142857\\ldots\\approx82.1"
+            }
+          ],
+          "answer": "82.1\\ \\mathrm{km/h}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · CONNECTING THE FORMS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Fraction, decimal and percentage",
+          "prompt": "Write the fraction as a decimal and a percentage.",
+          "formula": "\\frac{3}{4}",
+          "steps": [
+            {
+              "text": "Divide numerator by denominator.",
+              "math": "3\\div 4=0.75"
+            },
+            {
+              "text": "Multiply the decimal by 100 to express it as a percentage.",
+              "math": "0.75\\times100=75"
+            }
+          ],
+          "answer": "0.75,\\quad75\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "guided",
+        "p": {
+          "title": "Fraction, decimal and percentage",
+          "prompt": "Write the fraction as a decimal and a percentage.",
+          "formula": "\\frac{7}{8}",
+          "steps": [
+            {
+              "text": "Divide numerator by denominator.",
+              "math": "7\\div 8=0.875"
+            },
+            {
+              "text": "Multiply the decimal by 100 to express it as a percentage.",
+              "math": "0.875\\times100=87.5"
+            }
+          ],
+          "answer": "0.875,\\quad87.5\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "p": {
+          "title": "Fraction, decimal and percentage",
+          "prompt": "Write the fraction as a decimal and a percentage.",
+          "formula": "\\frac{9}{20}",
+          "steps": [
+            {
+              "text": "Divide numerator by denominator.",
+              "math": "9\\div 20=0.45"
+            },
+            {
+              "text": "Multiply the decimal by 100 to express it as a percentage.",
+              "math": "0.45\\times100=45"
+            }
+          ],
+          "answer": "0.45,\\quad45\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "guided",
+        "p": {
+          "title": "Fraction, decimal and percentage",
+          "prompt": "Write the fraction as a decimal and a percentage.",
+          "formula": "\\frac{11}{25}",
+          "steps": [
+            {
+              "text": "Divide numerator by denominator.",
+              "math": "11\\div 25=0.44"
+            },
+            {
+              "text": "Multiply the decimal by 100 to express it as a percentage.",
+              "math": "0.44\\times100=44"
+            }
+          ],
+          "answer": "0.44,\\quad44\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · CONNECTING THE FORMS",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q054",
+        "mode": "independent",
+        "p": {
+          "title": "Fraction, decimal and percentage",
+          "prompt": "Write the fraction as a decimal and a percentage.",
+          "formula": "\\frac{3}{16}",
+          "steps": [
+            {
+              "text": "Divide numerator by denominator.",
+              "math": "3\\div 16=0.1875"
+            },
+            {
+              "text": "Multiply the decimal by 100 to express it as a percentage.",
+              "math": "0.1875\\times100=18.75"
+            }
+          ],
+          "answer": "0.1875,\\quad18.75\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Read the decimal unit",
+          "prompt": "Write the decimal as a simplest fraction and a percentage.",
+          "formula": "0.36",
+          "steps": [
+            {
+              "text": "Write it over its place-value denominator.",
+              "math": "\\frac{36}{100}"
+            },
+            {
+              "text": "Simplify the fraction.",
+              "math": "\\frac{9}{25}"
+            },
+            {
+              "text": "Multiply by 100 for a percentage.",
+              "math": "0.36\\times100=36"
+            }
+          ],
+          "answer": "\\frac{9}{25},\\quad36\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Read the decimal unit",
+          "prompt": "Write the decimal as a simplest fraction and a percentage.",
+          "formula": "0.125",
+          "steps": [
+            {
+              "text": "Write it over its place-value denominator.",
+              "math": "\\frac{125}{1000}"
+            },
+            {
+              "text": "Simplify the fraction.",
+              "math": "\\frac{1}{8}"
+            },
+            {
+              "text": "Multiply by 100 for a percentage.",
+              "math": "0.125\\times100=12.5"
+            }
+          ],
+          "answer": "\\frac{1}{8},\\quad12.5\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Read the decimal unit",
+          "prompt": "Write the decimal as a simplest fraction and a percentage.",
+          "formula": "0.045",
+          "steps": [
+            {
+              "text": "Write it over its place-value denominator.",
+              "math": "\\frac{45}{1000}"
+            },
+            {
+              "text": "Simplify the fraction.",
+              "math": "\\frac{9}{200}"
+            },
+            {
+              "text": "Multiply by 100 for a percentage.",
+              "math": "0.045\\times100=4.5"
+            }
+          ],
+          "answer": "\\frac{9}{200},\\quad4.5\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · CONNECTING THE FORMS",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "A percentage can be small or large",
+          "prompt": "Write the percentage as a decimal and a simplest fraction.",
+          "formula": "15\\%",
+          "steps": [
+            {
+              "text": "Percent means per hundred.",
+              "math": "\\frac{15}{100}"
+            },
+            {
+              "text": "Divide by 100.",
+              "math": "0.15"
+            },
+            {
+              "text": "Simplify the exact fraction.",
+              "math": "\\frac{3}{20}"
+            }
+          ],
+          "answer": "0.15,\\quad\\frac{3}{20}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "p": {
+          "title": "A percentage can be small or large",
+          "prompt": "Write the percentage as a decimal and a simplest fraction.",
+          "formula": "62.5\\%",
+          "steps": [
+            {
+              "text": "Percent means per hundred.",
+              "math": "\\frac{62.5}{100}"
+            },
+            {
+              "text": "Divide by 100.",
+              "math": "0.625"
+            },
+            {
+              "text": "Simplify the exact fraction.",
+              "math": "\\frac{5}{8}"
+            }
+          ],
+          "answer": "0.625,\\quad\\frac{5}{8}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "p": {
+          "title": "A percentage can be small or large",
+          "prompt": "Write the percentage as a decimal and a simplest fraction.",
+          "formula": "0.8\\%",
+          "steps": [
+            {
+              "text": "Percent means per hundred.",
+              "math": "\\frac{0.8}{100}"
+            },
+            {
+              "text": "Divide by 100.",
+              "math": "0.008"
+            },
+            {
+              "text": "Simplify the exact fraction.",
+              "math": "\\frac{1}{125}"
+            }
+          ],
+          "answer": "0.008,\\quad\\frac{1}{125}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "independent",
+        "p": {
+          "title": "A percentage can be small or large",
+          "prompt": "Write the percentage as a decimal and a simplest fraction.",
+          "formula": "125\\%",
+          "steps": [
+            {
+              "text": "Percent means per hundred.",
+              "math": "\\frac{125}{100}"
+            },
+            {
+              "text": "Divide by 100.",
+              "math": "1.25"
+            },
+            {
+              "text": "Simplify the exact fraction.",
+              "math": "\\frac{5}{4}"
+            }
+          ],
+          "answer": "1.25,\\quad\\frac{5}{4}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · CONNECTING THE FORMS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "checkout",
+        "p": {
+          "title": "Compare different forms",
+          "prompt": "Put these values in ascending order.",
+          "formula": "0.7,\\quad\\frac34,\\quad72\\%,\\quad0.705",
+          "steps": [
+            {
+              "text": "Convert to decimals.",
+              "math": "0.700,\\quad0.750,\\quad0.720,\\quad0.705"
+            },
+            {
+              "text": "Order the decimals, then use the original forms.",
+              "math": "0.7<0.705<72\\%<\\frac34"
+            }
+          ],
+          "answer": "0.7,\\ 0.705,\\ 72\\%,\\ \\frac34",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "checkout",
+        "p": {
+          "title": "Spot the conversion error",
+          "prompt": "A pupil says 0.08 is 0.8%. Explain the error and correct the percentage.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "A decimal becomes a percentage by multiplying by 100.",
+              "math": "0.08\\times100=8"
+            },
+            {
+              "text": "The correct percentage is 8%, not 0.8%.",
+              "math": null
+            }
+          ],
+          "answer": "8\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q064",
+        "mode": "checkout",
+        "p": {
+          "title": "Keep a recurring value exact",
+          "prompt": "Write one third as a recurring decimal and as an exact percentage.",
+          "formula": "\\frac13",
+          "steps": [
+            {
+              "text": "Divide 1 by 3.",
+              "math": "0.\\overline{3}"
+            },
+            {
+              "text": "Multiply the exact fraction by 100.",
+              "math": "\\frac13\\times100=\\frac{100}{3}"
+            },
+            {
+              "text": "A rounded 33.3% is close, but is not exactly one third.",
+              "math": null
+            }
+          ],
+          "answer": "0.\\overline{3},\\quad\\frac{100}{3}\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · PERCENTAGES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Find a percentage",
+          "prompt": "Find the stated percentage of the quantity.",
+          "formula": "25\\%\\ \\mathrm{of}\\ 180",
+          "steps": [
+            {
+              "text": "Write the percentage as a fraction of 100.",
+              "math": "\\frac{25}{100}\\times180"
+            },
+            {
+              "text": "Multiply and simplify.",
+              "math": "45"
+            }
+          ],
+          "answer": "45",
+          "note": "",
+          "visual": {
+            "kind": "percent",
+            "n": 25,
+            "d": 100
+          }
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "guided",
+        "p": {
+          "title": "Find a percentage",
+          "prompt": "Find the stated percentage of the quantity.",
+          "formula": "15\\%\\ \\mathrm{of}\\ 240",
+          "steps": [
+            {
+              "text": "Write the percentage as a fraction of 100.",
+              "math": "\\frac{15}{100}\\times240"
+            },
+            {
+              "text": "Multiply and simplify.",
+              "math": "36"
+            }
+          ],
+          "answer": "36",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q066",
+        "mode": "guided",
+        "p": {
+          "title": "Find a percentage",
+          "prompt": "Find the stated percentage of the quantity.",
+          "formula": "\\frac{15}{2}\\%\\ \\mathrm{of}\\ 320",
+          "steps": [
+            {
+              "text": "Write the percentage as a fraction of 100.",
+              "math": "\\frac{\\frac{15}{2}}{100}\\times320"
+            },
+            {
+              "text": "Multiply and simplify.",
+              "math": "24"
+            }
+          ],
+          "answer": "24",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "guided",
+        "p": {
+          "title": "Find a percentage",
+          "prompt": "Find the stated percentage of the quantity.",
+          "formula": "\\frac{25}{2}\\%\\ \\mathrm{of}\\ 96",
+          "steps": [
+            {
+              "text": "Write the percentage as a fraction of 100.",
+              "math": "\\frac{\\frac{25}{2}}{100}\\times96"
+            },
+            {
+              "text": "Multiply and simplify.",
+              "math": "12"
+            }
+          ],
+          "answer": "12",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · PERCENTAGES",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "p": {
+          "title": "Express one quantity as a percentage",
+          "prompt": "A quiz has 60 marks; a pupil earns 18. What percentage is this?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide the part by the whole.",
+              "math": "\\frac{18}{60}"
+            },
+            {
+              "text": "Multiply by 100.",
+              "math": "\\frac{18}{60}\\times100=30"
+            }
+          ],
+          "answer": "30\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "p": {
+          "title": "Express one quantity as a percentage",
+          "prompt": "A club has 56 members and 42 attend a meeting. What percentage attend?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide the part by the whole.",
+              "math": "\\frac{42}{56}"
+            },
+            {
+              "text": "Multiply by 100.",
+              "math": "\\frac{42}{56}\\times100=75"
+            }
+          ],
+          "answer": "75\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "p": {
+          "title": "Express one quantity as a percentage",
+          "prompt": "Of 45 seedlings, 27 survive. What percentage survive?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide the part by the whole.",
+              "math": "\\frac{27}{45}"
+            },
+            {
+              "text": "Multiply by 100.",
+              "math": "\\frac{27}{45}\\times100=60"
+            }
+          ],
+          "answer": "60\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "independent",
+        "p": {
+          "title": "Percentage change",
+          "prompt": "A jacket costs $80 before a 15% discount. Find the sale price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Calculate the change using the original quantity.",
+              "math": "80\\times\\frac{15}{100}=12"
+            },
+            {
+              "text": "Subtract for a decrease; add for an increase.",
+              "math": "80-12=68"
+            }
+          ],
+          "answer": "\\$68.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · PERCENTAGES",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "independent",
+        "p": {
+          "title": "Percentage change",
+          "prompt": "A monthly payment of $240 increases by 8%. Find the new payment.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Calculate the change using the original quantity.",
+              "math": "240\\times\\frac{8}{100}=\\frac{96}{5}"
+            },
+            {
+              "text": "Subtract for a decrease; add for an increase.",
+              "math": "240+\\frac{96}{5}=\\frac{1296}{5}"
+            }
+          ],
+          "answer": "\\$259.20",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "independent",
+        "p": {
+          "title": "Percentage change",
+          "prompt": "A tank contains 150 litres and loses 12%. How much remains?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Calculate the change using the original quantity.",
+              "math": "150\\times\\frac{12}{100}=18"
+            },
+            {
+              "text": "Subtract for a decrease; add for an increase.",
+              "math": "150-18=132"
+            }
+          ],
+          "answer": "132\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q074",
+        "mode": "independent",
+        "p": {
+          "title": "Percentage change",
+          "prompt": "A school has 360 pupils and its roll increases by 5%. Find the new roll.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Calculate the change using the original quantity.",
+              "math": "360\\times\\frac{5}{100}=18"
+            },
+            {
+              "text": "Subtract for a decrease; add for an increase.",
+              "math": "360+18=378"
+            }
+          ],
+          "answer": "378\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "independent",
+        "p": {
+          "title": "Find the rate of change",
+          "prompt": "A fee rises from $64 to $80. Find the percentage increase.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the absolute change.",
+              "math": "16"
+            },
+            {
+              "text": "Use the original value as the denominator.",
+              "math": "\\frac{16}{64}\\times100=25"
+            }
+          ],
+          "answer": "25\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · PERCENTAGES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "checkout",
+        "p": {
+          "title": "Find the rate of change",
+          "prompt": "A weekly total falls from 150 to 114. Find the percentage decrease.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the absolute change.",
+              "math": "36"
+            },
+            {
+              "text": "Use the original value as the denominator.",
+              "math": "\\frac{36}{150}\\times100=24"
+            }
+          ],
+          "answer": "24\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "checkout",
+        "p": {
+          "title": "Choose the correct whole",
+          "prompt": "A pupil scores 45 out of 60 and divides by 45 to find the percentage. Explain the error and find the correct percentage.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The whole available score is 60, not 45.",
+              "math": null
+            },
+            {
+              "text": "Divide the score by the total available.",
+              "math": "\\frac{45}{60}\\times100=75"
+            }
+          ],
+          "answer": "75\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q078",
+        "mode": "checkout",
+        "p": {
+          "title": "Same units first",
+          "prompt": "What percentage of 2 hours is 48 minutes?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Convert the whole into the same unit.",
+              "math": "2\\ \\mathrm{hours}=120\\ \\mathrm{minutes}"
+            },
+            {
+              "text": "Compare part with whole.",
+              "math": "\\frac{48}{120}\\times100=40"
+            }
+          ],
+          "answer": "40\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · REVERSE PERCENTAGES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A bag costs $72 after a 20% discount. Find its original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100-20=80"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{72}{0.8}=90"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "90\\times0.8=72"
+            }
+          ],
+          "answer": "\\$90.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q079",
+        "mode": "guided",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A price is $230 after a 15% increase. Find the original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100+15=115"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{230}{1.15}=200"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "200\\times1.15=230"
+            }
+          ],
+          "answer": "\\$200.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q080",
+        "mode": "guided",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A tank holds 153 litres after losing 10% of its contents. Find the amount before the loss.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100-10=90"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{153}{0.9}=170"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "170\\times0.9=153"
+            }
+          ],
+          "answer": "170\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q081",
+        "mode": "guided",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A school roll is 378 after increasing by 5%. Find the previous roll.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100+5=105"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{378}{1.05}=360"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "360\\times1.05=378"
+            }
+          ],
+          "answer": "360\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · REVERSE PERCENTAGES",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q082",
+        "mode": "independent",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A bicycle costs $144 after a 25% reduction. Find its original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100-25=75"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{144}{0.75}=192"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "192\\times0.75=144"
+            }
+          ],
+          "answer": "\\$192.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q083",
+        "mode": "independent",
+        "p": {
+          "title": "Recover the original amount",
+          "prompt": "A population is 1296 after an 8% rise. Find its previous value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Identify what percentage of the original remains.",
+              "math": "100+8=108"
+            },
+            {
+              "text": "Divide by the multiplier, not by the percentage change.",
+              "math": "\\frac{1296}{1.08}=1200"
+            },
+            {
+              "text": "Check by applying the original multiplier.",
+              "math": "1200\\times1.08=1296"
+            }
+          ],
+          "answer": "1200\\ \\mathrm{people}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q084",
+        "mode": "independent",
+        "p": {
+          "title": "Successive percentage changes",
+          "prompt": "A $200 item receives 10% off, then a further 20% off the reduced price. Find the final price and the overall percentage discount.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Apply the first change.",
+              "math": "200\\times0.9=180"
+            },
+            {
+              "text": "Apply the second change to the new amount.",
+              "math": "180\\times0.8=144"
+            },
+            {
+              "text": "Compare the final amount with the original.",
+              "math": "(1-0.72)\\times100=28"
+            }
+          ],
+          "answer": "\\$144.00;\\ 28\\%\\ \\mathrm{discount}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q085",
+        "mode": "independent",
+        "p": {
+          "title": "Successive percentage changes",
+          "prompt": "A value of 500 rises by 10% and then falls by 10%. Find the final value and explain why it does not return to 500.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Apply the first change.",
+              "math": "500\\times1.1=550"
+            },
+            {
+              "text": "Apply the second change to the new amount.",
+              "math": "550\\times0.9=495"
+            },
+            {
+              "text": "The second 10% is taken from 550, so it is 55 rather than 50.",
+              "math": null
+            }
+          ],
+          "answer": "495",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · REVERSE PERCENTAGES",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "independent",
+        "p": {
+          "title": "Successive percentage changes",
+          "prompt": "An account begins with $800 and earns 5% compound interest each year for two years. Find its balance.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Apply the first change.",
+              "math": "800\\times1.05=840"
+            },
+            {
+              "text": "Apply the second change to the new amount.",
+              "math": "840\\times1.05=882"
+            }
+          ],
+          "answer": "\\$882.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q087",
+        "mode": "independent",
+        "p": {
+          "title": "Successive percentage changes",
+          "prompt": "A $120 price rises by 20% before a 10% sale discount is applied. Find the final price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Apply the first change.",
+              "math": "120\\times1.2=144"
+            },
+            {
+              "text": "Apply the second change to the new amount.",
+              "math": "144\\times0.9=129.6"
+            }
+          ],
+          "answer": "\\$129.60",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q088",
+        "mode": "independent",
+        "p": {
+          "title": "Correct a reverse-percentage method",
+          "prompt": "After 25% off, a coat costs $90. A pupil adds 25% of $90 and claims the original was $112.50. Explain the error and find the original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The $90 represents 75% of the original, not 100%.",
+              "math": null
+            },
+            {
+              "text": "Recover 100% by dividing by 0.75.",
+              "math": "90\\div0.75=120"
+            }
+          ],
+          "answer": "\\$120.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q089",
+        "mode": "independent",
+        "p": {
+          "title": "The tax amount is given",
+          "prompt": "A 15% tax charge is $18. Find the price before tax and the total price including tax.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The tax is 15% of the pre-tax price.",
+              "math": "18\\div0.15=120"
+            },
+            {
+              "text": "Add the tax.",
+              "math": "120+18=138"
+            }
+          ],
+          "answer": "\\$120.00;\\quad\\$138.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · REVERSE PERCENTAGES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q090",
+        "mode": "checkout",
+        "p": {
+          "title": "A reverse increase",
+          "prompt": "After increasing by 4%, a club has 156 members. How many members did it have before?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The final number represents 104% of the original.",
+              "math": null
+            },
+            {
+              "text": "Divide by 1.04.",
+              "math": "156\\div1.04=150"
+            }
+          ],
+          "answer": "150\\ \\mathrm{members}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q091",
+        "mode": "checkout",
+        "p": {
+          "title": "Reverse two changes",
+          "prompt": "A price becomes $264 after a 20% increase followed by a 10% increase. Find the original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply the two change factors.",
+              "math": "1.20\\times1.10=1.32"
+            },
+            {
+              "text": "Divide the final price by the combined factor.",
+              "math": "264\\div1.32=200"
+            }
+          ],
+          "answer": "\\$200.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q092",
+        "mode": "checkout",
+        "p": {
+          "title": "Percentage points and percent",
+          "prompt": "A rate rises from 6% to 9%. State the change in percentage points and the relative percentage increase.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the two percentages for percentage points.",
+              "math": "9-6=3\\ \\mathrm{percentage\\ points}"
+            },
+            {
+              "text": "Compare the change with the original rate.",
+              "math": "\\frac{9-6}{6}\\times100=50"
+            }
+          ],
+          "answer": "3\\ \\mathrm{percentage\\ points};\\quad50\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · RATIO",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Simplify a ratio",
+          "prompt": "Write the ratio in simplest whole-number form.",
+          "formula": "6:9",
+          "steps": [
+            {
+              "text": "Express every entry in the same unit and clear decimals if needed.",
+              "math": null
+            },
+            {
+              "text": "Divide every entry by their highest common factor.",
+              "math": "2:3"
+            }
+          ],
+          "answer": "2:3",
+          "note": "",
+          "visual": {
+            "kind": "ratio",
+            "parts": [
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q093",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify a ratio",
+          "prompt": "Write the ratio in simplest whole-number form.",
+          "formula": "18:30",
+          "steps": [
+            {
+              "text": "Express every entry in the same unit and clear decimals if needed.",
+              "math": null
+            },
+            {
+              "text": "Divide every entry by their highest common factor.",
+              "math": "3:5"
+            }
+          ],
+          "answer": "3:5",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q094",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify a ratio",
+          "prompt": "Write the ratio in simplest whole-number form.",
+          "formula": "24:36:60",
+          "steps": [
+            {
+              "text": "Express every entry in the same unit and clear decimals if needed.",
+              "math": null
+            },
+            {
+              "text": "Divide every entry by their highest common factor.",
+              "math": "2:3:5"
+            }
+          ],
+          "answer": "2:3:5",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q095",
+        "mode": "guided",
+        "p": {
+          "title": "Simplify a ratio",
+          "prompt": "Write the ratio in simplest whole-number form.",
+          "formula": "1.5:2.25",
+          "steps": [
+            {
+              "text": "Express every entry in the same unit and clear decimals if needed.",
+              "math": null
+            },
+            {
+              "text": "Divide every entry by their highest common factor.",
+              "math": "2:3"
+            }
+          ],
+          "answer": "2:3",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · RATIO",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "p": {
+          "title": "Use common units",
+          "prompt": "Simplify the ratio 1.5 m : 60 cm.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use centimetres for both quantities.",
+              "math": "150:60"
+            },
+            {
+              "text": "Divide both entries by 30.",
+              "math": "5:2"
+            }
+          ],
+          "answer": "5:2",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "p": {
+          "title": "Share a whole in a ratio",
+          "prompt": "Share $85 in the ratio 2 : 3.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the ratio parts.",
+              "math": "2+3=5"
+            },
+            {
+              "text": "Find the value of one part.",
+              "math": "85\\div 5=17"
+            },
+            {
+              "text": "Multiply by each part count.",
+              "math": "17\\times2=34,\\quad17\\times3=51"
+            }
+          ],
+          "answer": "\\$34.00,\\quad\\$51.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "p": {
+          "title": "Share a whole in a ratio",
+          "prompt": "Share 144 tokens between three groups in the ratio 3 : 4 : 5.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the ratio parts.",
+              "math": "3+4+5=12"
+            },
+            {
+              "text": "Find the value of one part.",
+              "math": "144\\div 12=12"
+            },
+            {
+              "text": "Multiply by each part count.",
+              "math": "12\\times3=36,\\quad12\\times4=48,\\quad12\\times5=60"
+            }
+          ],
+          "answer": "36\\ \\mathrm{tokens},\\quad48\\ \\mathrm{tokens},\\quad60\\ \\mathrm{tokens}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "p": {
+          "title": "Share a whole in a ratio",
+          "prompt": "A ribbon of length 96 cm is split in the ratio 5 : 7. Find both lengths.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the ratio parts.",
+              "math": "5+7=12"
+            },
+            {
+              "text": "Find the value of one part.",
+              "math": "96\\div 12=8"
+            },
+            {
+              "text": "Multiply by each part count.",
+              "math": "8\\times5=40,\\quad8\\times7=56"
+            }
+          ],
+          "answer": "40\\ \\mathrm{cm},\\quad56\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · RATIO",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "p": {
+          "title": "One component is known",
+          "prompt": "Red and blue counters are in the ratio 3 : 5. There are 27 red counters. Find the blue count and the total.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Match the given amount to its part count.",
+              "math": "27\\div3=9"
+            },
+            {
+              "text": "Find the other component.",
+              "math": "45"
+            },
+            {
+              "text": "Add the two amounts for the whole.",
+              "math": "27+45=72"
+            }
+          ],
+          "answer": "45\\ \\mathrm{counters};\\ \\mathrm{total}\\ 72\\ \\mathrm{counters}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "p": {
+          "title": "One component is known",
+          "prompt": "A drink uses concentrate and water in the ratio 4 : 7. There are 28 litres of water. Find the concentrate volume and the total volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Match the given amount to its part count.",
+              "math": "28\\div7=4"
+            },
+            {
+              "text": "Find the other component.",
+              "math": "16"
+            },
+            {
+              "text": "Add the two amounts for the whole.",
+              "math": "16+28=44"
+            }
+          ],
+          "answer": "16\\ \\mathrm{litres};\\ \\mathrm{total}\\ 44\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q102",
+        "mode": "independent",
+        "p": {
+          "title": "The difference is known",
+          "prompt": "Two amounts are in the ratio 5 : 8 and differ by $21. Find both amounts.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The difference represents the difference in ratio parts.",
+              "math": "8-5=3"
+            },
+            {
+              "text": "Find one part.",
+              "math": "21\\div 3=7"
+            },
+            {
+              "text": "Scale each ratio entry.",
+              "math": "35,\\quad56"
+            }
+          ],
+          "answer": "\\$35.00,\\quad\\$56.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q103",
+        "mode": "independent",
+        "p": {
+          "title": "The difference is known",
+          "prompt": "Two classes have pupil numbers in the ratio 3 : 7. The larger has 36 more pupils. Find both class sizes.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The difference represents the difference in ratio parts.",
+              "math": "7-3=4"
+            },
+            {
+              "text": "Find one part.",
+              "math": "36\\div 4=9"
+            },
+            {
+              "text": "Scale each ratio entry.",
+              "math": "27,\\quad63"
+            }
+          ],
+          "answer": "27\\ \\mathrm{pupils},\\quad63\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · RATIO",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q104",
+        "mode": "checkout",
+        "p": {
+          "title": "Part to part is not part to whole",
+          "prompt": "Boys and girls are in the ratio 4 : 5. What fraction of the whole group are boys? Explain why it is not four fifths.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The whole has 4 + 5 = 9 parts.",
+              "math": null
+            },
+            {
+              "text": "Compare boys with all parts, not just the girls.",
+              "math": "\\frac49"
+            }
+          ],
+          "answer": "\\frac49",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q105",
+        "mode": "checkout",
+        "p": {
+          "title": "Link two ratios",
+          "prompt": "A : B = 3 : 4 and B : C = 2 : 5. Find A : B : C and A : C.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Give B the same part count in both ratios.",
+              "math": "A:B=3:4,\\quad B:C=4:10"
+            },
+            {
+              "text": "Read the linked ratio.",
+              "math": "A:B:C=3:4:10"
+            },
+            {
+              "text": "Select A and C.",
+              "math": "A:C=3:10"
+            }
+          ],
+          "answer": "3:4:10;\\quad3:10",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q106",
+        "mode": "checkout",
+        "p": {
+          "title": "A ratio with fractions",
+          "prompt": "Simplify the ratio two fifths : three quarters to whole numbers.",
+          "formula": "\\frac25:\\frac34",
+          "steps": [
+            {
+              "text": "Multiply both entries by the same common denominator, 20.",
+              "math": "8:15"
+            },
+            {
+              "text": "There is no further common factor.",
+              "math": null
+            }
+          ],
+          "answer": "8:15",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · PROPORTION & RATES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Direct proportion",
+          "prompt": "Four identical notebooks cost $12. Find the cost of seven at the same unit price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the amount per one unit.",
+              "math": "12\\div4=3"
+            },
+            {
+              "text": "Multiply by the required number of units.",
+              "math": "3\\times7=21"
+            }
+          ],
+          "answer": "\\$21.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q107",
+        "mode": "guided",
+        "p": {
+          "title": "Direct proportion",
+          "prompt": "A recipe for 6 people uses 450 g of flour. How much flour is needed for 10 people?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the amount per one unit.",
+              "math": "450\\div6=75"
+            },
+            {
+              "text": "Multiply by the required number of units.",
+              "math": "75\\times10=750"
+            }
+          ],
+          "answer": "750\\ \\mathrm{g}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q108",
+        "mode": "guided",
+        "p": {
+          "title": "Direct proportion",
+          "prompt": "Eight identical panels cover 20 square metres. What area do 14 panels cover at the same coverage per panel?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the amount per one unit.",
+              "math": "20\\div8=\\frac{5}{2}"
+            },
+            {
+              "text": "Multiply by the required number of units.",
+              "math": "\\frac{5}{2}\\times14=35"
+            }
+          ],
+          "answer": "35\\ \\mathrm{square\\ metres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q109",
+        "mode": "guided",
+        "p": {
+          "title": "Direct proportion",
+          "prompt": "A machine fills 18 litres in 5 minutes at a steady rate. How much does it fill in 12 minutes?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the amount per one unit.",
+              "math": "18\\div5=\\frac{18}{5}"
+            },
+            {
+              "text": "Multiply by the required number of units.",
+              "math": "\\frac{18}{5}\\times12=\\frac{216}{5}"
+            }
+          ],
+          "answer": "\\frac{216}{5}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · PROPORTION & RATES",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q110",
+        "mode": "independent",
+        "p": {
+          "title": "Find a direct-proportion constant",
+          "prompt": "y is directly proportional to x. When x = 3, y = 18. Find a formula for y and its value when x = 8.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use y = kx.",
+              "math": "k=18\\div 3=6"
+            },
+            {
+              "text": "Write the formula and substitute.",
+              "math": "y=6x,\\quad y=48"
+            }
+          ],
+          "answer": "y=6x;\\quad y=48",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q111",
+        "mode": "independent",
+        "p": {
+          "title": "Find a direct-proportion constant",
+          "prompt": "y is directly proportional to x. When x = 5, y = 35. Find a formula for y and its value when x = 12.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use y = kx.",
+              "math": "k=35\\div 5=7"
+            },
+            {
+              "text": "Write the formula and substitute.",
+              "math": "y=7x,\\quad y=84"
+            }
+          ],
+          "answer": "y=7x;\\quad y=84",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q112",
+        "mode": "independent",
+        "p": {
+          "title": "Inverse proportion",
+          "prompt": "Six equally productive workers complete a fixed job in 10 days. How long would four workers take at the same individual rate, with no interference?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The product stays constant for the same fixed task.",
+              "math": "6\\times 10=60"
+            },
+            {
+              "text": "Divide by the new rate or number.",
+              "math": "60\\div 4=15"
+            }
+          ],
+          "answer": "15\\ \\mathrm{days}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q113",
+        "mode": "independent",
+        "p": {
+          "title": "Inverse proportion",
+          "prompt": "Eight identical taps fill a tank in 15 minutes. How long would 12 taps take at the same flow per tap?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The product stays constant for the same fixed task.",
+              "math": "8\\times 15=120"
+            },
+            {
+              "text": "Divide by the new rate or number.",
+              "math": "120\\div 12=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{minutes}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · PROPORTION & RATES",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q114",
+        "mode": "independent",
+        "p": {
+          "title": "Inverse proportion",
+          "prompt": "A fixed journey takes 3 hours at 60 km/h. How long would it take at 90 km/h, ignoring stops?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The product stays constant for the same fixed task.",
+              "math": "60\\times 3=180"
+            },
+            {
+              "text": "Divide by the new rate or number.",
+              "math": "180\\div 90=2"
+            }
+          ],
+          "answer": "2\\ \\mathrm{hours}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q115",
+        "mode": "independent",
+        "p": {
+          "title": "Find an inverse-proportion constant",
+          "prompt": "y is inversely proportional to x. When x = 4, y = 15. Find a formula and then y when x = 10.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use a constant product.",
+              "math": "xy=k=4\\times 15=60"
+            },
+            {
+              "text": "Write the formula and substitute.",
+              "math": "y=\\frac{60}{x},\\quad y=6"
+            }
+          ],
+          "answer": "y=\\frac{60}{x};\\quad y=6",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q116",
+        "mode": "independent",
+        "p": {
+          "title": "Find an inverse-proportion constant",
+          "prompt": "y is inversely proportional to x. When x = 6, y = 8. Find a formula and then y when x = 12.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use a constant product.",
+              "math": "xy=k=6\\times 8=48"
+            },
+            {
+              "text": "Write the formula and substitute.",
+              "math": "y=\\frac{48}{x},\\quad y=4"
+            }
+          ],
+          "answer": "y=\\frac{48}{x};\\quad y=4",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q117",
+        "mode": "independent",
+        "p": {
+          "title": "A map scale",
+          "prompt": "A map scale is 1 : 25 000. A path is 3.6 cm on the map. Find its real length in km.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the scale in the same unit.",
+              "math": "3.6\\times25000=90000\\ \\mathrm{cm}"
+            },
+            {
+              "text": "Convert centimetres to kilometres.",
+              "math": "90000\\div100000=0.9\\ \\mathrm{km}"
+            }
+          ],
+          "answer": "0.9\\ \\mathrm{km}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · PROPORTION & RATES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q118",
+        "mode": "checkout",
+        "p": {
+          "title": "A fuel-use rate",
+          "prompt": "A car uses 7.2 litres per 100 km. At the same rate, how much fuel is needed for 350 km?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the fuel per kilometre.",
+              "math": "7.2\\div100=0.072"
+            },
+            {
+              "text": "Scale to the new distance.",
+              "math": "0.072\\times350=25.2"
+            }
+          ],
+          "answer": "25.2\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q119",
+        "mode": "checkout",
+        "p": {
+          "title": "Is this direct proportion?",
+          "prompt": "A taxi fare is $4 plus $3 per km. Is total fare directly proportional to distance? Explain using a zero-distance test.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The fare rule is F = 4 + 3d.",
+              "math": null
+            },
+            {
+              "text": "At d = 0, the fare is $4 rather than $0.",
+              "math": null
+            },
+            {
+              "text": "It is not direct proportion: the ratio of fare to distance is not constant.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{not\\ directly\\ proportional}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q120",
+        "mode": "checkout",
+        "p": {
+          "title": "A scaled recipe",
+          "prompt": "A recipe for 8 portions uses 5 eggs. At the same recipe ratio, how many eggs are needed for 24 portions?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The number of portions is multiplied by 3.",
+              "math": "24\\div8=3"
+            },
+            {
+              "text": "Multiply the ingredient by the same factor.",
+              "math": "5\\times3=15"
+            }
+          ],
+          "answer": "15\\ \\mathrm{eggs}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "A changing subgroup",
+          "prompt": "A club has 240 members; three eighths are juniors. The junior number increases by 20%, while the adult number stays fixed. Find the new total and the new junior percentage, to 1 decimal place.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the original juniors and adults.",
+              "math": "240\\times\\frac38=90,\\quad240-90=150"
+            },
+            {
+              "text": "Increase juniors only.",
+              "math": "90\\times1.20=108"
+            },
+            {
+              "text": "Find the new whole and percentage.",
+              "math": "108+150=258,\\quad\\frac{108}{258}\\times100\\approx41.9"
+            }
+          ],
+          "answer": "258\\ \\mathrm{members};\\quad41.9\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q121",
+        "mode": "guided",
+        "p": {
+          "title": "Compare unit prices",
+          "prompt": "Pack A contains 600 g for $4.80. Pack B contains 1 kg for $7.50. Which costs less per kg, and by how much?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use kilograms for both masses.",
+              "math": "600\\ \\mathrm{g}=0.6\\ \\mathrm{kg}"
+            },
+            {
+              "text": "Find each price per kg.",
+              "math": "4.80\\div0.6=8.00,\\quad7.50\\div1=7.50"
+            },
+            {
+              "text": "Compare the same unit.",
+              "math": "8.00-7.50=0.50"
+            }
+          ],
+          "answer": "\\mathrm{Pack\\ B};\\quad\\$0.50\\ \\mathrm{per\\ kg}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q122",
+        "mode": "guided",
+        "p": {
+          "title": "A discount and a fixed charge",
+          "prompt": "An $80 order receives 15% off the goods, then a $6 delivery charge is added. Find the total. Explain why delivery should not be discounted.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Discount the goods only.",
+              "math": "80\\times0.85=68"
+            },
+            {
+              "text": "Add the fixed delivery charge afterwards.",
+              "math": "68+6=74"
+            }
+          ],
+          "answer": "\\$74.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q123",
+        "mode": "guided",
+        "p": {
+          "title": "Add to one part of a ratio",
+          "prompt": "Red and blue counters total 120 in the ratio 2 : 3. Then 24 blue counters are added. Find the new red : blue ratio and the new fraction that are red.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find each original amount.",
+              "math": "120\\div5=24,\\quad R=48,\\quad B=72"
+            },
+            {
+              "text": "Only blue changes.",
+              "math": "B=72+24=96"
+            },
+            {
+              "text": "Simplify the ratio and compare red with the whole.",
+              "math": "48:96=1:2,\\quad\\frac{48}{144}=\\frac13"
+            }
+          ],
+          "answer": "1:2;\\quad\\frac13",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q124",
+        "mode": "independent",
+        "p": {
+          "title": "Two different percentage bases",
+          "prompt": "A jacket starts at $180. It is reduced by 30%, then a 10% tax is applied to the sale price. Find the final cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the sale price.",
+              "math": "180\\times0.70=126"
+            },
+            {
+              "text": "Apply tax to the sale price.",
+              "math": "126\\times1.10=138.60"
+            }
+          ],
+          "answer": "\\$138.60",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q125",
+        "mode": "independent",
+        "p": {
+          "title": "Successive fractions",
+          "prompt": "A tank holds 160 litres when full. It is three quarters full. Five sixths of that water is used. Find the amount used and the amount left.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the water actually in the tank.",
+              "math": "160\\times\\frac34=120"
+            },
+            {
+              "text": "Use that as the whole for the next fraction.",
+              "math": "120\\times\\frac56=100"
+            },
+            {
+              "text": "Find what remains.",
+              "math": "120-100=20"
+            }
+          ],
+          "answer": "100\\ \\mathrm{litres\\ used};\\quad20\\ \\mathrm{litres\\ left}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q126",
+        "mode": "independent",
+        "p": {
+          "title": "A fraction, then a percentage",
+          "prompt": "Seven twelfths of a stock is 84 items. Find the whole stock, then find 25% of the whole.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Recover one twelfth.",
+              "math": "84\\div7=12"
+            },
+            {
+              "text": "Recover all twelve parts.",
+              "math": "12\\times12=144"
+            },
+            {
+              "text": "Find a quarter of the whole.",
+              "math": "144\\times0.25=36"
+            }
+          ],
+          "answer": "144\\ \\mathrm{items};\\quad36\\ \\mathrm{items}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q127",
+        "mode": "independent",
+        "p": {
+          "title": "Capacity and takings",
+          "prompt": "A stall has 3.75 litres of juice. It fills 0.25 litre cups and sells each for $1.60. Find the number of full cups and the total takings.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find how many cupfuls are available.",
+              "math": "3.75\\div0.25=15"
+            },
+            {
+              "text": "Multiply the cup count by the price.",
+              "math": "15\\times1.60=24"
+            }
+          ],
+          "answer": "15\\ \\mathrm{cups};\\quad\\$24.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the whole, keep units consistent and check that the result makes sense.",
+    "items": [
+      {
+        "id": "Q128",
+        "mode": "independent",
+        "p": {
+          "title": "Ratio with a known saving",
+          "prompt": "Mia and Leo share a bonus in the ratio 3 : 4. Mia saves 25% of her share, which is $9. Find the original bonus.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Recover Mia share from her saving.",
+              "math": "9\\div0.25=36"
+            },
+            {
+              "text": "Find one ratio part and then the whole.",
+              "math": "36\\div3=12,\\quad12\\times7=84"
+            }
+          ],
+          "answer": "\\$84.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q129",
+        "mode": "independent",
+        "p": {
+          "title": "Reverse a chain",
+          "prompt": "A value is increased by 20%, then reduced by 10%, finishing at 540. Find the original value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Combine the multipliers.",
+              "math": "1.20\\times0.90=1.08"
+            },
+            {
+              "text": "Undo the combined change.",
+              "math": "540\\div1.08=500"
+            }
+          ],
+          "answer": "500",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q130",
+        "mode": "independent",
+        "p": {
+          "title": "Scale up a batch",
+          "prompt": "A recipe uses three fifths of a bag of flour for 24 cakes. At the same rate, how many cakes can be made with one and a quarter bags?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find cakes per whole bag.",
+              "math": "24\\div\\frac35=40"
+            },
+            {
+              "text": "Scale to 1.25 bags.",
+              "math": "40\\times1.25=50"
+            }
+          ],
+          "answer": "50\\ \\mathrm{cakes}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q131",
+        "mode": "independent",
+        "p": {
+          "title": "Length and area scale differently",
+          "prompt": "A rectangle measures 3 cm by 5 cm. Both lengths are enlarged by scale factor 1.2. Find the new dimensions and the percentage increase in area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Scale both lengths.",
+              "math": "3\\times1.2=3.6,\\quad5\\times1.2=6"
+            },
+            {
+              "text": "Area uses the square of the length factor.",
+              "math": "1.2^2=1.44"
+            },
+            {
+              "text": "The new area is 144% of the original: a 44% increase.",
+              "math": null
+            }
+          ],
+          "answer": "3.6\\ \\mathrm{cm}\\ \\mathrm{by}\\ 6\\ \\mathrm{cm};\\quad44\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q132",
+        "mode": "checkout",
+        "p": {
+          "title": "Only part of a group changes",
+          "prompt": "A group has 60 pupils, with boys : girls = 2 : 3. Then 25% of the boys leave. Find the new ratio of boys to girls.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the original numbers.",
+              "math": "B=24,\\quad G=36"
+            },
+            {
+              "text": "Change the boys only.",
+              "math": "24\\times0.75=18"
+            },
+            {
+              "text": "Simplify the new ratio.",
+              "math": "18:36=1:2"
+            }
+          ],
+          "answer": "1:2",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q133",
+        "mode": "checkout",
+        "p": {
+          "title": "Workers and an added delay",
+          "prompt": "Eight workers would finish a fixed job in 12 days. Six workers do the job at the same individual rate, but first lose 2 whole days to a site closure. Find the total elapsed time. Assume the closure happens before any work starts.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use inverse proportion for the working time.",
+              "math": "8\\times12\\div6=16\\ \\mathrm{days}"
+            },
+            {
+              "text": "Add the separate delay.",
+              "math": "16+2=18"
+            }
+          ],
+          "answer": "18\\ \\mathrm{days}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q134",
+        "mode": "checkout",
+        "p": {
+          "title": "A final mixed decision",
+          "prompt": "A shop has 4.2 kg of nuts and packs them into 0.35 kg bags. Each bag sells for $2.75. The nuts cost $24 in total. Find the number of bags and the profit if all are sold.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the whole bag count.",
+              "math": "4.2\\div0.35=12"
+            },
+            {
+              "text": "Find the takings.",
+              "math": "12\\times2.75=33"
+            },
+            {
+              "text": "Subtract the total cost.",
+              "math": "33-24=9"
+            }
+          ],
+          "answer": "12\\ \\mathrm{bags};\\quad\\$9.00\\ \\mathrm{profit}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q135",
+        "mode": "review",
+        "p": {
+          "title": "Fractions of the same whole",
+          "prompt": "Half of 60 pupils walk to school; a third take a bus. The groups do not overlap. How many do neither?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the fraction in either named group.",
+              "math": "\\frac12+\\frac13=\\frac56"
+            },
+            {
+              "text": "Find one sixth of the total.",
+              "math": "60\\times\\frac16=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q136",
+        "mode": "review",
+        "p": {
+          "title": "Packs and takings",
+          "prompt": "A shop has 13.2 kg of rice, sold in 0.3 kg packs at $2.25 per pack. Find the number of packs and the total takings.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the pack count.",
+              "math": "13.2\\div0.3=44"
+            },
+            {
+              "text": "Find the takings.",
+              "math": "44\\times2.25=99"
+            }
+          ],
+          "answer": "44\\ \\mathrm{packs};\\quad\\$99.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q137",
+        "mode": "review",
+        "p": {
+          "title": "A percentage score",
+          "prompt": "A pupil earns 27 marks out of 36. Find the percentage score.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide part by whole, then find the percentage number.",
+              "math": "\\frac{27}{36}\\times100=75"
+            },
+            {
+              "text": "The score is 75%.",
+              "math": null
+            }
+          ],
+          "answer": "75\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q138",
+        "mode": "review",
+        "p": {
+          "title": "A difference in shares",
+          "prompt": "Two amounts are in the ratio 6 : 7 and differ by $8. Find both amounts and their total.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The one-part difference equals $8.",
+              "math": null
+            },
+            {
+              "text": "Scale and add.",
+              "math": "6\\times8=48,\\quad7\\times8=56,\\quad48+56=104"
+            }
+          ],
+          "answer": "\\$48.00,\\ \\$56.00;\\quad\\$104.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q139",
+        "mode": "review",
+        "p": {
+          "title": "Scale a recipe",
+          "prompt": "A recipe for four people uses 300 g of rice. Find the amount for seven people.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the amount per person.",
+              "math": "300\\div4=75"
+            },
+            {
+              "text": "Scale to seven.",
+              "math": "75\\times7=525"
+            }
+          ],
+          "answer": "525\\ \\mathrm{g}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q140",
+        "mode": "review",
+        "p": {
+          "title": "Undo an increase",
+          "prompt": "A price becomes $171 after a 14% increase. Find the original price.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The final price is 114% of the original.",
+              "math": null
+            },
+            {
+              "text": "Divide by the increase multiplier.",
+              "math": "171\\div1.14=150"
+            }
+          ],
+          "answer": "\\$150.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q141",
+        "mode": "review",
+        "p": {
+          "title": "Use the original whole",
+          "prompt": "Attendance rises from 36 to 45. Find the percentage increase.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the increase.",
+              "math": "45-36=9"
+            },
+            {
+              "text": "Compare it with the original attendance.",
+              "math": "\\frac9{36}\\times100=25"
+            }
+          ],
+          "answer": "25\\%",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q142",
+        "mode": "review",
+        "p": {
+          "title": "Best value",
+          "prompt": "Pack A contains 750 g for $6. Pack B contains 1.2 kg for $9. Which is cheaper per kg, and by how much?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use kilograms, then find unit prices.",
+              "math": "6\\div0.75=8,\\quad9\\div1.2=7.5"
+            },
+            {
+              "text": "Compare.",
+              "math": "8-7.5=0.5"
+            }
+          ],
+          "answer": "\\mathrm{Pack\\ B};\\quad\\$0.50\\ \\mathrm{per\\ kg}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q143",
+        "mode": "review",
+        "p": {
+          "title": "Compare fractions",
+          "prompt": "Use a common denominator to compare.",
+          "formula": "\\frac56\\quad\\mathrm{?}\\quad\\frac79",
+          "steps": [
+            {
+              "text": "Use eighteenth parts.",
+              "math": "\\frac56=\\frac{15}{18},\\quad\\frac79=\\frac{14}{18}"
+            }
+          ],
+          "answer": "\\frac56>\\frac79",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q144",
+        "mode": "review",
+        "p": {
+          "title": "A mixed fraction calculation",
+          "prompt": "Calculate exactly.",
+          "formula": "\\frac25+\\frac3{10}-\\frac14",
+          "steps": [
+            {
+              "text": "Use denominator 20.",
+              "math": "\\frac8{20}+\\frac6{20}-\\frac5{20}=\\frac9{20}"
+            }
+          ],
+          "answer": "\\frac9{20}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q145",
+        "mode": "review",
+        "p": {
+          "title": "Divide by a decimal",
+          "prompt": "Calculate and check by multiplication.",
+          "formula": "6.24\\div0.12",
+          "steps": [
+            {
+              "text": "Scale both numbers by 100.",
+              "math": "624\\div12=52"
+            },
+            {
+              "text": "Check.",
+              "math": "52\\times0.12=6.24"
+            }
+          ],
+          "answer": "52",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q146",
+        "mode": "review",
+        "p": {
+          "title": "Connect the forms",
+          "prompt": "Write 0.375 as a simplest fraction and a percentage.",
+          "formula": "0.375",
+          "steps": [
+            {
+              "text": "Use thousandths and simplify.",
+              "math": "\\frac{375}{1000}=\\frac38"
+            },
+            {
+              "text": "There are 37.5 hundredths.",
+              "math": "0.375=37.5\\%"
+            }
+          ],
+          "answer": "\\frac38,\\quad37.5\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q147",
+        "mode": "review",
+        "p": {
+          "title": "A percentage reduction",
+          "prompt": "A quantity of 460 decreases by 15%. Find its new value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The retained multiplier is 0.85.",
+              "math": "460\\times0.85=391"
+            }
+          ],
+          "answer": "391",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q148",
+        "mode": "review",
+        "p": {
+          "title": "Recover a population",
+          "prompt": "After rising by 10%, a population is 1386. Find its original size.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Undo the multiplier.",
+              "math": "1386\\div1.10=1260"
+            }
+          ],
+          "answer": "1260",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q149",
+        "mode": "review",
+        "p": {
+          "title": "Three shares",
+          "prompt": "Share $180 in the ratio 2 : 3 : 4.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find one of the nine parts.",
+              "math": "180\\div9=20"
+            },
+            {
+              "text": "Scale each ratio entry.",
+              "math": "2\\times20=40,\\quad3\\times20=60,\\quad4\\times20=80"
+            }
+          ],
+          "answer": "\\$40.00,\\quad\\$60.00,\\quad\\$80.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q150",
+        "mode": "review",
+        "p": {
+          "title": "A ratio and a percentage",
+          "prompt": "Girls : boys = 7 : 3. What percentage of the group are girls?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "There are ten parts in the whole.",
+              "math": "\\frac7{10}=0.7=70\\%"
+            }
+          ],
+          "answer": "70\\%",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q151",
+        "mode": "review",
+        "p": {
+          "title": "An inverse relationship",
+          "prompt": "Five identical machines take 18 hours to complete a fixed job. How long would nine machines take at the same rate per machine, with no interference?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Keep machine-hours constant.",
+              "math": "5\\times18=90"
+            },
+            {
+              "text": "Divide by the new number of machines.",
+              "math": "90\\div9=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{hours}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q152",
+        "mode": "review",
+        "p": {
+          "title": "A map measurement",
+          "prompt": "A map scale is 1 : 50 000. Find the real distance represented by 2.8 cm, in km.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the real centimetres.",
+              "math": "2.8\\times50000=140000"
+            },
+            {
+              "text": "Convert to kilometres.",
+              "math": "140000\\div100000=1.4"
+            }
+          ],
+          "answer": "1.4\\ \\mathrm{km}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q153",
+        "mode": "review",
+        "p": {
+          "title": "Discount followed by tax",
+          "prompt": "A $250 item receives 20% off, then 15% tax is charged on the sale price. Find the final total.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the sale price.",
+              "math": "250\\times0.8=200"
+            },
+            {
+              "text": "Apply tax to that new base.",
+              "math": "200\\times1.15=230"
+            }
+          ],
+          "answer": "\\$230.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q154",
+        "mode": "review",
+        "p": {
+          "title": "A changing ratio",
+          "prompt": "Boys : girls = 2 : 7 in a group of 144. Sixteen boys join, with no change in girls. Find the new ratio.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find one part, then each original number.",
+              "math": "144\\div9=16,\\quad B=32,\\quad G=112"
+            },
+            {
+              "text": "Change only the boys.",
+              "math": "B=32+16=48"
+            },
+            {
+              "text": "Simplify.",
+              "math": "48:112=3:7"
+            }
+          ],
+          "answer": "3:7",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "A correct answer and a valid reference amount both matter.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]
