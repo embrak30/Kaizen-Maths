@@ -5522,7 +5522,7 @@ function setActiveNav() {
   const activeTool = toolRouteSlug ? tools.find((tool) => tool.slug === toolRouteSlug) : null;
   const activeCollectionHref = activeTool ? `#/collections/${categorySlug(activeTool.category)}` : "";
   const activeParentHref = ["further-maths", "us-geometry", "precalculus", "ap-calculus", "alevel-maths", "gcse-maths", "ib-maths", "csec-maths"].includes(parts[0]) ? "#/tools" : parts[0] === "textbook-assessments" ? "#/textbook-alignments" : "";
-  const resourceParent = parts[0] === "collections" && parts[1] === "visual-proofs" ? "#/collections/visual-proofs" : ["further-maths", "us-geometry", "precalculus", "ap-calculus", "alevel-maths", "gcse-maths", "ib-maths", "csec-maths", "primary-topic-packs", "practice-packs", "ready-made-resources"].includes(parts[0]) ? "#/ready-made-resources"
+  const resourceParent = parts[0] === "collections" && parts[1] === "visual-proofs" ? "#/collections/visual-proofs" : ["further-maths", "us-geometry", "precalculus", "ap-calculus", "alevel-maths", "gcse-maths", "ib-maths", "csec-maths", "primary-topic-packs", "practice-packs", "ready-made-resources", "reusable-practice-cards"].includes(parts[0]) ? "#/ready-made-resources"
     : ["worksheet-generator", "gcse-exam-style"].includes(parts[0]) ? "#/worksheet-generator"
     : ["teaching-tools", "collections", "classroom", "classroom-remote"].includes(parts[0]) || (parts[0] === "tools" && parts[1]) ? "#/teaching-tools" : "";
   document.querySelectorAll(".nav-list a, .sidebar-utility a").forEach((link) => {
@@ -31121,6 +31121,10 @@ function updateRouteSeo(parts) {
       title: routeTitle("Teaching Tools"),
       description: "Browse mathematics question generators, interactive diagrams and conceptual explainers by topic."
     },
+    "reusable-practice-cards": {
+      title: routeTitle("Reusable Practice Cards"),
+      description: "Print, cut and laminate reusable maths practice cards. Download 30 angle problems, two per A4 page, with separate worked teacher solutions."
+    },
     "ready-made-resources": {
       title: routeTitle("Ready-Made Resources"),
       description: "Download starters, exit tickets, AP Calculus and Edexcel A level topic worksheets with answers and worked solutions."
@@ -31448,6 +31452,8 @@ function renderRoute() {
     renderPracticePacks();
   } else if (parts[0] === "teaching-tools") {
     renderToolLibrary();
+  } else if (parts[0] === "reusable-practice-cards") {
+    renderReusablePracticeCards();
   } else if (parts[0] === "ready-made-resources") {
     renderReadyMadeResources();
   } else if (parts[0] === "tools") {
@@ -31597,8 +31603,9 @@ function renderExploreOverview() {
 }
 
 function renderReadyMadeResources() {
-  app.innerHTML = pageHeader("Ready-Made Resources", "Choose a collection. Download Topic Practice, the Teacher Pack, or Complete for all topics and solutions.") +
+  app.innerHTML = pageHeader("Ready-Made Resources", "Choose a collection: topic worksheets, starters, exit tickets or reusable practice cards, with separate teacher solutions.") +
     `<section class="resource-overview resource-collections" aria-label="Ready-made resource collections">${resourceChoiceCards([
+      ['▧','Reusable Practice Cards','Print, cut, laminate and reuse. Start with 30 angle problems, two per A4 sheet, with separate worked teacher solutions.','#/reusable-practice-cards','violet','<a class="resource-choice-action" href="#/reusable-practice-cards">Browse reusable practice cards →</a>'],
       ['▣','Primary Practice Packs','Grades 4–6 across five strands: ten questions per topic, with answers, worked solutions and suggested marks.','#/primary-topic-packs','teal','<a class="resource-choice-action" href="#/primary-topic-packs">Browse primary practice packs →</a>'],
       ['▤','Starters & Exit Tickets','Short practice packs for the start or end of a lesson, with answers and worked solutions.','#/practice-packs','violet','<a class="resource-choice-action" href="#/practice-packs">Browse starters & exit tickets →</a>'],
       ['✓','GCSE Mathematics','Board-neutral Foundation and Higher topic sheets, with eight questions per page and separate worked solutions.','#/gcse-maths','teal','<a class="resource-choice-action" href="#/gcse-maths">Browse GCSE Mathematics →</a>'],
@@ -31610,6 +31617,31 @@ function renderReadyMadeResources() {
       ['A','A level Mathematics','Edexcel UK 9MA0 Pure, Statistics and Mechanics: one-page student sheets and separate worked solutions.','#/alevel-maths','amber','<a class="resource-choice-action" href="#/alevel-maths">Browse A level Mathematics →</a>'],
       ['F','Further Mathematics','Edexcel UK 9FM0 Core Pure: one-page Topic Practice, worked solutions and teaching tools.','#/further-maths','teal','<a class="resource-choice-action" href="#/further-maths">Browse Further Mathematics</a>']
     ])}</section>`;
+}
+
+function renderReusablePracticeCards() {
+  app.innerHTML = pageHeader("Reusable Practice Cards", "Print. Cut. Laminate. Reuse. Ready-made problems for independent practice, pairs or classroom stations.") +
+    `<section class="reusable-cards-page" aria-label="Reusable practice card packs">
+      <a class="resource-choice-secondary" href="#/ready-made-resources">← All ready-made resources</a>
+      <article class="reusable-card-pack" aria-labelledby="angles-pack-title">
+        <a class="reusable-card-preview" href="assets/reusable-practice-cards/angles-student-cards.pdf" target="_blank" rel="noopener" aria-label="Preview Angles student cards PDF">
+          <img src="assets/reusable-practice-cards/angles-preview.jpg" alt="The first A4 sheet of the Angles pack, showing two numbered cards with diagrams and working space" width="595" height="842">
+        </a>
+        <div class="reusable-card-details">
+          <p class="reusable-card-meta">30 CARDS · 15 A4 SHEETS · TWO CARDS PER PAGE</p>
+          <h2 id="angles-pack-title">Angles</h2>
+          <p>Large vector diagrams, varied orientations and space for pupils to show their working. Covers straight lines, angles at a point, vertically opposite angles, triangles, quadrilaterals, parallel lines and polygons, including algebra and combined problems.</p>
+          <nav class="reusable-card-downloads" aria-label="Download the Angles practice pack">
+            <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-student-cards.pdf" download>Student Cards PDF ↓</a>
+            <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-teacher-solutions.pdf" download>Teacher Solutions PDF ↓</a>
+            <a class="resource-choice-secondary" href="assets/reusable-practice-cards/angles-complete.zip" download>Download both packs (ZIP) ↓</a>
+          </nav>
+          <p><strong>Prepare once:</strong> print the student cards single-sided at 100% (actual size), cut on the centre line, then laminate each card separately. Leave a sealed laminate border when trimming.</p>
+          <p><strong>Use again:</strong> pupils can write with dry-wipe pens or record their reasoning in exercise books. The separate teacher pack has a quick answer key and worked solutions for every card.</p>
+          <p class="reusable-card-tools">More angle practice: <a href="#/tools/missing-angles">Missing Angles</a> · <a href="#/tools/parallel-lines-angles">Parallel Lines & Transversals</a></p>
+        </div>
+      </article>
+    </section>`;
 }
 
 document.addEventListener("click", event => {
@@ -31636,7 +31668,7 @@ window.addEventListener('popstate',renderRoute);
 function renderTeacherReference() {
   setPageSeo(titleWithSite("Teacher reference & workspace guide"),"Curriculum maps, training, pupil tasks and school access, together in one place.");
   const groups=[
-    ['Plan your teaching',[['Primary practice packs','#/primary-topic-packs'],['U.S. Geometry','#/us-geometry'],['U.S. Precalculus','#/precalculus'],['CSEC Mathematics worksheets','#/csec-maths'],['IB Mathematics worksheets','#/ib-maths'],['GCSE worksheets','#/gcse-maths'],['AP Calculus worksheets','#/ap-calculus'],['Edexcel A level worksheets','#/alevel-maths'],['Further Mathematics Core Pure','#/further-maths'],['Curriculum alignment','#/curriculum-alignments'],['Coverage map','#/coverage-map'],['Textbook alignment','#/textbook-alignments'],['Research-informed design','#/research-informed'],['School licence notes','#/schools']]],
+    ['Plan your teaching',[["Reusable practice cards","#/reusable-practice-cards"],['Primary practice packs','#/primary-topic-packs'],['U.S. Geometry','#/us-geometry'],['U.S. Precalculus','#/precalculus'],['CSEC Mathematics worksheets','#/csec-maths'],['IB Mathematics worksheets','#/ib-maths'],['GCSE worksheets','#/gcse-maths'],['AP Calculus worksheets','#/ap-calculus'],['Edexcel A level worksheets','#/alevel-maths'],['Further Mathematics Core Pure','#/further-maths'],['Curriculum alignment','#/curriculum-alignments'],['Coverage map','#/coverage-map'],['Textbook alignment','#/textbook-alignments'],['Research-informed design','#/research-informed'],['School licence notes','#/schools']]],
     ['Use the workspace',[['How to use Kaizen Maths','#/how-to-use-this-site'],['Make a worksheet: screenshot guide','/guides/make-a-worksheet'],['Classroom tools','#/collections/classroom-tools'],['Visual Manipulatives and Proofs','#/collections/visual-proofs'],['Kaizen University','#/kaizen-university']]],
     ['Work with learners',[['Pupil tasks','#/class-tasks'],['Tutor Workspace','#/tutor-workspace'],['School space','#/school-space'],['Book a demo','#/book-demo'],['Contact / enquire','#/contact'],['Partners','#/partners']]]
   ];

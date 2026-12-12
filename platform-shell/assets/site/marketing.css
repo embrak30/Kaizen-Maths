@@ -61,3 +61,16 @@ body[data-route="teaching-tools"] .tool-index-group[open],body[data-route="colle
 .visual-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 44px;max-width:1150px}.visual-directory section{min-width:0}.visual-directory h2{font-size:1rem;line-height:1.4;margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid #cfddd9;color:#234e51}.visual-directory ul{list-style:none;padding:0;margin:0}.visual-directory a{display:block;width:fit-content;max-width:100%;padding:4px 0;font-size:.95rem;line-height:1.45;color:#176d61;text-decoration:underline;text-underline-offset:3px}.visual-directory a:hover{color:#543c83}.visual-directory a:focus-visible{outline:3px solid #b08733;outline-offset:3px;border-radius:2px}.directory-empty{font-size:.9rem;color:#586b73}@media(max-width:700px){.visual-directory{grid-template-columns:1fr;gap:24px}}
 
 .visual-directory-column{display:flex;flex-direction:column;gap:22px}
+
+/* Printable, reusable classroom packs. */
+.reusable-card-pack{display:grid;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:30px;margin-top:18px;padding:24px;border:1px solid #d5e2e5;border-top:4px solid #8c76b5;border-radius:14px;background:#fff;box-shadow:0 4px 18px #203b4309}
+.reusable-card-preview{align-self:start;display:block;background:#f1f5f7;border:1px solid #d5e2e5;border-radius:6px;overflow:hidden}
+.reusable-card-preview img{display:block;width:100%;height:auto}
+.reusable-card-details h2{margin:4px 0 12px;font-size:1.8rem;color:#24384b}
+.reusable-card-details p{font-size:1rem;line-height:1.6;color:#526276;margin:12px 0}
+.reusable-card-details .reusable-card-meta{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:#68518d}
+.reusable-card-downloads{display:flex;flex-wrap:wrap;gap:14px 24px;padding:16px 0;margin:8px 0;border-block:1px solid #e0e7ec}
+.reusable-card-downloads a{margin:0;font-size:1rem}
+.reusable-card-tools a{color:#176d61;text-underline-offset:3px}
+.reusable-cards-page a:focus-visible{outline:3px solid #b08733;outline-offset:4px}
+@media(max-width:700px){.reusable-card-pack{grid-template-columns:1fr;gap:18px;padding:18px}.reusable-card-preview{max-width:260px;justify-self:center}.reusable-card-details{grid-row:1}.reusable-card-downloads{flex-direction:column;align-items:flex-start}}
