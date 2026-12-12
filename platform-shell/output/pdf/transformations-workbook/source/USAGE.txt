@@ -1,0 +1,7 @@
+Transformations: From Coordinates to Confident Reasoning. 50 A4 pages per edition.
+77 practice tasks, 9 worked examples and 9 paper self-assessment checkouts.
+Every grid square is one unit; grid windows may differ. Coordinates may include halves. Exact rational calculations underpin all images.
+Matching student/teacher page numbers. Teal originals, purple final images, grey intermediate teacher images.
+Accept equivalent fully specified transformations where all named vertices map correctly.
+Regenerate with scripts/workbooks/build-transformations-workbook.py using reportlab and pypdf.
+Original Kaizen Mathematics practice; permission granted for educational printing and copying.

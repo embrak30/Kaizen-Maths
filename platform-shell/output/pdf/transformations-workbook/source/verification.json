@@ -1,0 +1,15 @@
+{
+  "pages_per_edition": 50,
+  "practice_tasks": 77,
+  "worked_examples": 9,
+  "checkouts": 9,
+  "exact_rational_geometry": true,
+  "inverse_checks": "passed",
+  "area_scale_checks": "passed",
+  "pairwise_distance_checks": 330,
+  "orientation_checks": "passed",
+  "existing_workbooks_unchanged": true,
+  "visual_review": "All 100 pages reviewed; revised shapes, grids, worked explanations and keys inspected.",
+  "text_checks": "Every prompt and teacher solution step present on the matching page.",
+  "deployment_assets_match": true
+}

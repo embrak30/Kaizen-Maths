@@ -1,0 +1,6681 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Transformations",
+    "goal": "From Coordinates to Confident Reasoning",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Draw, describe and justify a transformation.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Each grid square represents one unit in both directions.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. State the final coordinates.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Translate a triangle",
+          "points": [
+            [
+              "-3",
+              "0"
+            ],
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              4,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "0"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-3",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-2"
+              ],
+              [
+                "3",
+                "-2"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, -2); B' (3, -2); C' (1, 0)",
+          "steps": [
+            "1. Add 4 to every x-coordinate and -2 to every y-coordinate.",
+            "Image: A' (1, -2); B' (3, -2); C' (1, 0)"
+          ]
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Reflect in the x-axis",
+          "points": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "3",
+              "2"
+            ],
+            [
+              "1",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "2"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "1",
+                "4"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-2"
+              ],
+              [
+                "3",
+                "-2"
+              ],
+              [
+                "1",
+                "-4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, -2); B' (3, -2); C' (1, -4)",
+          "steps": [
+            "1. Use reflection in y = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (1, -2); B' (3, -2); C' (1, -4)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Read the instructions carefully",
+    "goal": "Try independently. State the final coordinates.",
+    "items": [
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A quarter turn",
+          "points": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "4",
+              "0"
+            ],
+            [
+              "2",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "2",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "2"
+              ],
+              [
+                "0",
+                "4"
+              ],
+              [
+                "-1",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (0, 2); B' (0, 4); C' (-1, 2)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (2, 0). It becomes (0, 2). Add the centre to obtain A image (0, 2).",
+            "Image: A' (0, 2); B' (0, 4); C' (-1, 2)"
+          ]
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Double the distances",
+          "points": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "0",
+                "2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "2"
+              ],
+              [
+                "4",
+                "2"
+              ],
+              [
+                "0",
+                "4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (0, 2); B' (4, 2); C' (0, 4)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (0, 1). It becomes (0, 2). Add the centre to obtain A image (0, 2).",
+            "Image: A' (0, 2); B' (4, 2); C' (0, 4)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · TRANSLATIONS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Across the axes",
+          "points": [
+            [
+              "-4",
+              "-3"
+            ],
+            [
+              "-2",
+              "-3"
+            ],
+            [
+              "-4",
+              "-1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              5,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-3"
+              ],
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-4",
+                "-1"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, -1); B' (3, -1); C' (1, 1)",
+          "steps": [
+            "1. Add 5 to every x-coordinate and 2 to every y-coordinate.",
+            "Image: A' (1, -1); B' (3, -1); C' (1, 1)"
+          ]
+        }
+      },
+      {
+        "id": "Q005",
+        "mode": "guided",
+        "p": {
+          "title": "Left and down",
+          "points": [
+            [
+              "-2",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              -3,
+              -4
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-5",
+                "-3"
+              ],
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-3",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-5, -3); B' (-2, -3); C' (-3, -1)",
+          "steps": [
+            "1. Add -3 to every x-coordinate and -4 to every y-coordinate.",
+            "Image: A' (-5, -3); B' (-2, -3); C' (-3, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · TRANSLATIONS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q006",
+        "mode": "independent",
+        "p": {
+          "title": "A horizontal move",
+          "points": [
+            [
+              "-4",
+              "-3"
+            ],
+            [
+              "-1",
+              "-3"
+            ],
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "-4",
+              "-1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              4,
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-3"
+              ],
+              [
+                "-1",
+                "-3"
+              ],
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-4",
+                "-1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "0",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (0, -3); B' (3, -3); C' (3, -1); D' (0, -1)",
+          "steps": [
+            "1. Add 4 to every x-coordinate and 0 to every y-coordinate.",
+            "Image: A' (0, -3); B' (3, -3); C' (3, -1); D' (0, -1)"
+          ]
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "independent",
+        "p": {
+          "title": "A vertical move",
+          "points": [
+            [
+              "-2",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "3"
+            ],
+            [
+              "-1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              0,
+              -5
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "3"
+              ],
+              [
+                "-1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-4"
+              ],
+              [
+                "1",
+                "-4"
+              ],
+              [
+                "0",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (-2, -4); B' (1, -4); C' (0, -2); D' (-1, -2)",
+          "steps": [
+            "1. Add 0 to every x-coordinate and -5 to every y-coordinate.",
+            "Image: A' (-2, -4); B' (1, -4); C' (0, -2); D' (-1, -2)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · TRANSLATIONS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q008",
+        "mode": "independent",
+        "p": {
+          "title": "Describe the move",
+          "points": [
+            [
+              "-4",
+              "-3"
+            ],
+            [
+              "-2",
+              "-3"
+            ],
+            [
+              "-4",
+              "-1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              -2,
+              3
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-3"
+              ],
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-4",
+                "-1"
+              ]
+            ],
+            [
+              [
+                "-6",
+                "0"
+              ],
+              [
+                "-4",
+                "0"
+              ],
+              [
+                "-6",
+                "2"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "translation -2 horizontally and 3 vertically",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Subtract coordinates of A from its image: (-6, 0) - (-4, -3) = (-2, 3). Check the same displacement for B and C.",
+            "Answer: translation -2 horizontally and 3 vertically."
+          ]
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "independent",
+        "p": {
+          "title": "Undo a translation",
+          "points": [
+            [
+              "-2",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              3,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "4",
+                "-1"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (1, -1); B' (4, -1); C' (3, 1); inverse: translation -3 horizontally and 2 vertically",
+          "steps": [
+            "1. Add 3 to every x-coordinate and -2 to every y-coordinate.",
+            "Image: A' (1, -1); B' (4, -1); C' (3, 1)",
+            "To return, use translation -3 horizontally and 2 vertically."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · TRANSLATIONS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q010",
+        "mode": "checkout",
+        "p": {
+          "title": "A negative starting point",
+          "points": [
+            [
+              "-4",
+              "-3"
+            ],
+            [
+              "-2",
+              "-3"
+            ],
+            [
+              "-4",
+              "-1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              5,
+              4
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-3"
+              ],
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-4",
+                "-1"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, 1); B' (3, 1); C' (1, 3)",
+          "steps": [
+            "1. Add 5 to every x-coordinate and 4 to every y-coordinate.",
+            "Image: A' (1, 1); B' (3, 1); C' (1, 3)"
+          ]
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "checkout",
+        "p": {
+          "title": "A vector error",
+          "points": [
+            [
+              "-2",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              -4,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-6",
+                "-1"
+              ],
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "-4",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. A pupil moves the x-coordinate down and the y-coordinate left. Explain what is wrong with this instruction.",
+          "answer": "A' (-6, -1); B' (-3, -1); C' (-4, 1); x is horizontal, y is vertical",
+          "steps": [
+            "1. Add -4 to every x-coordinate and -2 to every y-coordinate.",
+            "Image: A' (-6, -1); B' (-3, -1); C' (-4, 1)",
+            "The x-coordinate controls horizontal movement; the y-coordinate controls vertical movement."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · REFLECTIONS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "The y-axis",
+          "points": [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "-4",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-4",
+                "1"
+              ]
+            ],
+            [
+              [
+                "4",
+                "-2"
+              ],
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "4",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (4, -2); B' (2, -2); C' (4, 1)",
+          "steps": [
+            "1. Use reflection in x = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (4, -2); B' (2, -2); C' (4, 1)"
+          ]
+        }
+      },
+      {
+        "id": "Q012",
+        "mode": "guided",
+        "p": {
+          "title": "The x-axis",
+          "points": [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "-4",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-4",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-4",
+                "2"
+              ],
+              [
+                "-2",
+                "2"
+              ],
+              [
+                "-4",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-4, 2); B' (-2, 2); C' (-4, -1)",
+          "steps": [
+            "1. Use reflection in y = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (-4, 2); B' (-2, 2); C' (-4, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · REFLECTIONS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "A vertical mirror",
+          "points": [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "-2",
+              "1"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "-3",
+                "2"
+              ]
+            ],
+            [
+              [
+                "6",
+                "-2"
+              ],
+              [
+                "4",
+                "-2"
+              ],
+              [
+                "4",
+                "1"
+              ],
+              [
+                "5",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (6, -2); B' (4, -2); C' (4, 1); D' (5, 2)",
+          "steps": [
+            "1. Use reflection in x = 1. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (6, -2); B' (4, -2); C' (4, 1); D' (5, 2)"
+          ]
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "A horizontal mirror",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              -1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "1",
+                "-5"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, -3); B' (3, -3); C' (1, -5)",
+          "steps": [
+            "1. Use reflection in y = -1. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (1, -3); B' (3, -3); C' (1, -5)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · REFLECTIONS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "A diagonal mirror",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "diag",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, 1); B' (1, 3); C' (3, 1)",
+          "steps": [
+            "1. Use reflection in y = x. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (1, 1); B' (1, 3); C' (3, 1)"
+          ]
+        }
+      },
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "A second diagonal",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "anti",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "2",
+                "3"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-1",
+                "-3"
+              ],
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, -1); B' (-1, -3); C' (-3, -2); D' (-2, -1)",
+          "steps": [
+            "1. Use reflection in y = -x. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (-1, -1); B' (-1, -3); C' (-3, -2); D' (-2, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · REFLECTIONS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q017",
+        "mode": "checkout",
+        "p": {
+          "title": "Find the mirror line",
+          "points": [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "-4",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-4",
+                "1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-2"
+              ],
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "reflection in x = -2",
+          "steps": [
+            "Match each named vertex to its image.",
+            "The mirror passes through segment midpoints (-2, -2), (-2, 1). It is perpendicular to each segment joining a point to its image.",
+            "Answer: reflection in x = -2."
+          ]
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "checkout",
+        "p": {
+          "title": "A point on the mirror",
+          "points": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "3",
+              "2"
+            ],
+            [
+              "1",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "2"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "1",
+                "4"
+              ]
+            ],
+            [
+              [
+                "1",
+                "2"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Identify any vertex that stays fixed.",
+          "answer": "A' (1, 2); B' (3, 2); C' (1, 0); fixed vertices A, B",
+          "steps": [
+            "1. Use reflection in y = 2. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (1, 2); B' (3, 2); C' (1, 0)",
+            "Fixed vertices: A, B. A point on the mirror or at an enlargement centre stays fixed."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · ROTATIONS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "A quarter turn",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1",
+                "3"
+              ],
+              [
+                "-2",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, 1); B' (-1, 3); C' (-2, 1)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (1, 1). It becomes (-1, 1). Add the centre to obtain A image (-1, 1).",
+            "Image: A' (-1, 1); B' (-1, 3); C' (-2, 1)"
+          ]
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "guided",
+        "p": {
+          "title": "Clockwise is different",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              270
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, -1); B' (1, -3); C' (2, -1)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (1, 1). It becomes (1, -1). Add the centre to obtain A image (1, -1).",
+            "Image: A' (1, -1); B' (1, -3); C' (2, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · ROTATIONS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "independent",
+        "p": {
+          "title": "A half turn",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "3",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, -1); B' (-3, -1); C' (-3, -2); D' (-1, -2)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (1, 1). It becomes (-1, -1). Add the centre to obtain A image (-1, -1).",
+            "Image: A' (-1, -1); B' (-3, -1); C' (-3, -2); D' (-1, -2)"
+          ]
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "independent",
+        "p": {
+          "title": "An off-origin centre",
+          "points": [
+            [
+              "-3",
+              "0"
+            ],
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              -1,
+              1,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "0"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-3",
+                "2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              [
+                "-2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (0, -1); B' (0, 1); C' (-2, -1)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (-1, 1); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (-2, -1). It becomes (1, -2). Add the centre to obtain A image (0, -1).",
+            "Image: A' (0, -1); B' (0, 1); C' (-2, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · ROTATIONS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q022",
+        "mode": "independent",
+        "p": {
+          "title": "Keep the centre fixed",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "3",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              2,
+              0,
+              270
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "2",
+                "3"
+              ]
+            ],
+            [
+              [
+                "3",
+                "1"
+              ],
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "4",
+                "-1"
+              ],
+              [
+                "5",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (3, 1); B' (3, -1); C' (4, -1); D' (5, 0)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (2, 0); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (-1, 1). It becomes (1, 1). Add the centre to obtain A image (3, 1).",
+            "Image: A' (3, 1); B' (3, -1); C' (4, -1); D' (5, 0)"
+          ]
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "independent",
+        "p": {
+          "title": "Find the centre",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              1,
+              1,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "rotation 180° anticlockwise about (1, 1)",
+          "steps": [
+            "Match each named vertex to its image.",
+            "For a half turn, the centre is the midpoint of every point-image pair.",
+            "The centre is (1, 1). Compare the rays to A and its image to find the turn; check the second vertex pair.",
+            "Answer: rotation 180° anticlockwise about (1, 1)."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · ROTATIONS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q024",
+        "mode": "checkout",
+        "p": {
+          "title": "Describe the turn",
+          "points": [
+            [
+              "-3",
+              "0"
+            ],
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "0"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-3",
+                "2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-3"
+              ],
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "-2",
+                "-3"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "rotation 90° anticlockwise about (0, 0)",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Find the intersection of the perpendicular bisectors of two point-image segments; this is the rotation centre.",
+            "The centre is (0, 0). Compare the rays to A and its image to find the turn; check the second vertex pair.",
+            "Answer: rotation 90° anticlockwise about (0, 0)."
+          ]
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "checkout",
+        "p": {
+          "title": "Undo the turn",
+          "points": [
+            [
+              "-3",
+              "0"
+            ],
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              -2,
+              1,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "0"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-3",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "2"
+              ],
+              [
+                "-3",
+                "2"
+              ],
+              [
+                "-1",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (-1, 2); B' (-3, 2); C' (-1, 0); inverse: rotation 180° anticlockwise about (-2, 1)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (-2, 1); keep its distance from the centre unchanged.",
+            "For A, the displacement from the centre is (-1, -1). It becomes (1, 1). Add the centre to obtain A image (-1, 2).",
+            "Image: A' (-1, 2); B' (-3, 2); C' (-1, 0)",
+            "To return, use rotation 180° anticlockwise about (-2, 1)."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · POSITIVE ENLARGEMENTS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Scale from the origin",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "4",
+                "2"
+              ],
+              [
+                "2",
+                "6"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (2, 2); B' (4, 2); C' (2, 6)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (1, 1). It becomes (2, 2). Add the centre to obtain A image (2, 2).",
+            "Image: A' (2, 2); B' (4, 2); C' (2, 6)"
+          ]
+        }
+      },
+      {
+        "id": "Q026",
+        "mode": "guided",
+        "p": {
+          "title": "A centre outside the shape",
+          "points": [
+            [
+              "-2",
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "-2",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              0,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "-2",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-5",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-5",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-5, -2); B' (-1, -2); C' (-5, 2)",
+          "steps": [
+            "1. From centre (1, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-3, -1). It becomes (-6, -2). Add the centre to obtain A image (-5, -2).",
+            "Image: A' (-5, -2); B' (-1, -2); C' (-5, 2)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · POSITIVE ENLARGEMENTS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Scale displacement, not position",
+          "points": [
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "-1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              -1,
+              -1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "-1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "3"
+              ],
+              [
+                "3",
+                "3"
+              ],
+              [
+                "-1",
+                "5"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, 3); B' (3, 3); C' (-1, 5)",
+          "steps": [
+            "1. From centre (-1, -1), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (0, 2). It becomes (0, 4). Add the centre to obtain A image (-1, 3).",
+            "Image: A' (-1, 3); B' (3, 3); C' (-1, 5)"
+          ]
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Triple the distances",
+          "points": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              3
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "3",
+                "0"
+              ],
+              [
+                "3",
+                "3"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (0, 0); B' (3, 0); C' (3, 3); D' (0, 3)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 3. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (0, 0). It becomes (0, 0). Add the centre to obtain A image (0, 0).",
+            "Image: A' (0, 0); B' (3, 0); C' (3, 3); D' (0, 3)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · POSITIVE ENLARGEMENTS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Find factor and centre",
+          "points": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-1",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "-1",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-3",
+                "-3"
+              ],
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (1, 1) and scale factor 2",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (1, 1). Compare signed displacements from this centre to find the factor.",
+            "One displacement (-2, -2) maps to (-4, -4): signed factor 2.",
+            "Answer: enlargement with centre (1, 1) and scale factor 2."
+          ]
+        }
+      },
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "A vertex at the centre",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "5",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Does a vertex stay fixed? Explain why.",
+          "answer": "A' (1, 1); B' (5, 1); C' (1, 3); fixed vertices A",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (0, 0). It becomes (0, 0). Add the centre to obtain A image (1, 1).",
+            "Image: A' (1, 1); B' (5, 1); C' (1, 3)",
+            "Fixed vertices: A. A point on the mirror or at an enlargement centre stays fixed."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · POSITIVE ENLARGEMENTS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q031",
+        "mode": "checkout",
+        "p": {
+          "title": "Negative coordinates",
+          "points": [
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "-1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              -1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "-1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "-2",
+                "5"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-2, 1); B' (2, 1); C' (-2, 5)",
+          "steps": [
+            "1. From centre (0, -1), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-1, 1). It becomes (-2, 2). Add the centre to obtain A image (-2, 1).",
+            "Image: A' (-2, 1); B' (2, 1); C' (-2, 5)"
+          ]
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "checkout",
+        "p": {
+          "title": "Undo the enlargement",
+          "points": [
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              -1,
+              1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (1, -3); B' (3, -3); C' (1, 1); inverse: enlargement with centre (-1, 1) and scale factor 0.5",
+          "steps": [
+            "1. From centre (-1, 1), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (1, -2). It becomes (2, -4). Add the centre to obtain A image (1, -3).",
+            "Image: A' (1, -3); B' (3, -3); C' (1, 1)",
+            "To return, use enlargement with centre (-1, 1) and scale factor 0.5."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · FRACTIONAL FACTORS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Half-size image",
+          "points": [
+            [
+              "2",
+              "2"
+            ],
+            [
+              "6",
+              "2"
+            ],
+            [
+              "2",
+              "6"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "6",
+                "2"
+              ],
+              [
+                "2",
+                "6"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (1, 1); B' (3, 1); C' (1, 3)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (2, 2). It becomes (1, 1). Add the centre to obtain A image (1, 1).",
+            "Image: A' (1, 1); B' (3, 1); C' (1, 3)"
+          ]
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "guided",
+        "p": {
+          "title": "Keep the signs",
+          "points": [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "2",
+              "4"
+            ],
+            [
+              "-4",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "2",
+                "4"
+              ],
+              [
+                "-4",
+                "4"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "1",
+                "2"
+              ],
+              [
+                "-2",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (-2, -1); B' (1, -1); C' (1, 2); D' (-2, 2)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-4, -2). It becomes (-2, -1). Add the centre to obtain A image (-2, -1).",
+            "Image: A' (-2, -1); B' (1, -1); C' (1, 2); D' (-2, 2)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · FRACTIONAL FACTORS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "independent",
+        "p": {
+          "title": "An off-origin reduction",
+          "points": [
+            [
+              "-3",
+              "-1"
+            ],
+            [
+              "3",
+              "-1"
+            ],
+            [
+              "-3",
+              "5"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "-3",
+                "5"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ],
+              [
+                "-1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, 0); B' (2, 0); C' (-1, 3)",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-4, -2). It becomes (-2, -1). Add the centre to obtain A image (-1, 0).",
+            "Image: A' (-1, 0); B' (2, 0); C' (-1, 3)"
+          ]
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "independent",
+        "p": {
+          "title": "One third of each distance",
+          "points": [
+            [
+              "-3",
+              "-3"
+            ],
+            [
+              "3",
+              "-3"
+            ],
+            [
+              "-3",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "1/3"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "-3",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "-1",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, -1); B' (1, -1); C' (-1, 1)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by one third. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-3, -3). It becomes (-1, -1). Add the centre to obtain A image (-1, -1).",
+            "Image: A' (-1, -1); B' (1, -1); C' (-1, 1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · FRACTIONAL FACTORS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q036",
+        "mode": "independent",
+        "p": {
+          "title": "Describe the reduction",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "5",
+              "1"
+            ],
+            [
+              "1",
+              "5"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "5",
+                "1"
+              ],
+              [
+                "1",
+                "5"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (1, 1) and scale factor 0.5",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (1, 1). Compare signed displacements from this centre to find the factor.",
+            "One displacement (4, 0) maps to (2, 0): signed factor 0.5.",
+            "Answer: enlargement with centre (1, 1) and scale factor 0.5."
+          ]
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "independent",
+        "p": {
+          "title": "A factor between 1 and 2",
+          "points": [
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "-2",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "3/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ],
+              [
+                "-2",
+                "4"
+              ]
+            ],
+            [
+              [
+                "-3",
+                "0"
+              ],
+              [
+                "3",
+                "0"
+              ],
+              [
+                "-3",
+                "6"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-3, 0); B' (3, 0); C' (-3, 6)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 1.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-2, 0). It becomes (-3, 0). Add the centre to obtain A image (-3, 0).",
+            "Image: A' (-3, 0); B' (3, 0); C' (-3, 6)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · FRACTIONAL FACTORS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q038",
+        "mode": "checkout",
+        "p": {
+          "title": "Half-grid coordinates",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/2",
+                "1/2"
+              ],
+              [
+                "1/2",
+                "3/2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (0.5, 0.5); B' (1.5, 0.5); C' (0.5, 1.5)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (1, 1). It becomes (0.5, 0.5). Add the centre to obtain A image (0.5, 0.5).",
+            "Image: A' (0.5, 0.5); B' (1.5, 0.5); C' (0.5, 1.5)"
+          ]
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "checkout",
+        "p": {
+          "title": "Undo a reduction",
+          "points": [
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "4",
+              "-2"
+            ],
+            [
+              "-2",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "4",
+                "-2"
+              ],
+              [
+                "-2",
+                "4"
+              ]
+            ],
+            [
+              [
+                "-1/2",
+                "-1/2"
+              ],
+              [
+                "5/2",
+                "-1/2"
+              ],
+              [
+                "-1/2",
+                "5/2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (-0.5, -0.5); B' (2.5, -0.5); C' (-0.5, 2.5); inverse: enlargement with centre (1, 1) and scale factor 2",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-3, -3). It becomes (-1.5, -1.5). Add the centre to obtain A image (-0.5, -0.5).",
+            "Image: A' (-0.5, -0.5); B' (2.5, -0.5); C' (-0.5, 2.5)",
+            "To return, use enlargement with centre (1, 1) and scale factor 2."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · NEGATIVE FACTORS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Opposite rays",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-2, -2); B' (-4, -2); C' (-2, -4)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -2. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (1, 1). It becomes (-2, -2). Add the centre to obtain A image (-2, -2).",
+            "Image: A' (-2, -2); B' (-4, -2); C' (-2, -4)"
+          ]
+        }
+      },
+      {
+        "id": "Q040",
+        "mode": "guided",
+        "p": {
+          "title": "Factor minus one",
+          "points": [
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              -1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "-2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "4",
+                "2"
+              ],
+              [
+                "2",
+                "2"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (4, 2); B' (2, 2); C' (4, 0)",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by -1. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (-3, -1). It becomes (3, 1). Add the centre to obtain A image (4, 2).",
+            "Image: A' (4, 2); B' (2, 2); C' (4, 0)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · NEGATIVE FACTORS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Negative and fractional",
+          "points": [
+            [
+              "2",
+              "2"
+            ],
+            [
+              "6",
+              "2"
+            ],
+            [
+              "2",
+              "6"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "-1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "6",
+                "2"
+              ],
+              [
+                "2",
+                "6"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "-1",
+                "-3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, -1); B' (-3, -1); C' (-1, -3)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -0.5. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (2, 2). It becomes (-1, -1). Add the centre to obtain A image (-1, -1).",
+            "Image: A' (-1, -1); B' (-3, -1); C' (-1, -3)"
+          ]
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "A displaced centre",
+          "points": [
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "-1",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              0,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "2"
+              ],
+              [
+                "-1",
+                "1"
+              ]
+            ],
+            [
+              [
+                "5",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "-4"
+              ],
+              [
+                "5",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates.",
+          "answer": "A' (5, 0); B' (1, 0); C' (1, -4); D' (5, -2)",
+          "steps": [
+            "1. From centre (1, 0), multiply each displacement by -2. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (-2, 0). It becomes (4, 0). Add the centre to obtain A image (5, 0).",
+            "Image: A' (5, 0); B' (1, 0); C' (1, -4); D' (5, -2)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · NEGATIVE FACTORS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Describe the image",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              -1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "-1",
+                "-3"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (0, 0) and scale factor -1",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (0, 0). Compare signed displacements from this centre to find the factor.",
+            "One displacement (1, 1) maps to (-1, -1): signed factor -1.",
+            "Answer: enlargement with centre (0, 0) and scale factor -1.",
+            "Equivalent description: a 180° rotation about the same centre."
+          ]
+        }
+      },
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "A longer opposite ray",
+          "points": [
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "-3/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "-2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "3",
+                "3"
+              ],
+              [
+                "-3",
+                "3"
+              ],
+              [
+                "3",
+                "-3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Explain why multiplying by a negative factor is not simply a reflection in an axis.",
+          "answer": "A' (3, 3); B' (-3, 3); C' (3, -3)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -1.5. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (-2, -2). It becomes (3, 3). Add the centre to obtain A image (3, 3).",
+            "Image: A' (3, 3); B' (-3, 3); C' (3, -3)",
+            "Here lengths change by a factor of 1.5; a reflection preserves lengths. The negative sign also reverses both displacement coordinates."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · NEGATIVE FACTORS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q045",
+        "mode": "checkout",
+        "p": {
+          "title": "Check the centre",
+          "points": [
+            [
+              "-3",
+              "1"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-3",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              -1,
+              1,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "1"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-3",
+                "3"
+              ]
+            ],
+            [
+              [
+                "3",
+                "1"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "3",
+                "-3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (3, 1); B' (-1, 1); C' (3, -3)",
+          "steps": [
+            "1. From centre (-1, 1), multiply each displacement by -2. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (-2, 0). It becomes (4, 0). Add the centre to obtain A image (3, 1).",
+            "Image: A' (3, 1); B' (-1, 1); C' (3, -3)"
+          ]
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "checkout",
+        "p": {
+          "title": "Undo the negative factor",
+          "points": [
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "-2",
+              "4"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "-1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ],
+              [
+                "-2",
+                "4"
+              ]
+            ],
+            [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "1",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (1, 0); B' (-1, 0); C' (1, -2); inverse: enlargement with centre (0, 0) and scale factor -2",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -0.5. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (-2, 0). It becomes (1, 0). Add the centre to obtain A image (1, 0).",
+            "Image: A' (1, 0); B' (-1, 0); C' (1, -2)",
+            "To return, use enlargement with centre (0, 0) and scale factor -2."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · DESCRIBING TRANSFORMATIONS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              5,
+              3
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "2",
+                "1"
+              ],
+              [
+                "4",
+                "1"
+              ],
+              [
+                "2",
+                "4"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "translation 5 horizontally and 3 vertically",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Subtract coordinates of A from its image: (2, 1) - (-3, -2) = (5, 3). Check the same displacement for B and C.",
+            "Answer: translation 5 horizontally and 3 vertically."
+          ]
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "guided",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-3",
+                "4"
+              ],
+              [
+                "-1",
+                "4"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "reflection in y = 1",
+          "steps": [
+            "Match each named vertex to its image.",
+            "The mirror passes through segment midpoints (-3, 1), (-1, 1). It is perpendicular to each segment joining a point to its image.",
+            "Answer: reflection in y = 1."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · DESCRIBING TRANSFORMATIONS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "independent",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              270
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "rotation 90° clockwise about (0, 0)",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Find the intersection of the perpendicular bisectors of two point-image segments; this is the rotation centre.",
+            "The centre is (0, 0). Compare the rays to A and its image to find the turn; check the second vertex pair.",
+            "Answer: rotation 90° clockwise about (0, 0)."
+          ]
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "independent",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              1,
+              1,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ],
+              [
+                "1",
+                "2"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "0",
+                "2"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABCD and its image. Describe the single transformation fully.",
+          "answer": "rotation 180° anticlockwise about (1, 1)",
+          "steps": [
+            "Match each named vertex to its image.",
+            "For a half turn, the centre is the midpoint of every point-image pair.",
+            "The centre is (1, 1). Compare the rays to A and its image to find the turn; check the second vertex pair.",
+            "Answer: rotation 180° anticlockwise about (1, 1)."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · DESCRIBING TRANSFORMATIONS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q050",
+        "mode": "independent",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              3
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "3",
+                "3"
+              ],
+              [
+                "6",
+                "3"
+              ],
+              [
+                "3",
+                "6"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (0, 0) and scale factor 3",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (0, 0). Compare signed displacements from this centre to find the factor.",
+            "One displacement (1, 1) maps to (3, 3): signed factor 3.",
+            "Answer: enlargement with centre (0, 0) and scale factor 3."
+          ]
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "independent",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "-2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1/2",
+                "1/2"
+              ],
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "-1/2",
+                "3/2"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (1, 1) and scale factor 0.5",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (1, 1). Compare signed displacements from this centre to find the factor.",
+            "One displacement (-3, -1) maps to (-1.5, -0.5): signed factor 0.5.",
+            "Answer: enlargement with centre (1, 1) and scale factor 0.5."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · DESCRIBING TRANSFORMATIONS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q052",
+        "mode": "checkout",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "1",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-4",
+                "-2"
+              ],
+              [
+                "-2",
+                "-6"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (0, 0) and scale factor -2",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (0, 0). Compare signed displacements from this centre to find the factor.",
+            "One displacement (1, 1) maps to (-2, -2): signed factor -2.",
+            "Answer: enlargement with centre (0, 0) and scale factor -2."
+          ]
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "checkout",
+        "p": {
+          "title": "Describe it completely",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "diag",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "1",
+                "-3"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "reflection in y = x",
+          "steps": [
+            "Match each named vertex to its image.",
+            "The mirror passes through segment midpoints (-2.5, -2.5), (-1.5, -1.5). It is perpendicular to each segment joining a point to its image.",
+            "Answer: reflection in y = x."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · COMBINED TRANSFORMATIONS",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              3,
+              1
+            ],
+            [
+              "R",
+              "y",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "0",
+                "2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "0",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (0, 1); B'' (2, 1); C'' (0, -2)",
+          "steps": [
+            "1. Add 3 to every x-coordinate and 1 to every y-coordinate.",
+            "After step 1: A' (0, -1); B' (2, -1); C' (0, 2)",
+            "2. Use reflection in y = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 2: A'' (0, 1); B'' (2, 1); C'' (0, -2)"
+          ]
+        }
+      },
+      {
+        "id": "Q054",
+        "mode": "guided",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              0
+            ],
+            [
+              "T",
+              2,
+              -1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "3",
+                "-2"
+              ],
+              [
+                "1",
+                "-2"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "5",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "5",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (5, -3); B'' (3, -3); C'' (5, 0)",
+          "steps": [
+            "1. Use reflection in x = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 1: A' (3, -2); B' (1, -2); C' (3, 1)",
+            "2. Add 2 to every x-coordinate and -1 to every y-coordinate.",
+            "After step 2: A'' (5, -3); B'' (3, -3); C'' (5, 0)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · COMBINED TRANSFORMATIONS",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ],
+            [
+              "T",
+              2,
+              1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "2",
+                "-3"
+              ],
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "-1",
+                "-3"
+              ]
+            ],
+            [
+              [
+                "4",
+                "-2"
+              ],
+              [
+                "4",
+                "0"
+              ],
+              [
+                "1",
+                "-2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (4, -2); B'' (4, 0); C'' (1, -2)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 1: A' (2, -3); B' (2, -1); C' (-1, -3)",
+            "2. Add 2 to every x-coordinate and 1 to every y-coordinate.",
+            "After step 2: A'' (4, -2); B'' (4, 0); C'' (1, -2)"
+          ]
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              2,
+              0
+            ],
+            [
+              "O",
+              0,
+              0,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "1",
+                "-2"
+              ],
+              [
+                "-1",
+                "1"
+              ]
+            ],
+            [
+              [
+                "1",
+                "2"
+              ],
+              [
+                "-1",
+                "2"
+              ],
+              [
+                "1",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "order",
+          "prompt": "Draw the image after both steps. Reverse the order; list and compare the new final coordinates.",
+          "answer": "A'' (1, 2); B'' (-1, 2); C'' (1, -1); reversed: A'' (5, 2); B'' (3, 2); C'' (5, -1)",
+          "steps": [
+            "1. Add 2 to every x-coordinate and 0 to every y-coordinate.",
+            "After step 1: A' (-1, -2); B' (1, -2); C' (-1, 1)",
+            "2. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 2: A'' (1, 2); B'' (-1, 2); C'' (1, -1)",
+            "Reversing the order gives A'' (5, 2); B'' (3, 2); C'' (5, -1).",
+            "The results differ: order matters."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · COMBINED TRANSFORMATIONS",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              0
+            ],
+            [
+              "R",
+              "y",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "3",
+                "-2"
+              ],
+              [
+                "1",
+                "-2"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "3",
+                "2"
+              ],
+              [
+                "1",
+                "2"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "3",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABCD. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (3, 2); B'' (1, 2); C'' (1, 0); D'' (3, -1)",
+          "steps": [
+            "1. Use reflection in x = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 1: A' (3, -2); B' (1, -2); C' (1, 0); D' (3, 1)",
+            "2. Use reflection in y = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 2: A'' (3, 2); B'' (1, 2); C'' (1, 0); D'' (3, -1)"
+          ]
+        }
+      },
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              2
+            ],
+            [
+              "T",
+              1,
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            [
+              [
+                "2",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "3",
+                "0"
+              ],
+              [
+                "5",
+                "0"
+              ],
+              [
+                "3",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "order",
+          "prompt": "Draw the image after both steps. Reverse the order; list and compare the new final coordinates.",
+          "answer": "A'' (3, 0); B'' (5, 0); C'' (3, 2); reversed: A'' (4, 0); B'' (6, 0); C'' (4, 2)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "After step 1: A' (2, 0); B' (4, 0); C' (2, 2)",
+            "2. Add 1 to every x-coordinate and 0 to every y-coordinate.",
+            "After step 2: A'' (3, 0); B'' (5, 0); C'' (3, 2)",
+            "Reversing the order gives A'' (4, 0); B'' (6, 0); C'' (4, 2).",
+            "The results differ: order matters."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · COMBINED TRANSFORMATIONS",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q059",
+        "mode": "checkout",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "diag",
+              0
+            ],
+            [
+              "T",
+              1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-3"
+              ],
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "1",
+                "-3"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (-1, -1); B'' (-1, 1); C'' (2, -1)",
+          "steps": [
+            "1. Use reflection in y = x. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 1: A' (-2, -3); B' (-2, -1); C' (1, -3)",
+            "2. Add 1 to every x-coordinate and 2 to every y-coordinate.",
+            "After step 2: A'' (-1, -1); B'' (-1, 1); C'' (2, -1)"
+          ]
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "checkout",
+        "p": {
+          "title": "Two steps in order",
+          "points": [
+            [
+              "-3",
+              "-2"
+            ],
+            [
+              "-1",
+              "-2"
+            ],
+            [
+              "-3",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ],
+            [
+              "R",
+              "y",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "1"
+              ]
+            ],
+            [
+              [
+                "2",
+                "-3"
+              ],
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "-1",
+                "-3"
+              ]
+            ],
+            [
+              [
+                "2",
+                "3"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "-1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "order",
+          "prompt": "Draw the image after both steps. Reverse the order; list and compare the new final coordinates.",
+          "answer": "A'' (2, 3); B'' (2, 1); C'' (-1, 3); reversed: A'' (-2, -3); B'' (-2, -1); C'' (1, -3)",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 1: A' (2, -3); B' (2, -1); C' (-1, -3)",
+            "2. Use reflection in y = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 2: A'' (2, 3); B'' (2, 1); C'' (-1, 3)",
+            "Reversing the order gives A'' (-2, -3); B'' (-2, -1); C'' (1, -3).",
+            "The results differ: order matters."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · INVARIANTS & AREA",
+    "title": "Model it, then try it",
+    "goal": "Check each corresponding vertex. Do not rely on the appearance of the shape.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              -4,
+              -3
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-3",
+                "-2"
+              ],
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-3",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 1 square units; length factor 1; angles unchanged.",
+          "steps": [
+            "1. Add -4 to every x-coordinate and -3 to every y-coordinate.",
+            "Image: A' (-3, -2); B' (-1, -2); C' (-3, -1)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 1; area scales by its square, 1. Image area is 1 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "guided",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "x",
+              0
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-3",
+                "1"
+              ],
+              [
+                "-1",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 1 square units; length factor 1; angles unchanged.",
+          "steps": [
+            "1. Use reflection in x = 0. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "Image: A' (-1, 1); B' (-3, 1); C' (-1, 2)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 1; area scales by its square, 1. Image area is 1 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · INVARIANTS & AREA",
+    "title": "Practise and explain",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "independent",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1",
+                "3"
+              ],
+              [
+                "-2",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 1 square units; length factor 1; angles unchanged.",
+          "steps": [
+            "1. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "Image: A' (-1, 1); B' (-1, 3); C' (-2, 1)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 1; area scales by its square, 1. Image area is 1 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "independent",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "6",
+                "2"
+              ],
+              [
+                "2",
+                "4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 4 square units; length factor 2; angles unchanged.",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "Image: A' (2, 2); B' (6, 2); C' (2, 4)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 2; area scales by its square, 4. Image area is 4 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · INVARIANTS & AREA",
+    "title": "Choose the next step",
+    "goal": "Use precise coordinates, centres, mirror lines and directions.",
+    "items": [
+      {
+        "id": "Q064",
+        "mode": "independent",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/2",
+                "1/2"
+              ],
+              [
+                "1/2",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 0.25 square units; length factor 0.5; angles unchanged.",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "Image: A' (0.5, 0.5); B' (1.5, 0.5); C' (0.5, 1)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 0.5; area scales by its square, 0.25. Image area is 0.25 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "independent",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "-2"
+              ],
+              [
+                "-6",
+                "-2"
+              ],
+              [
+                "-2",
+                "-4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 4 square units; length factor 2; angles unchanged.",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -2. The negative sign places each image point on the opposite side of the centre.",
+            "Image: A' (-2, -2); B' (-6, -2); C' (-2, -4)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 2; area scales by its square, 4. Image area is 4 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · INVARIANTS & AREA",
+    "title": "Section checkout",
+    "goal": "Try independently. Check only after completing both questions.",
+    "items": [
+      {
+        "id": "Q066",
+        "mode": "checkout",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "5",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 4 square units; length factor 2; angles unchanged.",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "Image: A' (1, 1); B' (5, 1); C' (1, 3)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 2; area scales by its square, 4. Image area is 4 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "checkout",
+        "p": {
+          "title": "Lengths, angles and area",
+          "points": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "-1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1/2",
+                "-1/2"
+              ],
+              [
+                "-3/2",
+                "-1/2"
+              ],
+              [
+                "-1/2",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the image. Find the areas of ABC and its image in square units. State the length scale factor and say whether corresponding angles change.",
+          "answer": "Areas 1 and 0.25 square units; length factor 0.5; angles unchanged.",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -0.5. The negative sign places each image point on the opposite side of the centre.",
+            "Image: A' (-0.5, -0.5); B' (-1.5, -0.5); C' (-0.5, -1)",
+            "Original base is 2 and perpendicular height is 1, so area is 1 square unit.",
+            "Lengths scale by 0.5; area scales by its square, 0.25. Image area is 0.25 square units.",
+            "Corresponding angles stay equal. A negative factor changes the side of the centre, not the angle sizes."
+          ]
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose your method and check the order of operations.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "review",
+        "p": {
+          "title": "A shift and a turn",
+          "points": [
+            [
+              "-2",
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "-2",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              2,
+              2
+            ],
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "-2",
+                "1"
+              ]
+            ],
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "-1",
+                "2"
+              ],
+              [
+                "-3",
+                "0"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (-1, 0); B'' (-1, 2); C'' (-3, 0)",
+          "steps": [
+            "1. Add 2 to every x-coordinate and 2 to every y-coordinate.",
+            "After step 1: A' (0, 1); B' (2, 1); C' (0, 3)",
+            "2. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 2: A'' (-1, 0); B'' (-1, 2); C'' (-3, 0)"
+          ]
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "review",
+        "p": {
+          "title": "Recover the mirror",
+          "points": [
+            [
+              "1",
+              "-3"
+            ],
+            [
+              "3",
+              "-3"
+            ],
+            [
+              "1",
+              "-1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "y",
+              -1
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "1",
+                "-1"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "-1"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "reflection in y = -1",
+          "steps": [
+            "Match each named vertex to its image.",
+            "The mirror passes through segment midpoints (1, -1), (3, -1). It is perpendicular to each segment joining a point to its image.",
+            "Answer: reflection in y = -1."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose your method and check the order of operations.",
+    "items": [
+      {
+        "id": "Q070",
+        "mode": "review",
+        "p": {
+          "title": "Order is a decision",
+          "points": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              1,
+              0
+            ],
+            [
+              "E",
+              0,
+              0,
+              2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "0",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "2",
+                "2"
+              ],
+              [
+                "6",
+                "2"
+              ],
+              [
+                "2",
+                "4"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "order",
+          "prompt": "Draw the image after both steps. Reverse the order; list and compare the new final coordinates.",
+          "answer": "A'' (2, 2); B'' (6, 2); C'' (2, 4); reversed: A'' (1, 2); B'' (5, 2); C'' (1, 4)",
+          "steps": [
+            "1. Add 1 to every x-coordinate and 0 to every y-coordinate.",
+            "After step 1: A' (1, 1); B' (3, 1); C' (1, 2)",
+            "2. From centre (0, 0), multiply each displacement by 2. Use the same factor in both coordinate directions.",
+            "After step 2: A'' (2, 2); B'' (6, 2); C'' (2, 4)",
+            "Reversing the order gives A'' (1, 2); B'' (5, 2); C'' (1, 4).",
+            "The results differ: order matters."
+          ]
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "review",
+        "p": {
+          "title": "A negative reduction",
+          "points": [
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "6",
+              "-2"
+            ],
+            [
+              "2",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              "-1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "6",
+                "-2"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-3",
+                "1"
+              ],
+              [
+                "-1",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, 1); B' (-3, 1); C' (-1, -1)",
+          "steps": [
+            "1. From centre (0, 0), multiply each displacement by -0.5. The negative sign places each image point on the opposite side of the centre.",
+            "For A, the displacement from the centre is (2, -2). It becomes (-1, 1). Add the centre to obtain A image (-1, 1).",
+            "Image: A' (-1, 1); B' (-3, 1); C' (-1, -1)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give coordinates and complete descriptions.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "review",
+        "p": {
+          "title": "A displaced translation",
+          "points": [
+            [
+              "-5",
+              "1"
+            ],
+            [
+              "-3",
+              "1"
+            ],
+            [
+              "-5",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              6,
+              -4
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-5",
+                "1"
+              ],
+              [
+                "-3",
+                "1"
+              ],
+              [
+                "-5",
+                "3"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-3"
+              ],
+              [
+                "3",
+                "-3"
+              ],
+              [
+                "1",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "inverse",
+          "prompt": "Apply the stated transformation to ABC. Then describe the single transformation that maps the image back to ABC. State the image coordinates.",
+          "answer": "A' (1, -3); B' (3, -3); C' (1, -1); inverse: translation -6 horizontally and 4 vertically",
+          "steps": [
+            "1. Add 6 to every x-coordinate and -4 to every y-coordinate.",
+            "Image: A' (1, -3); B' (3, -3); C' (1, -1)",
+            "To return, use translation -6 horizontally and 4 vertically."
+          ]
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "review",
+        "p": {
+          "title": "Identify the centre",
+          "points": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "O",
+              1,
+              0,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "2",
+                "1"
+              ],
+              [
+                "0",
+                "2"
+              ]
+            ],
+            [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "2",
+                "-2"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "rotation 180° anticlockwise about (1, 0)",
+          "steps": [
+            "Match each named vertex to its image.",
+            "For a half turn, the centre is the midpoint of every point-image pair.",
+            "The centre is (1, 0). Compare the rays to A and its image to find the turn; check the second vertex pair.",
+            "Answer: rotation 180° anticlockwise about (1, 0)."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give coordinates and complete descriptions.",
+    "items": [
+      {
+        "id": "Q074",
+        "mode": "review",
+        "p": {
+          "title": "Reflect then turn",
+          "points": [
+            [
+              "-2",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-2",
+              "1"
+            ]
+          ],
+          "ops": [
+            [
+              "R",
+              "diag",
+              0
+            ],
+            [
+              "O",
+              0,
+              0,
+              90
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "-2",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "-2"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "1",
+                "-2"
+              ]
+            ],
+            [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "-1",
+                "-1"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates. Use the output of step 1 as the input to step 2.",
+          "answer": "A'' (2, -1); B'' (-1, -1); C'' (2, 1)",
+          "steps": [
+            "1. Use reflection in y = x. Corresponding points are equally far from the mirror line, measured perpendicularly.",
+            "After step 1: A' (-1, -2); B' (-1, 1); C' (1, -2)",
+            "2. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 2: A'' (2, -1); B'' (-1, -1); C'' (2, 1)"
+          ]
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "review",
+        "p": {
+          "title": "A fractional off-origin factor",
+          "points": [
+            [
+              "-3",
+              "-1"
+            ],
+            [
+              "1",
+              "-1"
+            ],
+            [
+              "-3",
+              "3"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              1,
+              1,
+              "1/2"
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-3",
+                "-1"
+              ],
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "-3",
+                "3"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              [
+                "-1",
+                "2"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "draw",
+          "prompt": "Draw the final image of ABC. Label the image vertices and list their coordinates.",
+          "answer": "A' (-1, 0); B' (1, 0); C' (-1, 2)",
+          "steps": [
+            "1. From centre (1, 1), multiply each displacement by 0.5. Use the same factor in both coordinate directions.",
+            "For A, the displacement from the centre is (-4, -2). It becomes (-2, -1). Add the centre to obtain A image (-1, 0).",
+            "Image: A' (-1, 0); B' (1, 0); C' (-1, 2)"
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give coordinates and complete descriptions.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "review",
+        "p": {
+          "title": "Explain a negative image",
+          "points": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "3",
+              "0"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "E",
+              0,
+              0,
+              -2
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "3",
+                "0"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "-6",
+                "0"
+              ],
+              [
+                "-2",
+                "-4"
+              ]
+            ]
+          ],
+          "show": true,
+          "mode": "describe",
+          "prompt": "The grid shows ABC and its image. Describe the single transformation fully.",
+          "answer": "enlargement with centre (0, 0) and scale factor -2",
+          "steps": [
+            "Match each named vertex to its image.",
+            "Extend lines joining corresponding points to find centre (0, 0). Compare signed displacements from this centre to find the factor.",
+            "One displacement (1, 0) maps to (-2, 0): signed factor -2.",
+            "Answer: enlargement with centre (0, 0) and scale factor -2."
+          ]
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "review",
+        "p": {
+          "title": "Reverse the order",
+          "points": [
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ],
+          "ops": [
+            [
+              "T",
+              3,
+              -1
+            ],
+            [
+              "O",
+              0,
+              0,
+              180
+            ]
+          ],
+          "stages": [
+            [
+              [
+                "-2",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "-2",
+                "2"
+              ]
+            ],
+            [
+              [
+                "1",
+                "-1"
+              ],
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            [
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-3",
+                "1"
+              ],
+              [
+                "-1",
+                "-1"
+              ]
+            ]
+          ],
+          "show": false,
+          "mode": "order",
+          "prompt": "Draw the image after both steps. Reverse the order; list and compare the new final coordinates.",
+          "answer": "A'' (-1, 1); B'' (-3, 1); C'' (-1, -1); reversed: A'' (5, -1); B'' (3, -1); C'' (5, -3)",
+          "steps": [
+            "1. Add 3 to every x-coordinate and -1 to every y-coordinate.",
+            "After step 1: A' (1, -1); B' (3, -1); C' (1, 1)",
+            "2. Turn every vertex by the stated angle about (0, 0); keep its distance from the centre unchanged.",
+            "After step 2: A'' (-1, 1); B'' (-3, 1); C'' (-1, -1)",
+            "Reversing the order gives A'' (5, -1); B'' (3, -1); C'' (5, -3).",
+            "The results differ: order matters."
+          ]
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition for detailed reasoning.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "Check matching vertices and the completeness of your description.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next step.",
+    "items": [],
+    "kind": "reflection"
+  }
+]

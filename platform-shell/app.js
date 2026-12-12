@@ -31123,7 +31123,7 @@ function updateRouteSeo(parts) {
     },
     "workbooks": {
       title: routeTitle("Workbooks"),
-      description: "Download Angles and Trigonometry workbooks with matching worked teacher solutions, independent practice and self-assessment checkouts."
+      description: "Download Angles, Trigonometry and Transformations workbooks with matching teacher solutions, independent practice and self-assessment checkouts."
     },
     "reusable-practice-cards": {
       title: routeTitle(parts[1] === "angles-challenge" ? "Angle Challenge Cards" : "Reusable Practice Cards"),
@@ -31664,6 +31664,24 @@ function renderWorkbooks() {
           </nav>
           <p>Two diagram questions per page, with space for written working. Student and teacher page numbers match. Print at actual size on A4; permission is granted for educational printing and copying.</p>
           <p>Teaching tools: <a href="#/tools/pythagoras-theorem">Pythagoras</a> · <a href="#/tools/trigonometric-ratios">Right-angled trigonometry</a> · <a href="#/tools/sine-cosine-rule">Sine and cosine rules</a> · <a href="#/tools/three-dimensional-trigonometry">3D trigonometry</a> · <a href="#/tools/unit-circle-explainer">Unit circle</a></p>
+        </div>
+      </article>
+      <article class="reusable-card-pack" id="transformations" aria-labelledby="transformations-workbook-title">
+        <a class="reusable-card-preview" href="assets/workbooks/transformations-student.pdf" target="_blank" rel="noopener" aria-label="Preview the Transformations student workbook">
+          <img src="assets/workbooks/transformations-preview.jpg" alt="Cover of Transformations: From Coordinates to Confident Reasoning" width="595" height="842">
+        </a>
+        <div class="reusable-card-details">
+          <p class="reusable-card-meta">50 A4 pages · 77 practice tasks · 9 worked examples</p>
+          <h2 id="transformations-workbook-title">Transformations: From Coordinates to Confident Reasoning</h2>
+          <p class="reusable-card-meta">Nine self-assessment checkouts · Matching teacher solutions</p>
+          <p>Translations, reflections, rotations, positive, fractional and negative enlargements, complete descriptions, inverse and combined transformations, and changes in length and area. Includes off-origin centres, varied shapes, mixed review and a final assessment.</p>
+          <nav class="reusable-card-downloads" aria-label="Transformations workbook downloads">
+            <a class="resource-choice-action" href="assets/workbooks/transformations-student.pdf" download>Student Workbook PDF ↓</a>
+            <a class="resource-choice-action" href="assets/workbooks/transformations-teacher.pdf" download>Teacher Solutions PDF ↓</a>
+            <a class="resource-choice-secondary" href="assets/workbooks/transformations-complete.zip" download>Download both (ZIP) ↓</a>
+          </nav>
+          <p>Two coordinate-grid questions per page, with space for working. Teacher solutions show plotted images and exact coordinates; student and teacher page numbers match. Print at actual size on A4. Permission is granted for educational printing and copying.</p>
+          <p>Teaching tools: <a href="#/tools/transformations">Transformations</a> · <a href="#/tools/similarity-explorer">Similar shapes, area and volume</a></p>
         </div>
       </article>
     </section>`;
