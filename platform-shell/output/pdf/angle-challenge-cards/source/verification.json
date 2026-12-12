@@ -4,37 +4,1095 @@
   "bisector_checks": 11,
   "label_callouts": [
     [
-      4,
+      1,
       "x\u00b0",
       "student"
     ],
     [
       4,
-      "64\u00b0",
+      "x\u00b0",
+      "student"
+    ],
+    [
+      8,
+      "28\u00b0",
       "student"
     ],
     [
       11,
       "72\u00b0",
+      "student"
+    ],
+    [
+      12,
+      "20\u00b0",
+      "student"
+    ],
+    [
+      20,
+      "x\u00b0",
+      "student"
+    ],
+    [
+      24,
+      "31\u00b0",
+      "student"
+    ],
+    [
+      25,
+      "28\u00b0",
+      "student"
+    ],
+    [
+      26,
+      "28\u00b0",
+      "student"
+    ],
+    [
+      28,
+      "31\u00b0",
       "student"
     ],
     [
       4,
-      "64\u00b0",
+      "x\u00b0",
       "teacher"
     ],
     [
-      11,
-      "72\u00b0",
+      12,
+      "20\u00b0",
+      "teacher"
+    ],
+    [
+      20,
+      "x\u00b0",
+      "teacher"
+    ],
+    [
+      25,
+      "28\u00b0",
+      "teacher"
+    ],
+    [
+      26,
+      "28\u00b0",
       "teacher"
     ]
   ],
-  "student_pages": 15,
-  "teacher_pages": 16,
+  "label_distances": [
+    {
+      "card": 1,
+      "label": "67\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 1,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 2,
+      "label": "120\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 2,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 27,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 3,
+      "label": "50\u00b0",
+      "context": "student",
+      "vertex_distance": 27,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 3,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 33,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 4,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 4,
+      "label": "64\u00b0",
+      "context": "student",
+      "vertex_distance": 40,
+      "arc_radius": 20,
+      "callout": false
+    },
+    {
+      "card": 4,
+      "label": "42\u00b0",
+      "context": "student",
+      "vertex_distance": 27,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 5,
+      "label": "54\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 5,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 6,
+      "label": "46\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 6,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "47\u00b0",
+      "context": "student",
+      "vertex_distance": 29,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "75\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "63\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 8,
+      "label": "28\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 8,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 9,
+      "label": "35\u00b0",
+      "context": "student",
+      "vertex_distance": 35,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 9,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "76\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "112\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 11,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 29,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 11,
+      "label": "72\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 20,
+      "callout": true
+    },
+    {
+      "card": 12,
+      "label": "50\u00b0",
+      "context": "student",
+      "vertex_distance": 27,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 12,
+      "label": "20\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 20,
+      "callout": true
+    },
+    {
+      "card": 12,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "35\u00b0",
+      "context": "student",
+      "vertex_distance": 35,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "45\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "143\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "58\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "52\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "68\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 16,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 17,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 18,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 19,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 20,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 21,
+      "label": "116\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 21,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 22,
+      "label": "38\u00b0",
+      "context": "student",
+      "vertex_distance": 33,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 22,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 28,
+      "arc_radius": 20,
+      "callout": false
+    },
+    {
+      "card": 23,
+      "label": "35\u00b0",
+      "context": "student",
+      "vertex_distance": 35,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 23,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 24,
+      "label": "40\u00b0",
+      "context": "student",
+      "vertex_distance": 33,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 24,
+      "label": "31\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 24,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 25,
+      "label": "104\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 25,
+      "label": "28\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 25,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 26,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 26,
+      "label": "28\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 20,
+      "callout": true
+    },
+    {
+      "card": 27,
+      "label": "y\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 28,
+      "label": "31\u00b0",
+      "context": "student",
+      "vertex_distance": 25,
+      "arc_radius": 14,
+      "callout": true
+    },
+    {
+      "card": 28,
+      "label": "y\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 29,
+      "label": "y\u00b0",
+      "context": "student",
+      "vertex_distance": 29,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 30,
+      "label": "32\u00b0",
+      "context": "student",
+      "vertex_distance": 39,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 30,
+      "label": "x\u00b0",
+      "context": "student",
+      "vertex_distance": 23,
+      "arc_radius": 14,
+      "callout": false
+    },
+    {
+      "card": 1,
+      "label": "67\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 1,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 39,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 2,
+      "label": "120\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 2,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 3,
+      "label": "50\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 3,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 29,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 4,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": true
+    },
+    {
+      "card": 4,
+      "label": "64\u00b0",
+      "context": "teacher",
+      "vertex_distance": 36,
+      "arc_radius": 18,
+      "callout": false
+    },
+    {
+      "card": 4,
+      "label": "42\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 5,
+      "label": "54\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 5,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 6,
+      "label": "46\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 6,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "47\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "75\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "63\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 7,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 8,
+      "label": "28\u00b0",
+      "context": "teacher",
+      "vertex_distance": 37,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 8,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 9,
+      "label": "35\u00b0",
+      "context": "teacher",
+      "vertex_distance": 31,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 9,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "76\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 10,
+      "label": "112\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 11,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 11,
+      "label": "72\u00b0",
+      "context": "teacher",
+      "vertex_distance": 36,
+      "arc_radius": 18,
+      "callout": false
+    },
+    {
+      "card": 12,
+      "label": "50\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 12,
+      "label": "20\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 18,
+      "callout": true
+    },
+    {
+      "card": 12,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "35\u00b0",
+      "context": "teacher",
+      "vertex_distance": 31,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "45\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 13,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "143\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "58\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 14,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "52\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 15,
+      "label": "68\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 16,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 17,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 18,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 19,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 20,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": true
+    },
+    {
+      "card": 21,
+      "label": "116\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 21,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 22,
+      "label": "38\u00b0",
+      "context": "teacher",
+      "vertex_distance": 29,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 22,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 26,
+      "arc_radius": 18,
+      "callout": false
+    },
+    {
+      "card": 23,
+      "label": "35\u00b0",
+      "context": "teacher",
+      "vertex_distance": 31,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 23,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 24,
+      "label": "40\u00b0",
+      "context": "teacher",
+      "vertex_distance": 29,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 24,
+      "label": "31\u00b0",
+      "context": "teacher",
+      "vertex_distance": 31,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 24,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 25,
+      "label": "104\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 25,
+      "label": "28\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": true
+    },
+    {
+      "card": 25,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 26,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 26,
+      "label": "28\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 18,
+      "callout": true
+    },
+    {
+      "card": 27,
+      "label": "y\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 28,
+      "label": "31\u00b0",
+      "context": "teacher",
+      "vertex_distance": 39,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 28,
+      "label": "y\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 29,
+      "label": "y\u00b0",
+      "context": "teacher",
+      "vertex_distance": 25,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 30,
+      "label": "32\u00b0",
+      "context": "teacher",
+      "vertex_distance": 33,
+      "arc_radius": 12,
+      "callout": false
+    },
+    {
+      "card": 30,
+      "label": "x\u00b0",
+      "context": "teacher",
+      "vertex_distance": 23,
+      "arc_radius": 12,
+      "callout": false
+    }
+  ],
+  "named_angle_references": 30,
   "all_31_pages_rendered_and_reviewed": true,
-  "A4": true,
-  "matching_card_ids": true,
-  "original_pack_hashes_unchanged": true,
-  "published_assets_match_delivery": true,
-  "navigation_test": "passed"
+  "named_angle_keys_per_problem": true,
+  "max_label_distance_from_vertex_pt": 40,
+  "original_pack_unchanged": true,
+  "site_copies_match": true
 }

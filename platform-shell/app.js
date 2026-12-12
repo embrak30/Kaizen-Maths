@@ -31631,7 +31631,7 @@ function renderReusablePracticeCards(pack = "") {
           <div class="reusable-card-details">
             <p class="reusable-card-meta">CHALLENGE SET · 30 CARDS · 15 A4 SHEETS</p>
             <h2 id="angles-challenge-title">Multi-step angle problems</h2>
-            <p>Nested isosceles triangles, altitudes and bisectors, crossing transversals, polygon diagonals, cyclic quadrilaterals, tangents and algebra. Each problem links several deductions, with clear vector diagrams and space for reasoning.</p>
+            <p>Nested isosceles triangles, altitudes and bisectors, crossing transversals, polygon diagonals, cyclic quadrilaterals, tangents and algebra. Each problem links several deductions, with close angle labels, an explicit named-angle key, clear vector diagrams and space for reasoning.</p>
             <nav class="reusable-card-downloads" aria-label="Download the Angle Challenge pack">
               <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-challenge-student.pdf" download>Challenge Cards PDF ↓</a>
               <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-challenge-teacher.pdf" download>Worked Solutions PDF ↓</a>

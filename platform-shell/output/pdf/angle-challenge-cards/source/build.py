@@ -11,6 +11,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from pypdf import PdfReader
 OUT=Path(__file__).resolve().parent.parent
+(OUT/"source").mkdir(parents=True,exist_ok=True)
 F=Path('/System/Library/Fonts/Supplemental')
 for name,file in [('Body','Arial.ttf'),('Bold','Arial Bold.ttf')]:pdfmetrics.registerFont(TTFont(name,str(F/file)))
 INK=HexColor('#1c2939');ACC=HexColor('#7350aa');TEAL=HexColor('#246d73');GREY=HexColor('#596475');PALE=HexColor('#dfe5eb')
@@ -202,7 +203,7 @@ for i,triple,val in [(27,'CAB',50),(27,'BCQ',65),(28,'ABC',78),(28,'ADC',102),(2
 print('Geometry verified for all 30 authored scenarios.')
 # ---- PRINT RENDERER: all diagrams and markings remain vector paths. ----
 PAGEW,PAGEH=A4;CARDH=PAGEH/2-30
-QA={'angle_checks':sum(len(p.arcs) for p in P),'scenarios':30,'bisector_checks':sum(map(len,BISECTORS.values())),'label_callouts':[]}
+QA={'angle_checks':sum(len(p.arcs) for p in P),'scenarios':30,'bisector_checks':sum(map(len,BISECTORS.values())),'label_callouts':[], 'label_distances':[], 'named_angle_references':30}
 def txt(c,x,y,s,size=11,bold=False,color=INK):c.setFillColor(color);c.setFont('Bold' if bold else 'Body',size);c.drawString(x,y,s)
 def wrap(c,s,x,y,width,size=11,leading=15,bold=False):
  words=s.split();sline=''
@@ -244,34 +245,52 @@ def render_diagram(c,p,box,teacher=False):
    av,bv=pts[a],pts[b];u=vec(av,bv);un=mul(u,1/length(u));perp=(-un[1],un[0]);m=plus(av,mul(u,.22))
    for j in range(groupidx+1):q=plus(m,mul(un,j*6));seg(c,plus(plus(q,mul(un,-4)),mul(perp,-3)),q,1,TEAL);seg(c,q,plus(plus(q,mul(un,-4)),mul(perp,3)),1,TEAL)
  font=10 if teacher else 11.5
+ vertex_arcs={}
  for arc in p.arcs:
   a,o,b=pts[arc['a']],pts[arc['o']],pts[arc['b']];aa=math.degrees(math.atan2(a[1]-o[1],a[0]-o[0]))%360;bb=math.degrees(math.atan2(b[1]-o[1],b[0]-o[0]))%360;extent=(bb-aa)%360
   if (extent>180) != arc['reflex']:aa,bb=bb,aa;extent=(bb-aa)%360
-  radius=12 if teacher else 14
+  # Distinct concentric arcs identify angles that share a vertex, including
+  # whole angles crossed by a cevian. No label may drift 60-90pt away.
+  index=vertex_arcs.get(arc['o'],0);vertex_arcs[arc['o']]=index+1
+  radius=(12 if teacher else 14)+index*6
   if arc['label'] is None and abs(arc['value']-90)<1e-6:
-   u=polar(aa,9,o);v=polar(aa+90,9,o);z=plus(u,vec(o,v));seg(c,u,z,.8);seg(c,z,v,.8);continue
-  c.setStrokeColor(TEAL);c.setLineWidth(.8);c.arc(o[0]-radius,o[1]-radius,o[0]+radius,o[1]+radius,startAng=aa,extent=extent)
+   u=polar(aa,9,o);v=polar(aa+90,9,o);z=plus(u,vec(o,v));seg(c,u,z,.9);seg(c,z,v,.9);continue
+  c.setStrokeColor(TEAL);c.setLineWidth(1);c.arc(o[0]-radius,o[1]-radius,o[0]+radius,o[1]+radius,startAng=aa,extent=extent)
   s=arc['label']
   if not s:continue
-  tw=pdfmetrics.stringWidth(s,'Body',font);chosen=None
-  # Fit upright labels in their true sector, without erasing any geometry line.
-  for r in range(24,91,3):
-   q=polar(aa+extent/2,r,o);rr=(q[0]-tw/2-1,q[1]-3,q[0]+tw/2+1,q[1]+font+1)
-   if rr[0]<bx+3 or rr[2]>bx+bw-3 or rr[1]<by+3 or rr[3]>by+bh-3:continue
-   corners=[(rr[0],rr[1]),(rr[0],rr[3]),(rr[2],rr[1]),(rr[2],rr[3])]
-   if any(((math.degrees(math.atan2(v[1]-o[1],v[0]-o[0]))-aa)%360)>extent for v in corners):continue
-   if any(line_rect(a,b,rr) for a,b in edges) or any(rect_overlap(rr,z) for z in occupied):continue
-   chosen=(q,rr);break
+  tw=pdfmetrics.stringWidth(s,'Body',font);chosen=None;callout=False
+  def candidate(r,delta):
+   q=polar(aa+extent/2+delta,r,o)
+   rr=(q[0]-tw/2-1,q[1]-font*.52,q[0]+tw/2+1,q[1]+font*.52)
+   return q,rr
+  def clear(rr):
+   return rr[0]>=bx+2 and rr[2]<=bx+bw-2 and rr[1]>=by+2 and rr[3]<=by+bh-2 and not any(rect_overlap(rr,z) for z in occupied) and not any(line_rect(av,bv,rr) for av,bv in edges)
+  # First fit beside the arc, upright and within its actual angle sector.
+  for r in range(max(23,radius+8),41,2):
+   for delta in [0,8,-8,15,-15]:
+    q,rr=candidate(r,delta)
+    corners=[(rr[0],rr[1]),(rr[0],rr[3]),(rr[2],rr[1]),(rr[2],rr[3])]
+    if clear(rr) and all(((math.degrees(math.atan2(v[1]-o[1],v[0]-o[0]))-aa)%360)<=extent for v in corners):chosen=(q,rr,r);break
+   if chosen:break
   if chosen is None:
-   # A compact leader is used only if the printed wedge is genuinely too tight.
-   for r in [32,45,60,75,90]:
-    for delta in [0,25,-25,50,-50,90,-90,150]:
-     q=polar(aa+extent/2+delta,r,o);rr=(q[0]-tw/2-2,q[1]-3,q[0]+tw/2+2,q[1]+font+1)
-     if rr[0]>=bx+2 and rr[2]<=bx+bw-2 and rr[1]>=by+2 and rr[3]<=by+bh-2 and not any(rect_overlap(rr,z) for z in occupied) and not any(line_rect(a,b,rr) for a,b in edges):chosen=(q,rr);break
+   # A short coloured pointer terminates on the exact angle arc. The named
+   # angle reference on the card independently identifies both arms.
+   callout=True
+   for r in [25,30,35,40]:
+    for delta in [0,20,-20,40,-40,65,-65,90,-90,120,-120,160,180]:
+     q,rr=candidate(r,delta)
+     if clear(rr):chosen=(q,rr,r);break
     if chosen:break
-   assert chosen,(p.id,'angle label')
-   seg(c,polar(aa+extent/2,radius+2,o),(chosen[0][0],chosen[0][1]+font/2),.45,GREY);QA['label_callouts'].append((p.id,s,'teacher' if teacher else 'student'))
-  q,rr=chosen;occupied.append(rr);txt(c,q[0]-tw/2,q[1],s,font)
+   assert chosen,(p.id,'close angle label')
+  q,rr,r=chosen
+  if callout:
+   start=polar(aa+extent/2,radius+1,o);v=vec(q,start)
+   k=min((tw/2+2)/max(abs(v[0]),.001),(font*.52+2)/max(abs(v[1]),.001),1)
+   end=plus(q,mul(v,k));seg(c,start,end,.8,TEAL)
+   c.setFillColor(TEAL);c.circle(*start,1.15,fill=1,stroke=0)
+   QA['label_callouts'].append((p.id,s,'teacher' if teacher else 'student'))
+  QA['label_distances'].append(dict(card=p.id,label=s,context='teacher' if teacher else 'student',vertex_distance=r,arc_radius=radius,callout=callout))
+  occupied.append(rr);txt(c,q[0]-tw/2,q[1]-font*.33,s,font,color=TEAL)
  # Vertex names come last, placed away from edges and existing angle labels.
  mean=mul(tuple(map(sum,zip(*(pts[n] for n in used)))),1/len(used))
  for n in sorted(used):
@@ -289,6 +308,15 @@ def render_diagram(c,p,box,teacher=False):
 def fmt(v):return str(int(v)) if v==int(v) else str(v)
 def answer(p):
  return ', '.join(f'{k} = {fmt(v)}'+('' if k=='x' and p.id in [27,28,29] else '°') for k,v in p.answer.items())
+def angle_reference(p):
+ refs=[]
+ for arc in p.arcs:
+  value=arc['label']
+  if value is None and abs(arc['value']-90)<1e-6:value='90°'
+  if value is None:continue
+  name=arc['a']+arc['o']+arc['b']
+  refs.append(('reflex ' if arc['reflex'] else '')+'angle '+name+' = '+value)
+ return 'Angle labels: '+ '; '.join(refs)+'.'
 def card(c,p,bottom,teacher=False):
  x=22;y=bottom;w=PAGEW-44;h=CARDH
  c.setStrokeColor(PALE);c.setLineWidth(.7);c.roundRect(x,y,w,h,7,fill=0,stroke=1)
@@ -297,6 +325,7 @@ def card(c,p,bottom,teacher=False):
  txt(c,x+14,y+h-48,'KAIZEN ANGLE CHALLENGE CARDS',8,True,ACC)
  c.setFont('Body',8);c.setFillColor(GREY);c.drawRightString(x+w-13,y+h-48,f'{p.marks} suggested marks')
  yy=wrap(c,p.prompt,x+14,y+h-69,w-28,10.8,14)
+ yy=wrap(c,angle_reference(p),x+14,yy-3,w-28,9.5,12)
  if teacher:
   render_diagram(c,p,(x+7,y+68,235,yy-y-70),True)
   sy=yy-13;sx=x+258
@@ -321,7 +350,7 @@ def build():
    c.setFillColor(ACC);c.rect(0,PAGEH-12,PAGEW,12,fill=1,stroke=0)
    txt(c,32,PAGEH-59,'Angle Challenge Cards',26,True);txt(c,32,PAGEH-90,'Teacher answers & worked solutions',17)
    yy=PAGEH-128
-   for s in ['30 original multi-step problems | Two student cards per A4 page','Prerequisites: angle facts, equal-side triangles, parallel lines, regular polygons, bisectors and circle theorems. Circle combinations begin at C21. Suggested marks reward valid reasoning, not just the final answer.','Print the student PDF single-sided at 100% (actual size). Cut along the centre line, then laminate each card separately. Leave a sealed laminate border. Keep this teacher pack separate.','Named angles use the middle letter as the vertex. Equal-side ticks and parallel arrows show only the relationships stated. Alternate valid methods are welcome. These are original exam-style questions, not official examination papers.']:
+   for s in ['30 original multi-step problems | Two student cards per A4 page','Prerequisites: angle facts, equal-side triangles, parallel lines, regular polygons, bisectors and circle theorems. Circle combinations begin at C21. Suggested marks reward valid reasoning, not just the final answer.','Print the student PDF single-sided at 100% (actual size). Cut along the centre line, then laminate each card separately. Leave a sealed laminate border. Keep this teacher pack separate.','Every card names its labelled angles explicitly; the middle letter is the vertex. Short coloured pointers end on the corresponding arc when a wedge is narrow. Equal-side ticks and parallel arrows show only the relationships stated. Alternate valid methods are welcome. These are original exam-style questions, not official examination papers.']:
     yy=wrap(c,s,32,yy,PAGEW-64,10.7,15)-11
    yy-=7;txt(c,32,yy,'QUICK ANSWER KEY',13,True,ACC);yy-=26
    for i,p in enumerate(P):txt(c,32+(i//15)*277,yy-(i%15)*20,f'C{p.id:02d}   {answer(p)}',10)
@@ -336,8 +365,11 @@ def build():
  for path in paths:
   for pg in PdfReader(path).pages:assert abs(float(pg.mediabox.width)-PAGEW)<.01 and abs(float(pg.mediabox.height)-PAGEH)<.01
  (OUT/'source/problems.json').write_text(json.dumps([p.__dict__ for p in P],indent=2,ensure_ascii=False))
+ assert all(v['vertex_distance']<=40 for v in QA['label_distances'])
  (OUT/'source/verification.json').write_text(json.dumps(QA,indent=2))
  with zipfile.ZipFile(OUT/'kaizen-angle-challenge-complete.zip','w',zipfile.ZIP_DEFLATED) as z:
   for path in paths:z.write(path,path.name)
  for path in paths:print(path)
-if __name__=='__main__':build()
+if __name__=='__main__':
+ import sys
+ if '--check-only' not in sys.argv:build()
