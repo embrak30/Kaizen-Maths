@@ -1,0 +1,12 @@
+{
+  "cards": 30,
+  "student_pages": 15,
+  "teacher_pages": 16,
+  "page_size": "A4 portrait",
+  "cards_per_student_page": 2,
+  "arithmetic_checks": 30,
+  "rendered_pages_reviewed": 31,
+  "diagram_output": "vector",
+  "labels": "upright; interior polygon labels checked to remain inside boundaries",
+  "print": "single-sided, actual size 100%; cut before laminating"
+}

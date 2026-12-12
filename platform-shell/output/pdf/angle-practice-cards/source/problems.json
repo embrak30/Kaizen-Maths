@@ -1,0 +1,750 @@
+[
+  {
+    "id": 1,
+    "title": "Angles on a straight line",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        48,
+        180
+      ],
+      "labels": [
+        "48°",
+        "x°"
+      ],
+      "rot": 0
+    },
+    "answer": 132,
+    "steps": [
+      "Angles on a straight line sum to 180°.",
+      "x + 48 = 180",
+      "x = 180 - 48 = 132°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 2,
+    "title": "A straight line, turned",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        117,
+        180
+      ],
+      "labels": [
+        "117°",
+        "x°"
+      ],
+      "rot": 35
+    },
+    "answer": 63,
+    "steps": [
+      "Rotation does not change the angle fact.",
+      "x + 117 = 180",
+      "x = 63°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 3,
+    "title": "Three adjacent angles",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        35,
+        100,
+        180
+      ],
+      "labels": [
+        "35°",
+        "65°",
+        "x°"
+      ],
+      "rot": 170
+    },
+    "answer": 80,
+    "steps": [
+      "The three adjacent angles make a straight angle.",
+      "35 + 65 + x = 180",
+      "x = 180 - 100 = 80°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 4,
+    "title": "An algebraic straight angle",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        70,
+        180
+      ],
+      "labels": [
+        "(2x + 10)°",
+        "110°"
+      ],
+      "rot": -20
+    },
+    "answer": 30,
+    "steps": [
+      "Adjacent angles on the line sum to 180°.",
+      "2x + 10 + 110 = 180",
+      "2x = 60, so x = 30",
+      "The labelled angle is 2(30) + 10 = 70°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 5,
+    "title": "Angles around a point",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        95,
+        215,
+        360
+      ],
+      "labels": [
+        "95°",
+        "120°",
+        "x°"
+      ],
+      "rot": 15
+    },
+    "answer": 145,
+    "steps": [
+      "Angles around a point sum to 360°.",
+      "95 + 120 + x = 360",
+      "x = 360 - 215 = 145°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 6,
+    "title": "A right angle at a point",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        90,
+        165,
+        270,
+        360
+      ],
+      "labels": [
+        null,
+        "75°",
+        "105°",
+        "x°"
+      ],
+      "rot": 25
+    },
+    "answer": 90,
+    "steps": [
+      "The square marks 90°. Angles at a point sum to 360°.",
+      "90 + 75 + 105 + x = 360",
+      "x = 90°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 7,
+    "title": "Algebra around a point",
+    "kind": "rays",
+    "params": {
+      "angles": [
+        0,
+        80,
+        160,
+        280,
+        360
+      ],
+      "labels": [
+        "x°",
+        "x°",
+        "120°",
+        "80°"
+      ],
+      "rot": -25
+    },
+    "answer": 80,
+    "steps": [
+      "Angles around the point total 360°.",
+      "x + x + 120 + 80 = 360",
+      "2x = 160, so x = 80°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 8,
+    "title": "Crossing lines",
+    "kind": "cross",
+    "params": {
+      "theta": 68,
+      "labels": [
+        [
+          0,
+          "68°"
+        ],
+        [
+          2,
+          "x°"
+        ]
+      ],
+      "rot": 15
+    },
+    "answer": 68,
+    "steps": [
+      "Vertically opposite angles are equal.",
+      "x = 68°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 9,
+    "title": "Crossing lines and algebra",
+    "kind": "cross",
+    "params": {
+      "theta": 75,
+      "labels": [
+        [
+          0,
+          "(3x - 9)°"
+        ],
+        [
+          2,
+          "75°"
+        ]
+      ],
+      "rot": 85
+    },
+    "answer": 28,
+    "steps": [
+      "Vertically opposite angles are equal.",
+      "3x - 9 = 75",
+      "3x = 84, so x = 28",
+      "The labelled angle is 75°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 10,
+    "title": "Angles in a triangle",
+    "kind": "triangle",
+    "params": {
+      "A": 47,
+      "B": 68,
+      "labels": [
+        "47°",
+        "68°",
+        "x°"
+      ],
+      "rot": 0
+    },
+    "answer": 65,
+    "steps": [
+      "Interior angles of a triangle sum to 180°.",
+      "47 + 68 + x = 180",
+      "x = 65°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 11,
+    "title": "A rotated triangle",
+    "kind": "triangle",
+    "params": {
+      "A": 38,
+      "B": 79,
+      "labels": [
+        "38°",
+        "x°",
+        "63°"
+      ],
+      "rot": 110
+    },
+    "answer": 79,
+    "steps": [
+      "Triangle angles still sum to 180° when turned.",
+      "38 + x + 63 = 180",
+      "x = 79°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 12,
+    "title": "A right-angled triangle",
+    "kind": "triangle",
+    "params": {
+      "A": 90,
+      "B": 34,
+      "labels": [
+        null,
+        "34°",
+        "x°"
+      ],
+      "rot": -30
+    },
+    "answer": 56,
+    "steps": [
+      "The square marks a right angle, 90°.",
+      "90 + 34 + x = 180",
+      "x = 56°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 13,
+    "title": "An isosceles triangle",
+    "kind": "triangle",
+    "params": {
+      "A": 72,
+      "B": 72,
+      "labels": [
+        "x°",
+        null,
+        "36°"
+      ],
+      "ticks": true,
+      "rot": 175
+    },
+    "answer": 72,
+    "steps": [
+      "The ticked sides are equal, so the base angles are equal.",
+      "x + x + 36 = 180",
+      "2x = 144, so x = 72°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 14,
+    "title": "Triangle angles with algebra",
+    "kind": "triangle",
+    "params": {
+      "A": 40,
+      "B": 60,
+      "labels": [
+        "x°",
+        "(x + 20)°",
+        "80°"
+      ],
+      "rot": 12
+    },
+    "answer": 40,
+    "steps": [
+      "The three interior angles total 180°.",
+      "x + (x + 20) + 80 = 180",
+      "2x = 80, so x = 40°",
+      "The other unknown angle is 60°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 15,
+    "title": "An exterior triangle angle",
+    "kind": "triangle",
+    "params": {
+      "A": 42,
+      "B": 73,
+      "labels": [
+        "42°",
+        null,
+        "65°"
+      ],
+      "exterior": "B",
+      "rot": -5
+    },
+    "answer": 107,
+    "steps": [
+      "An exterior angle equals the two opposite interior angles.",
+      "x = 42 + 65 = 107°",
+      "Alternatively, interior B = 73°; x = 180 - 73."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 16,
+    "title": "A quadrilateral",
+    "kind": "quad",
+    "params": {
+      "angles": [
+        68,
+        68,
+        112,
+        112
+      ],
+      "labels": [
+        "x°",
+        "68°",
+        "112°",
+        "112°"
+      ],
+      "rot": -8
+    },
+    "answer": 68,
+    "steps": [
+      "Interior angles of a quadrilateral sum to 360°.",
+      "x + 68 + 112 + 112 = 360",
+      "x = 68°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 17,
+    "title": "A right angle in a quadrilateral",
+    "kind": "quad",
+    "params": {
+      "angles": [
+        75,
+        85,
+        110,
+        90
+      ],
+      "labels": [
+        "75°",
+        "x°",
+        "110°",
+        null
+      ],
+      "rot": 30
+    },
+    "answer": 85,
+    "steps": [
+      "The square marks 90°. Quadrilateral angles total 360°.",
+      "75 + x + 110 + 90 = 360",
+      "x = 85°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 18,
+    "title": "Algebra in a quadrilateral",
+    "kind": "quad",
+    "params": {
+      "angles": [
+        50,
+        75,
+        100,
+        135
+      ],
+      "labels": [
+        "2x°",
+        "3x°",
+        "4x°",
+        "135°"
+      ],
+      "rot": 165
+    },
+    "answer": 25,
+    "steps": [
+      "All four interior angles sum to 360°.",
+      "2x + 3x + 4x + 135 = 360",
+      "9x = 225, so x = 25",
+      "The three angles are 50°, 75° and 100°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 19,
+    "title": "Corresponding angles",
+    "kind": "parallel",
+    "params": {
+      "theta": 57,
+      "marks": [
+        [
+          1,
+          0,
+          "57°"
+        ],
+        [
+          0,
+          0,
+          "x°"
+        ]
+      ],
+      "rot": 0
+    },
+    "answer": 57,
+    "steps": [
+      "The marked lines are parallel.",
+      "Corresponding angles are equal.",
+      "x = 57°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 20,
+    "title": "Alternate interior angles",
+    "kind": "parallel",
+    "params": {
+      "theta": 64,
+      "marks": [
+        [
+          1,
+          2,
+          "x°"
+        ],
+        [
+          0,
+          0,
+          "64°"
+        ]
+      ],
+      "rot": 30
+    },
+    "answer": 64,
+    "steps": [
+      "The two labelled angles lie between the parallel lines,",
+      "on opposite sides of the transversal.",
+      "Alternate interior angles are equal: x = 64°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 21,
+    "title": "Co-interior angles",
+    "kind": "parallel",
+    "params": {
+      "theta": 72,
+      "marks": [
+        [
+          1,
+          3,
+          "108°"
+        ],
+        [
+          0,
+          0,
+          "x°"
+        ]
+      ],
+      "rot": -20
+    },
+    "answer": 72,
+    "steps": [
+      "Co-interior angles between parallel lines total 180°.",
+      "108 + x = 180",
+      "x = 72°"
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 22,
+    "title": "Alternate exterior angles",
+    "kind": "parallel",
+    "params": {
+      "theta": 68,
+      "marks": [
+        [
+          1,
+          0,
+          "68°"
+        ],
+        [
+          0,
+          2,
+          "x°"
+        ]
+      ],
+      "rot": 150
+    },
+    "answer": 68,
+    "steps": [
+      "Both angles are outside the parallel lines and on",
+      "opposite sides of the transversal.",
+      "Alternate exterior angles are equal: x = 68°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 23,
+    "title": "Parallel lines with algebra",
+    "kind": "parallel",
+    "params": {
+      "theta": 55,
+      "marks": [
+        [
+          1,
+          0,
+          "(2x + 15)°"
+        ],
+        [
+          0,
+          0,
+          "55°"
+        ]
+      ],
+      "rot": 5
+    },
+    "answer": 20,
+    "steps": [
+      "Corresponding angles are equal.",
+      "2x + 15 = 55",
+      "2x = 40, so x = 20",
+      "The labelled angle measures 55°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 24,
+    "title": "Three parallel lines",
+    "kind": "parallel",
+    "params": {
+      "theta": 63,
+      "three": true,
+      "marks": [
+        [
+          2,
+          0,
+          "x°"
+        ],
+        [
+          1,
+          0,
+          "63°"
+        ],
+        [
+          0,
+          1,
+          "y°"
+        ]
+      ],
+      "rot": -8
+    },
+    "answer": {
+      "x": 63,
+      "y": 117
+    },
+    "steps": [
+      "Corresponding angles give x = 63°.",
+      "The angle corresponding to y is adjacent to 63°.",
+      "y + 63 = 180, so y = 117°."
+    ],
+    "prompt": "Find x and y. Give reasons for both answers."
+  },
+  {
+    "id": 25,
+    "title": "A regular pentagon",
+    "kind": "polygon",
+    "params": {
+      "n": 5,
+      "mode": "interior",
+      "label": "x°",
+      "rot": 18
+    },
+    "answer": 108,
+    "steps": [
+      "Sum of interior angles = (5 - 2) × 180 = 540°.",
+      "All five angles are equal in a regular pentagon.",
+      "x = 540 ÷ 5 = 108°."
+    ],
+    "prompt": "This pentagon is regular. Find x."
+  },
+  {
+    "id": 26,
+    "title": "A regular hexagon",
+    "kind": "polygon",
+    "params": {
+      "n": 6,
+      "mode": "exterior",
+      "label": "x°",
+      "rot": 0
+    },
+    "answer": 60,
+    "steps": [
+      "One exterior angle at each vertex totals 360°.",
+      "The six exterior angles are equal.",
+      "x = 360 ÷ 6 = 60°."
+    ],
+    "prompt": "This hexagon is regular. Find exterior angle x."
+  },
+  {
+    "id": 27,
+    "title": "How many sides?",
+    "kind": "polygon",
+    "params": {
+      "n": 12,
+      "mode": "exterior",
+      "label": "30°",
+      "rot": 15
+    },
+    "answer": 12,
+    "steps": [
+      "The equal exterior angles total 360°.",
+      "Number of sides = 360 ÷ 30",
+      "The polygon has 12 sides."
+    ],
+    "prompt": "A regular polygon has exterior angle 30°. How many sides?"
+  },
+  {
+    "id": 28,
+    "title": "An algebraic exterior angle",
+    "kind": "polygon",
+    "params": {
+      "n": 9,
+      "mode": "exterior",
+      "label": "(2x + 10)°",
+      "rot": 10
+    },
+    "answer": 15,
+    "steps": [
+      "A regular nonagon has 9 sides.",
+      "Each exterior angle = 360 ÷ 9 = 40°.",
+      "2x + 10 = 40",
+      "2x = 30, so x = 15."
+    ],
+    "prompt": "This regular nonagon has 9 sides. Find x."
+  },
+  {
+    "id": 29,
+    "title": "Triangle and straight-line facts",
+    "kind": "triangle",
+    "params": {
+      "A": 50,
+      "B": 60,
+      "labels": [
+        "50°",
+        "60°",
+        null
+      ],
+      "exterior": "C",
+      "rot": 15
+    },
+    "answer": 110,
+    "steps": [
+      "First find the third interior angle.",
+      "180 - 50 - 60 = 70°.",
+      "The adjacent exterior angle is on a straight line.",
+      "x = 180 - 70 = 110°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  },
+  {
+    "id": 30,
+    "title": "A triangle between parallel lines",
+    "kind": "triangle_parallel",
+    "params": {
+      "A": 50,
+      "B": 65,
+      "labels": [
+        "50°",
+        null,
+        "x°"
+      ],
+      "rot": 0
+    },
+    "answer": 65,
+    "steps": [
+      "The given 65° equals the bottom-right triangle angle",
+      "by alternate interior angles between parallel lines.",
+      "50 + 65 + x = 180",
+      "x = 65°."
+    ],
+    "prompt": "Find x. Give a reason for your answer."
+  }
+]
