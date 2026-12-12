@@ -1,0 +1,584 @@
+[
+  {
+    "page": 3,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "items": [
+      {
+        "id": "Q01",
+        "mode": "diagnostic",
+        "source": "B101",
+        "answer": "x = 107°"
+      },
+      {
+        "id": "Q02",
+        "mode": "diagnostic",
+        "source": "B102",
+        "answer": "x = 135°"
+      },
+      {
+        "id": "Q03",
+        "mode": "diagnostic",
+        "source": "B103",
+        "answer": "x = 55°"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "Look for structure",
+    "items": [
+      {
+        "id": "Q04",
+        "mode": "diagnostic",
+        "source": "B104",
+        "answer": "x = 66°"
+      },
+      {
+        "id": "Q05",
+        "mode": "diagnostic",
+        "source": "B105",
+        "answer": "x = 61°"
+      },
+      {
+        "id": "Q06",
+        "mode": "diagnostic",
+        "source": "B106",
+        "answer": "x = 120°"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "section": "01 · CORE FACTS",
+    "title": "A straight line gives a total",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "source": "B1",
+        "answer": "x = 132°"
+      },
+      {
+        "id": "Q07",
+        "mode": "guided",
+        "source": "B3",
+        "answer": "x = 80°"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "section": "01 · CORE FACTS",
+    "title": "Recognise the fact when it turns",
+    "items": [
+      {
+        "id": "Q08",
+        "mode": "independent",
+        "source": "B2",
+        "answer": "x = 63°"
+      },
+      {
+        "id": "Q09",
+        "mode": "independent",
+        "source": "B8",
+        "answer": "x = 68°"
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "section": "01 · CORE FACTS",
+    "title": "A full turn around a point",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "source": "B5",
+        "answer": "x = 145°"
+      },
+      {
+        "id": "Q10",
+        "mode": "guided",
+        "source": "B7",
+        "answer": "x = 80°"
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "section": "01 · CORE FACTS",
+    "title": "Use the markings, not appearance",
+    "items": [
+      {
+        "id": "Q11",
+        "mode": "independent",
+        "source": "B6",
+        "answer": "x = 90°"
+      },
+      {
+        "id": "Q12",
+        "mode": "independent",
+        "source": "B9",
+        "answer": "x = 28"
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Build a triangle argument",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "source": "B10",
+        "answer": "x = 65°"
+      },
+      {
+        "id": "Q13",
+        "mode": "guided",
+        "source": "B12",
+        "answer": "x = 56°"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Equal sides and exterior angles",
+    "items": [
+      {
+        "id": "Q14",
+        "mode": "independent",
+        "source": "B13",
+        "answer": "x = 72°"
+      },
+      {
+        "id": "Q15",
+        "mode": "independent",
+        "source": "B15",
+        "answer": "x = 107°"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Four angles, one total",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "source": "B17",
+        "answer": "x = 85°"
+      },
+      {
+        "id": "Q16",
+        "mode": "guided",
+        "source": "B16",
+        "answer": "x = 68°"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Connect two steps",
+    "items": [
+      {
+        "id": "Q17",
+        "mode": "independent",
+        "source": "B14",
+        "answer": "x = 40"
+      },
+      {
+        "id": "Q18",
+        "mode": "independent",
+        "source": "B29",
+        "answer": "x = 110°"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "section": "03 · PARALLEL LINES",
+    "title": "Match positions across parallel lines",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "source": "B19",
+        "answer": "x = 57°"
+      },
+      {
+        "id": "Q19",
+        "mode": "guided",
+        "source": "B20",
+        "answer": "x = 64°"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "section": "03 · PARALLEL LINES",
+    "title": "Equal or supplementary?",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "source": "B21",
+        "answer": "x = 72°"
+      },
+      {
+        "id": "Q20",
+        "mode": "guided",
+        "source": "B24",
+        "answer": "x = 63°; y = 117°"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "section": "03 · PARALLEL LINES",
+    "title": "Transfer an angle, then calculate",
+    "items": [
+      {
+        "id": "Q21",
+        "mode": "independent",
+        "source": "B23",
+        "answer": "x = 20"
+      },
+      {
+        "id": "Q22",
+        "mode": "independent",
+        "source": 14,
+        "answer": "x = 85°"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "section": "03 · PARALLEL LINES",
+    "title": "Choose an extra connection",
+    "items": [
+      {
+        "id": "Q23",
+        "mode": "independent",
+        "source": 13,
+        "answer": "x = 80°"
+      },
+      {
+        "id": "Q24",
+        "mode": "independent",
+        "source": 15,
+        "answer": "x = 82°"
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "section": "04 · POLYGONS",
+    "title": "Interior and exterior have different totals",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "source": "B25",
+        "answer": "x = 108°"
+      },
+      {
+        "id": "Q25",
+        "mode": "guided",
+        "source": "B26",
+        "answer": "x = 60°"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "section": "04 · POLYGONS",
+    "title": "Work backwards from an angle",
+    "items": [
+      {
+        "id": "Q26",
+        "mode": "independent",
+        "source": "B27",
+        "answer": "12 sides"
+      },
+      {
+        "id": "Q27",
+        "mode": "independent",
+        "source": "B28",
+        "answer": "x = 15"
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "section": "04 · POLYGONS",
+    "title": "A diagonal creates a smaller problem",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "source": 17,
+        "answer": "x = 90°"
+      },
+      {
+        "id": "Q28",
+        "mode": "guided",
+        "source": 18,
+        "answer": "x = 112.5°"
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "section": "04 · POLYGONS",
+    "title": "Follow the diagonals",
+    "items": [
+      {
+        "id": "Q29",
+        "mode": "independent",
+        "source": 19,
+        "answer": "x = 72°"
+      },
+      {
+        "id": "Q30",
+        "mode": "independent",
+        "source": 20,
+        "answer": "x = 18°"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Find x, then interpret it",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "source": "B4",
+        "answer": "x = 30"
+      },
+      {
+        "id": "Q31",
+        "mode": "guided",
+        "source": 27,
+        "answer": "x = 20; y = 65°"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Build the equation yourself",
+    "items": [
+      {
+        "id": "Q32",
+        "mode": "independent",
+        "source": 29,
+        "answer": "x = 15; y = 35°"
+      },
+      {
+        "id": "Q33",
+        "mode": "independent",
+        "source": "B107",
+        "answer": "x = 35"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "section": "05 · ALGEBRAIC ANGLES",
+    "title": "Spot the error",
+    "items": [
+      {
+        "id": "Q34",
+        "mode": "error",
+        "source": "B18",
+        "answer": "x = 25"
+      },
+      {
+        "id": "Q35",
+        "mode": "error",
+        "source": "B108",
+        "answer": "x = 58°"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "One result unlocks the next",
+    "items": [
+      {
+        "id": "E10",
+        "mode": "worked",
+        "source": 3,
+        "answer": "x = 30°"
+      },
+      {
+        "id": "Q36",
+        "mode": "guided",
+        "source": 4,
+        "answer": "x = 16°"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Decide which triangle to use",
+    "items": [
+      {
+        "id": "Q37",
+        "mode": "independent",
+        "source": 1,
+        "answer": "x = 23°"
+      },
+      {
+        "id": "Q38",
+        "mode": "independent",
+        "source": 12,
+        "answer": "x = 125°"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "section": "06 · CONNECTED CHALLENGES",
+    "title": "Combine relationships",
+    "items": [
+      {
+        "id": "Q39",
+        "mode": "independent",
+        "source": 7,
+        "answer": "x = 59°"
+      },
+      {
+        "id": "Q40",
+        "mode": "independent",
+        "source": 10,
+        "answer": "x = 86°"
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "section": "07 · MIXED REVIEW",
+    "title": "Plan your own route",
+    "items": [
+      {
+        "id": "Q41",
+        "mode": "review",
+        "source": 2,
+        "answer": "x = 36°"
+      },
+      {
+        "id": "Q42",
+        "mode": "review",
+        "source": 16,
+        "answer": "x = 192°"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "section": "07 · MIXED REVIEW",
+    "title": "Finish with a complete explanation",
+    "items": [
+      {
+        "id": "Q43",
+        "mode": "review",
+        "source": 9,
+        "answer": "x = 55°"
+      },
+      {
+        "id": "Q44",
+        "mode": "review",
+        "source": 8,
+        "answer": "x = 124°"
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "section": "EXTENSION · CIRCLE THEOREMS",
+    "title": "A circle fact starts the triangle work",
+    "items": [
+      {
+        "id": "E11",
+        "mode": "worked",
+        "source": 21,
+        "answer": "x = 58°"
+      },
+      {
+        "id": "Q45",
+        "mode": "guided",
+        "source": 22,
+        "answer": "x = 104°"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "section": "EXTENSION · CIRCLE THEOREMS",
+    "title": "Transfer angles around the circle",
+    "items": [
+      {
+        "id": "Q46",
+        "mode": "independent",
+        "source": 23,
+        "answer": "x = 125°"
+      },
+      {
+        "id": "Q47",
+        "mode": "independent",
+        "source": 24,
+        "answer": "x = 109°"
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "section": "EXTENSION · CIRCLE THEOREMS",
+    "title": "A bisector inside a cyclic shape",
+    "items": [
+      {
+        "id": "E12",
+        "mode": "worked",
+        "source": 25,
+        "answer": "x = 66°"
+      },
+      {
+        "id": "Q48",
+        "mode": "guided",
+        "source": 26,
+        "answer": "x = 59°"
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "section": "EXTENSION · CIRCLE THEOREMS",
+    "title": "Bring the ideas together",
+    "items": [
+      {
+        "id": "Q49",
+        "mode": "review",
+        "source": 28,
+        "answer": "x = 22; y = 82°"
+      },
+      {
+        "id": "Q50",
+        "mode": "review",
+        "source": 30,
+        "answer": "x = 61°"
+      }
+    ]
+  }
+]

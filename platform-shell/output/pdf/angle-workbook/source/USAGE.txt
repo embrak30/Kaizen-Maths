@@ -1,0 +1,23 @@
+ANGLES: FROM FACTS TO REASONING — FIRST EDITION
+
+Student workbook: 32 A4 pages, 50 pupil tasks and 12 fully worked examples.
+Teacher solutions: 32 A4 pages with matching page numbers and all answers.
+The complete ZIP contains both PDFs.
+
+Sequence: starting check -> core facts -> triangles/quadrilaterals -> parallel
+lines -> polygons/diagonals -> algebra/errors -> connected challenges -> mixed
+review -> optional circle-theorem extension (pages 29-32).
+
+Print at actual size (100%). For a stapled booklet, use the printer's booklet
+setting. No cutting or lamination is required for this workbook.
+
+Close angle labels and named-angle references are retained. The teacher
+edition supplies all workings, including the guided and error-spotting tasks.
+The existing reusable card packs and their site files are unchanged.
+
+Source: scripts/workbooks/build-angle-workbook.py
+Data: scripts/workbooks/angle-workbook-foundations.json
+Shared diagram renderer: scripts/reusable-practice-cards/build-challenge.py
+Requirements: reportlab, pillow, pypdf; macOS Arial and Georgia.
+Run the Python source from the project checkout to reproduce the two editions.
+This first edition is for review; no website navigation has been changed.

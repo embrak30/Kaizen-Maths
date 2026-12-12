@@ -1,0 +1,15 @@
+{
+  "pages_per_edition": 32,
+  "pupil_tasks": 50,
+  "worked_examples": 12,
+  "existing_pack_files_unchanged": true,
+  "geometry_checks": "passed",
+  "pupil_task_ids_unique_and_complete": true,
+  "teacher_key_matches_all_50_tasks": true,
+  "A4": true,
+  "all_64_pages_rendered_and_visually_reviewed": true,
+  "literal_unknown_angles_match_constructed_geometry": true,
+  "circle_extension_pages": "29-32",
+  "main_workbook_pages": "1-28",
+  "original_card_pack_files_unchanged": true
+}
