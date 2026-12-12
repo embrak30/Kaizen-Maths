@@ -20,6 +20,12 @@ for(const route of ['further-maths','primary-topic-packs','ap-calculus','alevel-
 go('#/reusable-practice-cards');assert.equal(doc.querySelector('h1').textContent,'Reusable Practice Cards');assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));assert.equal(doc.title,'Reusable Practice Cards | Kaizen Maths');
 for(const link of doc.querySelectorAll('.reusable-card-downloads a')){const asset=path.join(root,link.getAttribute('href'));assert(fs.statSync(asset).size>1000);assert(link.hasAttribute('download'));}
 assert.equal(doc.querySelectorAll('.reusable-card-downloads a').length,3);assert(fs.existsSync(path.join(root,doc.querySelector('.reusable-card-preview img').getAttribute('src'))));
+assert(doc.querySelector('#app a[href="#/reusable-practice-cards/angles-challenge"]'));
+go('#/reusable-practice-cards/angles-challenge');assert.equal(doc.querySelector('h1').textContent,'Angle Challenge Cards');assert.equal(doc.title,'Angle Challenge Cards | Kaizen Maths');assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));
+assert.equal(doc.querySelectorAll('.reusable-card-downloads a').length,3);
+for(const link of doc.querySelectorAll('.reusable-card-downloads a')){assert(fs.statSync(path.join(root,link.getAttribute('href'))).size>1000);assert(link.hasAttribute('download'));}
+assert(fs.existsSync(path.join(root,doc.querySelector('.reusable-card-preview img').getAttribute('src'))));assert(doc.querySelector('#app a[href="#/reusable-practice-cards"]'));
+
 go('#/collections/geometry');assert(doc.querySelector('.sidebar [href="#/teaching-tools"]').classList.contains('active'));assert(!doc.querySelector('.resource-choice-grid'));
 go('#/worksheet-generator');assert(doc.querySelector('.sidebar .resource-nav [href="#/worksheet-generator"]').classList.contains('active'));
 for(const file of ['pricing/index.html','our-story/index.html','guides/make-a-worksheet/index.html']){const staticDoc=new JSDOM(fs.readFileSync(root+'/'+file,'utf8')).window.document;assert.equal(staticDoc.querySelectorAll('.resource-nav').length,2);assert.equal(staticDoc.querySelectorAll('.resource-nav a[href="#/collections/visual-proofs"]').length,2);}

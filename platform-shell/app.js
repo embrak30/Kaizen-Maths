@@ -31122,7 +31122,7 @@ function updateRouteSeo(parts) {
       description: "Browse mathematics question generators, interactive diagrams and conceptual explainers by topic."
     },
     "reusable-practice-cards": {
-      title: routeTitle("Reusable Practice Cards"),
+      title: routeTitle(parts[1] === "angles-challenge" ? "Angle Challenge Cards" : "Reusable Practice Cards"),
       description: "Print, cut and laminate reusable maths practice cards. Download 30 angle problems, two per A4 page, with separate worked teacher solutions."
     },
     "ready-made-resources": {
@@ -31453,7 +31453,7 @@ function renderRoute() {
   } else if (parts[0] === "teaching-tools") {
     renderToolLibrary();
   } else if (parts[0] === "reusable-practice-cards") {
-    renderReusablePracticeCards();
+    renderReusablePracticeCards(parts[1] || "");
   } else if (parts[0] === "ready-made-resources") {
     renderReadyMadeResources();
   } else if (parts[0] === "tools") {
@@ -31619,10 +31619,36 @@ function renderReadyMadeResources() {
     ])}</section>`;
 }
 
-function renderReusablePracticeCards() {
+function renderReusablePracticeCards(pack = "") {
+  if (pack === "angles-challenge") {
+    app.innerHTML = pageHeader("Angle Challenge Cards", "30 original exam-style angle chases. Connect several facts, show your reasoning, and justify every step.") +
+      `<section class="reusable-cards-page" aria-label="Angle challenge pack">
+        <a class="resource-choice-secondary" href="#/reusable-practice-cards">← All reusable practice cards</a>
+        <article class="reusable-card-pack" aria-labelledby="angles-challenge-title">
+          <a class="reusable-card-preview" href="assets/reusable-practice-cards/angles-challenge-student.pdf" target="_blank" rel="noopener" aria-label="Preview Angle Challenge student PDF">
+            <img src="assets/reusable-practice-cards/angles-challenge-preview.jpg" alt="Two challenge cards using crossing pentagon diagonals and radii in a regular decagon" width="595" height="842">
+          </a>
+          <div class="reusable-card-details">
+            <p class="reusable-card-meta">CHALLENGE SET · 30 CARDS · 15 A4 SHEETS</p>
+            <h2 id="angles-challenge-title">Multi-step angle problems</h2>
+            <p>Nested isosceles triangles, altitudes and bisectors, crossing transversals, polygon diagonals, cyclic quadrilaterals, tangents and algebra. Each problem links several deductions, with clear vector diagrams and space for reasoning.</p>
+            <nav class="reusable-card-downloads" aria-label="Download the Angle Challenge pack">
+              <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-challenge-student.pdf" download>Challenge Cards PDF ↓</a>
+              <a class="resource-choice-action" href="assets/reusable-practice-cards/angles-challenge-teacher.pdf" download>Worked Solutions PDF ↓</a>
+              <a class="resource-choice-secondary" href="assets/reusable-practice-cards/angles-challenge-complete.zip" download>Download both packs (ZIP) ↓</a>
+            </nav>
+            <p><strong>Teacher pack:</strong> a quick answer key, numbered worked steps and suggested marks. Circle-theorem combinations begin at C21. These are original exam-style questions, not official examination papers.</p>
+            <p><strong>Print and reuse:</strong> two cards per A4 page. Print the student pack single-sided at 100%, cut on the centre line, then laminate each card separately, leaving a sealed border.</p>
+            <p><a class="resource-choice-secondary" href="#/reusable-practice-cards">Looking for the original angle-facts cards? Find them here →</a></p>
+          </div>
+        </article>
+      </section>`;
+    return;
+  }
   app.innerHTML = pageHeader("Reusable Practice Cards", "Print. Cut. Laminate. Reuse. Ready-made problems for independent practice, pairs or classroom stations.") +
     `<section class="reusable-cards-page" aria-label="Reusable practice card packs">
       <a class="resource-choice-secondary" href="#/ready-made-resources">← All ready-made resources</a>
+      <p><a class="resource-choice-action" href="#/reusable-practice-cards/angles-challenge">Try the separate Angle Challenge set: 30 multi-step exam-style problems →</a></p>
       <article class="reusable-card-pack" aria-labelledby="angles-pack-title">
         <a class="reusable-card-preview" href="assets/reusable-practice-cards/angles-student-cards.pdf" target="_blank" rel="noopener" aria-label="Preview Angles student cards PDF">
           <img src="assets/reusable-practice-cards/angles-preview.jpg" alt="The first A4 sheet of the Angles pack, showing two numbered cards with diagrams and working space" width="595" height="842">

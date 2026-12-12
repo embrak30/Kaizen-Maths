@@ -1,0 +1,2951 @@
+[
+  {
+    "id": 1,
+    "title": "Two isosceles triangles",
+    "points": {
+      "A": [
+        -150,
+        0
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "B": [
+        150,
+        0
+      ],
+      "C": [
+        -104.1987555688496,
+        107.90097005079767
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "O"
+      ],
+      [
+        "O",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "O",
+        "C"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "prompt": "A, O and B lie on a straight line. OA = OB = OC. Find angle OCB, marked x. Give reasons.",
+    "answer": {
+      "x": 23
+    },
+    "steps": [
+      "OA = OC, so angle ACO = angle CAO = 67° (isosceles triangle).",
+      "Angle AOC = 180 - 67 - 67 = 46° (triangle sum).",
+      "Angle COB = 180 - 46 = 134° (straight line AOB).",
+      "OC = OB, so x = (180 - 134) ÷ 2 = 23°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "A",
+        "b": "O",
+        "label": "67°",
+        "value": 67.0,
+        "reflex": false
+      },
+      {
+        "a": "O",
+        "o": "C",
+        "b": "B",
+        "label": "x°",
+        "value": 23.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "OA",
+        "OB",
+        "OC"
+      ]
+    ],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "O",
+        "B"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 2,
+    "title": "An exterior angle and a split",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        100.00000000000003,
+        173.20508075688772
+      ],
+      "E": [
+        -65,
+        0
+      ],
+      "D": [
+        81.79541244291737,
+        -2.842170943040401e-14
+      ]
+    },
+    "edges": [
+      [
+        "E",
+        "A"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "prompt": "E, A and B are collinear; D lies on AB. AC = BC and angle ACD = 24°. Find angle DCB, marked x.",
+    "answer": {
+      "x": 36
+    },
+    "steps": [
+      "Angle CAB = 180 - 120 = 60° (straight line EAB).",
+      "AC = BC, so angle ABC = 60° (equal base angles).",
+      "Angle ACB = 180 - 60 - 60 = 60° (triangle sum).",
+      "x = 60 - 24 = 36° (the apex angle is split by CD)."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "E",
+        "o": "A",
+        "b": "C",
+        "label": "120°",
+        "value": 120.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "C",
+        "b": "B",
+        "label": "x°",
+        "value": 36.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AC",
+        "BC"
+      ]
+    ],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "E",
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "D",
+        "B"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 3,
+    "title": "Nested equal-side triangles",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        165.27036446661396,
+        196.9615506024416
+      ],
+      "D": [
+        100.00000000000001,
+        119.175359259421
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "D lies on AC. AB = BC and AD = BD. Find angle DBC, marked x.",
+    "answer": {
+      "x": 30
+    },
+    "steps": [
+      "AB = BC, so angle BCA = angle BAC = 50°.",
+      "Angle ABC = 180 - 50 - 50 = 80° (triangle sum).",
+      "AD = BD, so angle ABD = angle BAD = 50°.",
+      "x = 80 - 50 = 30° (angle ABC is split by BD)."
+    ],
+    "marks": 4,
+    "rotate": -9,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "50°",
+        "value": 50.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "B",
+        "b": "C",
+        "label": "x°",
+        "value": 30.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AB",
+        "BC"
+      ],
+      [
+        "AD",
+        "BD"
+      ]
+    ],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "D",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 4,
+    "title": "An altitude meets a bisector",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        61.02969721993865,
+        125.12942266046149
+      ],
+      "H": [
+        89.54715367323378,
+        99.45218953682723
+      ],
+      "D": [
+        118.06461012652987,
+        73.77495641319214
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "A",
+        "H"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "prompt": "H and D lie on BC. AH is perpendicular to BC. AD bisects angle BAC. Find angle HAD, marked x.",
+    "answer": {
+      "x": 16
+    },
+    "steps": [
+      "Angle BAH = 180 - 90 - 42 = 48° (right triangle ABH).",
+      "AD bisects the 64° angle BAC, so angle BAD = 32°.",
+      "x = angle BAH - angle BAD = 48 - 32 = 16°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "H",
+        "o": "A",
+        "b": "D",
+        "label": "x°",
+        "value": 16.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "64°",
+        "value": 64.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "B",
+        "b": "C",
+        "label": "42°",
+        "value": 42.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "H",
+        "b": "B",
+        "label": null,
+        "value": 90.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "B",
+        "H",
+        "C"
+      ],
+      [
+        "B",
+        "D",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 5,
+    "title": "Two internal angle bisectors",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        124.00757413226205,
+        170.68178303713427
+      ],
+      "I": [
+        112.0699072811121,
+        57.10246988220761
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "B",
+        "I"
+      ],
+      [
+        "C",
+        "I"
+      ]
+    ],
+    "prompt": "BI and CI bisect angles ABC and ACB. Find angle BIC, marked x. Do not measure the diagram.",
+    "answer": {
+      "x": 117
+    },
+    "steps": [
+      "Angles ABC + ACB = 180 - 54 = 126°.",
+      "Bisecting both gives angle IBC + ICB = 126 ÷ 2 = 63°.",
+      "In triangle BIC, x = 180 - 63 = 117°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "54°",
+        "value": 54.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "I",
+        "b": "C",
+        "label": "x°",
+        "value": 117.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 6,
+    "title": "Two exterior angle bisectors",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        128.9822267230503,
+        133.56500571192666
+      ],
+      "J": [
+        268.47446663204664,
+        113.96064988060967
+      ],
+      "E": [
+        260,
+        0
+      ],
+      "F": [
+        174.1260060761179,
+        180.31275771110097
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "B",
+        "E"
+      ],
+      [
+        "C",
+        "F"
+      ],
+      [
+        "B",
+        "J"
+      ],
+      [
+        "C",
+        "J"
+      ]
+    ],
+    "prompt": "AB is extended to E and AC to F. BJ bisects angle CBE; CJ bisects angle BCF. Find angle BJC, marked x.",
+    "answer": {
+      "x": 67
+    },
+    "steps": [
+      "Angles ABC + ACB = 180 - 46 = 134°.",
+      "Their adjacent exterior angles sum to 360 - 134 = 226°.",
+      "BJ and CJ halve those exterior angles, so angles JBC + BCJ = 113°.",
+      "In triangle BJC, x = 180 - 113 = 67°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "46°",
+        "value": 46.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "J",
+        "b": "C",
+        "label": "x°",
+        "value": 67.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "A",
+        "C",
+        "F"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 7,
+    "title": "The crossing-triangle chase",
+    "points": {
+      "O": [
+        0,
+        0
+      ],
+      "A": [
+        -131.19295607090936,
+        72.72144303695057
+      ],
+      "B": [
+        -99.33314902391555,
+        -55.06126361326316
+      ],
+      "C": [
+        139.93915314230333,
+        77.56953923941393
+      ],
+      "D": [
+        145.46366658767266,
+        -80.63182704705464
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "prompt": "A, O, D are collinear, as are B, O, C. Find angle CDO, marked x. State the fact used at O.",
+    "answer": {
+      "x": 59
+    },
+    "steps": [
+      "In triangle AOB, angle AOB = 180 - 47 - 75 = 58°.",
+      "Angle COD = 58° because vertically opposite angles are equal.",
+      "In triangle COD, x = 180 - 58 - 63 = 59°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "O",
+        "o": "A",
+        "b": "B",
+        "label": "47°",
+        "value": 47.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "B",
+        "b": "O",
+        "label": "75°",
+        "value": 75.0,
+        "reflex": false
+      },
+      {
+        "a": "O",
+        "o": "C",
+        "b": "D",
+        "label": "63°",
+        "value": 63.0,
+        "reflex": false
+      },
+      {
+        "a": "C",
+        "o": "D",
+        "b": "O",
+        "label": "x°",
+        "value": 59.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "O",
+        "D"
+      ],
+      [
+        "B",
+        "O",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 8,
+    "title": "Diagonals inside a rectangle",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        200,
+        106.34188633229576
+      ],
+      "D": [
+        0,
+        106.34188633229576
+      ],
+      "O": [
+        100,
+        53.17094316614788
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "ABCD is a rectangle. Its diagonals meet at O. Find angle AOB, marked x. Justify any equal lengths used.",
+    "answer": {
+      "x": 124
+    },
+    "steps": [
+      "A rectangle has equal diagonals, and they bisect each other.",
+      "Therefore OA = OB, so triangle AOB is isosceles.",
+      "Angle OBA = angle OAB = 28°.",
+      "x = 180 - 28 - 28 = 124° (triangle sum)."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "O",
+        "o": "A",
+        "b": "B",
+        "label": "28°",
+        "value": 28.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "O",
+        "b": "B",
+        "label": "x°",
+        "value": 124.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "D",
+        "b": "C",
+        "label": null,
+        "value": 90.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 9,
+    "title": "A rhombus with both diagonals",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        160,
+        0
+      ],
+      "D": [
+        54.723222932107014,
+        150.35081932574533
+      ],
+      "C": [
+        214.723222932107,
+        150.35081932574533
+      ],
+      "O": [
+        107.3616114660535,
+        75.17540966287267
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "ABCD is a rhombus. Find angle ABD, marked x. Explain how the diagonal properties are used.",
+    "answer": {
+      "x": 55
+    },
+    "steps": [
+      "AC bisects angle DAB in a rhombus.",
+      "Angle DAB = 2 × 35 = 70°.",
+      "Angle ABC = 180 - 70 = 110° (adjacent parallelogram angles).",
+      "BD bisects angle ABC, so x = 110 ÷ 2 = 55°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "35°",
+        "value": 35.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "B",
+        "b": "D",
+        "label": "x°",
+        "value": 55.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 10,
+    "title": "Two halves of a kite",
+    "points": {
+      "A": [
+        0,
+        127.99416321930786
+      ],
+      "B": [
+        -100,
+        0
+      ],
+      "C": [
+        0,
+        -67.45085168424266
+      ],
+      "D": [
+        100,
+        0
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "AB = AD and CB = CD. Find the whole angle ABC, marked x. The diagonal BD divides the kite.",
+    "answer": {
+      "x": 86
+    },
+    "steps": [
+      "In isosceles triangle ABD, angle ABD = (180 - 76) ÷ 2 = 52°.",
+      "In isosceles triangle CBD, angle DBC = (180 - 112) ÷ 2 = 34°.",
+      "The whole angle ABC is the sum: x = 52 + 34 = 86°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "B",
+        "b": "C",
+        "label": "x°",
+        "value": 86.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "A",
+        "b": "D",
+        "label": "76°",
+        "value": 76.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "C",
+        "b": "D",
+        "label": "112°",
+        "value": 112.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AB",
+        "AD"
+      ],
+      [
+        "CB",
+        "CD"
+      ]
+    ],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 11,
+    "title": "A diagonal inside a trapezium",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        280,
+        0
+      ],
+      "D": [
+        46.35254915624212,
+        142.65847744427302
+      ],
+      "C": [
+        196.3525491562421,
+        142.65847744427302
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "prompt": "AB is parallel to DC and AD = DC. Find angle BAC, marked x. Give a reason at each stage.",
+    "answer": {
+      "x": 36
+    },
+    "steps": [
+      "Angle ADC = 180 - 72 = 108° (co-interior angles on AD).",
+      "AD = DC, so triangle ADC has equal base angles at A and C.",
+      "Angle DAC = (180 - 108) ÷ 2 = 36°.",
+      "x = angle DAB - angle DAC = 72 - 36 = 36°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "x°",
+        "value": 36.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "A",
+        "b": "B",
+        "label": "72°",
+        "value": 72.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AD",
+        "DC"
+      ]
+    ],
+    "parallels": [
+      [
+        "AB",
+        "DC"
+      ]
+    ],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 12,
+    "title": "A bisector in a parallelogram",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "D": [
+        34.20201433256688,
+        93.96926207859083
+      ],
+      "C": [
+        258.17842568374186,
+        93.96926207859083
+      ],
+      "B": [
+        223.976411351175,
+        0.0
+      ],
+      "E": [
+        158.1784256837434,
+        93.96926207859083
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "E"
+      ]
+    ],
+    "prompt": "ABCD is a parallelogram. BE bisects angle ABC and E lies on DC. Find angle DEB, marked x.",
+    "answer": {
+      "x": 125
+    },
+    "steps": [
+      "Angle DAB = 50 + 20 = 70°.",
+      "Angle ABC = 180 - 70 = 110° (co-interior angles).",
+      "BE bisects ABC, so angle ABE = 110 ÷ 2 = 55°.",
+      "DE is parallel to AB. The co-interior angles DEB and ABE sum to 180°.",
+      "x = 180 - 55 = 125°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "D",
+        "o": "A",
+        "b": "C",
+        "label": "50°",
+        "value": 50.0,
+        "reflex": false
+      },
+      {
+        "a": "C",
+        "o": "A",
+        "b": "B",
+        "label": "20°",
+        "value": 20.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "E",
+        "b": "B",
+        "label": "x°",
+        "value": 125.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [
+      [
+        "AB",
+        "DC"
+      ],
+      [
+        "AD",
+        "BC"
+      ]
+    ],
+    "circles": [],
+    "collinear": [
+      [
+        "D",
+        "E",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 13,
+    "title": "A zigzag between parallel lines",
+    "points": {
+      "M": [
+        0,
+        0
+      ],
+      "A": [
+        -131.0643270862387,
+        91.77222981616735
+      ],
+      "B": [
+        -91.77222981616735,
+        -91.77222981616735
+      ],
+      "P": [
+        118.9356729137613,
+        91.77222981616735
+      ],
+      "Q": [
+        158.22777018383266,
+        -91.77222981616735
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "P"
+      ],
+      [
+        "B",
+        "Q"
+      ],
+      [
+        "A",
+        "M"
+      ],
+      [
+        "M",
+        "B"
+      ]
+    ],
+    "prompt": "AP is parallel to BQ. Find angle AMB, marked x. You may add a useful construction line.",
+    "answer": {
+      "x": 80
+    },
+    "steps": [
+      "Draw a line through M parallel to AP and BQ.",
+      "The upper part of angle AMB equals 35° (alternate interior angles).",
+      "The lower part equals 45° (alternate interior angles).",
+      "x = 35 + 45 = 80°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "P",
+        "o": "A",
+        "b": "M",
+        "label": "35°",
+        "value": 35.0,
+        "reflex": false
+      },
+      {
+        "a": "M",
+        "o": "B",
+        "b": "Q",
+        "label": "45°",
+        "value": 45.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "M",
+        "b": "B",
+        "label": "x°",
+        "value": 80.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [
+      [
+        "AP",
+        "BQ"
+      ]
+    ],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 14,
+    "title": "Two transversals between parallels",
+    "points": {
+      "A": [
+        -132.704482162041,
+        100
+      ],
+      "B": [
+        62.48693519093275,
+        100
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "D": [
+        132.704482162041,
+        -100
+      ],
+      "E": [
+        -62.48693519093275,
+        -100
+      ],
+      "P": [
+        -187.704482162041,
+        100
+      ],
+      "Q": [
+        197.51306480906726,
+        -100
+      ]
+    },
+    "edges": [
+      [
+        "P",
+        "B"
+      ],
+      [
+        "E",
+        "Q"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B",
+        "E"
+      ]
+    ],
+    "prompt": "PB is parallel to EQ. A, O, D and B, O, E are straight lines. Find angle AOB, marked x.",
+    "answer": {
+      "x": 85
+    },
+    "steps": [
+      "Angle OAB = 180 - 143 = 37° (straight line PAB).",
+      "Angle ABO = 58° (alternate interior angles between PB and EQ).",
+      "In triangle AOB, x = 180 - 37 - 58 = 85°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "P",
+        "o": "A",
+        "b": "O",
+        "label": "143°",
+        "value": 143.0,
+        "reflex": false
+      },
+      {
+        "a": "O",
+        "o": "E",
+        "b": "Q",
+        "label": "58°",
+        "value": 58.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "O",
+        "b": "B",
+        "label": "x°",
+        "value": 85.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [
+      [
+        "PB",
+        "EQ"
+      ]
+    ],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "O",
+        "D"
+      ],
+      [
+        "B",
+        "O",
+        "E"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 15,
+    "title": "A triangle cut by a parallel",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        131.8278603159331,
+        168.73196670129659
+      ],
+      "D": [
+        59.32253714216989,
+        75.92938501558345
+      ],
+      "E": [
+        169.3225371421699,
+        75.92938501558345
+      ],
+      "F": [
+        118.78530802328602,
+        75.92938501558345
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "C",
+        "F"
+      ]
+    ],
+    "prompt": "D lies on AC and E on BC, with DE parallel to AB. CF bisects angle ACB and meets DE at F. Find angle CFE, marked x.",
+    "answer": {
+      "x": 82
+    },
+    "steps": [
+      "Angle ACB = 180 - 52 - 68 = 60°.",
+      "CF bisects ACB, so angle FCE = 30°.",
+      "Angle CEF = angle CBA = 68° (corresponding angles, DE parallel AB).",
+      "In triangle CEF, angle CFE = 180 - 30 - 68 = 82°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "F",
+        "b": "E",
+        "label": "x°",
+        "value": 82.0,
+        "reflex": false
+      },
+      {
+        "a": "C",
+        "o": "A",
+        "b": "B",
+        "label": "52°",
+        "value": 52.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "B",
+        "b": "C",
+        "label": "68°",
+        "value": 68.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [
+      [
+        "AB",
+        "DE"
+      ]
+    ],
+    "circles": [],
+    "collinear": [
+      [
+        "A",
+        "D",
+        "C"
+      ],
+      [
+        "B",
+        "E",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 16,
+    "title": "A polygon and an attached triangle",
+    "points": {
+      "A": [
+        6.123233995736766e-15,
+        100.0
+      ],
+      "B": [
+        -95.10565162951535,
+        30.901699437494752
+      ],
+      "C": [
+        -58.77852522924732,
+        -80.90169943749473
+      ],
+      "D": [
+        58.77852522924729,
+        -80.90169943749476
+      ],
+      "E": [
+        95.10565162951536,
+        30.901699437494717
+      ],
+      "T": [
+        -107.39370946021978,
+        147.81476007338057
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "A"
+      ],
+      [
+        "A",
+        "T"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "prompt": "ABCDE is a regular pentagon. ABT is equilateral and lies outside it. Find the reflex angle CBT, marked x.",
+    "answer": {
+      "x": 192
+    },
+    "steps": [
+      "Each pentagon interior angle = (5 - 2) × 180 ÷ 5 = 108°.",
+      "Angle ABT = 60° because ABT is equilateral.",
+      "The remaining reflex angle at B completes a full turn.",
+      "x = 360 - 108 - 60 = 192°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "B",
+        "b": "T",
+        "label": "x°",
+        "value": 192.0,
+        "reflex": true
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 17,
+    "title": "A diagonal in a regular hexagon",
+    "points": {
+      "A": [
+        86.60254037844388,
+        49.99999999999999
+      ],
+      "B": [
+        6.123233995736766e-15,
+        100.0
+      ],
+      "C": [
+        -86.60254037844388,
+        49.99999999999999
+      ],
+      "D": [
+        -86.60254037844386,
+        -50.000000000000014
+      ],
+      "E": [
+        -1.8369701987210297e-14,
+        -100.0
+      ],
+      "F": [
+        86.60254037844383,
+        -50.00000000000004
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "prompt": "ABCDEF is a regular hexagon. Find angle CAF, marked x. Justify the angles in triangle ABC.",
+    "answer": {
+      "x": 90
+    },
+    "steps": [
+      "Each hexagon interior angle = (6 - 2) × 180 ÷ 6 = 120°.",
+      "AB = BC, so triangle ABC is isosceles.",
+      "Angle BAC = (180 - 120) ÷ 2 = 30°.",
+      "x = angle BAF - angle BAC = 120 - 30 = 90°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "A",
+        "b": "F",
+        "label": "x°",
+        "value": 90.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 18,
+    "title": "An octagon corner split by a diagonal",
+    "points": {
+      "A": [
+        92.38795325112868,
+        38.268343236508976
+      ],
+      "B": [
+        38.26834323650898,
+        92.38795325112868
+      ],
+      "C": [
+        -38.268343236508976,
+        92.38795325112868
+      ],
+      "D": [
+        -92.38795325112868,
+        38.26834323650899
+      ],
+      "E": [
+        -92.38795325112868,
+        -38.26834323650897
+      ],
+      "F": [
+        -38.26834323650895,
+        -92.38795325112868
+      ],
+      "G": [
+        38.268343236509,
+        -92.38795325112866
+      ],
+      "H": [
+        92.38795325112868,
+        -38.268343236508954
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ],
+      [
+        "H",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "prompt": "ABCDEFGH is a regular octagon. Find angle CAH, marked x. Give your answer exactly.",
+    "answer": {
+      "x": 112.5
+    },
+    "steps": [
+      "Each octagon interior angle = (8 - 2) × 180 ÷ 8 = 135°.",
+      "AB = BC, so angle BAC = (180 - 135) ÷ 2 = 22.5°.",
+      "x = angle BAH - angle BAC = 135 - 22.5 = 112.5°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "A",
+        "b": "H",
+        "label": "x°",
+        "value": 112.5,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 19,
+    "title": "Crossing diagonals in a pentagon",
+    "points": {
+      "A": [
+        6.123233995736766e-15,
+        100.0
+      ],
+      "B": [
+        -95.10565162951535,
+        30.901699437494752
+      ],
+      "C": [
+        -58.77852522924732,
+        -80.90169943749473
+      ],
+      "D": [
+        58.77852522924729,
+        -80.90169943749476
+      ],
+      "E": [
+        95.10565162951536,
+        30.901699437494717
+      ],
+      "P": [
+        -36.32712640026805,
+        -11.803398874989483
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "ABCDE is a regular pentagon. AC and BD meet at P. Find angle APB, marked x.",
+    "answer": {
+      "x": 72
+    },
+    "steps": [
+      "Each pentagon interior angle is 108°.",
+      "AB = BC, so angle BAP = angle BAC = (180 - 108) ÷ 2 = 36°.",
+      "BC = CD, so angle CBD = (180 - 108) ÷ 2 = 36°.",
+      "Angle ABP = angle ABC - angle CBD = 108 - 36 = 72°.",
+      "In triangle ABP, x = 180 - 36 - 72 = 72°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "P",
+        "b": "B",
+        "label": "x°",
+        "value": 72.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 20,
+    "title": "Radii and a decagon diagonal",
+    "points": {
+      "A": [
+        98.4807753012208,
+        17.364817766693033
+      ],
+      "B": [
+        69.46583704589972,
+        71.93398003386511
+      ],
+      "C": [
+        13.917310096006547,
+        99.02680687415703
+      ],
+      "D": [
+        -46.94715627858909,
+        88.29475928589268
+      ],
+      "E": [
+        -89.8794046299167,
+        43.83711467890773
+      ],
+      "F": [
+        -98.4807753012208,
+        -17.364817766693047
+      ],
+      "G": [
+        -69.46583704589972,
+        -71.93398003386513
+      ],
+      "H": [
+        -13.917310096006583,
+        -99.02680687415703
+      ],
+      "I": [
+        46.94715627858904,
+        -88.29475928589271
+      ],
+      "J": [
+        89.87940462991668,
+        -43.83711467890778
+      ],
+      "O": [
+        0,
+        0
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ],
+      [
+        "H",
+        "I"
+      ],
+      [
+        "I",
+        "J"
+      ],
+      [
+        "J",
+        "A"
+      ],
+      [
+        "O",
+        "A"
+      ],
+      [
+        "O",
+        "B"
+      ],
+      [
+        "O",
+        "C"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "prompt": "ABCDEFGHIJ is a regular decagon with centre O. Find angle BAC, marked x, without using a protractor.",
+    "answer": {
+      "x": 18
+    },
+    "steps": [
+      "Angle AOB = 360 ÷ 10 = 36°. OA = OB (radii).",
+      "In triangle AOB, angle BAO = (180 - 36) ÷ 2 = 72°.",
+      "Angle AOC = 2 × 36 = 72°. OA = OC (radii).",
+      "In triangle AOC, angle CAO = (180 - 72) ÷ 2 = 54°.",
+      "x = angle BAO - angle CAO = 72 - 54 = 18°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "x°",
+        "value": 18.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 21,
+    "title": "Equal chords in a cyclic quadrilateral",
+    "points": {
+      "A": [
+        -89.8794046299167,
+        43.83711467890773
+      ],
+      "B": [
+        -1.8369701987210297e-14,
+        -100.0
+      ],
+      "C": [
+        89.8794046299167,
+        43.837114678907746
+      ],
+      "D": [
+        6.123233995736766e-15,
+        100.0
+      ],
+      "O": [
+        0,
+        0
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "prompt": "A, B, C and D lie on a circle, and AB = BC. Find angle BAC, marked x.",
+    "answer": {
+      "x": 58
+    },
+    "steps": [
+      "Opposite angles of a cyclic quadrilateral total 180°.",
+      "Angle ABC = 180 - 116 = 64°.",
+      "AB = BC, so triangle ABC has equal angles at A and C.",
+      "x = (180 - 64) ÷ 2 = 58°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "D",
+        "b": "C",
+        "label": "116°",
+        "value": 116.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "x°",
+        "value": 58.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AB",
+        "BC"
+      ]
+    ],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 22,
+    "title": "A tangent and equal chords",
+    "points": {
+      "A": [
+        -1.8369701987210297e-14,
+        -100.0
+      ],
+      "B": [
+        97.02957262759965,
+        -24.19218955996679
+      ],
+      "C": [
+        -97.02957262759965,
+        -24.19218955996675
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "P": [
+        -155,
+        -100
+      ],
+      "Q": [
+        155,
+        -100
+      ]
+    },
+    "edges": [
+      [
+        "P",
+        "Q"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ]
+    ],
+    "prompt": "PQ is tangent to the circle at A and AB = AC. Find angle BAC, marked x.",
+    "answer": {
+      "x": 104
+    },
+    "steps": [
+      "Angle ACB = 38° (alternate segment theorem, tangent AQ and chord AB).",
+      "AB = AC, so angle ABC = angle ACB = 38°.",
+      "In triangle ABC, x = 180 - 38 - 38 = 104°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "Q",
+        "o": "A",
+        "b": "B",
+        "label": "38°",
+        "value": 38.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "A",
+        "b": "C",
+        "label": "x°",
+        "value": 104.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AB",
+        "AC"
+      ]
+    ],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "P",
+        "A",
+        "Q"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 23,
+    "title": "A semicircle with an extended chord",
+    "points": {
+      "A": [
+        -100.0,
+        1.2246467991473532e-14
+      ],
+      "B": [
+        100.0,
+        0.0
+      ],
+      "C": [
+        34.20201433256688,
+        93.96926207859083
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "E": [
+        127.63515398032192,
+        -39.467090073008144
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "B",
+        "E"
+      ]
+    ],
+    "prompt": "AB is a diameter. CB is extended through B to E. Find angle ABE, marked x.",
+    "answer": {
+      "x": 125
+    },
+    "steps": [
+      "Angle ACB = 90° (angle in a semicircle).",
+      "Angle ABC = 180 - 90 - 35 = 55° (triangle sum).",
+      "BC and BE form a straight line, so x = 180 - 55 = 125°."
+    ],
+    "marks": 4,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "A",
+        "b": "B",
+        "label": "35°",
+        "value": 35.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "B",
+        "b": "E",
+        "label": "x°",
+        "value": 125.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "C",
+        "B",
+        "E"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 24,
+    "title": "Two chords crossing inside a circle",
+    "points": {
+      "A": [
+        -86.60254037844388,
+        49.99999999999999
+      ],
+      "D": [
+        -64.27876096865394,
+        -76.6044443118978
+      ],
+      "C": [
+        34.2020143325669,
+        -93.96926207859083
+      ],
+      "B": [
+        99.02680687415703,
+        -13.917310096006588
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "P": [
+        -0.8115857819679348,
+        -52.241678352436914
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "prompt": "A, B, C and D lie on a circle. AC and BD meet at P. Find angle APB, marked x.",
+    "answer": {
+      "x": 109
+    },
+    "steps": [
+      "Angle ABP = angle ABD = angle ACD = 40° (same segment, chord AD).",
+      "Angle BAP = angle BAC = angle BDC = 31° (same segment, chord BC).",
+      "In triangle ABP, x = 180 - 40 - 31 = 109°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "C",
+        "b": "D",
+        "label": "40°",
+        "value": 40.0,
+        "reflex": false
+      },
+      {
+        "a": "B",
+        "o": "D",
+        "b": "C",
+        "label": "31°",
+        "value": 31.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "P",
+        "b": "B",
+        "label": "x°",
+        "value": 109.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 25,
+    "title": "A bisector in a cyclic quadrilateral",
+    "points": {
+      "A": [
+        -76.6044443118978,
+        64.27876096865394
+      ],
+      "D": [
+        37.460659341591196,
+        -92.71838545667875
+      ],
+      "C": [
+        97.81476007338055,
+        -20.791169081775987
+      ],
+      "B": [
+        76.60444431189781,
+        64.27876096865393
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "E": [
+        40.94108535891871,
+        6.947975507961289
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D",
+        "E"
+      ]
+    ],
+    "prompt": "A, B, C, D lie on a circle. DE bisects angle ADC and E lies on AC. Find angle DEC, marked x.",
+    "answer": {
+      "x": 66
+    },
+    "steps": [
+      "Angle ADC = 180 - 104 = 76° (opposite cyclic angles).",
+      "Angle EDC = 76 ÷ 2 = 38° (DE is a bisector).",
+      "In triangle ADC, angle DCA = 180 - 76 - 28 = 76°.",
+      "E lies on AC, so angle DCE = 76°.",
+      "In triangle DEC, x = 180 - 38 - 76 = 66°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "B",
+        "b": "C",
+        "label": "104°",
+        "value": 104.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "A",
+        "b": "C",
+        "label": "28°",
+        "value": 28.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "E",
+        "b": "C",
+        "label": "x°",
+        "value": 66.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "A",
+        "E",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 26,
+    "title": "A radius chase into equal sides",
+    "points": {
+      "A": [
+        100.0,
+        0.0
+      ],
+      "B": [
+        -55.91929034707467,
+        82.90375725550417
+      ],
+      "C": [
+        17.364817766692997,
+        -98.48077530122082
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "D": [
+        -30.79367758423326,
+        20.715683422166663
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "O",
+        "A"
+      ],
+      [
+        "O",
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "prompt": "O is the centre and angle OAB = 28°. D lies on CB and CD = CA. Find angle CAD, marked x.",
+    "answer": {
+      "x": 59
+    },
+    "steps": [
+      "OA = OB (radii), so angle OBA = angle OAB = 28°.",
+      "Angle AOB = 180 - 28 - 28 = 124°.",
+      "Angle ACB = 124 ÷ 2 = 62° (centre angle is twice the circumference angle).",
+      "D lies on CB, so angle ACD = 62°.",
+      "CA = CD, so x = (180 - 62) ÷ 2 = 59°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "C",
+        "o": "A",
+        "b": "D",
+        "label": "x°",
+        "value": 59.0,
+        "reflex": false
+      },
+      {
+        "a": "O",
+        "o": "A",
+        "b": "B",
+        "label": "28°",
+        "value": 28.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "CA",
+        "CD"
+      ]
+    ],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "C",
+        "D",
+        "B"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 27,
+    "title": "An equation across parallel lines",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        128.55752193730837,
+        153.20888862379618
+      ],
+      "Q": [
+        228.55752193730837,
+        153.20888862379618
+      ],
+      "P": [
+        -41.442478062691634,
+        153.20888862379618
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "P",
+        "Q"
+      ]
+    ],
+    "prompt": "PQ is parallel to AB. Angle CAB = (2x + 10)°, angle BCQ = (3x + 5)°, and angle ACB = y°. Given y = 4x - 15, find x and y.",
+    "answer": {
+      "x": 20,
+      "y": 65
+    },
+    "steps": [
+      "Angle ABC = angle BCQ = (3x + 5)° (alternate interior angles).",
+      "Triangle ABC: (2x + 10) + (3x + 5) + (4x - 15) = 180.",
+      "9x = 180, so x = 20.",
+      "y = 4(20) - 15 = 65°."
+    ],
+    "marks": 5,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "A",
+        "o": "C",
+        "b": "B",
+        "label": "y°",
+        "value": 65.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [
+      [
+        "AB",
+        "PQ"
+      ]
+    ],
+    "circles": [],
+    "collinear": [],
+    "offsets": {}
+  },
+  {
+    "id": 28,
+    "title": "Cyclic angles with algebra",
+    "points": {
+      "A": [
+        -76.6044443118978,
+        64.27876096865394
+      ],
+      "D": [
+        -58.77852522924732,
+        -80.90169943749473
+      ],
+      "C": [
+        43.83711467890774,
+        -89.8794046299167
+      ],
+      "B": [
+        86.60254037844388,
+        49.99999999999999
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "E": [
+        -5.932139138321574,
+        -26.177664666060608
+      ]
+    },
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D",
+        "E"
+      ]
+    ],
+    "prompt": "ABCD is cyclic. Angle ABC = (3x + 12)° and angle ADC = (5x - 8)°. DE bisects ADC; E lies on AC. Find x and angle DEC, marked y.",
+    "answer": {
+      "x": 22,
+      "y": 82
+    },
+    "steps": [
+      "Opposite cyclic angles: (3x + 12) + (5x - 8) = 180.",
+      "8x + 4 = 180, so x = 22.",
+      "Angle ADC = 5(22) - 8 = 102°; angle EDC = 51°.",
+      "In triangle ADC, angle DCA = 180 - 102 - 31 = 47°.",
+      "In triangle DEC, y = 180 - 51 - 47 = 82°."
+    ],
+    "marks": 6,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "D",
+        "o": "A",
+        "b": "C",
+        "label": "31°",
+        "value": 31.0,
+        "reflex": false
+      },
+      {
+        "a": "D",
+        "o": "E",
+        "b": "C",
+        "label": "y°",
+        "value": 82.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "A",
+        "E",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 29,
+    "title": "Exterior angles and a bisector",
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        200,
+        0
+      ],
+      "C": [
+        100.00000000000117,
+        142.81480067421313
+      ],
+      "E": [
+        -70,
+        0
+      ],
+      "F": [
+        270,
+        0
+      ],
+      "D": [
+        99.99999999999993,
+        0.0
+      ]
+    },
+    "edges": [
+      [
+        "E",
+        "F"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "prompt": "AC = BC. E, A, B, F are collinear. Angle EAC = (3x + 80)° and angle CBF = (5x + 50)°. CD bisects ACB. Find x and angle BCD, marked y.",
+    "answer": {
+      "x": 15,
+      "y": 35
+    },
+    "steps": [
+      "AC = BC, so the base angles CAB and ABC are equal. Their exterior supplements are equal too.",
+      "3x + 80 = 5x + 50, so 2x = 30 and x = 15.",
+      "Each exterior angle is 125°, so each base angle is 180 - 125 = 55°.",
+      "Angle ACB = 180 - 55 - 55 = 70°.",
+      "CD bisects ACB, so y = 70 ÷ 2 = 35°."
+    ],
+    "marks": 6,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "B",
+        "o": "C",
+        "b": "D",
+        "label": "y°",
+        "value": 35.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [
+      [
+        "AC",
+        "BC"
+      ]
+    ],
+    "parallels": [],
+    "circles": [],
+    "collinear": [
+      [
+        "E",
+        "A",
+        "B",
+        "F"
+      ],
+      [
+        "A",
+        "D",
+        "B"
+      ]
+    ],
+    "offsets": {}
+  },
+  {
+    "id": 30,
+    "title": "Tangent, diameter and bisector",
+    "points": {
+      "A": [
+        -1.8369701987210297e-14,
+        -100.0
+      ],
+      "B": [
+        89.87940462991668,
+        -43.83711467890778
+      ],
+      "C": [
+        6.123233995736766e-15,
+        100.0
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "P": [
+        -160,
+        -100
+      ],
+      "Q": [
+        160,
+        -100
+      ],
+      "D": [
+        58.74780894073149,
+        5.983852846640801
+      ]
+    },
+    "edges": [
+      [
+        "P",
+        "Q"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "prompt": "PQ is tangent at A and AC is a diameter. AD bisects angle BAC and D lies on BC. Find angle ADB, marked x.",
+    "answer": {
+      "x": 61
+    },
+    "steps": [
+      "Angle ACB = 32° (alternate segment theorem for tangent AQ and chord AB).",
+      "Angle ABC = 90° (angle in a semicircle, diameter AC).",
+      "Angle BAC = 180 - 32 - 90 = 58°.",
+      "AD bisects BAC, so angle BAD = 29°.",
+      "In triangle ABD, x = 180 - 90 - 29 = 61°."
+    ],
+    "marks": 6,
+    "rotate": 0,
+    "arcs": [
+      {
+        "a": "Q",
+        "o": "A",
+        "b": "B",
+        "label": "32°",
+        "value": 32.0,
+        "reflex": false
+      },
+      {
+        "a": "A",
+        "o": "D",
+        "b": "B",
+        "label": "x°",
+        "value": 61.0,
+        "reflex": false
+      }
+    ],
+    "ticks": [],
+    "parallels": [],
+    "circles": [
+      [
+        "O",
+        100.0
+      ]
+    ],
+    "collinear": [
+      [
+        "P",
+        "A",
+        "Q"
+      ],
+      [
+        "B",
+        "D",
+        "C"
+      ]
+    ],
+    "offsets": {}
+  }
+]

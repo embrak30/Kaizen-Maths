@@ -1,0 +1,40 @@
+{
+  "angle_checks": 65,
+  "scenarios": 30,
+  "bisector_checks": 11,
+  "label_callouts": [
+    [
+      4,
+      "x\u00b0",
+      "student"
+    ],
+    [
+      4,
+      "64\u00b0",
+      "student"
+    ],
+    [
+      11,
+      "72\u00b0",
+      "student"
+    ],
+    [
+      4,
+      "64\u00b0",
+      "teacher"
+    ],
+    [
+      11,
+      "72\u00b0",
+      "teacher"
+    ]
+  ],
+  "student_pages": 15,
+  "teacher_pages": 16,
+  "all_31_pages_rendered_and_reviewed": true,
+  "A4": true,
+  "matching_card_ids": true,
+  "original_pack_hashes_unchanged": true,
+  "published_assets_match_delivery": true,
+  "navigation_test": "passed"
+}
