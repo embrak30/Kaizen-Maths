@@ -50,62 +50,62 @@ def verify_positive(*values):
 
 def rectangles(i):
  k=i//5;a=8+2*k;b=3+k;j=i%5;A=a*b;P=2*(a+b);verify_positive(a,b,A,P)
- if j==0:return geom('Area and perimeter',f'A rectangle is {a} cm long and {b} cm wide. Find its perimeter and area.',[st('Add all four sides.',rf'P=2({a}+{b})={P}\ \mathrm{{cm}}'),st('Multiply length by width.',rf'A={a}\times{b}={A}\ \mathrm{{cm^2}}')],A,shape=dict(kind='rect',labels=[f'{a} cm',f'{b} cm'],extra=result(P,'cm')+'; '+result(A,'cm^2')))|{'answer':result(P,'cm')+'; '+result(A,'cm^2')}
+ if j==0:return geom('Area and perimeter',f'A rectangle is {a} cm long and {b} cm wide. Find its perimeter and area.',[st('Add all four sides.',rf'P=2({a}+{b})={P}\ \mathrm{{cm}}'),st('Multiply length by width.',rf'A={a}\times{b}={A}\ \mathrm{{cm^2}}')],A,shape=dict(kind='rect',dims=dict(length=f'{a} cm',width=f'{b} cm')))|{'answer':result(P,'cm')+'; '+result(A,'cm^2')}
  if j==1:
   side=4+k;eq(4*side,side+side+side+side)
-  return geom('A square boundary',f'A square has side {side} cm. Find its perimeter, then its area.',[st('Four equal sides form the perimeter.',rf'P=4\times{side}={4*side}'),st('The area is side multiplied by side.',rf'A={side}^2={side**2}')],side**2,shape=dict(kind='square',labels=[f'{side} cm']))|{'answer':result(4*side,'cm')+'; '+result(side**2,'cm^2')}
+  return geom('A square boundary',f'A square has side {side} cm. Find its perimeter, then its area.',[st('Four equal sides form the perimeter.',rf'P=4\times{side}={4*side}'),st('The area is side multiplied by side.',rf'A={side}^2={side**2}')],side**2,shape=dict(kind='square',dims=dict(side=f'{side} cm')))|{'answer':result(4*side,'cm')+'; '+result(side**2,'cm^2')}
  if j==2:
   eq(A/a,b)
-  return geom('Work back from an area',f'A rectangle has area {A} square cm and length {a} cm. Find its width and perimeter.',[st('Divide area by length.',rf'w={A}\div{a}={b}'),st('Add all sides.',rf'P=2({a}+{b})={P}')],b,'cm',dict(kind='rect',labels=[f'{a} cm','w']))|{'answer':result(b,'cm')+'; '+result(P,'cm')}
+  return geom('Work back from an area',f'A rectangle has area {A} square cm and length {a} cm. Find its width and perimeter.',[st('Divide area by length.',rf'w={A}\div{a}={b}'),st('Add all sides.',rf'P=2({a}+{b})={P}')],b,'cm',dict(kind='rect',dims=dict(length=f'{a} cm',width='w = ?')))|{'answer':result(b,'cm')+'; '+result(P,'cm')}
  if j==3:
-  return geom('A missing side',f'A rectangle has perimeter {P} cm and width {b} cm. Find its length and area.',[st('Half the perimeter is length plus width.',rf'{P}\div2={a+b}'),st('Subtract the width.',rf'l={a+b}-{b}={a}'),st('Multiply to find the area.',rf'A={a}\times{b}={A}')],A,shape=dict(kind='rect',labels=['l',f'{b} cm']))|{'answer':result(a,'cm')+'; '+result(A,'cm^2')}
+  return geom('A missing side',f'A rectangle has perimeter {P} cm and width {b} cm. Find its length and area.',[st('Half the perimeter is length plus width.',rf'{P}\div2={a+b}'),st('Subtract the width.',rf'l={a+b}-{b}={a}'),st('Multiply to find the area.',rf'A={a}\times{b}={A}')],A,shape=dict(kind='rect',dims=dict(length='l = ?',width=f'{b} cm')))|{'answer':result(a,'cm')+'; '+result(A,'cm^2')}
  return geom('Same perimeter, different area',f'Rectangle A is {a} cm by {b} cm. Rectangle B is {a-1} cm by {b+1} cm. Compare their perimeters and areas.',[st('Add the side pairs.',rf'P_A=P_B=2({a+b})={P}'),st('Calculate both areas.',rf'A_A={A},\quad A_B={(a-1)*(b+1)}'),st('Equal perimeter does not guarantee equal area.')],A)|{'answer':result(P,'cm')+r'\ \mathrm{each};\ '+result(A,'cm^2')+', '+result((a-1)*(b+1),'cm^2')}
 
 def quadrilaterals(i):
  k=i//5;j=i%5;b=10+2*k;h=4+k;a=6+2*k;verify_positive(a,b,h)
- if j==0:return geom('Triangle area',f'A triangle has base {b} cm and perpendicular height {h} cm. Find its area.',[st('Use the perpendicular height.',rf'A=\frac12 bh'),st('Substitute and calculate.',rf'A=\frac12\times{b}\times{h}={L(R(b*h,2))}')],R(b*h,2),shape=dict(kind='triangle',labels=[f'b = {b} cm',f'h = {h} cm']))
- if j==1:return geom('Parallelogram area',f'A parallelogram has base {b} cm, perpendicular height {h} cm and sloping side {h+2} cm. Find its area and perimeter.',[st('Use height, not the sloping side, for area.',rf'A={b}\times{h}={b*h}'),st('Use side lengths for the boundary.',rf'P=2({b}+{h+2})={2*(b+h+2)}')],b*h,shape=dict(kind='para',labels=[f'b = {b} cm',f'h = {h} cm']))|{'answer':result(b*h,'cm^2')+'; '+result(2*(b+h+2),'cm')}
- if j==2:return geom('Trapezium area',f'A trapezium has parallel sides {a} cm and {b} cm, with perpendicular height {h} cm. Find its area.',[st('Average the parallel side lengths.',rf'\frac{{{a}+{b}}}{{2}}={L(R(a+b,2))}'),st('Multiply by the perpendicular height.',rf'A=\frac12({a}+{b})\times{h}={L(R((a+b)*h,2))}')],R((a+b)*h,2),shape=dict(kind='trap',labels=[f'{a} cm',f'{b} cm',f'h = {h} cm']))
+ if j==0:return geom('Triangle area',f'A triangle has base {b} cm and perpendicular height {h} cm. Find its area.',[st('Use the perpendicular height.',rf'A=\frac12 bh'),st('Substitute and calculate.',rf'A=\frac12\times{b}\times{h}={L(R(b*h,2))}')],R(b*h,2),shape=dict(kind='triangle',dims=dict(base=f'{b} cm',height=f'{h} cm')))
+ if j==1:return geom('Parallelogram area',f'A parallelogram has base {b} cm, perpendicular height {h} cm and sloping side {h+2} cm. Find its area and perimeter.',[st('Use height, not the sloping side, for area.',rf'A={b}\times{h}={b*h}'),st('Use side lengths for the boundary.',rf'P=2({b}+{h+2})={2*(b+h+2)}')],b*h,shape=dict(kind='para',dims=dict(base=f'{b} cm',height=f'{h} cm',slope=f'{h+2} cm')))|{'answer':result(b*h,'cm^2')+'; '+result(2*(b+h+2),'cm')}
+ if j==2:return geom('Trapezium area',f'A trapezium has parallel sides {a} cm and {b} cm, with perpendicular height {h} cm. Find its area.',[st('Average the parallel side lengths.',rf'\frac{{{a}+{b}}}{{2}}={L(R(a+b,2))}'),st('Multiply by the perpendicular height.',rf'A=\frac12({a}+{b})\times{h}={L(R((a+b)*h,2))}')],R((a+b)*h,2),shape=dict(kind='trap',dims=dict(top=f'{a} cm',base=f'{b} cm',height=f'{h} cm')))
  if j==3:
   A=R(b*h,2);eq(2*A/b,h)
-  return geom('Recover a perpendicular height',f'A triangle has area {A} square cm and base {b} cm. Find its perpendicular height.',[st('Double the area to undo the factor of one half.',rf'2\times{A}={b*h}'),st('Divide by the base.',rf'h={b*h}\div{b}={h}')],h,'cm',dict(kind='triangle',labels=[f'b = {b} cm','h = ?']))
+  return geom('Recover a perpendicular height',f'A triangle has area {A} square cm and base {b} cm. Find its perpendicular height.',[st('Double the area to undo the factor of one half.',rf'2\times{A}={b*h}'),st('Divide by the base.',rf'h={b*h}\div{b}={h}')],h,'cm',dict(kind='triangle',dims=dict(base=f'{b} cm',height='h = ?')))
  d1=8+2*k;d2=6+2*k
- return geom('A kite from its diagonals',f'A kite has perpendicular diagonals {d1} cm and {d2} cm. Find its area.',[st('The diagonals split the kite into triangles.',r'A=\frac12 d_1d_2'),st('Substitute both diagonal lengths.',rf'A=\frac12\times{d1}\times{d2}={d1*d2//2}')],R(d1*d2,2),shape=dict(kind='kite',labels=[f'{d1} cm',f'{d2} cm']))
+ return geom('A kite from its diagonals',f'A kite has perpendicular diagonals {d1} cm and {d2} cm. Find its area.',[st('The diagonals split the kite into triangles.',r'A=\frac12 d_1d_2'),st('Substitute both diagonal lengths.',rf'A=\frac12\times{d1}\times{d2}={d1*d2//2}')],R(d1*d2,2),shape=dict(kind='kite',dims=dict(vertical=f'{d1} cm',horizontal=f'{d2} cm')))
 
 def circles(i):
  k=i//5;j=i%5;r=3+k;verify_positive(r)
- if j==0:return geom('A circle from its radius',f'A circle has radius {r} cm. Find its circumference and area. Give exact answers in terms of pi.',[st('Use two radii for the diameter.',rf'C=2\pi\times{r}={L(2*S.pi*r)}'),st('Square the radius for area.',rf'A=\pi\times{r}^2={L(S.pi*r*r)}')],S.pi*r*r,shape=dict(kind='circle',labels=[f'r = {r} cm']))|{'answer':result(2*S.pi*r,'cm')+'; '+result(S.pi*r*r,'cm^2')}
- if j==1:return geom('Start with a diameter',f'A circular plate has diameter {2*r+2} cm. Find its area, in terms of pi.',[st('Halve the diameter.',rf'r={2*r+2}\div2={r+1}'),st('Use radius squared.',rf'A=\pi({r+1})^2={L(S.pi*(r+1)**2)}')],S.pi*(r+1)**2,shape=dict(kind='diameter',labels=[f'd = {2*r+2} cm']))
- if j==2:return geom('A semicircular boundary',f'A semicircle has radius {r} cm. Find its area and its total perimeter, including the straight edge.',[st('Halve the circle area.',rf'A=\frac12\pi({r})^2={L(S.pi*r*r/2)}'),st('Add half the circumference and the diameter.',rf'P=\pi({r})+2({r})={L(S.pi*r+2*r)}')],S.pi*r*r/2,shape=dict(kind='semi',labels=[f'r = {r} cm']))|{'answer':result(S.pi*r*r/2,'cm^2')+'; '+result(S.pi*r+2*r,'cm')}
+ if j==0:return geom('A circle from its radius',f'A circle has radius {r} cm. Find its circumference and area. Give exact answers in terms of pi.',[st('Use two radii for the diameter.',rf'C=2\pi\times{r}={L(2*S.pi*r)}'),st('Square the radius for area.',rf'A=\pi\times{r}^2={L(S.pi*r*r)}')],S.pi*r*r,shape=dict(kind='circle',dims=dict(radius=f'{r} cm')))|{'answer':result(2*S.pi*r,'cm')+'; '+result(S.pi*r*r,'cm^2')}
+ if j==1:return geom('Start with a diameter',f'A circular plate has diameter {2*r+2} cm. Find its area, in terms of pi.',[st('Halve the diameter.',rf'r={2*r+2}\div2={r+1}'),st('Use radius squared.',rf'A=\pi({r+1})^2={L(S.pi*(r+1)**2)}')],S.pi*(r+1)**2,shape=dict(kind='diameter',dims=dict(diameter=f'{2*r+2} cm')))
+ if j==2:return geom('A semicircular boundary',f'A semicircle has radius {r} cm. Find its area and its total perimeter, including the straight edge.',[st('Halve the circle area.',rf'A=\frac12\pi({r})^2={L(S.pi*r*r/2)}'),st('Add half the circumference and the diameter.',rf'P=\pi({r})+2({r})={L(S.pi*r+2*r)}')],S.pi*r*r/2,shape=dict(kind='semi',dims=dict(radius=f'{r} cm')))|{'answer':result(S.pi*r*r/2,'cm^2')+'; '+result(S.pi*r+2*r,'cm')}
  if j==3:
   theta=[60,90,120][k%3];f=R(theta,360);A=f*S.pi*r*r;arc=f*2*S.pi*r
   return geom('Sector area and perimeter',f'A sector has radius {r} cm and angle {theta} degrees. Find its area and full perimeter, in terms of pi.',[st('Use the fraction of a full turn.',rf'A=\frac{{{theta}}}{{360}}\pi({r})^2={L(A)}'),st('Find the arc, then add both radii.',rf'P={L(arc)}+{2*r}')],A)|{'answer':result(A,'cm^2')+'; '+result(arc+2*r,'cm')}
  outer=r+2;A=S.pi*(outer**2-r*r)
- return geom('An annulus',f'A flat ring has outer radius {outer} cm and inner radius {r} cm. Find its area and the combined length of its two circular boundaries.',[st('Subtract the inner circle area.',rf'A=\pi({outer}^2-{r}^2)={L(A)}'),st('Add the outer and inner circumferences.',rf'P=2\pi({outer}+{r})={L(2*S.pi*(outer+r))}')],A,shape=dict(kind='ring',labels=[f'R = {outer} cm',f'r = {r} cm']))|{'answer':result(A,'cm^2')+'; '+result(2*S.pi*(outer+r),'cm')}
+ return geom('An annulus',f'A flat ring has outer radius {outer} cm and inner radius {r} cm. Find its area and the combined length of its two circular boundaries.',[st('Subtract the inner circle area.',rf'A=\pi({outer}^2-{r}^2)={L(A)}'),st('Add the outer and inner circumferences.',rf'P=2\pi({outer}+{r})={L(2*S.pi*(outer+r))}')],A,shape=dict(kind='ring',dims=dict(outer=f'{outer} cm',inner=f'{r} cm')))|{'answer':result(A,'cm^2')+'; '+result(2*S.pi*(outer+r),'cm')}
 
 def compound(i):
  k=i//5;j=i%5;w=12+2*k;h=9+k;u=4+k;v=3;A=w*h-u*v;P=2*(w+h);verify_positive(w-u,h-v)
- if j==0:return geom('An L-shaped floor',f'An L-shape is a {w} cm by {h} cm rectangle with a {u} cm wide, {v} cm high rectangle removed from its top-right corner. Find area and perimeter.',[st('Subtract the missing rectangle.',rf'A={w}\times{h}-{u}\times{v}={A}'),st('The two new notch edges replace equal outer lengths.',rf'P=2({w}+{h})={P}')],A,shape=dict(kind='L',labels=[f'W = {w}',f'H = {h}',f'cut {u} by {v} cm']))|{'answer':result(A,'cm^2')+'; '+result(P,'cm')}
+ if j==0:return geom('An L-shaped floor',f'An L-shape is a {w} cm by {h} cm rectangle with a {u} cm wide, {v} cm high rectangle removed from its top-right corner. Find area and perimeter.',[st('Subtract the missing rectangle.',rf'A={w}\times{h}-{u}\times{v}={A}'),st('The two new notch edges replace equal outer lengths.',rf'P=2({w}+{h})={P}')],A,shape=dict(kind='L',dims=dict(length=f'{w} cm',height=f'{h} cm',cut_width=f'{u} cm',cut_height=f'{v} cm')))|{'answer':result(A,'cm^2')+'; '+result(P,'cm')}
  if j==1:
   innerw=w-2;innerh=h-2;A=w*h-innerw*innerh
-  return geom('A uniform border',f'A rectangular garden is {w} m by {h} m. A path 1 m wide lies inside all four edges. Find the path area.',[st('Subtract two path widths from each dimension.',rf'l={w}-2={innerw},\quad w={h}-2={innerh}'),st('Subtract the inner area from the whole.',rf'A={w*h}-{innerw*innerh}={A}')],A,'m^2',dict(kind='frame',labels=[f'{w} m',f'{h} m']))
+  return geom('A uniform border',f'A rectangular garden is {w} m by {h} m. A path 1 m wide lies inside all four edges. Find the path area.',[st('Subtract two path widths from each dimension.',rf'l={w}-2={innerw},\quad w={h}-2={innerh}'),st('Subtract the inner area from the whole.',rf'A={w*h}-{innerw*innerh}={A}')],A,'m^2',dict(kind='frame',dims=dict(length=f'{w} m',width=f'{h} m',border='1 m')))
  if j==2:
   b=8+2*k;roof=3+k;wall=5+k;A=b*wall+R(b*roof,2)
-  return geom('A rectangle with a triangular top',f'A sign consists of a {b} cm by {wall} cm rectangle and a triangle attached along the full {b} cm top edge. The triangle has perpendicular height {roof} cm. Find total area.',[st('Find the rectangle area.',rf'A_R={b}\times{wall}={b*wall}'),st('Add the triangle area.',rf'A={b*wall}+\frac12({b})({roof})={L(A)}')],A,shape=dict(kind='house',labels=[f'b = {b} cm',f'wall {wall}; roof h {roof} cm']))
+  return geom('A rectangle with a triangular top',f'A sign consists of a {b} cm by {wall} cm rectangle and a triangle attached along the full {b} cm top edge. The triangle has perpendicular height {roof} cm. Find total area.',[st('Find the rectangle area.',rf'A_R={b}\times{wall}={b*wall}'),st('Add the triangle area.',rf'A={b*wall}+\frac12({b})({roof})={L(A)}')],A,shape=dict(kind='house',dims=dict(base=f'{b} cm',wall=f'{wall} cm',roof=f'{roof} cm')))
  if j==3:
   r=3+k;l=10+2*k;P=2*l+2*S.pi*r;A=2*r*l+S.pi*r*r
-  return geom('A running-track shape',f'A rectangle {l} m long and {2*r} m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.',[st('The two semicircles form one circle.',rf'A={l}\times{2*r}+\pi({r})^2={L(A)}'),st('Only the two long straight sides remain on the boundary.',rf'P=2({l})+2\pi({r})={L(P)}')],A,'m^2',dict(kind='track',labels=[f'straight {l} m',f'width {2*r} m']))|{'answer':result(A,'m^2')+'; '+result(P,'m')}
+  return geom('A running-track shape',f'A rectangle {l} m long and {2*r} m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.',[st('The two semicircles form one circle.',rf'A={l}\times{2*r}+\pi({r})^2={L(A)}'),st('Only the two long straight sides remain on the boundary.',rf'P=2({l})+2\pi({r})={L(P)}')],A,'m^2',dict(kind='track',dims=dict(length=f'{l} m',width=f'{2*r} m')))|{'answer':result(A,'m^2')+'; '+result(P,'m')}
  A=w*h;cost=R('2.5')*A
  return geom('Area controls the cost',f'A rectangular floor measures {w} m by {h} m. Covering costs $2.50 per square metre. Find the area and total cost. Ignore waste.',[st('Find the area, not the perimeter.',rf'A={w}\times{h}={A}'),st('Multiply by the cost per square metre.',rf'{A}\times2.50={dec(cost,2)}')],A,'m^2')|{'answer':result(A,'m^2')+r';\ \$'+dec(cost,2)}
 
 def prisms(i):
  k=i//5;j=i%5;a=6+k;b=4+k;h=5+k;verify_positive(a,b,h)
- if j==0:return geom('Cuboid volume',f'A cuboid is {a} cm long, {b} cm wide and {h} cm high. Find its volume.',[st('Find the base area.',rf'B={a}\times{b}={a*b}'),st('Multiply by the perpendicular height.',rf'V={a*b}\times{h}={a*b*h}')],a*b*h,'cm^3',dict(kind='cuboid',labels=[f'{a} cm',f'{b} cm',f'{h} cm']))
+ if j==0:return geom('Cuboid volume',f'A cuboid is {a} cm long, {b} cm wide and {h} cm high. Find its volume.',[st('Find the base area.',rf'B={a}\times{b}={a*b}'),st('Multiply by the perpendicular height.',rf'V={a*b}\times{h}={a*b*h}')],a*b*h,'cm^3',dict(kind='cuboid',dims=dict(length=f'{a} cm',depth=f'{b} cm',height=f'{h} cm')))
  if j==1:
-  s=3+k;return geom('Cube volume',f'A cube has edge {s} cm. Find its volume.',[st('Multiply all three equal dimensions.',rf'V={s}^3={s**3}')],s**3,'cm^3',dict(kind='cube',labels=[f'{s} cm']))
+  s=3+k;return geom('Cube volume',f'A cube has edge {s} cm. Find its volume.',[st('Multiply all three equal dimensions.',rf'V={s}^3={s**3}')],s**3,'cm^3',dict(kind='cube',dims=dict(side=f'{s} cm')))
  if j==2:
   base=6+2*k;ht=4+k;length=10+k;B=R(base*ht,2);V=B*length
-  return geom('Triangular prism volume',f'A prism has a triangular cross-section of base {base} cm and perpendicular height {ht} cm. Its length is {length} cm. Find its volume.',[st('Find the triangular cross-section area.',rf'B=\frac12({base})({ht})={L(B)}'),st('Multiply by the prism length.',rf'V={L(B)}\times{length}={L(V)}')],V,'cm^3',dict(kind='prism',labels=[f'b {base}; h {ht} cm',f'length {length} cm']))
+  return geom('Triangular prism volume',f'A prism has a triangular cross-section of base {base} cm and perpendicular height {ht} cm. Its length is {length} cm. Find its volume.',[st('Find the triangular cross-section area.',rf'B=\frac12({base})({ht})={L(B)}'),st('Multiply by the prism length.',rf'V={L(B)}\times{length}={L(V)}')],V,'cm^3',dict(kind='prism',dims=dict(base=f'{base} cm',height=f'{ht} cm',length=f'{length} cm')))
  if j==3:
   V=a*b*h;eq(R(V,a*b),h)
   return geom('A missing prism length',f'A prism has cross-sectional area {a*b} square cm and volume {V} cubic cm. Find its length.',[st('Volume equals cross-section area times length.',rf'{V}={a*b}l'),st('Divide volume by area.',rf'l={V}\div{a*b}={h}')],h,'cm')
@@ -114,43 +114,43 @@ def prisms(i):
 
 def curved(i):
  k=i//5;j=i%5;r=3+k;h=8+2*k;verify_positive(r,h)
- if j==0:return geom('Cylinder volume',f'A cylinder has radius {r} cm and perpendicular height {h} cm. Find its volume in terms of pi.',[st('Find the circular base area.',rf'B=\pi({r})^2={L(S.pi*r*r)}'),st('Multiply by height.',rf'V={L(S.pi*r*r)}\times{h}={L(S.pi*r*r*h)}')],S.pi*r*r*h,'cm^3',dict(kind='cylinder',labels=[f'r = {r} cm',f'h = {h} cm']))
- if j==1:return geom('Cone volume',f'A cone has radius {r} cm and perpendicular height {h} cm. Find its volume in terms of pi.',[st('Use one third of base area times perpendicular height.',r'V=\frac13\pi r^2h'),st('Substitute.',rf'V=\frac13\pi({r})^2({h})={L(S.pi*r*r*h/3)}')],S.pi*r*r*h/3,'cm^3',dict(kind='cone',labels=[f'r = {r} cm',f'h = {h} cm']))
- if j==2:return geom('Sphere volume',f'A sphere has radius {r} cm. Find its volume, in terms of pi.',[st('Cube the radius before multiplying.',r'V=\frac43\pi r^3'),st('Substitute.',rf'V=\frac43\pi({r})^3={L(4*S.pi*r**3/3)}')],4*S.pi*r**3/3,'cm^3',dict(kind='sphere',labels=[f'r = {r} cm']))
+ if j==0:return geom('Cylinder volume',f'A cylinder has radius {r} cm and perpendicular height {h} cm. Find its volume in terms of pi.',[st('Find the circular base area.',rf'B=\pi({r})^2={L(S.pi*r*r)}'),st('Multiply by height.',rf'V={L(S.pi*r*r)}\times{h}={L(S.pi*r*r*h)}')],S.pi*r*r*h,'cm^3',dict(kind='cylinder',dims=dict(radius=f'{r} cm',height=f'{h} cm')))
+ if j==1:return geom('Cone volume',f'A cone has radius {r} cm and perpendicular height {h} cm. Find its volume in terms of pi.',[st('Use one third of base area times perpendicular height.',r'V=\frac13\pi r^2h'),st('Substitute.',rf'V=\frac13\pi({r})^2({h})={L(S.pi*r*r*h/3)}')],S.pi*r*r*h/3,'cm^3',dict(kind='cone',dims=dict(radius=f'{r} cm',height=f'{h} cm')))
+ if j==2:return geom('Sphere volume',f'A sphere has radius {r} cm. Find its volume, in terms of pi.',[st('Cube the radius before multiplying.',r'V=\frac43\pi r^3'),st('Substitute.',rf'V=\frac43\pi({r})^3={L(4*S.pi*r**3/3)}')],4*S.pi*r**3/3,'cm^3',dict(kind='sphere',dims=dict(radius=f'{r} cm')))
  if j==3:
   V=S.pi*r*r*h;eq(V/(S.pi*r*r),h)
-  return geom('Cylinder height from volume',f'A cylinder has volume {r*r*h} pi cubic cm and radius {r} cm. Find its height.',[st('Divide volume by the circular base area.',rf'h=\frac{{{r*r*h}\pi}}{{{r*r}\pi}}'),st('Cancel pi and divide.',rf'h={h}')],h,'cm',dict(kind='cylinder',labels=[f'r = {r} cm','h = ?']))
+  return geom('Cylinder height from volume',f'A cylinder has volume {r*r*h} pi cubic cm and radius {r} cm. Find its height.',[st('Divide volume by the circular base area.',rf'h=\frac{{{r*r*h}\pi}}{{{r*r}\pi}}'),st('Cancel pi and divide.',rf'h={h}')],h,'cm',dict(kind='cylinder',dims=dict(radius=f'{r} cm',height='h = ?')))
  V=2*S.pi*r**3/3
- return geom('Hemisphere volume',f'A solid hemisphere has radius {r} cm. Find its volume in terms of pi.',[st('Take half the volume of a sphere.',r'V=\frac12\times\frac43\pi r^3'),st('Substitute.',rf'V=\frac23\pi({r})^3={L(V)}')],V,'cm^3',dict(kind='hemisphere',labels=[f'r = {r} cm']))
+ return geom('Hemisphere volume',f'A solid hemisphere has radius {r} cm. Find its volume in terms of pi.',[st('Take half the volume of a sphere.',r'V=\frac12\times\frac43\pi r^3'),st('Substitute.',rf'V=\frac23\pi({r})^3={L(V)}')],V,'cm^3',dict(kind='hemisphere',dims=dict(radius=f'{r} cm')))
 
 def surfaces(i):
  k=i//5;j=i%5;a=8+k;b=4+k;h=3+k;verify_positive(a,b,h)
  if j==0:
   sa=2*(a*b+a*h+b*h)
-  return geom('Closed cuboid surface area',f'A closed cuboid measures {a} cm by {b} cm by {h} cm. Find its total surface area.',[st('Find the three different face areas.',rf'{a*b},\quad{a*h},\quad{b*h}'),st('There are two of each face.',rf'S=2({a*b}+{a*h}+{b*h})={sa}')],sa,shape=dict(kind='cuboid',labels=[f'{a} cm',f'{b} cm',f'{h} cm']))
+  return geom('Closed cuboid surface area',f'A closed cuboid measures {a} cm by {b} cm by {h} cm. Find its total surface area.',[st('Find the three different face areas.',rf'{a*b},\quad{a*h},\quad{b*h}'),st('There are two of each face.',rf'S=2({a*b}+{a*h}+{b*h})={sa}')],sa,shape=dict(kind='cuboid',dims=dict(length=f'{a} cm',depth=f'{b} cm',height=f'{h} cm')))
  if j==1:
   sa=a*b+2*a*h+2*b*h
-  return geom('An open box',f'A box has no lid. Its base is {a} cm by {b} cm and its height is {h} cm. Find the area of material, ignoring thickness.',[st('Count one base and four walls.',r'S=lw+2lh+2wh'),st('Add only the exposed faces.',rf'S={a*b}+{2*a*h}+{2*b*h}={sa}')],sa,shape=dict(kind='cuboid',labels=[f'{a} cm',f'{b} cm',f'{h} cm; no lid'],open=True))
+  return geom('An open box',f'A box has no lid. Its base is {a} cm by {b} cm and its height is {h} cm. Find the area of material, ignoring thickness.',[st('Count one base and four walls.',r'S=lw+2lh+2wh'),st('Add only the exposed faces.',rf'S={a*b}+{2*a*h}+{2*b*h}={sa}')],sa,shape=dict(kind='cuboid',dims=dict(length=f'{a} cm',depth=f'{b} cm',height=f'{h} cm'),open=True))
  if j==2:
   s=4+k;sa=6*s*s
-  return geom('Cube surface area',f'A cube has edge {s} cm. Find its surface area and volume. Include the correct units.',[st('Six square faces give area.',rf'S=6({s})^2={sa}'),st('Three dimensions give volume.',rf'V={s}^3={s**3}')],sa,shape=dict(kind='cube',labels=[f'{s} cm']))|{'answer':result(sa,'cm^2')+'; '+result(s**3,'cm^3')}
+  return geom('Cube surface area',f'A cube has edge {s} cm. Find its surface area and volume. Include the correct units.',[st('Six square faces give area.',rf'S=6({s})^2={sa}'),st('Three dimensions give volume.',rf'V={s}^3={s**3}')],sa,shape=dict(kind='cube',dims=dict(side=f'{s} cm')))|{'answer':result(sa,'cm^2')+'; '+result(s**3,'cm^3')}
  if j==3:
   f=k+1;length=6+k;B=6*f*f;P=12*f;sa=2*B+P*length
-  return geom('Triangular prism surface area',f'A right-triangular prism has triangle sides {3*f}, {4*f}, {5*f} cm and length {length} cm. The {3*f} and {4*f} cm sides are perpendicular. Find total surface area.',[st('Find both triangular ends.',rf'2B=2\times\frac12({3*f})({4*f})={2*B}'),st('Unwrap the three rectangular faces.',rf'Pl=({3*f}+{4*f}+{5*f})({length})={P*length}'),st('Add.',rf'S={2*B}+{P*length}={sa}')],sa,shape=dict(kind='prism',labels=[f'{3*f}, {4*f}, {5*f} cm',f'length {length} cm']))
+  return geom('Triangular prism surface area',f'A right-triangular prism has triangle sides {3*f}, {4*f}, {5*f} cm and length {length} cm. The {3*f} and {4*f} cm sides are perpendicular. Find total surface area.',[st('Find both triangular ends.',rf'2B=2\times\frac12({3*f})({4*f})={2*B}'),st('Unwrap the three rectangular faces.',rf'Pl=({3*f}+{4*f}+{5*f})({length})={P*length}'),st('Add.',rf'S={2*B}+{P*length}={sa}')],sa,shape=dict(kind='prism',dims=dict(base=f'{3*f} cm',height=f'{4*f} cm',slope=f'{5*f} cm',length=f'{length} cm')))
  r=3+k;hh=7+k;sa=2*S.pi*r*(r+hh)
- return geom('Closed cylinder surface area',f'A closed cylinder has radius {r} cm and height {hh} cm. Find total surface area in terms of pi.',[st('Two disks form the ends.',rf'2\pi r^2={L(2*S.pi*r*r)}'),st('The curved surface unwraps to circumference times height.',rf'2\pi rh={L(2*S.pi*r*hh)}'),st('Add both parts.',rf'S={L(sa)}')],sa,shape=dict(kind='cylinder',labels=[f'r = {r} cm',f'h = {hh} cm']))
+ return geom('Closed cylinder surface area',f'A closed cylinder has radius {r} cm and height {hh} cm. Find total surface area in terms of pi.',[st('Two disks form the ends.',rf'2\pi r^2={L(2*S.pi*r*r)}'),st('The curved surface unwraps to circumference times height.',rf'2\pi rh={L(2*S.pi*r*hh)}'),st('Add both parts.',rf'S={L(sa)}')],sa,shape=dict(kind='cylinder',dims=dict(radius=f'{r} cm',height=f'{hh} cm')))
 
 def advanced_surfaces(i):
  k=i//5;j=i%5;r=3+k;verify_positive(r)
  if j==0:
   # Compatible Pythagorean dimensions avoid confusing perpendicular and slant height.
   f=k+1;rr=3*f;hh=4*f;sl=5*f;sa=S.pi*rr*(rr+sl);eq(rr**2+hh**2,sl**2)
-  return geom('Cone: curved and total area',f'A cone has radius {rr} cm, perpendicular height {hh} cm and slant height {sl} cm. Find curved surface area and total surface area, in terms of pi.',[st('Use slant height for the curved area.',rf'C=\pi rl=\pi({rr})({sl})={L(S.pi*rr*sl)}'),st('Add one circular base.',rf'S={L(S.pi*rr*sl)}+{L(S.pi*rr*rr)}={L(sa)}')],sa,shape=dict(kind='cone',labels=[f'r {rr}; h {hh} cm',f'slant l {sl} cm']))|{'answer':result(S.pi*rr*sl,'cm^2')+'; '+result(sa,'cm^2')}
- if j==1:return geom('Sphere surface area',f'A sphere has diameter {2*r} cm. Find its surface area in terms of pi.',[st('Halve the diameter.',rf'r={2*r}\div2={r}'),st('Use the surface area formula, not the volume formula.',rf'S=4\pi({r})^2={L(4*S.pi*r*r)}')],4*S.pi*r*r,shape=dict(kind='sphere',labels=[f'd = {2*r} cm']))
- if j==2:return geom('A solid hemisphere',f'A solid hemisphere has radius {r} cm. Find its total surface area, including the circular base.',[st('The curved area is half a sphere.',rf'C=2\pi({r})^2={L(2*S.pi*r*r)}'),st('Include the base disk.',rf'S=3\pi({r})^2={L(3*S.pi*r*r)}')],3*S.pi*r*r,shape=dict(kind='hemisphere',labels=[f'r = {r} cm']))
+  return geom('Cone: curved and total area',f'A cone has radius {rr} cm, perpendicular height {hh} cm and slant height {sl} cm. Find curved surface area and total surface area, in terms of pi.',[st('Use slant height for the curved area.',rf'C=\pi rl=\pi({rr})({sl})={L(S.pi*rr*sl)}'),st('Add one circular base.',rf'S={L(S.pi*rr*sl)}+{L(S.pi*rr*rr)}={L(sa)}')],sa,shape=dict(kind='cone',dims=dict(radius=f'{rr} cm',height=f'{hh} cm',slant=f'{sl} cm')))|{'answer':result(S.pi*rr*sl,'cm^2')+'; '+result(sa,'cm^2')}
+ if j==1:return geom('Sphere surface area',f'A sphere has diameter {2*r} cm. Find its surface area in terms of pi.',[st('Halve the diameter.',rf'r={2*r}\div2={r}'),st('Use the surface area formula, not the volume formula.',rf'S=4\pi({r})^2={L(4*S.pi*r*r)}')],4*S.pi*r*r,shape=dict(kind='sphere',dims=dict(diameter=f'{2*r} cm')))
+ if j==2:return geom('A solid hemisphere',f'A solid hemisphere has radius {r} cm. Find its total surface area, including the circular base.',[st('The curved area is half a sphere.',rf'C=2\pi({r})^2={L(2*S.pi*r*r)}'),st('Include the base disk.',rf'S=3\pi({r})^2={L(3*S.pi*r*r)}')],3*S.pi*r*r,shape=dict(kind='hemisphere',dims=dict(radius=f'{r} cm')))
  if j==3:
   h=6+k;sa=2*S.pi*r*h+S.pi*r*r
-  return geom('Cylinder with no top',f'A cylindrical container is open at the top. It has radius {r} cm and height {h} cm. Find its material area, ignoring thickness.',[st('Include the curved wall and one disk.',r'S=2\pi rh+\pi r^2'),st('Substitute and collect.',rf'S={L(2*S.pi*r*h)}+{L(S.pi*r*r)}={L(sa)}')],sa,shape=dict(kind='cylinder',labels=[f'r = {r} cm',f'h = {h} cm; open top'],open=True))
+  return geom('Cylinder with no top',f'A cylindrical container is open at the top. It has radius {r} cm and height {h} cm. Find its material area, ignoring thickness.',[st('Include the curved wall and one disk.',r'S=2\pi rh+\pi r^2'),st('Substitute and collect.',rf'S={L(2*S.pi*r*h)}+{L(S.pi*r*r)}={L(sa)}')],sa,shape=dict(kind='cylinder',dims=dict(radius=f'{r} cm',height=f'{h} cm'),open=True))
  edge=4+k;sa=6*edge*edge;new=sa*4
  return geom('Enlargement: area and volume',f'A cube has edge {edge} cm. Every length is doubled. Find the original surface area, new surface area and new volume.',[st('Original area has six square faces.',rf'S=6({edge})^2={sa}'),st('Area scales by the square of the length factor.',rf'S_{{new}}={sa}\times2^2={new}'),st('Volume scales by the cube of the length factor.',rf'V_{{new}}=({edge})^3\times2^3={(edge*2)**3}')],new)|{'answer':result(sa,'cm^2')+', '+result(new,'cm^2')+'; '+result((edge*2)**3,'cm^3')}
 
@@ -158,18 +158,18 @@ def applications(i):
  k=i//5;j=i%5;verify_positive(k+1)
  if j==0:
   l=12+2*k;w=8+k;gap=2;P=2*(l+w)-gap
-  return geom('Fencing with a gate',f'A rectangular field is {l} m by {w} m. A {gap} m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.',[st('Find the full perimeter.',rf'P=2({l}+{w})={2*(l+w)}'),st('Subtract the gate, then multiply by the unit cost.',rf'({2*(l+w)}-{gap})\times7={P*7}')],P,'m',dict(kind='rect',labels=[f'{l} m',f'{w} m']))|{'answer':result(P,'m')+r';\ \$'+str(P*7)}
+  return geom('Fencing with a gate',f'A rectangular field is {l} m by {w} m. A {gap} m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.',[st('Find the full perimeter.',rf'P=2({l}+{w})={2*(l+w)}'),st('Subtract the gate, then multiply by the unit cost.',rf'({2*(l+w)}-{gap})\times7={P*7}')],P,'m',dict(kind='rect',dims=dict(length=f'{l} m',width=f'{w} m')))|{'answer':result(P,'m')+r';\ \$'+str(P*7)}
  if j==1:
   l=4+k;w=3;area=l*w;tile=R(1,4);count=area/(tile*tile);eq(count*tile**2,area)
   return geom('Tiles and waste allowance',f'A {l} m by {w} m floor is tiled with 25 cm square tiles. Buy 10% extra tiles for waste, rounding up to a whole tile. How many tiles must be bought?',[st('Use metres for both dimensions of a tile.',r'25\ \mathrm{cm}=0.25\ \mathrm{m}'),st('Divide the floor area by the tile area.',rf'n={area}\div0.25^2={count}'),st('Add the allowance and round up.',rf'{count}\times1.10={dec(count*R("1.1"))}\ \Rightarrow\ {S.ceiling(count*R("1.1"))}')],S.ceiling(count*R('1.1')),'tiles')
  if j==2:
   l=40+10*k;w=30;h=20;V=l*w*h;litres=R(V,1000)*R(3,4)
-  return geom('A partly filled tank',f'A tank measures {l} cm by {w} cm by {h} cm internally. It is three quarters full. Find the water volume in litres.',[st('Find the full internal volume.',rf'V={l}\times{w}\times{h}={V}\ \mathrm{{cm^3}}'),st('Take three quarters and convert to litres.',rf'\frac34\times{V}\div1000={L(litres)}')],litres,'litres',dict(kind='cuboid',labels=[f'{l} cm',f'{w} cm',f'{h} cm']))
+  return geom('A partly filled tank',f'A tank measures {l} cm by {w} cm by {h} cm internally. It is three quarters full. Find the water volume in litres.',[st('Find the full internal volume.',rf'V={l}\times{w}\times{h}={V}\ \mathrm{{cm^3}}'),st('Take three quarters and convert to litres.',rf'\frac34\times{V}\div1000={L(litres)}')],litres,'litres',dict(kind='cuboid',dims=dict(length=f'{l} cm',depth=f'{w} cm',height=f'{h} cm')))
  if j==3:
   l=8+k;w=5;h=3;area=2*(l+w)*h;ltr=S.ceiling(R(area,10))
   return geom('Painting four walls',f'A room is {l} m by {w} m and {h} m high. Paint only the four walls. Ignore doors and windows. One litre covers 10 square metres; buy whole litres. How many litres are needed?',[st('Multiply floor perimeter by wall height.',rf'A=2({l}+{w})({h})={area}'),st('Divide by coverage and round up.',rf'{area}\div10={dec(R(area,10))}\ \Rightarrow\ {ltr}')],ltr,'litres')
  r=3+k;h=8+k;V=S.pi*r*r*h+2*S.pi*r**3/3;sa=2*S.pi*r*h+3*S.pi*r*r
- return geom('A joined solid',f'A cylinder of radius {r} cm and height {h} cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.',[st('Add cylinder and hemisphere volumes.',rf'V=\pi({r})^2({h})+\frac23\pi({r})^3={L(V)}'),st('The join is internal. Count cylinder wall, curved dome and bottom disk.',rf'S=2\pi({r})({h})+3\pi({r})^2={L(sa)}')],V,'cm^3',dict(kind='dome',labels=[f'r = {r} cm',f'h = {h} cm']))|{'answer':result(V,'cm^3')+'; '+result(sa,'cm^2')}
+ return geom('A joined solid',f'A cylinder of radius {r} cm and height {h} cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.',[st('Add cylinder and hemisphere volumes.',rf'V=\pi({r})^2({h})+\frac23\pi({r})^3={L(V)}'),st('The join is internal. Count cylinder wall, curved dome and bottom disk.',rf'S=2\pi({r})({h})+3\pi({r})^2={L(sa)}')],V,'cm^3',dict(kind='dome',dims=dict(radius=f'{r} cm',height=f'{h} cm')))|{'answer':result(V,'cm^3')+'; '+result(sa,'cm^2')}
 
 DIAG=[rectangles(25),quadrilaterals(25),circles(26),compound(25),prisms(25),surfaces(25),curved(25),applications(25)]
 MIXED=[rectangles(23),quadrilaterals(23),circles(23),compound(23),prisms(23),curved(23),surfaces(23),advanced_surfaces(23)]
@@ -247,59 +247,118 @@ def solution(c,p,xp,yp,width,size):
  return yp
 
 def diagram(c,v,x,y,width):
- kind=v['kind'];cx=x+width/2;left=cx-43;right=cx+43;bot=y-43;top=y-3
+ """Place every supplied dimension on its edge or an attached dimension line.
+ Named dimensions replace the former free-standing list under each picture.
+ """
+ kind=v['kind'];d=v['dims'];cx=x+width/2;left=cx-43;right=cx+43;bot=y-50;top=y-12
+ used=set();boxes=[]
  c.saveState();c.setStrokeColor(TEAL);c.setFillColor(HexColor('#E8F4F0'));c.setLineWidth(1)
- def poly(pts):
+ def poly(pts,fill=True):
   p=c.beginPath();p.moveTo(*pts[0])
   for pt in pts[1:]:p.lineTo(*pt)
-  p.close();c.drawPath(p,fill=1,stroke=1)
+  p.close();c.drawPath(p,fill=int(fill),stroke=1)
  def seg(a,b,dash=False):
   c.setDash(2,2) if dash else c.setDash();c.line(*a,*b);c.setDash()
- def mark(px,py):c.setStrokeColor(INK);c.line(px,py,px+5,py);c.line(px+5,py,px+5,py+5);c.setStrokeColor(TEAL)
+ def mark(px,py):
+  c.setStrokeColor(INK);c.line(px,py,px+4,py);c.line(px+4,py,px+4,py+4);c.setStrokeColor(TEAL)
+ def tag(key,px,py,anchor='middle'):
+  value=d[key];used.add(key);size=8.2;tw=M.pdfmetrics.stringWidth(value,'Body',size)
+  tx=px-tw/2 if anchor=='middle' else px-tw if anchor=='end' else px
+  box=(tx-1.5,py-2,tx+tw+1.5,py+7)
+  assert box[0]>=x and box[2]<=x+width,(kind,key,'label outside column',box)
+  assert box[1]>=y-73 and box[3]<=y+5,(kind,key,'label outside diagram',box,y)
+  for other in boxes:
+   assert box[2]<=other[0] or box[0]>=other[2] or box[3]<=other[1] or box[1]>=other[3],(kind,'overlapping labels',key,box,other)
+  boxes.append(box);c.saveState();c.setFillColor(white);c.rect(box[0],box[1],box[2]-box[0],box[3]-box[1],fill=1,stroke=0);text(c,tx,py,value,size,color=INK);c.restoreState()
+ def dim(a,b,key,offset):
+  dx=b[0]-a[0];dy=b[1]-a[1];length=math.hypot(dx,dy);nx=-dy/length;ny=dx/length
+  aa=(a[0]+nx*offset,a[1]+ny*offset);bb=(b[0]+nx*offset,b[1]+ny*offset)
+  c.saveState();c.setStrokeColor(GREY);c.setLineWidth(.5)
+  for p,q in [(a,aa),(b,bb)]:seg(p,(q[0]+nx*math.copysign(2,offset),q[1]+ny*math.copysign(2,offset)))
+  seg(aa,bb)
+  for q in [aa,bb]:seg((q[0]-2,q[1]-2),(q[0]+2,q[1]+2))
+  mx=(aa[0]+bb[0])/2;my=(aa[1]+bb[1])/2
+  if abs(dx)<.1:
+   outward=nx*offset;tag(key,mx+(4 if outward>0 else -4),my-3,'start' if outward>0 else 'end')
+  elif abs(dy)<.1:tag(key,mx,my-3)
+  else:
+   outward=nx*offset;tag(key,mx+(4 if outward>0 else -4),my-3,'start' if outward>0 else 'end')
+  c.restoreState()
+ def leader(point,key,px,py,anchor='start'):
+  c.saveState();c.setStrokeColor(GREY);c.setLineWidth(.55);seg(point,(px-3 if anchor=='start' else px+3,py+3));c.setFillColor(GREY);c.circle(*point,1,fill=1,stroke=0);tag(key,px,py,anchor);c.restoreState()
  if kind in ['rect','square','frame']:
-  ww=40 if kind=='square' else 86;left=cx-ww/2;right=cx+ww/2;c.rect(left,bot,ww,40,fill=1,stroke=1)
-  if kind=='frame':c.setFillColor(white);c.rect(left+8,bot+8,ww-16,24,fill=1,stroke=1)
+  ww=38 if kind=='square' else 86;left=cx-ww/2;right=cx+ww/2;c.rect(left,bot,ww,38,fill=1,stroke=1)
+  if kind=='square':dim((left,bot),(right,bot),'side',-11)
+  else:
+   dim((left,bot),(right,bot),'length',-11);dim((right,bot),(right,top),'width',-11)
+  if kind=='frame':
+   c.setFillColor(white);c.rect(left+7,bot+7,ww-14,24,fill=1,stroke=1);leader((left+3.5,bot+20),'border',cx-6,top+7)
  elif kind in ['triangle','para','trap']:
-  if kind=='triangle':poly([(left,bot),(right,bot),(cx+10,top)])
-  elif kind=='para':poly([(left,bot),(right-12,bot),(right,top),(left+12,top)])
-  else:poly([(left,bot),(right,bot),(right-15,top),(left+15,top)])
-  foot=cx+10 if kind=='triangle' else cx;seg((foot,bot),(foot,top),True);mark(foot,bot);text(c,foot+5,bot+15,'h',8,color=INK);text(c,cx-6,bot-9,'b',8,color=INK)
+  if kind=='triangle':foot=cx+7;poly([(left,bot),(right,bot),(foot,top)])
+  elif kind=='para':foot=left+15;poly([(left,bot),(right-15,bot),(right,top),(foot,top)])
+  else:foot=cx;poly([(left,bot),(right,bot),(right-15,top),(left+15,top)])
+  seg((foot,bot),(foot,top),True);mark(foot,bot)
+  dim((left,bot),(right if kind!='para' else right-15,bot),'base',-11)
+  if kind=='para':
+   dim((foot,bot),(foot,top),'height',foot-left+10)
+   leader(((right-15+right)/2,(bot+top)/2),'slope',right+12,(bot+top)/2-3)
+  else:dim((foot,bot),(foot,top),'height',-(right-foot+11))
+  if kind=='trap':dim((left+15,top),(right-15,top),'top',8)
  elif kind=='kite':
-  poly([(cx,top),(right,bot+15),(cx,bot),(left,bot+15)]);seg((cx,top),(cx,bot),True);seg((left,bot+15),(right,bot+15),True);mark(cx,bot+15)
+  poly([(cx,top),(right,bot+14),(cx,bot),(left,bot+14)]);seg((cx,top),(cx,bot),True);seg((left,bot+14),(right,bot+14),True);mark(cx,bot+14)
+  dim((cx,bot),(cx,top),'vertical',cx-left+11);dim((left,bot+14),(right,bot+14),'horizontal',-25)
  elif kind in ['circle','diameter','ring','sphere']:
-  cy=bot+20;c.circle(cx,cy,22,fill=kind!='sphere',stroke=1)
-  if kind=='ring':c.setFillColor(white);c.circle(cx,cy,12,fill=1,stroke=1);seg((cx,cy),(cx+22,cy),True)
-  elif kind=='sphere':c.ellipse(cx-22,cy-6,cx+22,cy+6,fill=0,stroke=1)
-  elif kind=='diameter':seg((cx-22,cy),(cx+22,cy),True)
-  else:seg((cx,cy),(cx+22,cy),True)
+  cy=y-31;r=19;c.circle(cx,cy,r,fill=kind!='sphere',stroke=1)
+  if kind=='ring':
+   c.setFillColor(white);c.circle(cx,cy,10,fill=1,stroke=1)
+   seg((cx,cy),(cx+r,cy),True);seg((cx,cy),(cx,cy+10),True)
+   dim((cx,cy),(cx+r,cy),'outer',-30)
+   leader((cx,cy+5),'inner',cx-32,cy+23,'end')
+  else:
+   if kind=='sphere':c.ellipse(cx-r,cy-5,cx+r,cy+5,fill=0,stroke=1)
+   if 'diameter' in d:
+    seg((cx-r,cy),(cx+r,cy),True);dim((cx-r,cy),(cx+r,cy),'diameter',-30)
+   else:seg((cx,cy),(cx+r,cy),True);dim((cx,cy),(cx+r,cy),'radius',-30)
  elif kind in ['semi','hemisphere']:
-  p=c.beginPath();p.moveTo(cx-24,bot+6);p.arcTo(cx-24,bot-18,cx+24,bot+30,0,180);p.close();c.drawPath(p,fill=1,stroke=1)
-  if kind=='hemisphere':c.ellipse(cx-24,bot+1,cx+24,bot+11,fill=0,stroke=1)
- elif kind=='L':poly([(left,bot),(right,bot),(right,bot+24),(cx+8,bot+24),(cx+8,top),(left,top)])
- elif kind=='house':poly([(left,bot),(right,bot),(right,bot+25),(cx,top+6),(left,bot+25)])
+  cy=bot+7;r=24;p=c.beginPath();p.moveTo(cx-r,cy);p.arcTo(cx-r,cy-r,cx+r,cy+r,0,180);p.close();c.drawPath(p,fill=1,stroke=1)
+  if kind=='hemisphere':c.ellipse(cx-r,cy-5,cx+r,cy+5,fill=0,stroke=1)
+  seg((cx,cy),(cx+r,cy),True);dim((cx,cy),(cx+r,cy),'radius',-18)
+ elif kind=='L':
+  notch=cx+8;ny=bot+21;poly([(left,bot),(right,bot),(right,ny),(notch,ny),(notch,top),(left,top)])
+  dim((left,bot),(right,bot),'length',-11);dim((left,bot),(left,top),'height',11)
+  dim((notch,top),(right,top),'cut_width',8);dim((right,ny),(right,top),'cut_height',-11)
+ elif kind=='house':
+  walltop=bot+22;poly([(left,bot),(right,bot),(right,walltop),(cx,top),(left,walltop)]);seg((left,walltop),(right,walltop),True);seg((cx,walltop),(cx,top),True);mark(cx,walltop)
+  dim((left,bot),(right,bot),'base',-11);dim((left,bot),(left,walltop),'wall',11);dim((cx,walltop),(cx,top),'roof',-(right-cx+11))
  elif kind=='track':
-  c.roundRect(left,bot,86,40,20,fill=1,stroke=1);seg((left+20,bot),(left+20,top),True);seg((right-20,bot),(right-20,top),True)
+  c.roundRect(left,bot,86,38,19,fill=1,stroke=1);seg((left+19,bot),(left+19,top),True);seg((right-19,bot),(right-19,top),True)
+  dim((left+19,bot),(right-19,bot),'length',-11);dim((right,bot),(right,top),'width',-11)
  elif kind in ['cuboid','cube']:
-  ww=38 if kind=='cube' else 68;ll=cx-ww/2-7;rr=ll+ww;bb=bot+3;tt=top-7
-  poly([(ll,bb),(rr,bb),(rr,tt),(ll,tt)]);c.setFillColor(white if v.get('open') else HexColor('#E8F4F0'));poly([(ll,tt),(rr,tt),(rr+15,tt+11),(ll+15,tt+11)]);c.setFillColor(HexColor('#E8F4F0'));poly([(rr,bb),(rr+15,bb+11),(rr+15,tt+11),(rr,tt)])
+  ww=35 if kind=='cube' else 64;ll=cx-ww/2-8;rr=ll+ww;bb=bot+3;tt=bb+(35 if kind=='cube' else 27);dx=16;dy=10
+  poly([(ll,bb),(rr,bb),(rr,tt),(ll,tt)]);c.setFillColor(white if v.get('open') else HexColor('#E8F4F0'));poly([(ll,tt),(rr,tt),(rr+dx,tt+dy),(ll+dx,tt+dy)]);c.setFillColor(HexColor('#E8F4F0'));poly([(rr,bb),(rr+dx,bb+dy),(rr+dx,tt+dy),(rr,tt)])
+  if kind=='cube':dim((ll,bb),(rr,bb),'side',-14)
+  else:
+   dim((ll,bb),(rr,bb),'length',-14);dim((rr,bb),(rr+dx,bb+dy),'depth',-12);dim((rr+dx,bb+dy),(rr+dx,tt+dy),'height',-13)
  elif kind=='prism':
-  A=(left,bot+2);B=(cx+5,bot+2);C=(left,top-4);d=(28,9)
-  poly([B,(B[0]+d[0],B[1]+d[1]),(C[0]+d[0],C[1]+d[1]),C]);poly([A,B,C]);mark(A[0],A[1]);seg(A,(A[0]+d[0],A[1]+d[1]),True);seg((A[0]+d[0],A[1]+d[1]),(B[0]+d[0],B[1]+d[1]),True)
+  A=(left,bot+3);B=(cx+5,bot+3);C=(left,top-4);dx=31;dy=10
+  poly([B,(B[0]+dx,B[1]+dy),(C[0]+dx,C[1]+dy),C]);poly([A,B,C]);mark(*A);seg(A,(A[0]+dx,A[1]+dy),True);seg((A[0]+dx,A[1]+dy),(B[0]+dx,B[1]+dy),True)
+  dim(A,B,'base',-14);dim(A,C,'height',11);dim(B,(B[0]+dx,B[1]+dy),'length',-12)
+  if 'slope' in d:leader(((C[0]+B[0])/2,(C[1]+B[1])/2),'slope',cx+57,top-1)
  elif kind in ['cylinder','dome']:
-  ll=cx-23;rr=cx+23;bb=bot+6;tt=top-7;c.rect(ll,bb,46,tt-bb,fill=1,stroke=0);seg((ll,bb),(ll,tt));seg((rr,bb),(rr,tt));c.ellipse(ll,bb-6,rr,bb+6,fill=0,stroke=1)
-  if kind=='cylinder':
-   c.setFillColor(white if v.get('open') else HexColor('#E8F4F0'));c.ellipse(ll,tt-6,rr,tt+6,fill=1,stroke=1)
-  else:c.arc(ll,tt-23,rr,tt+23,0,180);c.setDash(2,2);c.ellipse(ll,tt-5,rr,tt+5,fill=0,stroke=1);c.setDash()
-  seg((cx,tt),(rr,tt),True)
+  ll=cx-23;rr=cx+23;bb=bot+7;tt=top-(12 if kind=='dome' else 7)
+  c.rect(ll,bb,46,tt-bb,fill=1,stroke=0);seg((ll,bb),(ll,tt));seg((rr,bb),(rr,tt));c.ellipse(ll,bb-5,rr,bb+5,fill=0,stroke=1)
+  if kind=='cylinder':c.setFillColor(white if v.get('open') else HexColor('#E8F4F0'));c.ellipse(ll,tt-5,rr,tt+5,fill=1,stroke=1)
+  else:
+   # Hemisphere sits above the cylinder; its height is not part of the supplied h.
+   c.arc(ll,tt-16,rr,tt+16,0,180);c.setDash(2,2);c.ellipse(ll,tt-4,rr,tt+4,fill=0,stroke=1);c.setDash()
+  seg((cx,bb),(rr,bb),True);dim((cx,bb),(rr,bb),'radius',-18);dim((rr,bb),(rr,tt),'height',-13)
  elif kind=='cone':
-  poly([(cx-24,bot+6),(cx,top),(cx+24,bot+6)]);c.ellipse(cx-24,bot,cx+24,bot+12,fill=0,stroke=1);seg((cx,bot+6),(cx,top),True);text(c,cx+4,bot+21,'h',8,color=INK);text(c,cx+19,bot+27,'l',8,color=INK);seg((cx,bot+6),(cx+24,bot+6),True)
- c.restoreState()
- labels='  |  '.join(v.get('labels',[]))
- label_width=M.pdfmetrics.stringWidth(labels,'Body',8.2)
- if label_width<=width:
-  text(c,cx-label_width/2,y-57,labels,8.2,color=GREY);yy=y-67
- else:yy=wrap(c,labels,x,y-57,width,8.2,10,color=GREY)
- return yy-3
+  cy=bot+6;apex=(cx,top);end=(cx+24,cy);poly([(cx-24,cy),apex,end]);c.ellipse(cx-24,cy-5,cx+24,cy+5,fill=0,stroke=1);seg((cx,cy),apex,True);mark(cx,cy);seg((cx,cy),end,True)
+  dim((cx,cy),apex,'height',35);dim((cx,cy),end,'radius',-17)
+  if 'slant' in d:dim(apex,end,'slant',12)
+ else:raise AssertionError(('Unlabelled shape',kind))
+ assert used==set(d),(kind,'unused dimensions',set(d)-used)
+ c.restoreState();return y-73
 
 def slot(c,it,box,teacher):
  xp,bottom,width,height=box;top=bottom+height;p=it['p'];mode=it['mode']
@@ -385,7 +444,7 @@ def build():
   print(file)
  for path,h in ORIGINAL.items():assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==h,('existing workbook changed',path)
  (OUT/'source/page-plan.json').write_text(json.dumps(PLAN,indent=2,ensure_ascii=False))
- (OUT/'source/verification.json').write_text(json.dumps(dict(pages_per_edition=50,practice_tasks=qn,worked_examples=en,checkouts=9,symbolic_checks=checks,existing_workbooks_unchanged=True),indent=2))
+ (OUT/'source/verification.json').write_text(json.dumps(dict(pages_per_edition=50,practice_tasks=qn,worked_examples=en,checkouts=9,symbolic_checks=checks,existing_workbooks_unchanged=True,dimensioned_figures=sum(bool(it['p']['visual']) for pg in PLAN for it in pg['items']),named_dimensions=sum(len(it['p']['visual']['dims']) for pg in PLAN for it in pg['items'] if it['p']['visual']),all_dimensions_attached=True,label_bounds_and_collisions_checked=True),indent=2))
  with zipfile.ZipFile(OUT/'kaizen-area-perimeter-volume-complete.zip','w',zipfile.ZIP_DEFLATED) as z:
   for file in files:z.write(file,file.name)
 if __name__=='__main__':build()

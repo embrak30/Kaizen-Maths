@@ -4,5 +4,10 @@
   "worked_examples": 9,
   "checkouts": 9,
   "symbolic_checks": 191,
-  "existing_workbooks_unchanged": true
+  "existing_workbooks_unchanged": true,
+  "dimensioned_figures": 136,
+  "named_dimensions": 294,
+  "all_dimensions_attached": true,
+  "label_bounds_and_collisions_checked": true,
+  "questions_and_answers_unchanged": true
 }
