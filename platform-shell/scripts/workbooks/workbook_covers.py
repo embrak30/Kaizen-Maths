@@ -12,6 +12,7 @@ FONT=Path('/System/Library/Fonts/Supplemental')
 for name,file in [('CoverSans','Arial.ttf'),('CoverBold','Arial Bold.ttf'),('CoverSerif','Georgia.ttf')]:
  if name not in pdfmetrics.getRegisteredFontNames():pdfmetrics.registerFont(TTFont(name,str(FONT/file)))
 BOOKS={
+ 'area-perimeter-volume':dict(title='MEASUREMENT',subtitle=['Area & Perimeter','Volume & Surface Area'],accent='#A8C6FF',secondary='#F0BB7D',number='06',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'fractions-proportion':dict(title='FRACTIONS',subtitle=['Decimals & Percentages','Ratio & Proportion'],accent='#8EDDD3',secondary='#FFCE83',number='05',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'angles':dict(title='ANGLES',subtitle=['From Facts','to Reasoning'],accent='#63DFCE',secondary='#E7B86A',number='01',facts='101 practice tasks  /  10 worked examples',checkouts='6 self-assessment checkouts',pages='50-page workbook'),
  'trigonometry':dict(title='TRIGONOMETRY',subtitle=['From Triangles','to Spatial Reasoning'],accent='#7DC8FF',secondary='#7FE2CD',number='02',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
@@ -61,6 +62,12 @@ def artwork(c,key,accent,secondary):
   for i in range(7):segment(c,(80+i*67,260),(80+i*67,545),faint,.6)
   segment(c,(70,465),(500,465),secondary,1)
   c.setStrokeColor(accent);c.setLineWidth(2);c.arc(350,280,505,435,startAng=10,extent=240)
+ elif key=='area-perimeter-volume':
+  for j in range(4):
+   x=90+j*100;y=300+j*35
+   poly(c,[(x,y),(x+85,y),(x+85,y+85),(x,y+85)],accent,False,2)
+   poly(c,[(x,y+85),(x+35,y+115),(x+120,y+115),(x+85,y+85)],secondary,False,1.6)
+   poly(c,[(x+85,y),(x+120,y+30),(x+120,y+115),(x+85,y+85)],accent,False,1.6)
  elif key=='fractions-proportion':
   for row,parts in enumerate([2,4,8]):
    for j in range(parts):

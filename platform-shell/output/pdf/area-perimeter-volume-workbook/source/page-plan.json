@@ -1,0 +1,4935 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Area, Perimeter & Solids",
+    "goal": "Measure boundaries, regions and solids.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Move from flat shapes to compound solids.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Draw or annotate the shape, choose a formula and include units.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Area and perimeter",
+          "prompt": "A rectangle is 18 cm long and 8 cm wide. Find its perimeter and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all four sides.",
+              "math": "P=2(18+8)=52\\ \\mathrm{cm}"
+            },
+            {
+              "text": "Multiply length by width.",
+              "math": "A=18\\times8=144\\ \\mathrm{cm^2}"
+            }
+          ],
+          "answer": "52\\ \\mathrm{cm}; 144\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "18 cm",
+              "8 cm"
+            ],
+            "extra": "52\\ \\mathrm{cm}; 144\\ \\mathrm{cm^2}"
+          }
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Triangle area",
+          "prompt": "A triangle has base 20 cm and perpendicular height 9 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the perpendicular height.",
+              "math": "A=\\frac12 bh"
+            },
+            {
+              "text": "Substitute and calculate.",
+              "math": "A=\\frac12\\times20\\times9=90"
+            }
+          ],
+          "answer": "90\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 20 cm",
+              "h = 9 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Start with a diameter",
+          "prompt": "A circular plate has diameter 18 cm. Find its area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=18\\div2=9"
+            },
+            {
+              "text": "Use radius squared.",
+              "math": "A=\\pi(9)^2=81 \\pi"
+            }
+          ],
+          "answer": "81 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "diameter",
+            "labels": [
+              "d = 18 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "An L-shaped floor",
+          "prompt": "An L-shape is a 22 cm by 14 cm rectangle with a 9 cm wide, 3 cm high rectangle removed from its top-right corner. Find area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the missing rectangle.",
+              "math": "A=22\\times14-9\\times3=281"
+            },
+            {
+              "text": "The two new notch edges replace equal outer lengths.",
+              "math": "P=2(22+14)=72"
+            }
+          ],
+          "answer": "281\\ \\mathrm{cm^2}; 72\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "L",
+            "labels": [
+              "W = 22",
+              "H = 14",
+              "cut 9 by 3 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose the measurement",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Cuboid volume",
+          "prompt": "A cuboid is 11 cm long, 9 cm wide and 10 cm high. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the base area.",
+              "math": "B=11\\times9=99"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "V=99\\times10=990"
+            }
+          ],
+          "answer": "990\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "11 cm",
+              "9 cm",
+              "10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Closed cuboid surface area",
+          "prompt": "A closed cuboid measures 13 cm by 9 cm by 8 cm. Find its total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the three different face areas.",
+              "math": "117,\\quad104,\\quad72"
+            },
+            {
+              "text": "There are two of each face.",
+              "math": "S=2(117+104+72)=586"
+            }
+          ],
+          "answer": "586\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "13 cm",
+              "9 cm",
+              "8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Cylinder volume",
+          "prompt": "A cylinder has radius 8 cm and perpendicular height 18 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the circular base area.",
+              "math": "B=\\pi(8)^2=64 \\pi"
+            },
+            {
+              "text": "Multiply by height.",
+              "math": "V=64 \\pi\\times18=1152 \\pi"
+            }
+          ],
+          "answer": "1152 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 8 cm",
+              "h = 18 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q008",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Fencing with a gate",
+          "prompt": "A rectangular field is 22 m by 13 m. A 2 m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full perimeter.",
+              "math": "P=2(22+13)=70"
+            },
+            {
+              "text": "Subtract the gate, then multiply by the unit cost.",
+              "math": "(70-2)\\times7=476"
+            }
+          ],
+          "answer": "68\\ \\mathrm{m};\\ \\$476",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "22 m",
+              "13 m"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · RECTANGLES & SQUARES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Area and perimeter",
+          "prompt": "A rectangle is 8 cm long and 3 cm wide. Find its perimeter and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all four sides.",
+              "math": "P=2(8+3)=22\\ \\mathrm{cm}"
+            },
+            {
+              "text": "Multiply length by width.",
+              "math": "A=8\\times3=24\\ \\mathrm{cm^2}"
+            }
+          ],
+          "answer": "22\\ \\mathrm{cm}; 24\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "8 cm",
+              "3 cm"
+            ],
+            "extra": "22\\ \\mathrm{cm}; 24\\ \\mathrm{cm^2}"
+          }
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "guided",
+        "p": {
+          "title": "A square boundary",
+          "prompt": "A square has side 4 cm. Find its perimeter, then its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Four equal sides form the perimeter.",
+              "math": "P=4\\times4=16"
+            },
+            {
+              "text": "The area is side multiplied by side.",
+              "math": "A=4^2=16"
+            }
+          ],
+          "answer": "16\\ \\mathrm{cm}; 16\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "square",
+            "labels": [
+              "4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q010",
+        "mode": "guided",
+        "p": {
+          "title": "Work back from an area",
+          "prompt": "A rectangle has area 24 square cm and length 8 cm. Find its width and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide area by length.",
+              "math": "w=24\\div8=3"
+            },
+            {
+              "text": "Add all sides.",
+              "math": "P=2(8+3)=22"
+            }
+          ],
+          "answer": "3\\ \\mathrm{cm}; 22\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "8 cm",
+              "w"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "guided",
+        "p": {
+          "title": "A missing side",
+          "prompt": "A rectangle has perimeter 22 cm and width 3 cm. Find its length and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Half the perimeter is length plus width.",
+              "math": "22\\div2=11"
+            },
+            {
+              "text": "Subtract the width.",
+              "math": "l=11-3=8"
+            },
+            {
+              "text": "Multiply to find the area.",
+              "math": "A=8\\times3=24"
+            }
+          ],
+          "answer": "8\\ \\mathrm{cm}; 24\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "l",
+              "3 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · RECTANGLES & SQUARES",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "p": {
+          "title": "Same perimeter, different area",
+          "prompt": "Rectangle A is 8 cm by 3 cm. Rectangle B is 7 cm by 4 cm. Compare their perimeters and areas.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the side pairs.",
+              "math": "P_A=P_B=2(11)=22"
+            },
+            {
+              "text": "Calculate both areas.",
+              "math": "A_A=24,\\quad A_B=28"
+            },
+            {
+              "text": "Equal perimeter does not guarantee equal area.",
+              "math": null
+            }
+          ],
+          "answer": "22\\ \\mathrm{cm}\\ \\mathrm{each};\\ 24\\ \\mathrm{cm^2}, 28\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Area and perimeter",
+          "prompt": "A rectangle is 10 cm long and 4 cm wide. Find its perimeter and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all four sides.",
+              "math": "P=2(10+4)=28\\ \\mathrm{cm}"
+            },
+            {
+              "text": "Multiply length by width.",
+              "math": "A=10\\times4=40\\ \\mathrm{cm^2}"
+            }
+          ],
+          "answer": "28\\ \\mathrm{cm}; 40\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "10 cm",
+              "4 cm"
+            ],
+            "extra": "28\\ \\mathrm{cm}; 40\\ \\mathrm{cm^2}"
+          }
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "A square boundary",
+          "prompt": "A square has side 5 cm. Find its perimeter, then its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Four equal sides form the perimeter.",
+              "math": "P=4\\times5=20"
+            },
+            {
+              "text": "The area is side multiplied by side.",
+              "math": "A=5^2=25"
+            }
+          ],
+          "answer": "20\\ \\mathrm{cm}; 25\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "square",
+            "labels": [
+              "5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Work back from an area",
+          "prompt": "A rectangle has area 40 square cm and length 10 cm. Find its width and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide area by length.",
+              "math": "w=40\\div10=4"
+            },
+            {
+              "text": "Add all sides.",
+              "math": "P=2(10+4)=28"
+            }
+          ],
+          "answer": "4\\ \\mathrm{cm}; 28\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "10 cm",
+              "w"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · RECTANGLES & SQUARES",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "A missing side",
+          "prompt": "A rectangle has perimeter 28 cm and width 4 cm. Find its length and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Half the perimeter is length plus width.",
+              "math": "28\\div2=14"
+            },
+            {
+              "text": "Subtract the width.",
+              "math": "l=14-4=10"
+            },
+            {
+              "text": "Multiply to find the area.",
+              "math": "A=10\\times4=40"
+            }
+          ],
+          "answer": "10\\ \\mathrm{cm}; 40\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "l",
+              "4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q017",
+        "mode": "independent",
+        "p": {
+          "title": "Same perimeter, different area",
+          "prompt": "Rectangle A is 10 cm by 4 cm. Rectangle B is 9 cm by 5 cm. Compare their perimeters and areas.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the side pairs.",
+              "math": "P_A=P_B=2(14)=28"
+            },
+            {
+              "text": "Calculate both areas.",
+              "math": "A_A=40,\\quad A_B=45"
+            },
+            {
+              "text": "Equal perimeter does not guarantee equal area.",
+              "math": null
+            }
+          ],
+          "answer": "28\\ \\mathrm{cm}\\ \\mathrm{each};\\ 40\\ \\mathrm{cm^2}, 45\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "independent",
+        "p": {
+          "title": "Area and perimeter",
+          "prompt": "A rectangle is 12 cm long and 5 cm wide. Find its perimeter and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all four sides.",
+              "math": "P=2(12+5)=34\\ \\mathrm{cm}"
+            },
+            {
+              "text": "Multiply length by width.",
+              "math": "A=12\\times5=60\\ \\mathrm{cm^2}"
+            }
+          ],
+          "answer": "34\\ \\mathrm{cm}; 60\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "12 cm",
+              "5 cm"
+            ],
+            "extra": "34\\ \\mathrm{cm}; 60\\ \\mathrm{cm^2}"
+          }
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "independent",
+        "p": {
+          "title": "A square boundary",
+          "prompt": "A square has side 6 cm. Find its perimeter, then its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Four equal sides form the perimeter.",
+              "math": "P=4\\times6=24"
+            },
+            {
+              "text": "The area is side multiplied by side.",
+              "math": "A=6^2=36"
+            }
+          ],
+          "answer": "24\\ \\mathrm{cm}; 36\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "square",
+            "labels": [
+              "6 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · RECTANGLES & SQUARES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "checkout",
+        "p": {
+          "title": "Work back from an area",
+          "prompt": "A rectangle has area 60 square cm and length 12 cm. Find its width and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide area by length.",
+              "math": "w=60\\div12=5"
+            },
+            {
+              "text": "Add all sides.",
+              "math": "P=2(12+5)=34"
+            }
+          ],
+          "answer": "5\\ \\mathrm{cm}; 34\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "12 cm",
+              "w"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "checkout",
+        "p": {
+          "title": "A missing side",
+          "prompt": "A rectangle has perimeter 34 cm and width 5 cm. Find its length and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Half the perimeter is length plus width.",
+              "math": "34\\div2=17"
+            },
+            {
+              "text": "Subtract the width.",
+              "math": "l=17-5=12"
+            },
+            {
+              "text": "Multiply to find the area.",
+              "math": "A=12\\times5=60"
+            }
+          ],
+          "answer": "12\\ \\mathrm{cm}; 60\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "l",
+              "5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q022",
+        "mode": "checkout",
+        "p": {
+          "title": "Same perimeter, different area",
+          "prompt": "Rectangle A is 12 cm by 5 cm. Rectangle B is 11 cm by 6 cm. Compare their perimeters and areas.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add the side pairs.",
+              "math": "P_A=P_B=2(17)=34"
+            },
+            {
+              "text": "Calculate both areas.",
+              "math": "A_A=60,\\quad A_B=66"
+            },
+            {
+              "text": "Equal perimeter does not guarantee equal area.",
+              "math": null
+            }
+          ],
+          "answer": "34\\ \\mathrm{cm}\\ \\mathrm{each};\\ 60\\ \\mathrm{cm^2}, 66\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "Triangle area",
+          "prompt": "A triangle has base 10 cm and perpendicular height 4 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the perpendicular height.",
+              "math": "A=\\frac12 bh"
+            },
+            {
+              "text": "Substitute and calculate.",
+              "math": "A=\\frac12\\times10\\times4=20"
+            }
+          ],
+          "answer": "20\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 10 cm",
+              "h = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "guided",
+        "p": {
+          "title": "Parallelogram area",
+          "prompt": "A parallelogram has base 10 cm, perpendicular height 4 cm and sloping side 6 cm. Find its area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use height, not the sloping side, for area.",
+              "math": "A=10\\times4=40"
+            },
+            {
+              "text": "Use side lengths for the boundary.",
+              "math": "P=2(10+6)=32"
+            }
+          ],
+          "answer": "40\\ \\mathrm{cm^2}; 32\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "para",
+            "labels": [
+              "b = 10 cm",
+              "h = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q024",
+        "mode": "guided",
+        "p": {
+          "title": "Trapezium area",
+          "prompt": "A trapezium has parallel sides 6 cm and 10 cm, with perpendicular height 4 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the parallel side lengths.",
+              "math": "\\frac{6+10}{2}=8"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "A=\\frac12(6+10)\\times4=32"
+            }
+          ],
+          "answer": "32\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "trap",
+            "labels": [
+              "6 cm",
+              "10 cm",
+              "h = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "guided",
+        "p": {
+          "title": "Recover a perpendicular height",
+          "prompt": "A triangle has area 20 square cm and base 10 cm. Find its perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Double the area to undo the factor of one half.",
+              "math": "2\\times20=40"
+            },
+            {
+              "text": "Divide by the base.",
+              "math": "h=40\\div10=4"
+            }
+          ],
+          "answer": "4\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 10 cm",
+              "h = ?"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "p": {
+          "title": "A kite from its diagonals",
+          "prompt": "A kite has perpendicular diagonals 8 cm and 6 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The diagonals split the kite into triangles.",
+              "math": "A=\\frac12 d_1d_2"
+            },
+            {
+              "text": "Substitute both diagonal lengths.",
+              "math": "A=\\frac12\\times8\\times6=24"
+            }
+          ],
+          "answer": "24\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "kite",
+            "labels": [
+              "8 cm",
+              "6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Triangle area",
+          "prompt": "A triangle has base 12 cm and perpendicular height 5 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the perpendicular height.",
+              "math": "A=\\frac12 bh"
+            },
+            {
+              "text": "Substitute and calculate.",
+              "math": "A=\\frac12\\times12\\times5=30"
+            }
+          ],
+          "answer": "30\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 12 cm",
+              "h = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Parallelogram area",
+          "prompt": "A parallelogram has base 12 cm, perpendicular height 5 cm and sloping side 7 cm. Find its area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use height, not the sloping side, for area.",
+              "math": "A=12\\times5=60"
+            },
+            {
+              "text": "Use side lengths for the boundary.",
+              "math": "P=2(12+7)=38"
+            }
+          ],
+          "answer": "60\\ \\mathrm{cm^2}; 38\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "para",
+            "labels": [
+              "b = 12 cm",
+              "h = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Trapezium area",
+          "prompt": "A trapezium has parallel sides 8 cm and 12 cm, with perpendicular height 5 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the parallel side lengths.",
+              "math": "\\frac{8+12}{2}=10"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "A=\\frac12(8+12)\\times5=50"
+            }
+          ],
+          "answer": "50\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "trap",
+            "labels": [
+              "8 cm",
+              "12 cm",
+              "h = 5 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "Recover a perpendicular height",
+          "prompt": "A triangle has area 30 square cm and base 12 cm. Find its perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Double the area to undo the factor of one half.",
+              "math": "2\\times30=60"
+            },
+            {
+              "text": "Divide by the base.",
+              "math": "h=60\\div12=5"
+            }
+          ],
+          "answer": "5\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 12 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q031",
+        "mode": "independent",
+        "p": {
+          "title": "A kite from its diagonals",
+          "prompt": "A kite has perpendicular diagonals 10 cm and 8 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The diagonals split the kite into triangles.",
+              "math": "A=\\frac12 d_1d_2"
+            },
+            {
+              "text": "Substitute both diagonal lengths.",
+              "math": "A=\\frac12\\times10\\times8=40"
+            }
+          ],
+          "answer": "40\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "kite",
+            "labels": [
+              "10 cm",
+              "8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "p": {
+          "title": "Triangle area",
+          "prompt": "A triangle has base 14 cm and perpendicular height 6 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the perpendicular height.",
+              "math": "A=\\frac12 bh"
+            },
+            {
+              "text": "Substitute and calculate.",
+              "math": "A=\\frac12\\times14\\times6=42"
+            }
+          ],
+          "answer": "42\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 14 cm",
+              "h = 6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "p": {
+          "title": "Parallelogram area",
+          "prompt": "A parallelogram has base 14 cm, perpendicular height 6 cm and sloping side 8 cm. Find its area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use height, not the sloping side, for area.",
+              "math": "A=14\\times6=84"
+            },
+            {
+              "text": "Use side lengths for the boundary.",
+              "math": "P=2(14+8)=44"
+            }
+          ],
+          "answer": "84\\ \\mathrm{cm^2}; 44\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "para",
+            "labels": [
+              "b = 14 cm",
+              "h = 6 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · TRIANGLES & QUADRILATERALS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "checkout",
+        "p": {
+          "title": "Trapezium area",
+          "prompt": "A trapezium has parallel sides 10 cm and 14 cm, with perpendicular height 6 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the parallel side lengths.",
+              "math": "\\frac{10+14}{2}=12"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "A=\\frac12(10+14)\\times6=72"
+            }
+          ],
+          "answer": "72\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "trap",
+            "labels": [
+              "10 cm",
+              "14 cm",
+              "h = 6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "checkout",
+        "p": {
+          "title": "Recover a perpendicular height",
+          "prompt": "A triangle has area 42 square cm and base 14 cm. Find its perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Double the area to undo the factor of one half.",
+              "math": "2\\times42=84"
+            },
+            {
+              "text": "Divide by the base.",
+              "math": "h=84\\div14=6"
+            }
+          ],
+          "answer": "6\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 14 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q036",
+        "mode": "checkout",
+        "p": {
+          "title": "A kite from its diagonals",
+          "prompt": "A kite has perpendicular diagonals 12 cm and 10 cm. Find its area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The diagonals split the kite into triangles.",
+              "math": "A=\\frac12 d_1d_2"
+            },
+            {
+              "text": "Substitute both diagonal lengths.",
+              "math": "A=\\frac12\\times12\\times10=60"
+            }
+          ],
+          "answer": "60\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "kite",
+            "labels": [
+              "12 cm",
+              "10 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · CIRCLES & PARTS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "A circle from its radius",
+          "prompt": "A circle has radius 3 cm. Find its circumference and area. Give exact answers in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use two radii for the diameter.",
+              "math": "C=2\\pi\\times3=6 \\pi"
+            },
+            {
+              "text": "Square the radius for area.",
+              "math": "A=\\pi\\times3^2=9 \\pi"
+            }
+          ],
+          "answer": "6 \\pi\\ \\mathrm{cm}; 9 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "circle",
+            "labels": [
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "guided",
+        "p": {
+          "title": "Start with a diameter",
+          "prompt": "A circular plate has diameter 8 cm. Find its area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=8\\div2=4"
+            },
+            {
+              "text": "Use radius squared.",
+              "math": "A=\\pi(4)^2=16 \\pi"
+            }
+          ],
+          "answer": "16 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "diameter",
+            "labels": [
+              "d = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q038",
+        "mode": "guided",
+        "p": {
+          "title": "A semicircular boundary",
+          "prompt": "A semicircle has radius 3 cm. Find its area and its total perimeter, including the straight edge.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the circle area.",
+              "math": "A=\\frac12\\pi(3)^2=\\frac{9 \\pi}{2}"
+            },
+            {
+              "text": "Add half the circumference and the diameter.",
+              "math": "P=\\pi(3)+2(3)=6 + 3 \\pi"
+            }
+          ],
+          "answer": "\\frac{9 \\pi}{2}\\ \\mathrm{cm^2}; 6 + 3 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "semi",
+            "labels": [
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "guided",
+        "p": {
+          "title": "Sector area and perimeter",
+          "prompt": "A sector has radius 3 cm and angle 60 degrees. Find its area and full perimeter, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the fraction of a full turn.",
+              "math": "A=\\frac{60}{360}\\pi(3)^2=\\frac{3 \\pi}{2}"
+            },
+            {
+              "text": "Find the arc, then add both radii.",
+              "math": "P=\\pi+6"
+            }
+          ],
+          "answer": "\\frac{3 \\pi}{2}\\ \\mathrm{cm^2}; \\pi + 6\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · CIRCLES & PARTS",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q040",
+        "mode": "independent",
+        "p": {
+          "title": "An annulus",
+          "prompt": "A flat ring has outer radius 5 cm and inner radius 3 cm. Find its area and the combined length of its two circular boundaries.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the inner circle area.",
+              "math": "A=\\pi(5^2-3^2)=16 \\pi"
+            },
+            {
+              "text": "Add the outer and inner circumferences.",
+              "math": "P=2\\pi(5+3)=16 \\pi"
+            }
+          ],
+          "answer": "16 \\pi\\ \\mathrm{cm^2}; 16 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "ring",
+            "labels": [
+              "R = 5 cm",
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "A circle from its radius",
+          "prompt": "A circle has radius 4 cm. Find its circumference and area. Give exact answers in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use two radii for the diameter.",
+              "math": "C=2\\pi\\times4=8 \\pi"
+            },
+            {
+              "text": "Square the radius for area.",
+              "math": "A=\\pi\\times4^2=16 \\pi"
+            }
+          ],
+          "answer": "8 \\pi\\ \\mathrm{cm}; 16 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "circle",
+            "labels": [
+              "r = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Start with a diameter",
+          "prompt": "A circular plate has diameter 10 cm. Find its area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=10\\div2=5"
+            },
+            {
+              "text": "Use radius squared.",
+              "math": "A=\\pi(5)^2=25 \\pi"
+            }
+          ],
+          "answer": "25 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "diameter",
+            "labels": [
+              "d = 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "A semicircular boundary",
+          "prompt": "A semicircle has radius 4 cm. Find its area and its total perimeter, including the straight edge.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the circle area.",
+              "math": "A=\\frac12\\pi(4)^2=8 \\pi"
+            },
+            {
+              "text": "Add half the circumference and the diameter.",
+              "math": "P=\\pi(4)+2(4)=8 + 4 \\pi"
+            }
+          ],
+          "answer": "8 \\pi\\ \\mathrm{cm^2}; 8 + 4 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "semi",
+            "labels": [
+              "r = 4 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · CIRCLES & PARTS",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Sector area and perimeter",
+          "prompt": "A sector has radius 4 cm and angle 90 degrees. Find its area and full perimeter, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the fraction of a full turn.",
+              "math": "A=\\frac{90}{360}\\pi(4)^2=4 \\pi"
+            },
+            {
+              "text": "Find the arc, then add both radii.",
+              "math": "P=2 \\pi+8"
+            }
+          ],
+          "answer": "4 \\pi\\ \\mathrm{cm^2}; 2 \\pi + 8\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "p": {
+          "title": "An annulus",
+          "prompt": "A flat ring has outer radius 6 cm and inner radius 4 cm. Find its area and the combined length of its two circular boundaries.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the inner circle area.",
+              "math": "A=\\pi(6^2-4^2)=20 \\pi"
+            },
+            {
+              "text": "Add the outer and inner circumferences.",
+              "math": "P=2\\pi(6+4)=20 \\pi"
+            }
+          ],
+          "answer": "20 \\pi\\ \\mathrm{cm^2}; 20 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "ring",
+            "labels": [
+              "R = 6 cm",
+              "r = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "p": {
+          "title": "A circle from its radius",
+          "prompt": "A circle has radius 5 cm. Find its circumference and area. Give exact answers in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use two radii for the diameter.",
+              "math": "C=2\\pi\\times5=10 \\pi"
+            },
+            {
+              "text": "Square the radius for area.",
+              "math": "A=\\pi\\times5^2=25 \\pi"
+            }
+          ],
+          "answer": "10 \\pi\\ \\mathrm{cm}; 25 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "circle",
+            "labels": [
+              "r = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "p": {
+          "title": "Start with a diameter",
+          "prompt": "A circular plate has diameter 12 cm. Find its area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=12\\div2=6"
+            },
+            {
+              "text": "Use radius squared.",
+              "math": "A=\\pi(6)^2=36 \\pi"
+            }
+          ],
+          "answer": "36 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "diameter",
+            "labels": [
+              "d = 12 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · CIRCLES & PARTS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "checkout",
+        "p": {
+          "title": "A semicircular boundary",
+          "prompt": "A semicircle has radius 5 cm. Find its area and its total perimeter, including the straight edge.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the circle area.",
+              "math": "A=\\frac12\\pi(5)^2=\\frac{25 \\pi}{2}"
+            },
+            {
+              "text": "Add half the circumference and the diameter.",
+              "math": "P=\\pi(5)+2(5)=10 + 5 \\pi"
+            }
+          ],
+          "answer": "\\frac{25 \\pi}{2}\\ \\mathrm{cm^2}; 10 + 5 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "semi",
+            "labels": [
+              "r = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "checkout",
+        "p": {
+          "title": "Sector area and perimeter",
+          "prompt": "A sector has radius 5 cm and angle 120 degrees. Find its area and full perimeter, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the fraction of a full turn.",
+              "math": "A=\\frac{120}{360}\\pi(5)^2=\\frac{25 \\pi}{3}"
+            },
+            {
+              "text": "Find the arc, then add both radii.",
+              "math": "P=\\frac{10 \\pi}{3}+10"
+            }
+          ],
+          "answer": "\\frac{25 \\pi}{3}\\ \\mathrm{cm^2}; 10 + \\frac{10 \\pi}{3}\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q050",
+        "mode": "checkout",
+        "p": {
+          "title": "An annulus",
+          "prompt": "A flat ring has outer radius 7 cm and inner radius 5 cm. Find its area and the combined length of its two circular boundaries.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the inner circle area.",
+              "math": "A=\\pi(7^2-5^2)=24 \\pi"
+            },
+            {
+              "text": "Add the outer and inner circumferences.",
+              "math": "P=2\\pi(7+5)=24 \\pi"
+            }
+          ],
+          "answer": "24 \\pi\\ \\mathrm{cm^2}; 24 \\pi\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "ring",
+            "labels": [
+              "R = 7 cm",
+              "r = 5 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · COMPOUND SHAPES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "An L-shaped floor",
+          "prompt": "An L-shape is a 12 cm by 9 cm rectangle with a 4 cm wide, 3 cm high rectangle removed from its top-right corner. Find area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the missing rectangle.",
+              "math": "A=12\\times9-4\\times3=96"
+            },
+            {
+              "text": "The two new notch edges replace equal outer lengths.",
+              "math": "P=2(12+9)=42"
+            }
+          ],
+          "answer": "96\\ \\mathrm{cm^2}; 42\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "L",
+            "labels": [
+              "W = 12",
+              "H = 9",
+              "cut 4 by 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "guided",
+        "p": {
+          "title": "A uniform border",
+          "prompt": "A rectangular garden is 12 m by 9 m. A path 1 m wide lies inside all four edges. Find the path area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract two path widths from each dimension.",
+              "math": "l=12-2=10,\\quad w=9-2=7"
+            },
+            {
+              "text": "Subtract the inner area from the whole.",
+              "math": "A=108-70=38"
+            }
+          ],
+          "answer": "38\\ \\mathrm{m^2}",
+          "note": "",
+          "visual": {
+            "kind": "frame",
+            "labels": [
+              "12 m",
+              "9 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "p": {
+          "title": "A rectangle with a triangular top",
+          "prompt": "A sign consists of a 8 cm by 5 cm rectangle and a triangle attached along the full 8 cm top edge. The triangle has perpendicular height 3 cm. Find total area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the rectangle area.",
+              "math": "A_R=8\\times5=40"
+            },
+            {
+              "text": "Add the triangle area.",
+              "math": "A=40+\\frac12(8)(3)=52"
+            }
+          ],
+          "answer": "52\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "house",
+            "labels": [
+              "b = 8 cm",
+              "wall 5; roof h 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "guided",
+        "p": {
+          "title": "A running-track shape",
+          "prompt": "A rectangle 10 m long and 6 m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The two semicircles form one circle.",
+              "math": "A=10\\times6+\\pi(3)^2=9 \\pi + 60"
+            },
+            {
+              "text": "Only the two long straight sides remain on the boundary.",
+              "math": "P=2(10)+2\\pi(3)=6 \\pi + 20"
+            }
+          ],
+          "answer": "9 \\pi + 60\\ \\mathrm{m^2}; 6 \\pi + 20\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "kind": "track",
+            "labels": [
+              "straight 10 m",
+              "width 6 m"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · COMPOUND SHAPES",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q054",
+        "mode": "independent",
+        "p": {
+          "title": "Area controls the cost",
+          "prompt": "A rectangular floor measures 12 m by 9 m. Covering costs $2.50 per square metre. Find the area and total cost. Ignore waste.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the area, not the perimeter.",
+              "math": "A=12\\times9=108"
+            },
+            {
+              "text": "Multiply by the cost per square metre.",
+              "math": "108\\times2.50=270.00"
+            }
+          ],
+          "answer": "108\\ \\mathrm{m^2};\\ \\$270.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "An L-shaped floor",
+          "prompt": "An L-shape is a 14 cm by 10 cm rectangle with a 5 cm wide, 3 cm high rectangle removed from its top-right corner. Find area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the missing rectangle.",
+              "math": "A=14\\times10-5\\times3=125"
+            },
+            {
+              "text": "The two new notch edges replace equal outer lengths.",
+              "math": "P=2(14+10)=48"
+            }
+          ],
+          "answer": "125\\ \\mathrm{cm^2}; 48\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "L",
+            "labels": [
+              "W = 14",
+              "H = 10",
+              "cut 5 by 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "A uniform border",
+          "prompt": "A rectangular garden is 14 m by 10 m. A path 1 m wide lies inside all four edges. Find the path area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract two path widths from each dimension.",
+              "math": "l=14-2=12,\\quad w=10-2=8"
+            },
+            {
+              "text": "Subtract the inner area from the whole.",
+              "math": "A=140-96=44"
+            }
+          ],
+          "answer": "44\\ \\mathrm{m^2}",
+          "note": "",
+          "visual": {
+            "kind": "frame",
+            "labels": [
+              "14 m",
+              "10 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "A rectangle with a triangular top",
+          "prompt": "A sign consists of a 10 cm by 6 cm rectangle and a triangle attached along the full 10 cm top edge. The triangle has perpendicular height 4 cm. Find total area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the rectangle area.",
+              "math": "A_R=10\\times6=60"
+            },
+            {
+              "text": "Add the triangle area.",
+              "math": "A=60+\\frac12(10)(4)=80"
+            }
+          ],
+          "answer": "80\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "house",
+            "labels": [
+              "b = 10 cm",
+              "wall 6; roof h 4 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · COMPOUND SHAPES",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "A running-track shape",
+          "prompt": "A rectangle 12 m long and 8 m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The two semicircles form one circle.",
+              "math": "A=12\\times8+\\pi(4)^2=16 \\pi + 96"
+            },
+            {
+              "text": "Only the two long straight sides remain on the boundary.",
+              "math": "P=2(12)+2\\pi(4)=24 + 8 \\pi"
+            }
+          ],
+          "answer": "16 \\pi + 96\\ \\mathrm{m^2}; 24 + 8 \\pi\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "kind": "track",
+            "labels": [
+              "straight 12 m",
+              "width 8 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "p": {
+          "title": "Area controls the cost",
+          "prompt": "A rectangular floor measures 14 m by 10 m. Covering costs $2.50 per square metre. Find the area and total cost. Ignore waste.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the area, not the perimeter.",
+              "math": "A=14\\times10=140"
+            },
+            {
+              "text": "Multiply by the cost per square metre.",
+              "math": "140\\times2.50=350.00"
+            }
+          ],
+          "answer": "140\\ \\mathrm{m^2};\\ \\$350.00",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "p": {
+          "title": "An L-shaped floor",
+          "prompt": "An L-shape is a 16 cm by 11 cm rectangle with a 6 cm wide, 3 cm high rectangle removed from its top-right corner. Find area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the missing rectangle.",
+              "math": "A=16\\times11-6\\times3=158"
+            },
+            {
+              "text": "The two new notch edges replace equal outer lengths.",
+              "math": "P=2(16+11)=54"
+            }
+          ],
+          "answer": "158\\ \\mathrm{cm^2}; 54\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "L",
+            "labels": [
+              "W = 16",
+              "H = 11",
+              "cut 6 by 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "independent",
+        "p": {
+          "title": "A uniform border",
+          "prompt": "A rectangular garden is 16 m by 11 m. A path 1 m wide lies inside all four edges. Find the path area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract two path widths from each dimension.",
+              "math": "l=16-2=14,\\quad w=11-2=9"
+            },
+            {
+              "text": "Subtract the inner area from the whole.",
+              "math": "A=176-126=50"
+            }
+          ],
+          "answer": "50\\ \\mathrm{m^2}",
+          "note": "",
+          "visual": {
+            "kind": "frame",
+            "labels": [
+              "16 m",
+              "11 m"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · COMPOUND SHAPES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "checkout",
+        "p": {
+          "title": "A rectangle with a triangular top",
+          "prompt": "A sign consists of a 12 cm by 7 cm rectangle and a triangle attached along the full 12 cm top edge. The triangle has perpendicular height 5 cm. Find total area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the rectangle area.",
+              "math": "A_R=12\\times7=84"
+            },
+            {
+              "text": "Add the triangle area.",
+              "math": "A=84+\\frac12(12)(5)=114"
+            }
+          ],
+          "answer": "114\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "house",
+            "labels": [
+              "b = 12 cm",
+              "wall 7; roof h 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "checkout",
+        "p": {
+          "title": "A running-track shape",
+          "prompt": "A rectangle 14 m long and 10 m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The two semicircles form one circle.",
+              "math": "A=14\\times10+\\pi(5)^2=25 \\pi + 140"
+            },
+            {
+              "text": "Only the two long straight sides remain on the boundary.",
+              "math": "P=2(14)+2\\pi(5)=28 + 10 \\pi"
+            }
+          ],
+          "answer": "25 \\pi + 140\\ \\mathrm{m^2}; 28 + 10 \\pi\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "kind": "track",
+            "labels": [
+              "straight 14 m",
+              "width 10 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q064",
+        "mode": "checkout",
+        "p": {
+          "title": "Area controls the cost",
+          "prompt": "A rectangular floor measures 16 m by 11 m. Covering costs $2.50 per square metre. Find the area and total cost. Ignore waste.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the area, not the perimeter.",
+              "math": "A=16\\times11=176"
+            },
+            {
+              "text": "Multiply by the cost per square metre.",
+              "math": "176\\times2.50=440.00"
+            }
+          ],
+          "answer": "176\\ \\mathrm{m^2};\\ \\$440.00",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · PRISM VOLUME",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Cuboid volume",
+          "prompt": "A cuboid is 6 cm long, 4 cm wide and 5 cm high. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the base area.",
+              "math": "B=6\\times4=24"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "V=24\\times5=120"
+            }
+          ],
+          "answer": "120\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "6 cm",
+              "4 cm",
+              "5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "guided",
+        "p": {
+          "title": "Cube volume",
+          "prompt": "A cube has edge 3 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply all three equal dimensions.",
+              "math": "V=3^3=27"
+            }
+          ],
+          "answer": "27\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q066",
+        "mode": "guided",
+        "p": {
+          "title": "Triangular prism volume",
+          "prompt": "A prism has a triangular cross-section of base 6 cm and perpendicular height 4 cm. Its length is 10 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the triangular cross-section area.",
+              "math": "B=\\frac12(6)(4)=12"
+            },
+            {
+              "text": "Multiply by the prism length.",
+              "math": "V=12\\times10=120"
+            }
+          ],
+          "answer": "120\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "b 6; h 4 cm",
+              "length 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "guided",
+        "p": {
+          "title": "A missing prism length",
+          "prompt": "A prism has cross-sectional area 24 square cm and volume 120 cubic cm. Find its length.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Volume equals cross-section area times length.",
+              "math": "120=24l"
+            },
+            {
+              "text": "Divide volume by area.",
+              "math": "l=120\\div24=5"
+            }
+          ],
+          "answer": "5\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · PRISM VOLUME",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "p": {
+          "title": "Water rise and capacity",
+          "prompt": "A tank has a rectangular base 10 cm by 8 cm. Water rises by 3 cm. Find the added volume in cubic cm and litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use base area times rise.",
+              "math": "V=10\\times8\\times3=240"
+            },
+            {
+              "text": "There are 1000 cubic cm per litre.",
+              "math": "240\\div1000=0.24"
+            }
+          ],
+          "answer": "240\\ \\mathrm{cm^3}; \\frac{6}{25}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "p": {
+          "title": "Cuboid volume",
+          "prompt": "A cuboid is 7 cm long, 5 cm wide and 6 cm high. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the base area.",
+              "math": "B=7\\times5=35"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "V=35\\times6=210"
+            }
+          ],
+          "answer": "210\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "7 cm",
+              "5 cm",
+              "6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "p": {
+          "title": "Cube volume",
+          "prompt": "A cube has edge 4 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply all three equal dimensions.",
+              "math": "V=4^3=64"
+            }
+          ],
+          "answer": "64\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "independent",
+        "p": {
+          "title": "Triangular prism volume",
+          "prompt": "A prism has a triangular cross-section of base 8 cm and perpendicular height 5 cm. Its length is 11 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the triangular cross-section area.",
+              "math": "B=\\frac12(8)(5)=20"
+            },
+            {
+              "text": "Multiply by the prism length.",
+              "math": "V=20\\times11=220"
+            }
+          ],
+          "answer": "220\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "b 8; h 5 cm",
+              "length 11 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · PRISM VOLUME",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "independent",
+        "p": {
+          "title": "A missing prism length",
+          "prompt": "A prism has cross-sectional area 35 square cm and volume 210 cubic cm. Find its length.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Volume equals cross-section area times length.",
+              "math": "210=35l"
+            },
+            {
+              "text": "Divide volume by area.",
+              "math": "l=210\\div35=6"
+            }
+          ],
+          "answer": "6\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "independent",
+        "p": {
+          "title": "Water rise and capacity",
+          "prompt": "A tank has a rectangular base 11 cm by 8 cm. Water rises by 4 cm. Find the added volume in cubic cm and litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use base area times rise.",
+              "math": "V=11\\times8\\times4=352"
+            },
+            {
+              "text": "There are 1000 cubic cm per litre.",
+              "math": "352\\div1000=0.352"
+            }
+          ],
+          "answer": "352\\ \\mathrm{cm^3}; \\frac{44}{125}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q074",
+        "mode": "independent",
+        "p": {
+          "title": "Cuboid volume",
+          "prompt": "A cuboid is 8 cm long, 6 cm wide and 7 cm high. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the base area.",
+              "math": "B=8\\times6=48"
+            },
+            {
+              "text": "Multiply by the perpendicular height.",
+              "math": "V=48\\times7=336"
+            }
+          ],
+          "answer": "336\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "8 cm",
+              "6 cm",
+              "7 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "independent",
+        "p": {
+          "title": "Cube volume",
+          "prompt": "A cube has edge 5 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply all three equal dimensions.",
+              "math": "V=5^3=125"
+            }
+          ],
+          "answer": "125\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "5 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · PRISM VOLUME",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "checkout",
+        "p": {
+          "title": "Triangular prism volume",
+          "prompt": "A prism has a triangular cross-section of base 10 cm and perpendicular height 6 cm. Its length is 12 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the triangular cross-section area.",
+              "math": "B=\\frac12(10)(6)=30"
+            },
+            {
+              "text": "Multiply by the prism length.",
+              "math": "V=30\\times12=360"
+            }
+          ],
+          "answer": "360\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "b 10; h 6 cm",
+              "length 12 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "checkout",
+        "p": {
+          "title": "A missing prism length",
+          "prompt": "A prism has cross-sectional area 48 square cm and volume 336 cubic cm. Find its length.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Volume equals cross-section area times length.",
+              "math": "336=48l"
+            },
+            {
+              "text": "Divide volume by area.",
+              "math": "l=336\\div48=7"
+            }
+          ],
+          "answer": "7\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q078",
+        "mode": "checkout",
+        "p": {
+          "title": "Water rise and capacity",
+          "prompt": "A tank has a rectangular base 12 cm by 8 cm. Water rises by 5 cm. Find the added volume in cubic cm and litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use base area times rise.",
+              "math": "V=12\\times8\\times5=480"
+            },
+            {
+              "text": "There are 1000 cubic cm per litre.",
+              "math": "480\\div1000=0.48"
+            }
+          ],
+          "answer": "480\\ \\mathrm{cm^3}; \\frac{12}{25}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · CURVED SOLID VOLUME",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Cylinder volume",
+          "prompt": "A cylinder has radius 3 cm and perpendicular height 8 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the circular base area.",
+              "math": "B=\\pi(3)^2=9 \\pi"
+            },
+            {
+              "text": "Multiply by height.",
+              "math": "V=9 \\pi\\times8=72 \\pi"
+            }
+          ],
+          "answer": "72 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 3 cm",
+              "h = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q079",
+        "mode": "guided",
+        "p": {
+          "title": "Cone volume",
+          "prompt": "A cone has radius 3 cm and perpendicular height 8 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use one third of base area times perpendicular height.",
+              "math": "V=\\frac13\\pi r^2h"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac13\\pi(3)^2(8)=24 \\pi"
+            }
+          ],
+          "answer": "24 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r = 3 cm",
+              "h = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q080",
+        "mode": "guided",
+        "p": {
+          "title": "Sphere volume",
+          "prompt": "A sphere has radius 3 cm. Find its volume, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Cube the radius before multiplying.",
+              "math": "V=\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac43\\pi(3)^3=36 \\pi"
+            }
+          ],
+          "answer": "36 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q081",
+        "mode": "guided",
+        "p": {
+          "title": "Cylinder height from volume",
+          "prompt": "A cylinder has volume 72 pi cubic cm and radius 3 cm. Find its height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide volume by the circular base area.",
+              "math": "h=\\frac{72\\pi}{9\\pi}"
+            },
+            {
+              "text": "Cancel pi and divide.",
+              "math": "h=8"
+            }
+          ],
+          "answer": "8\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 3 cm",
+              "h = ?"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · CURVED SOLID VOLUME",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q082",
+        "mode": "independent",
+        "p": {
+          "title": "Hemisphere volume",
+          "prompt": "A solid hemisphere has radius 3 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Take half the volume of a sphere.",
+              "math": "V=\\frac12\\times\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac23\\pi(3)^3=18 \\pi"
+            }
+          ],
+          "answer": "18 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q083",
+        "mode": "independent",
+        "p": {
+          "title": "Cylinder volume",
+          "prompt": "A cylinder has radius 4 cm and perpendicular height 10 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the circular base area.",
+              "math": "B=\\pi(4)^2=16 \\pi"
+            },
+            {
+              "text": "Multiply by height.",
+              "math": "V=16 \\pi\\times10=160 \\pi"
+            }
+          ],
+          "answer": "160 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 4 cm",
+              "h = 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q084",
+        "mode": "independent",
+        "p": {
+          "title": "Cone volume",
+          "prompt": "A cone has radius 4 cm and perpendicular height 10 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use one third of base area times perpendicular height.",
+              "math": "V=\\frac13\\pi r^2h"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac13\\pi(4)^2(10)=\\frac{160 \\pi}{3}"
+            }
+          ],
+          "answer": "\\frac{160 \\pi}{3}\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r = 4 cm",
+              "h = 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q085",
+        "mode": "independent",
+        "p": {
+          "title": "Sphere volume",
+          "prompt": "A sphere has radius 4 cm. Find its volume, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Cube the radius before multiplying.",
+              "math": "V=\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac43\\pi(4)^3=\\frac{256 \\pi}{3}"
+            }
+          ],
+          "answer": "\\frac{256 \\pi}{3}\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "r = 4 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · CURVED SOLID VOLUME",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "independent",
+        "p": {
+          "title": "Cylinder height from volume",
+          "prompt": "A cylinder has volume 160 pi cubic cm and radius 4 cm. Find its height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide volume by the circular base area.",
+              "math": "h=\\frac{160\\pi}{16\\pi}"
+            },
+            {
+              "text": "Cancel pi and divide.",
+              "math": "h=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 4 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q087",
+        "mode": "independent",
+        "p": {
+          "title": "Hemisphere volume",
+          "prompt": "A solid hemisphere has radius 4 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Take half the volume of a sphere.",
+              "math": "V=\\frac12\\times\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac23\\pi(4)^3=\\frac{128 \\pi}{3}"
+            }
+          ],
+          "answer": "\\frac{128 \\pi}{3}\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q088",
+        "mode": "independent",
+        "p": {
+          "title": "Cylinder volume",
+          "prompt": "A cylinder has radius 5 cm and perpendicular height 12 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the circular base area.",
+              "math": "B=\\pi(5)^2=25 \\pi"
+            },
+            {
+              "text": "Multiply by height.",
+              "math": "V=25 \\pi\\times12=300 \\pi"
+            }
+          ],
+          "answer": "300 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 5 cm",
+              "h = 12 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q089",
+        "mode": "independent",
+        "p": {
+          "title": "Cone volume",
+          "prompt": "A cone has radius 5 cm and perpendicular height 12 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use one third of base area times perpendicular height.",
+              "math": "V=\\frac13\\pi r^2h"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac13\\pi(5)^2(12)=100 \\pi"
+            }
+          ],
+          "answer": "100 \\pi\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r = 5 cm",
+              "h = 12 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · CURVED SOLID VOLUME",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q090",
+        "mode": "checkout",
+        "p": {
+          "title": "Sphere volume",
+          "prompt": "A sphere has radius 5 cm. Find its volume, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Cube the radius before multiplying.",
+              "math": "V=\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac43\\pi(5)^3=\\frac{500 \\pi}{3}"
+            }
+          ],
+          "answer": "\\frac{500 \\pi}{3}\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "r = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q091",
+        "mode": "checkout",
+        "p": {
+          "title": "Cylinder height from volume",
+          "prompt": "A cylinder has volume 300 pi cubic cm and radius 5 cm. Find its height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide volume by the circular base area.",
+              "math": "h=\\frac{300\\pi}{25\\pi}"
+            },
+            {
+              "text": "Cancel pi and divide.",
+              "math": "h=12"
+            }
+          ],
+          "answer": "12\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 5 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q092",
+        "mode": "checkout",
+        "p": {
+          "title": "Hemisphere volume",
+          "prompt": "A solid hemisphere has radius 5 cm. Find its volume in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Take half the volume of a sphere.",
+              "math": "V=\\frac12\\times\\frac43\\pi r^3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "V=\\frac23\\pi(5)^3=\\frac{250 \\pi}{3}"
+            }
+          ],
+          "answer": "\\frac{250 \\pi}{3}\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 5 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · SURFACE AREA",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Closed cuboid surface area",
+          "prompt": "A closed cuboid measures 8 cm by 4 cm by 3 cm. Find its total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the three different face areas.",
+              "math": "32,\\quad24,\\quad12"
+            },
+            {
+              "text": "There are two of each face.",
+              "math": "S=2(32+24+12)=136"
+            }
+          ],
+          "answer": "136\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "8 cm",
+              "4 cm",
+              "3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q093",
+        "mode": "guided",
+        "p": {
+          "title": "An open box",
+          "prompt": "A box has no lid. Its base is 8 cm by 4 cm and its height is 3 cm. Find the area of material, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Count one base and four walls.",
+              "math": "S=lw+2lh+2wh"
+            },
+            {
+              "text": "Add only the exposed faces.",
+              "math": "S=32+48+24=104"
+            }
+          ],
+          "answer": "104\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "8 cm",
+              "4 cm",
+              "3 cm; no lid"
+            ],
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "Q094",
+        "mode": "guided",
+        "p": {
+          "title": "Cube surface area",
+          "prompt": "A cube has edge 4 cm. Find its surface area and volume. Include the correct units.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Six square faces give area.",
+              "math": "S=6(4)^2=96"
+            },
+            {
+              "text": "Three dimensions give volume.",
+              "math": "V=4^3=64"
+            }
+          ],
+          "answer": "96\\ \\mathrm{cm^2}; 64\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q095",
+        "mode": "guided",
+        "p": {
+          "title": "Triangular prism surface area",
+          "prompt": "A right-triangular prism has triangle sides 3, 4, 5 cm and length 6 cm. The 3 and 4 cm sides are perpendicular. Find total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find both triangular ends.",
+              "math": "2B=2\\times\\frac12(3)(4)=12"
+            },
+            {
+              "text": "Unwrap the three rectangular faces.",
+              "math": "Pl=(3+4+5)(6)=72"
+            },
+            {
+              "text": "Add.",
+              "math": "S=12+72=84"
+            }
+          ],
+          "answer": "84\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "3, 4, 5 cm",
+              "length 6 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · SURFACE AREA",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "p": {
+          "title": "Closed cylinder surface area",
+          "prompt": "A closed cylinder has radius 3 cm and height 7 cm. Find total surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Two disks form the ends.",
+              "math": "2\\pi r^2=18 \\pi"
+            },
+            {
+              "text": "The curved surface unwraps to circumference times height.",
+              "math": "2\\pi rh=42 \\pi"
+            },
+            {
+              "text": "Add both parts.",
+              "math": "S=60 \\pi"
+            }
+          ],
+          "answer": "60 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 3 cm",
+              "h = 7 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "p": {
+          "title": "Closed cuboid surface area",
+          "prompt": "A closed cuboid measures 9 cm by 5 cm by 4 cm. Find its total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the three different face areas.",
+              "math": "45,\\quad36,\\quad20"
+            },
+            {
+              "text": "There are two of each face.",
+              "math": "S=2(45+36+20)=202"
+            }
+          ],
+          "answer": "202\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "9 cm",
+              "5 cm",
+              "4 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "p": {
+          "title": "An open box",
+          "prompt": "A box has no lid. Its base is 9 cm by 5 cm and its height is 4 cm. Find the area of material, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Count one base and four walls.",
+              "math": "S=lw+2lh+2wh"
+            },
+            {
+              "text": "Add only the exposed faces.",
+              "math": "S=45+72+40=157"
+            }
+          ],
+          "answer": "157\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "9 cm",
+              "5 cm",
+              "4 cm; no lid"
+            ],
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "p": {
+          "title": "Cube surface area",
+          "prompt": "A cube has edge 5 cm. Find its surface area and volume. Include the correct units.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Six square faces give area.",
+              "math": "S=6(5)^2=150"
+            },
+            {
+              "text": "Three dimensions give volume.",
+              "math": "V=5^3=125"
+            }
+          ],
+          "answer": "150\\ \\mathrm{cm^2}; 125\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "5 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · SURFACE AREA",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "p": {
+          "title": "Triangular prism surface area",
+          "prompt": "A right-triangular prism has triangle sides 6, 8, 10 cm and length 7 cm. The 6 and 8 cm sides are perpendicular. Find total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find both triangular ends.",
+              "math": "2B=2\\times\\frac12(6)(8)=48"
+            },
+            {
+              "text": "Unwrap the three rectangular faces.",
+              "math": "Pl=(6+8+10)(7)=168"
+            },
+            {
+              "text": "Add.",
+              "math": "S=48+168=216"
+            }
+          ],
+          "answer": "216\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "6, 8, 10 cm",
+              "length 7 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "p": {
+          "title": "Closed cylinder surface area",
+          "prompt": "A closed cylinder has radius 4 cm and height 8 cm. Find total surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Two disks form the ends.",
+              "math": "2\\pi r^2=32 \\pi"
+            },
+            {
+              "text": "The curved surface unwraps to circumference times height.",
+              "math": "2\\pi rh=64 \\pi"
+            },
+            {
+              "text": "Add both parts.",
+              "math": "S=96 \\pi"
+            }
+          ],
+          "answer": "96 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 4 cm",
+              "h = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q102",
+        "mode": "independent",
+        "p": {
+          "title": "Closed cuboid surface area",
+          "prompt": "A closed cuboid measures 10 cm by 6 cm by 5 cm. Find its total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the three different face areas.",
+              "math": "60,\\quad50,\\quad30"
+            },
+            {
+              "text": "There are two of each face.",
+              "math": "S=2(60+50+30)=280"
+            }
+          ],
+          "answer": "280\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "10 cm",
+              "6 cm",
+              "5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q103",
+        "mode": "independent",
+        "p": {
+          "title": "An open box",
+          "prompt": "A box has no lid. Its base is 10 cm by 6 cm and its height is 5 cm. Find the area of material, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Count one base and four walls.",
+              "math": "S=lw+2lh+2wh"
+            },
+            {
+              "text": "Add only the exposed faces.",
+              "math": "S=60+100+60=220"
+            }
+          ],
+          "answer": "220\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "10 cm",
+              "6 cm",
+              "5 cm; no lid"
+            ],
+            "open": true
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · SURFACE AREA",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q104",
+        "mode": "checkout",
+        "p": {
+          "title": "Cube surface area",
+          "prompt": "A cube has edge 6 cm. Find its surface area and volume. Include the correct units.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Six square faces give area.",
+              "math": "S=6(6)^2=216"
+            },
+            {
+              "text": "Three dimensions give volume.",
+              "math": "V=6^3=216"
+            }
+          ],
+          "answer": "216\\ \\mathrm{cm^2}; 216\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "cube",
+            "labels": [
+              "6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q105",
+        "mode": "checkout",
+        "p": {
+          "title": "Triangular prism surface area",
+          "prompt": "A right-triangular prism has triangle sides 9, 12, 15 cm and length 8 cm. The 9 and 12 cm sides are perpendicular. Find total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find both triangular ends.",
+              "math": "2B=2\\times\\frac12(9)(12)=108"
+            },
+            {
+              "text": "Unwrap the three rectangular faces.",
+              "math": "Pl=(9+12+15)(8)=288"
+            },
+            {
+              "text": "Add.",
+              "math": "S=108+288=396"
+            }
+          ],
+          "answer": "396\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "9, 12, 15 cm",
+              "length 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q106",
+        "mode": "checkout",
+        "p": {
+          "title": "Closed cylinder surface area",
+          "prompt": "A closed cylinder has radius 5 cm and height 9 cm. Find total surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Two disks form the ends.",
+              "math": "2\\pi r^2=50 \\pi"
+            },
+            {
+              "text": "The curved surface unwraps to circumference times height.",
+              "math": "2\\pi rh=90 \\pi"
+            },
+            {
+              "text": "Add both parts.",
+              "math": "S=140 \\pi"
+            }
+          ],
+          "answer": "140 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 5 cm",
+              "h = 9 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · CURVED SURFACES & SCALE",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Cone: curved and total area",
+          "prompt": "A cone has radius 3 cm, perpendicular height 4 cm and slant height 5 cm. Find curved surface area and total surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use slant height for the curved area.",
+              "math": "C=\\pi rl=\\pi(3)(5)=15 \\pi"
+            },
+            {
+              "text": "Add one circular base.",
+              "math": "S=15 \\pi+9 \\pi=24 \\pi"
+            }
+          ],
+          "answer": "15 \\pi\\ \\mathrm{cm^2}; 24 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r 3; h 4 cm",
+              "slant l 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q107",
+        "mode": "guided",
+        "p": {
+          "title": "Sphere surface area",
+          "prompt": "A sphere has diameter 6 cm. Find its surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=6\\div2=3"
+            },
+            {
+              "text": "Use the surface area formula, not the volume formula.",
+              "math": "S=4\\pi(3)^2=36 \\pi"
+            }
+          ],
+          "answer": "36 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "d = 6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q108",
+        "mode": "guided",
+        "p": {
+          "title": "A solid hemisphere",
+          "prompt": "A solid hemisphere has radius 3 cm. Find its total surface area, including the circular base.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The curved area is half a sphere.",
+              "math": "C=2\\pi(3)^2=18 \\pi"
+            },
+            {
+              "text": "Include the base disk.",
+              "math": "S=3\\pi(3)^2=27 \\pi"
+            }
+          ],
+          "answer": "27 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 3 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q109",
+        "mode": "guided",
+        "p": {
+          "title": "Cylinder with no top",
+          "prompt": "A cylindrical container is open at the top. It has radius 3 cm and height 6 cm. Find its material area, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Include the curved wall and one disk.",
+              "math": "S=2\\pi rh+\\pi r^2"
+            },
+            {
+              "text": "Substitute and collect.",
+              "math": "S=36 \\pi+9 \\pi=45 \\pi"
+            }
+          ],
+          "answer": "45 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 3 cm",
+              "h = 6 cm; open top"
+            ],
+            "open": true
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · CURVED SURFACES & SCALE",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q110",
+        "mode": "independent",
+        "p": {
+          "title": "Enlargement: area and volume",
+          "prompt": "A cube has edge 4 cm. Every length is doubled. Find the original surface area, new surface area and new volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Original area has six square faces.",
+              "math": "S=6(4)^2=96"
+            },
+            {
+              "text": "Area scales by the square of the length factor.",
+              "math": "S_{new}=96\\times2^2=384"
+            },
+            {
+              "text": "Volume scales by the cube of the length factor.",
+              "math": "V_{new}=(4)^3\\times2^3=512"
+            }
+          ],
+          "answer": "96\\ \\mathrm{cm^2}, 384\\ \\mathrm{cm^2}; 512\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q111",
+        "mode": "independent",
+        "p": {
+          "title": "Cone: curved and total area",
+          "prompt": "A cone has radius 6 cm, perpendicular height 8 cm and slant height 10 cm. Find curved surface area and total surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use slant height for the curved area.",
+              "math": "C=\\pi rl=\\pi(6)(10)=60 \\pi"
+            },
+            {
+              "text": "Add one circular base.",
+              "math": "S=60 \\pi+36 \\pi=96 \\pi"
+            }
+          ],
+          "answer": "60 \\pi\\ \\mathrm{cm^2}; 96 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r 6; h 8 cm",
+              "slant l 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q112",
+        "mode": "independent",
+        "p": {
+          "title": "Sphere surface area",
+          "prompt": "A sphere has diameter 8 cm. Find its surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=8\\div2=4"
+            },
+            {
+              "text": "Use the surface area formula, not the volume formula.",
+              "math": "S=4\\pi(4)^2=64 \\pi"
+            }
+          ],
+          "answer": "64 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "d = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q113",
+        "mode": "independent",
+        "p": {
+          "title": "A solid hemisphere",
+          "prompt": "A solid hemisphere has radius 4 cm. Find its total surface area, including the circular base.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The curved area is half a sphere.",
+              "math": "C=2\\pi(4)^2=32 \\pi"
+            },
+            {
+              "text": "Include the base disk.",
+              "math": "S=3\\pi(4)^2=48 \\pi"
+            }
+          ],
+          "answer": "48 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 4 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · CURVED SURFACES & SCALE",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q114",
+        "mode": "independent",
+        "p": {
+          "title": "Cylinder with no top",
+          "prompt": "A cylindrical container is open at the top. It has radius 4 cm and height 7 cm. Find its material area, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Include the curved wall and one disk.",
+              "math": "S=2\\pi rh+\\pi r^2"
+            },
+            {
+              "text": "Substitute and collect.",
+              "math": "S=56 \\pi+16 \\pi=72 \\pi"
+            }
+          ],
+          "answer": "72 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 4 cm",
+              "h = 7 cm; open top"
+            ],
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "Q115",
+        "mode": "independent",
+        "p": {
+          "title": "Enlargement: area and volume",
+          "prompt": "A cube has edge 5 cm. Every length is doubled. Find the original surface area, new surface area and new volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Original area has six square faces.",
+              "math": "S=6(5)^2=150"
+            },
+            {
+              "text": "Area scales by the square of the length factor.",
+              "math": "S_{new}=150\\times2^2=600"
+            },
+            {
+              "text": "Volume scales by the cube of the length factor.",
+              "math": "V_{new}=(5)^3\\times2^3=1000"
+            }
+          ],
+          "answer": "150\\ \\mathrm{cm^2}, 600\\ \\mathrm{cm^2}; 1000\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q116",
+        "mode": "independent",
+        "p": {
+          "title": "Cone: curved and total area",
+          "prompt": "A cone has radius 9 cm, perpendicular height 12 cm and slant height 15 cm. Find curved surface area and total surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use slant height for the curved area.",
+              "math": "C=\\pi rl=\\pi(9)(15)=135 \\pi"
+            },
+            {
+              "text": "Add one circular base.",
+              "math": "S=135 \\pi+81 \\pi=216 \\pi"
+            }
+          ],
+          "answer": "135 \\pi\\ \\mathrm{cm^2}; 216 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r 9; h 12 cm",
+              "slant l 15 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q117",
+        "mode": "independent",
+        "p": {
+          "title": "Sphere surface area",
+          "prompt": "A sphere has diameter 10 cm. Find its surface area in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=10\\div2=5"
+            },
+            {
+              "text": "Use the surface area formula, not the volume formula.",
+              "math": "S=4\\pi(5)^2=100 \\pi"
+            }
+          ],
+          "answer": "100 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "sphere",
+            "labels": [
+              "d = 10 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · CURVED SURFACES & SCALE",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q118",
+        "mode": "checkout",
+        "p": {
+          "title": "A solid hemisphere",
+          "prompt": "A solid hemisphere has radius 5 cm. Find its total surface area, including the circular base.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The curved area is half a sphere.",
+              "math": "C=2\\pi(5)^2=50 \\pi"
+            },
+            {
+              "text": "Include the base disk.",
+              "math": "S=3\\pi(5)^2=75 \\pi"
+            }
+          ],
+          "answer": "75 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "hemisphere",
+            "labels": [
+              "r = 5 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q119",
+        "mode": "checkout",
+        "p": {
+          "title": "Cylinder with no top",
+          "prompt": "A cylindrical container is open at the top. It has radius 5 cm and height 8 cm. Find its material area, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Include the curved wall and one disk.",
+              "math": "S=2\\pi rh+\\pi r^2"
+            },
+            {
+              "text": "Substitute and collect.",
+              "math": "S=80 \\pi+25 \\pi=105 \\pi"
+            }
+          ],
+          "answer": "105 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 5 cm",
+              "h = 8 cm; open top"
+            ],
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "Q120",
+        "mode": "checkout",
+        "p": {
+          "title": "Enlargement: area and volume",
+          "prompt": "A cube has edge 6 cm. Every length is doubled. Find the original surface area, new surface area and new volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Original area has six square faces.",
+              "math": "S=6(6)^2=216"
+            },
+            {
+              "text": "Area scales by the square of the length factor.",
+              "math": "S_{new}=216\\times2^2=864"
+            },
+            {
+              "text": "Volume scales by the cube of the length factor.",
+              "math": "V_{new}=(6)^3\\times2^3=1728"
+            }
+          ],
+          "answer": "216\\ \\mathrm{cm^2}, 864\\ \\mathrm{cm^2}; 1728\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Fencing with a gate",
+          "prompt": "A rectangular field is 12 m by 8 m. A 2 m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full perimeter.",
+              "math": "P=2(12+8)=40"
+            },
+            {
+              "text": "Subtract the gate, then multiply by the unit cost.",
+              "math": "(40-2)\\times7=266"
+            }
+          ],
+          "answer": "38\\ \\mathrm{m};\\ \\$266",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "12 m",
+              "8 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q121",
+        "mode": "guided",
+        "p": {
+          "title": "Tiles and waste allowance",
+          "prompt": "A 4 m by 3 m floor is tiled with 25 cm square tiles. Buy 10% extra tiles for waste, rounding up to a whole tile. How many tiles must be bought?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use metres for both dimensions of a tile.",
+              "math": "25\\ \\mathrm{cm}=0.25\\ \\mathrm{m}"
+            },
+            {
+              "text": "Divide the floor area by the tile area.",
+              "math": "n=12\\div0.25^2=192"
+            },
+            {
+              "text": "Add the allowance and round up.",
+              "math": "192\\times1.10=211.2\\ \\Rightarrow\\ 212"
+            }
+          ],
+          "answer": "212\\ \\mathrm{tiles}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q122",
+        "mode": "guided",
+        "p": {
+          "title": "A partly filled tank",
+          "prompt": "A tank measures 40 cm by 30 cm by 20 cm internally. It is three quarters full. Find the water volume in litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full internal volume.",
+              "math": "V=40\\times30\\times20=24000\\ \\mathrm{cm^3}"
+            },
+            {
+              "text": "Take three quarters and convert to litres.",
+              "math": "\\frac34\\times24000\\div1000=18"
+            }
+          ],
+          "answer": "18\\ \\mathrm{litres}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "40 cm",
+              "30 cm",
+              "20 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q123",
+        "mode": "guided",
+        "p": {
+          "title": "Painting four walls",
+          "prompt": "A room is 8 m by 5 m and 3 m high. Paint only the four walls. Ignore doors and windows. One litre covers 10 square metres; buy whole litres. How many litres are needed?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply floor perimeter by wall height.",
+              "math": "A=2(8+5)(3)=78"
+            },
+            {
+              "text": "Divide by coverage and round up.",
+              "math": "78\\div10=7.8\\ \\Rightarrow\\ 8"
+            }
+          ],
+          "answer": "8\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Practise and explain",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q124",
+        "mode": "independent",
+        "p": {
+          "title": "A joined solid",
+          "prompt": "A cylinder of radius 3 cm and height 8 cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add cylinder and hemisphere volumes.",
+              "math": "V=\\pi(3)^2(8)+\\frac23\\pi(3)^3=90 \\pi"
+            },
+            {
+              "text": "The join is internal. Count cylinder wall, curved dome and bottom disk.",
+              "math": "S=2\\pi(3)(8)+3\\pi(3)^2=75 \\pi"
+            }
+          ],
+          "answer": "90 \\pi\\ \\mathrm{cm^3}; 75 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "dome",
+            "labels": [
+              "r = 3 cm",
+              "h = 8 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q125",
+        "mode": "independent",
+        "p": {
+          "title": "Fencing with a gate",
+          "prompt": "A rectangular field is 14 m by 9 m. A 2 m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full perimeter.",
+              "math": "P=2(14+9)=46"
+            },
+            {
+              "text": "Subtract the gate, then multiply by the unit cost.",
+              "math": "(46-2)\\times7=308"
+            }
+          ],
+          "answer": "44\\ \\mathrm{m};\\ \\$308",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "14 m",
+              "9 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q126",
+        "mode": "independent",
+        "p": {
+          "title": "Tiles and waste allowance",
+          "prompt": "A 5 m by 3 m floor is tiled with 25 cm square tiles. Buy 10% extra tiles for waste, rounding up to a whole tile. How many tiles must be bought?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use metres for both dimensions of a tile.",
+              "math": "25\\ \\mathrm{cm}=0.25\\ \\mathrm{m}"
+            },
+            {
+              "text": "Divide the floor area by the tile area.",
+              "math": "n=15\\div0.25^2=240"
+            },
+            {
+              "text": "Add the allowance and round up.",
+              "math": "240\\times1.10=264\\ \\Rightarrow\\ 264"
+            }
+          ],
+          "answer": "264\\ \\mathrm{tiles}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q127",
+        "mode": "independent",
+        "p": {
+          "title": "A partly filled tank",
+          "prompt": "A tank measures 50 cm by 30 cm by 20 cm internally. It is three quarters full. Find the water volume in litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full internal volume.",
+              "math": "V=50\\times30\\times20=30000\\ \\mathrm{cm^3}"
+            },
+            {
+              "text": "Take three quarters and convert to litres.",
+              "math": "\\frac34\\times30000\\div1000=\\frac{45}{2}"
+            }
+          ],
+          "answer": "\\frac{45}{2}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "50 cm",
+              "30 cm",
+              "20 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Choose the next step",
+    "goal": "Distinguish lengths, areas and volumes. Keep units consistent.",
+    "items": [
+      {
+        "id": "Q128",
+        "mode": "independent",
+        "p": {
+          "title": "Painting four walls",
+          "prompt": "A room is 9 m by 5 m and 3 m high. Paint only the four walls. Ignore doors and windows. One litre covers 10 square metres; buy whole litres. How many litres are needed?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply floor perimeter by wall height.",
+              "math": "A=2(9+5)(3)=84"
+            },
+            {
+              "text": "Divide by coverage and round up.",
+              "math": "84\\div10=8.4\\ \\Rightarrow\\ 9"
+            }
+          ],
+          "answer": "9\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q129",
+        "mode": "independent",
+        "p": {
+          "title": "A joined solid",
+          "prompt": "A cylinder of radius 4 cm and height 9 cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add cylinder and hemisphere volumes.",
+              "math": "V=\\pi(4)^2(9)+\\frac23\\pi(4)^3=\\frac{560 \\pi}{3}"
+            },
+            {
+              "text": "The join is internal. Count cylinder wall, curved dome and bottom disk.",
+              "math": "S=2\\pi(4)(9)+3\\pi(4)^2=120 \\pi"
+            }
+          ],
+          "answer": "\\frac{560 \\pi}{3}\\ \\mathrm{cm^3}; 120 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "dome",
+            "labels": [
+              "r = 4 cm",
+              "h = 9 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q130",
+        "mode": "independent",
+        "p": {
+          "title": "Fencing with a gate",
+          "prompt": "A rectangular field is 16 m by 10 m. A 2 m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full perimeter.",
+              "math": "P=2(16+10)=52"
+            },
+            {
+              "text": "Subtract the gate, then multiply by the unit cost.",
+              "math": "(52-2)\\times7=350"
+            }
+          ],
+          "answer": "50\\ \\mathrm{m};\\ \\$350",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "16 m",
+              "10 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q131",
+        "mode": "independent",
+        "p": {
+          "title": "Tiles and waste allowance",
+          "prompt": "A 6 m by 3 m floor is tiled with 25 cm square tiles. Buy 10% extra tiles for waste, rounding up to a whole tile. How many tiles must be bought?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use metres for both dimensions of a tile.",
+              "math": "25\\ \\mathrm{cm}=0.25\\ \\mathrm{m}"
+            },
+            {
+              "text": "Divide the floor area by the tile area.",
+              "math": "n=18\\div0.25^2=288"
+            },
+            {
+              "text": "Add the allowance and round up.",
+              "math": "288\\times1.10=316.8\\ \\Rightarrow\\ 317"
+            }
+          ],
+          "answer": "317\\ \\mathrm{tiles}",
+          "note": "",
+          "visual": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q132",
+        "mode": "checkout",
+        "p": {
+          "title": "A partly filled tank",
+          "prompt": "A tank measures 60 cm by 30 cm by 20 cm internally. It is three quarters full. Find the water volume in litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full internal volume.",
+              "math": "V=60\\times30\\times20=36000\\ \\mathrm{cm^3}"
+            },
+            {
+              "text": "Take three quarters and convert to litres.",
+              "math": "\\frac34\\times36000\\div1000=27"
+            }
+          ],
+          "answer": "27\\ \\mathrm{litres}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "60 cm",
+              "30 cm",
+              "20 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q133",
+        "mode": "checkout",
+        "p": {
+          "title": "Painting four walls",
+          "prompt": "A room is 10 m by 5 m and 3 m high. Paint only the four walls. Ignore doors and windows. One litre covers 10 square metres; buy whole litres. How many litres are needed?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply floor perimeter by wall height.",
+              "math": "A=2(10+5)(3)=90"
+            },
+            {
+              "text": "Divide by coverage and round up.",
+              "math": "90\\div10=9\\ \\Rightarrow\\ 9"
+            }
+          ],
+          "answer": "9\\ \\mathrm{litres}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q134",
+        "mode": "checkout",
+        "p": {
+          "title": "A joined solid",
+          "prompt": "A cylinder of radius 5 cm and height 10 cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add cylinder and hemisphere volumes.",
+              "math": "V=\\pi(5)^2(10)+\\frac23\\pi(5)^3=\\frac{1000 \\pi}{3}"
+            },
+            {
+              "text": "The join is internal. Count cylinder wall, curved dome and bottom disk.",
+              "math": "S=2\\pi(5)(10)+3\\pi(5)^2=175 \\pi"
+            }
+          ],
+          "answer": "\\frac{1000 \\pi}{3}\\ \\mathrm{cm^3}; 175 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "dome",
+            "labels": [
+              "r = 5 cm",
+              "h = 10 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q135",
+        "mode": "review",
+        "p": {
+          "title": "A missing side",
+          "prompt": "A rectangle has perimeter 46 cm and width 7 cm. Find its length and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Half the perimeter is length plus width.",
+              "math": "46\\div2=23"
+            },
+            {
+              "text": "Subtract the width.",
+              "math": "l=23-7=16"
+            },
+            {
+              "text": "Multiply to find the area.",
+              "math": "A=16\\times7=112"
+            }
+          ],
+          "answer": "16\\ \\mathrm{cm}; 112\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "l",
+              "7 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q136",
+        "mode": "review",
+        "p": {
+          "title": "Recover a perpendicular height",
+          "prompt": "A triangle has area 72 square cm and base 18 cm. Find its perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Double the area to undo the factor of one half.",
+              "math": "2\\times72=144"
+            },
+            {
+              "text": "Divide by the base.",
+              "math": "h=144\\div18=8"
+            }
+          ],
+          "answer": "8\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 18 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q137",
+        "mode": "review",
+        "p": {
+          "title": "Sector area and perimeter",
+          "prompt": "A sector has radius 7 cm and angle 90 degrees. Find its area and full perimeter, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the fraction of a full turn.",
+              "math": "A=\\frac{90}{360}\\pi(7)^2=\\frac{49 \\pi}{4}"
+            },
+            {
+              "text": "Find the arc, then add both radii.",
+              "math": "P=\\frac{7 \\pi}{2}+14"
+            }
+          ],
+          "answer": "\\frac{49 \\pi}{4}\\ \\mathrm{cm^2}; \\frac{7 \\pi}{2} + 14\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q138",
+        "mode": "review",
+        "p": {
+          "title": "A running-track shape",
+          "prompt": "A rectangle 18 m long and 14 m wide has a semicircle attached to each short end. Find the total area and outer perimeter. Leave pi exact.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The two semicircles form one circle.",
+              "math": "A=18\\times14+\\pi(7)^2=49 \\pi + 252"
+            },
+            {
+              "text": "Only the two long straight sides remain on the boundary.",
+              "math": "P=2(18)+2\\pi(7)=36 + 14 \\pi"
+            }
+          ],
+          "answer": "49 \\pi + 252\\ \\mathrm{m^2}; 36 + 14 \\pi\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "kind": "track",
+            "labels": [
+              "straight 18 m",
+              "width 14 m"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q139",
+        "mode": "review",
+        "p": {
+          "title": "A missing prism length",
+          "prompt": "A prism has cross-sectional area 80 square cm and volume 720 cubic cm. Find its length.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Volume equals cross-section area times length.",
+              "math": "720=80l"
+            },
+            {
+              "text": "Divide volume by area.",
+              "math": "l=720\\div80=9"
+            }
+          ],
+          "answer": "9\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q140",
+        "mode": "review",
+        "p": {
+          "title": "Cylinder height from volume",
+          "prompt": "A cylinder has volume 784 pi cubic cm and radius 7 cm. Find its height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide volume by the circular base area.",
+              "math": "h=\\frac{784\\pi}{49\\pi}"
+            },
+            {
+              "text": "Cancel pi and divide.",
+              "math": "h=16"
+            }
+          ],
+          "answer": "16\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 7 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q141",
+        "mode": "review",
+        "p": {
+          "title": "Triangular prism surface area",
+          "prompt": "A right-triangular prism has triangle sides 15, 20, 25 cm and length 10 cm. The 15 and 20 cm sides are perpendicular. Find total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find both triangular ends.",
+              "math": "2B=2\\times\\frac12(15)(20)=300"
+            },
+            {
+              "text": "Unwrap the three rectangular faces.",
+              "math": "Pl=(15+20+25)(10)=600"
+            },
+            {
+              "text": "Add.",
+              "math": "S=300+600=900"
+            }
+          ],
+          "answer": "900\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "15, 20, 25 cm",
+              "length 10 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q142",
+        "mode": "review",
+        "p": {
+          "title": "Cylinder with no top",
+          "prompt": "A cylindrical container is open at the top. It has radius 7 cm and height 10 cm. Find its material area, ignoring thickness.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Include the curved wall and one disk.",
+              "math": "S=2\\pi rh+\\pi r^2"
+            },
+            {
+              "text": "Substitute and collect.",
+              "math": "S=140 \\pi+49 \\pi=189 \\pi"
+            }
+          ],
+          "answer": "189 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 7 cm",
+              "h = 10 cm; open top"
+            ],
+            "open": true
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q143",
+        "mode": "review",
+        "p": {
+          "title": "A missing side",
+          "prompt": "A rectangle has perimeter 40 cm and width 6 cm. Find its length and area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Half the perimeter is length plus width.",
+              "math": "40\\div2=20"
+            },
+            {
+              "text": "Subtract the width.",
+              "math": "l=20-6=14"
+            },
+            {
+              "text": "Multiply to find the area.",
+              "math": "A=14\\times6=84"
+            }
+          ],
+          "answer": "14\\ \\mathrm{cm}; 84\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "l",
+              "6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q144",
+        "mode": "review",
+        "p": {
+          "title": "Recover a perpendicular height",
+          "prompt": "A triangle has area 56 square cm and base 16 cm. Find its perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Double the area to undo the factor of one half.",
+              "math": "2\\times56=112"
+            },
+            {
+              "text": "Divide by the base.",
+              "math": "h=112\\div16=7"
+            }
+          ],
+          "answer": "7\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "triangle",
+            "labels": [
+              "b = 16 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q145",
+        "mode": "review",
+        "p": {
+          "title": "Start with a diameter",
+          "prompt": "A circular plate has diameter 14 cm. Find its area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Halve the diameter.",
+              "math": "r=14\\div2=7"
+            },
+            {
+              "text": "Use radius squared.",
+              "math": "A=\\pi(7)^2=49 \\pi"
+            }
+          ],
+          "answer": "49 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "diameter",
+            "labels": [
+              "d = 14 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q146",
+        "mode": "review",
+        "p": {
+          "title": "An L-shaped floor",
+          "prompt": "An L-shape is a 18 cm by 12 cm rectangle with a 7 cm wide, 3 cm high rectangle removed from its top-right corner. Find area and perimeter.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the missing rectangle.",
+              "math": "A=18\\times12-7\\times3=195"
+            },
+            {
+              "text": "The two new notch edges replace equal outer lengths.",
+              "math": "P=2(18+12)=60"
+            }
+          ],
+          "answer": "195\\ \\mathrm{cm^2}; 60\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "L",
+            "labels": [
+              "W = 18",
+              "H = 12",
+              "cut 7 by 3 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q147",
+        "mode": "review",
+        "p": {
+          "title": "Triangular prism volume",
+          "prompt": "A prism has a triangular cross-section of base 12 cm and perpendicular height 7 cm. Its length is 13 cm. Find its volume.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the triangular cross-section area.",
+              "math": "B=\\frac12(12)(7)=42"
+            },
+            {
+              "text": "Multiply by the prism length.",
+              "math": "V=42\\times13=546"
+            }
+          ],
+          "answer": "546\\ \\mathrm{cm^3}",
+          "note": "",
+          "visual": {
+            "kind": "prism",
+            "labels": [
+              "b 12; h 7 cm",
+              "length 13 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q148",
+        "mode": "review",
+        "p": {
+          "title": "Cylinder height from volume",
+          "prompt": "A cylinder has volume 504 pi cubic cm and radius 6 cm. Find its height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide volume by the circular base area.",
+              "math": "h=\\frac{504\\pi}{36\\pi}"
+            },
+            {
+              "text": "Cancel pi and divide.",
+              "math": "h=14"
+            }
+          ],
+          "answer": "14\\ \\mathrm{cm}",
+          "note": "",
+          "visual": {
+            "kind": "cylinder",
+            "labels": [
+              "r = 6 cm",
+              "h = ?"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q149",
+        "mode": "review",
+        "p": {
+          "title": "Closed cuboid surface area",
+          "prompt": "A closed cuboid measures 11 cm by 7 cm by 6 cm. Find its total surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the three different face areas.",
+              "math": "77,\\quad66,\\quad42"
+            },
+            {
+              "text": "There are two of each face.",
+              "math": "S=2(77+66+42)=370"
+            }
+          ],
+          "answer": "370\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "11 cm",
+              "7 cm",
+              "6 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q150",
+        "mode": "review",
+        "p": {
+          "title": "Cone: curved and total area",
+          "prompt": "A cone has radius 12 cm, perpendicular height 16 cm and slant height 20 cm. Find curved surface area and total surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use slant height for the curved area.",
+              "math": "C=\\pi rl=\\pi(12)(20)=240 \\pi"
+            },
+            {
+              "text": "Add one circular base.",
+              "math": "S=240 \\pi+144 \\pi=384 \\pi"
+            }
+          ],
+          "answer": "240 \\pi\\ \\mathrm{cm^2}; 384 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "cone",
+            "labels": [
+              "r 12; h 16 cm",
+              "slant l 20 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q151",
+        "mode": "review",
+        "p": {
+          "title": "Fencing with a gate",
+          "prompt": "A rectangular field is 18 m by 11 m. A 2 m gate needs no fencing. Fencing costs $7 per metre. Find the fencing length and cost.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full perimeter.",
+              "math": "P=2(18+11)=58"
+            },
+            {
+              "text": "Subtract the gate, then multiply by the unit cost.",
+              "math": "(58-2)\\times7=392"
+            }
+          ],
+          "answer": "56\\ \\mathrm{m};\\ \\$392",
+          "note": "",
+          "visual": {
+            "kind": "rect",
+            "labels": [
+              "18 m",
+              "11 m"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q152",
+        "mode": "review",
+        "p": {
+          "title": "Tiles and waste allowance",
+          "prompt": "A 7 m by 3 m floor is tiled with 25 cm square tiles. Buy 10% extra tiles for waste, rounding up to a whole tile. How many tiles must be bought?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use metres for both dimensions of a tile.",
+              "math": "25\\ \\mathrm{cm}=0.25\\ \\mathrm{m}"
+            },
+            {
+              "text": "Divide the floor area by the tile area.",
+              "math": "n=21\\div0.25^2=336"
+            },
+            {
+              "text": "Add the allowance and round up.",
+              "math": "336\\times1.10=369.6\\ \\Rightarrow\\ 370"
+            }
+          ],
+          "answer": "370\\ \\mathrm{tiles}",
+          "note": "",
+          "visual": null
+        }
+      },
+      {
+        "id": "Q153",
+        "mode": "review",
+        "p": {
+          "title": "A partly filled tank",
+          "prompt": "A tank measures 70 cm by 30 cm by 20 cm internally. It is three quarters full. Find the water volume in litres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the full internal volume.",
+              "math": "V=70\\times30\\times20=42000\\ \\mathrm{cm^3}"
+            },
+            {
+              "text": "Take three quarters and convert to litres.",
+              "math": "\\frac34\\times42000\\div1000=\\frac{63}{2}"
+            }
+          ],
+          "answer": "\\frac{63}{2}\\ \\mathrm{litres}",
+          "note": "",
+          "visual": {
+            "kind": "cuboid",
+            "labels": [
+              "70 cm",
+              "30 cm",
+              "20 cm"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q154",
+        "mode": "review",
+        "p": {
+          "title": "A joined solid",
+          "prompt": "A cylinder of radius 6 cm and height 11 cm has a hemisphere of the same radius attached on top. The bottom is closed. Find total volume and external surface area, in terms of pi.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add cylinder and hemisphere volumes.",
+              "math": "V=\\pi(6)^2(11)+\\frac23\\pi(6)^3=540 \\pi"
+            },
+            {
+              "text": "The join is internal. Count cylinder wall, curved dome and bottom disk.",
+              "math": "S=2\\pi(6)(11)+3\\pi(6)^2=240 \\pi"
+            }
+          ],
+          "answer": "540 \\pi\\ \\mathrm{cm^3}; 240 \\pi\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": {
+            "kind": "dome",
+            "labels": [
+              "r = 6 cm",
+              "h = 11 cm"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "A valid method and correct units both matter.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]
