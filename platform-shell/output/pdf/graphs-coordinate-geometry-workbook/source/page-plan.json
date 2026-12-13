@@ -1,0 +1,5704 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Graphs & Coordinate Geometry",
+    "goal": "From ordered pairs to connected graphs.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Read, plot, calculate and explain.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Use the axis scales, label your points and check results in the original equations.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Read ordered pairs",
+          "prompt": "Write the coordinates of A, B and C. State which point lies on an axis.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the horizontal coordinate before the vertical coordinate.",
+              "math": "A=\\left(-3,3\\right),\\quad B=\\left(2,-3\\right)"
+            },
+            {
+              "text": "A point on the vertical axis has x = 0.",
+              "math": "C=\\left(0,5\\right)"
+            }
+          ],
+          "answer": "A=\\left(-3,3\\right),\\ B=\\left(2,-3\\right),\\ C=\\left(0,5\\right);\\ C\\ \\mathrm{on\\ y\\!\\ axis}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                3.0
+              ],
+              [
+                "B",
+                2.0,
+                -3.0
+              ],
+              [
+                "C",
+                0.0,
+                5.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=x + 2",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(1)(-2)+(2)=0"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ 0,\\ 1,\\ 2,\\ 3,\\ 4",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                0.0
+              ],
+              [
+                "B",
+                -1.0,
+                1.0
+              ],
+              [
+                "C",
+                0.0,
+                2.0
+              ],
+              [
+                "D",
+                1.0,
+                3.0
+              ],
+              [
+                "E",
+                2.0,
+                4.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x + 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Read the grid carefully",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=-1-(5)=-6,\\quad\\Delta x=2-(-4)=6"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{-6}{6}=-1"
+            }
+          ],
+          "answer": "m=-1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                5.0
+              ],
+              [
+                "B",
+                2.0,
+                -1.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  5
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  5
+                ],
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Midpoint of a segment",
+          "prompt": "Find the midpoint M of AB. Plot M on the segment.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the x-coordinates.",
+              "math": "x_M=\\frac{-4+2}2=-1"
+            },
+            {
+              "text": "Average the y-coordinates.",
+              "math": "y_M=\\frac{-1+3}2=1"
+            }
+          ],
+          "answer": "M=\\left(-1,1\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -1.0
+              ],
+              [
+                "B",
+                2.0,
+                3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "M",
+                -1.0,
+                1.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · COORDINATES",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Read ordered pairs",
+          "prompt": "Write the coordinates of A, B and C. State which point lies on an axis.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the horizontal coordinate before the vertical coordinate.",
+              "math": "A=\\left(-4,3\\right),\\quad B=\\left(2,-2\\right)"
+            },
+            {
+              "text": "A point on the vertical axis has x = 0.",
+              "math": "C=\\left(0,4\\right)"
+            }
+          ],
+          "answer": "A=\\left(-4,3\\right),\\ B=\\left(2,-2\\right),\\ C=\\left(0,4\\right);\\ C\\ \\mathrm{on\\ y\\!\\ axis}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                3.0
+              ],
+              [
+                "B",
+                2.0,
+                -2.0
+              ],
+              [
+                "C",
+                0.0,
+                4.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q005",
+        "mode": "guided",
+        "p": {
+          "title": "Plot in different quadrants",
+          "prompt": "Plot A(-3, 2), B(4, -1) and C(-2, -4). Name the quadrant of each point.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Move horizontally first, then vertically.",
+              "math": null
+            },
+            {
+              "text": "Use the signs of x and y.",
+              "math": "A:\\mathrm{II},\\quad B:\\mathrm{IV},\\quad C:\\mathrm{III}"
+            }
+          ],
+          "answer": "A:\\mathrm{II};\\ B:\\mathrm{IV};\\ C:\\mathrm{III}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -3.0,
+                2.0
+              ],
+              [
+                "B",
+                4.0,
+                -1.0
+              ],
+              [
+                "C",
+                -2.0,
+                -4.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · COORDINATES",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q006",
+        "mode": "independent",
+        "p": {
+          "title": "Spot a swapped coordinate",
+          "prompt": "A pupil plots A(-3, 2) at P(2, -3). Explain the mistake and plot A correctly.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The pupil has reversed the coordinate order.",
+              "math": null
+            },
+            {
+              "text": "Go 3 units left, then the positive y-distance up.",
+              "math": "A=\\left(-3,2\\right)"
+            }
+          ],
+          "answer": "A=\\left(-3,2\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                -3.0
+              ]
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -3.0,
+                2.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "independent",
+        "p": {
+          "title": "Complete an axis-aligned rectangle",
+          "prompt": "A(-4, 1), B(2, 1) and C(2, -3) are consecutive rectangle vertices. Plot the missing vertex D and give its coordinates.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "D has the same x-coordinate as A and y-coordinate as C.",
+              "math": "D=\\left(-4,-3\\right)"
+            },
+            {
+              "text": "Check that opposite sides are horizontal or vertical.",
+              "math": null
+            }
+          ],
+          "answer": "D=\\left(-4,-3\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                1.0
+              ],
+              [
+                "B",
+                2.0,
+                1.0
+              ],
+              [
+                "C",
+                2.0,
+                -3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  -3
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "D",
+                -4.0,
+                -3.0
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  2,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  1
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · COORDINATES",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q008",
+        "mode": "independent",
+        "p": {
+          "title": "All points on a horizontal line",
+          "prompt": "Plot A(-4, -2) and B(3, -2). Draw the complete line through them and write its equation.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Both points have the same y-coordinate.",
+              "math": null
+            },
+            {
+              "text": "The x-coordinate can vary, but y stays fixed.",
+              "math": "y=-2"
+            }
+          ],
+          "answer": "y=-2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "B",
+                3.0,
+                -2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "-2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "independent",
+        "p": {
+          "title": "All points on a vertical line",
+          "prompt": "Plot A(2, -3) and B(2, 4). Draw their line and write its equation.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Both points have the same x-coordinate.",
+              "math": null
+            },
+            {
+              "text": "A vertical line has equation x = constant.",
+              "math": "x=2"
+            }
+          ],
+          "answer": "x=2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "answerpoints": [
+              [
+                "A",
+                2.0,
+                -3.0
+              ],
+              [
+                "B",
+                2.0,
+                4.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x=2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · COORDINATES",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q010",
+        "mode": "checkout",
+        "p": {
+          "title": "Coordinates and a boundary",
+          "prompt": "A(-4, 2), B(3, 2), C(3, -3), D(-4, -3) form a rectangle. Find its perimeter in grid units.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the horizontal and vertical lengths.",
+              "math": "w=3-(-4)=7,\\quad h=2-(-3)=5"
+            },
+            {
+              "text": "Add all four sides.",
+              "math": "P=2(7+5)=24"
+            }
+          ],
+          "answer": "24\\ \\mathrm{units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                2.0
+              ],
+              [
+                "B",
+                3.0,
+                2.0
+              ],
+              [
+                "C",
+                3.0,
+                -3.0
+              ],
+              [
+                "D",
+                -4.0,
+                -3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  -3
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "checkout",
+        "p": {
+          "title": "Coordinates and triangle area",
+          "prompt": "Find the area of triangle ABC in square grid units. Use its horizontal base and perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the base length and the vertical distance to C.",
+              "math": "b=3-(-3)=6,\\quad h=3-(-2)=5"
+            },
+            {
+              "text": "Use half base times height.",
+              "math": "A=\\frac12(6)(5)=15"
+            }
+          ],
+          "answer": "15\\ \\mathrm{square\\ units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                -2.0
+              ],
+              [
+                "B",
+                3.0,
+                -2.0
+              ],
+              [
+                "C",
+                1.0,
+                3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  3
+                ],
+                [
+                  -3,
+                  -2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · PLOTTING LINES",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=x + 1",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(1)(-2)+(1)=-1"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ -1,\\ 0,\\ 1,\\ 2,\\ 3",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                -1.0
+              ],
+              [
+                "B",
+                -1.0,
+                0.0
+              ],
+              [
+                "C",
+                0.0,
+                1.0
+              ],
+              [
+                "D",
+                1.0,
+                2.0
+              ],
+              [
+                "E",
+                2.0,
+                3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x + 1",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "-1",
+              "0",
+              "1",
+              "2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q012",
+        "mode": "guided",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=2 x - 1",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(2)(-2)+(-1)=-5"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ -5,\\ -3,\\ -1,\\ 1,\\ 3",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                -5.0
+              ],
+              [
+                "B",
+                -1.0,
+                -3.0
+              ],
+              [
+                "C",
+                0.0,
+                -1.0
+              ],
+              [
+                "D",
+                1.0,
+                1.0
+              ],
+              [
+                "E",
+                2.0,
+                3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "2*x - 1",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "-5",
+              "-3",
+              "-1",
+              "1",
+              "3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · PLOTTING LINES",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=2 - x",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(-1)(-2)+(2)=4"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ 4,\\ 3,\\ 2,\\ 1,\\ 0",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                4.0
+              ],
+              [
+                "B",
+                -1.0,
+                3.0
+              ],
+              [
+                "C",
+                0.0,
+                2.0
+              ],
+              [
+                "D",
+                1.0,
+                1.0
+              ],
+              [
+                "E",
+                2.0,
+                0.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "2 - x",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "4",
+              "3",
+              "2",
+              "1",
+              "0"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=\\frac{x}{2} - 2",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(\\frac{1}{2})(-4)+(-2)=-4"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ -4,\\ -3,\\ -2,\\ -1,\\ 0",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -4.0,
+                -4.0
+              ],
+              [
+                "B",
+                -2.0,
+                -3.0
+              ],
+              [
+                "C",
+                0.0,
+                -2.0
+              ],
+              [
+                "D",
+                2.0,
+                -1.0
+              ],
+              [
+                "E",
+                4.0,
+                0.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x/2 - 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -4,
+              -2,
+              0,
+              2,
+              4
+            ],
+            "ys": [
+              "-4",
+              "-3",
+              "-2",
+              "-1",
+              "0"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · PLOTTING LINES",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "A constant output",
+          "prompt": "Complete the table for y = 3, then plot the points and draw the line. Explain why the line is horizontal.",
+          "formula": "y=3",
+          "steps": [
+            {
+              "text": "Changing x does not change y.",
+              "math": "y=3"
+            },
+            {
+              "text": "All five points have the same height.",
+              "math": null
+            },
+            {
+              "text": "Join the points with a straight horizontal line.",
+              "math": null
+            }
+          ],
+          "answer": "y=3\\ \\mathrm{for\\ all\\ five\\ inputs}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                3.0
+              ],
+              [
+                "B",
+                -1.0,
+                3.0
+              ],
+              [
+                "C",
+                0.0,
+                3.0
+              ],
+              [
+                "D",
+                1.0,
+                3.0
+              ],
+              [
+                "E",
+                2.0,
+                3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "3",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "Find the incorrect table entry",
+          "prompt": "For the rule below, a pupil records (2, -2). Correct that entry, then complete the table and draw the graph.",
+          "formula": "y=1 - 2 x",
+          "steps": [
+            {
+              "text": "Substitute the input into the rule.",
+              "math": "y=-2(2)+1=-3"
+            },
+            {
+              "text": "Correct the ordered pair.",
+              "math": "\\left(2,-3\\right)"
+            },
+            {
+              "text": "Plot the complete table and draw a straight line.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(2,-3\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                5.0
+              ],
+              [
+                "B",
+                -1.0,
+                3.0
+              ],
+              [
+                "C",
+                0.0,
+                1.0
+              ],
+              [
+                "D",
+                1.0,
+                -1.0
+              ],
+              [
+                "E",
+                2.0,
+                -3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "1 - 2*x",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "5",
+              "3",
+              "1",
+              "-1",
+              "-3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · PLOTTING LINES",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q017",
+        "mode": "checkout",
+        "p": {
+          "title": "Test a point against a graph",
+          "prompt": "Complete the table and draw the line. Then decide whether the point shown below lies on it.",
+          "formula": "y=3 x - 2,\\quad P=\\left(1,1\\right)",
+          "steps": [
+            {
+              "text": "Complete the table by substitution.",
+              "math": null
+            },
+            {
+              "text": "Substitute the point x-coordinate.",
+              "math": "y=3(1)-2=1"
+            },
+            {
+              "text": "This matches its y-coordinate, so it lies on the line.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{Yes};\\ \\left(1,1\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                -8.0
+              ],
+              [
+                "B",
+                -1.0,
+                -5.0
+              ],
+              [
+                "C",
+                0.0,
+                -2.0
+              ],
+              [
+                "D",
+                1.0,
+                1.0
+              ],
+              [
+                "E",
+                2.0,
+                4.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "3*x - 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "-8",
+              "-5",
+              "-2",
+              "1",
+              "4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "checkout",
+        "p": {
+          "title": "From a rule to a graph",
+          "prompt": "Complete the table. Plot the five points, then draw the straight line through them.",
+          "formula": "y=x - 3",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(1)(-2)+(-3)=-5"
+            },
+            {
+              "text": "Plot each ordered pair using the same scale.",
+              "math": null
+            },
+            {
+              "text": "Use a ruler to draw a straight line through the points.",
+              "math": null
+            }
+          ],
+          "answer": "y:\\ -5,\\ -4,\\ -3,\\ -2,\\ -1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                -5.0
+              ],
+              [
+                "B",
+                -1.0,
+                -4.0
+              ],
+              [
+                "C",
+                0.0,
+                -3.0
+              ],
+              [
+                "D",
+                1.0,
+                -2.0
+              ],
+              [
+                "E",
+                2.0,
+                -1.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x - 3",
+                "name": ""
+              }
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "-5",
+              "-4",
+              "-3",
+              "-2",
+              "-1"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · GRADIENT",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=4-(-2)=6,\\quad\\Delta x=1-(-3)=4"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{6}{4}=\\frac{3}{2}"
+            }
+          ],
+          "answer": "m=\\frac{3}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                -2.0
+              ],
+              [
+                "B",
+                1.0,
+                4.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ]
+              ],
+              [
+                [
+                  1,
+                  -2
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "guided",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=-2-(4)=-6,\\quad\\Delta x=2-(-4)=6"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{-6}{6}=-1"
+            }
+          ],
+          "answer": "m=-1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                4.0
+              ],
+              [
+                "B",
+                2.0,
+                -2.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  4
+                ],
+                [
+                  2,
+                  -2
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  -2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · GRADIENT",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "independent",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=2-(2)=0,\\quad\\Delta x=3-(-3)=6"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{0}{6}=0"
+            },
+            {
+              "text": "The vertical change is zero, so the line is horizontal.",
+              "math": null
+            }
+          ],
+          "answer": "m=0",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                2.0
+              ],
+              [
+                "B",
+                3.0,
+                2.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -3,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "independent",
+        "p": {
+          "title": "A vertical line has no finite gradient",
+          "prompt": "Find the gradient of AB. Explain why it is not zero.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The horizontal change is zero.",
+              "math": "\\Delta x=2-2=0"
+            },
+            {
+              "text": "The rise is non-zero; division by zero is undefined.",
+              "math": null
+            },
+            {
+              "text": "Zero gradient belongs to a horizontal line, not a vertical line.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{undefined}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                2.0,
+                -4.0
+              ],
+              [
+                "B",
+                2.0,
+                4.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  2,
+                  -4
+                ],
+                [
+                  2,
+                  4
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  2,
+                  -4
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ],
+              [
+                [
+                  2,
+                  -4
+                ],
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · GRADIENT",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q022",
+        "mode": "independent",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=2-(-2)=4,\\quad\\Delta x=4-(-4)=8"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{4}{8}=\\frac{1}{2}"
+            }
+          ],
+          "answer": "m=\\frac{1}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "B",
+                4.0,
+                2.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "independent",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=-4-(4)=-8,\\quad\\Delta x=2-(-2)=4"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{-8}{4}=-2"
+            }
+          ],
+          "answer": "m=-2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                4.0
+              ],
+              [
+                "B",
+                2.0,
+                -4.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -2,
+                  4
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -2,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · GRADIENT",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q024",
+        "mode": "checkout",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "A pupil uses horizontal change divided by vertical change for the gradient of AB. Explain the error and give the correct gradient.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=4-(-4)=8,\\quad\\Delta x=1-(-3)=4"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{8}{4}=2"
+            }
+          ],
+          "answer": "m=2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                -4.0
+              ],
+              [
+                "B",
+                1.0,
+                4.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  1,
+                  -4
+                ]
+              ],
+              [
+                [
+                  1,
+                  -4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "checkout",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=0-(3)=-3,\\quad\\Delta x=2-(-4)=6"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{-3}{6}=- \\frac{1}{2}"
+            },
+            {
+              "text": "A negative gradient means y falls as x increases.",
+              "math": null
+            }
+          ],
+          "answer": "m=- \\frac{1}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                3.0
+              ],
+              [
+                "B",
+                2.0,
+                0.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  3
+                ],
+                [
+                  2,
+                  0
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  0
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · LINE EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Read a line equation",
+          "prompt": "Use the graph to find the gradient and y-intercept. Write the equation of line l.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the y-intercept.",
+              "math": "c=1"
+            },
+            {
+              "text": "Use two points to find the gradient.",
+              "math": "m=\\frac{8}{4}=2"
+            },
+            {
+              "text": "Substitute in y = mx + c.",
+              "math": "y=2 x + 1"
+            }
+          ],
+          "answer": "y=2 x + 1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -3.0
+              ],
+              [
+                "B",
+                2.0,
+                5.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 1",
+                "name": "l"
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q026",
+        "mode": "guided",
+        "p": {
+          "title": "Read a line equation",
+          "prompt": "Use the graph to find the gradient and y-intercept. Write the equation of line l.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the y-intercept.",
+              "math": "c=3"
+            },
+            {
+              "text": "Use two points to find the gradient.",
+              "math": "m=\\frac{-4}{4}=-1"
+            },
+            {
+              "text": "Substitute in y = mx + c.",
+              "math": "y=3 - x"
+            }
+          ],
+          "answer": "y=3 - x",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                5.0
+              ],
+              [
+                "B",
+                2.0,
+                1.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "3 - x",
+                "name": "l"
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · LINE EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "A gradient and one point",
+          "prompt": "A line has gradient one half and passes through A(-2, -3). Find its equation, then draw it.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Start with the stated gradient.",
+              "math": "y=\\frac12 x+c"
+            },
+            {
+              "text": "Substitute the known point.",
+              "math": "-3=\\frac12(-2)+c\\quad\\Rightarrow\\quad c=-2"
+            },
+            {
+              "text": "Write the equation.",
+              "math": "y=\\frac{x}{2} - 2"
+            }
+          ],
+          "answer": "y=\\frac{x}{2} - 2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x/2 - 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Two points define a line",
+          "prompt": "Find the equation of the line through A(-2, -7) and B(2, 5). Draw it to check.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the gradient.",
+              "math": "m=\\frac{12}4=3"
+            },
+            {
+              "text": "Use either point to find c.",
+              "math": "-7=3(-2)+c\\quad\\Rightarrow\\quad c=-1"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=3 x - 1"
+            }
+          ],
+          "answer": "y=3 x - 1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -7.0
+              ],
+              [
+                "B",
+                2.0,
+                5.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "3*x - 1",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · LINE EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Rearrange to reveal the gradient",
+          "prompt": "Rearrange the equation into y = mx + c form. State its gradient and y-intercept, then draw the graph.",
+          "formula": "2x+y=2",
+          "steps": [
+            {
+              "text": "Make y the subject.",
+              "math": "y=2 - 2 x"
+            },
+            {
+              "text": "Read the coefficient of x and the constant.",
+              "math": "m=-2,\\quad c=2"
+            }
+          ],
+          "answer": "y=2 - 2 x;\\ m=-2,\\ c=2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerlines": [
+              {
+                "expr": "2 - 2*x",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "Do not swap m and c",
+          "prompt": "A pupil says y = x - 3 has gradient -3 and y-intercept 1. Correct the statement and sketch the line.",
+          "formula": "y=x - 3",
+          "steps": [
+            {
+              "text": "The coefficient of x is the gradient.",
+              "math": "m=1"
+            },
+            {
+              "text": "The constant is the y-intercept.",
+              "math": "c=-3"
+            }
+          ],
+          "answer": "m=1,\\quad c=-3",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "answerlines": [
+              {
+                "expr": "x - 3",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · LINE EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q031",
+        "mode": "checkout",
+        "p": {
+          "title": "Both intercepts",
+          "prompt": "Find the x-intercept and y-intercept of the line. Plot them and draw the graph.",
+          "formula": "y=2 - \\frac{x}{2}",
+          "steps": [
+            {
+              "text": "At the x-intercept, set y = 0.",
+              "math": "0=-\\frac12 x+2\\quad\\Rightarrow\\quad x=4"
+            },
+            {
+              "text": "At the y-intercept, set x = 0.",
+              "math": "y=2"
+            }
+          ],
+          "answer": "\\left(4,0\\right),\\ \\left(0,2\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -8,
+              8,
+              -8,
+              8
+            ],
+            "answerpoints": [
+              [
+                "A",
+                4.0,
+                0.0
+              ],
+              [
+                "B",
+                0.0,
+                2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "2 - x/2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "checkout",
+        "p": {
+          "title": "Horizontal line equation",
+          "prompt": "Write the equation of the horizontal line through A(-2, -2), and give its gradient.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Every point has the same y-coordinate.",
+              "math": "y=-2"
+            },
+            {
+              "text": "There is no vertical change.",
+              "math": "m=0"
+            }
+          ],
+          "answer": "y=-2,\\quad m=0",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "-2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · LINE RELATIONSHIPS",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Parallel through a point",
+          "prompt": "Line l has the equation below. Find the parallel line through P(2, 2), and draw it.",
+          "formula": "l:\\ y=2 x + 1",
+          "steps": [
+            {
+              "text": "Parallel lines share their gradient.",
+              "math": "m=2"
+            },
+            {
+              "text": "Use P to find the new constant.",
+              "math": "2=(2)(2)+b\\quad\\Rightarrow\\quad b=-2"
+            },
+            {
+              "text": "State the parallel line.",
+              "math": "y=2 x - 2"
+            }
+          ],
+          "answer": "y=2 x - 2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 1",
+                "name": "l"
+              }
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "2*x - 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "guided",
+        "p": {
+          "title": "Parallel through a point",
+          "prompt": "Line l has the equation below. Find the parallel line through P(2, -3), and draw it.",
+          "formula": "l:\\ y=1 - \\frac{x}{2}",
+          "steps": [
+            {
+              "text": "Parallel lines share their gradient.",
+              "math": "m=- \\frac{1}{2}"
+            },
+            {
+              "text": "Use P to find the new constant.",
+              "math": "-3=(- \\frac{1}{2})(2)+b\\quad\\Rightarrow\\quad b=-2"
+            },
+            {
+              "text": "State the parallel line.",
+              "math": "y=- \\frac{x}{2} - 2"
+            }
+          ],
+          "answer": "y=- \\frac{x}{2} - 2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "1 - x/2",
+                "name": "l"
+              }
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                -3.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "-x/2 - 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · LINE RELATIONSHIPS",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "independent",
+        "p": {
+          "title": "Perpendicular through a point",
+          "prompt": "Find the line perpendicular to l through P(2, 1). Draw it to check.",
+          "formula": "l:\\ y=2 x + 1",
+          "steps": [
+            {
+              "text": "For two non-vertical perpendicular lines, gradients multiply to -1.",
+              "math": "m_{new}=- \\frac{1}{2}"
+            },
+            {
+              "text": "Use P to find the constant.",
+              "math": "1=(- \\frac{1}{2})(2)+b\\quad\\Rightarrow\\quad b=2"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=2 - \\frac{x}{2}"
+            }
+          ],
+          "answer": "y=2 - \\frac{x}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                1.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 1",
+                "name": "l"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "2 - x/2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "independent",
+        "p": {
+          "title": "Perpendicular through a point",
+          "prompt": "Find the line perpendicular to l through P(2, 6). Draw it to check.",
+          "formula": "l:\\ y=1 - \\frac{x}{2}",
+          "steps": [
+            {
+              "text": "For two non-vertical perpendicular lines, gradients multiply to -1.",
+              "math": "m_{new}=2"
+            },
+            {
+              "text": "Use P to find the constant.",
+              "math": "6=(2)(2)+b\\quad\\Rightarrow\\quad b=2"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=2 x + 2"
+            }
+          ],
+          "answer": "y=2 x + 2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                6.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "1 - x/2",
+                "name": "l"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "2*x + 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · LINE RELATIONSHIPS",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q036",
+        "mode": "independent",
+        "p": {
+          "title": "Compare two gradients",
+          "prompt": "Are these lines parallel, perpendicular or neither? Rearrange the second equation before deciding.",
+          "formula": "l:\\ y=2x+1,\\quad n:\\ x+2y=4",
+          "steps": [
+            {
+              "text": "Rearrange the second line.",
+              "math": "y=-\\frac12 x+2"
+            },
+            {
+              "text": "Compare gradients.",
+              "math": "2\\times(-\\frac12)=-1"
+            },
+            {
+              "text": "The lines are perpendicular.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{perpendicular}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 1",
+                "name": "l"
+              },
+              {
+                "expr": "2 - x/2",
+                "name": "n"
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "independent",
+        "p": {
+          "title": "Horizontal and vertical lines",
+          "prompt": "Find the equation of the line perpendicular to y = 1 through P(-3, 2). Draw it.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "A line perpendicular to a horizontal line is vertical.",
+              "math": null
+            },
+            {
+              "text": "Every point on the new line has x = -3.",
+              "math": "x=-3"
+            }
+          ],
+          "answer": "x=-3",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "lines": [
+              {
+                "expr": "1",
+                "name": "l"
+              }
+            ],
+            "points": [
+              [
+                "P",
+                -3.0,
+                2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x=-3",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · LINE RELATIONSHIPS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q038",
+        "mode": "checkout",
+        "p": {
+          "title": "Parallel through a point",
+          "prompt": "Line l has the equation below. Find the parallel line through P(2, 0), and draw it.",
+          "formula": "l:\\ y=1 - \\frac{3 x}{2}",
+          "steps": [
+            {
+              "text": "Parallel lines share their gradient.",
+              "math": "m=- \\frac{3}{2}"
+            },
+            {
+              "text": "Use P to find the new constant.",
+              "math": "0=(- \\frac{3}{2})(2)+b\\quad\\Rightarrow\\quad b=3"
+            },
+            {
+              "text": "State the parallel line.",
+              "math": "y=3 - \\frac{3 x}{2}"
+            }
+          ],
+          "answer": "y=3 - \\frac{3 x}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "1 - 3*x/2",
+                "name": "l"
+              }
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                0.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "3 - 3*x/2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "checkout",
+        "p": {
+          "title": "Perpendicular through a point",
+          "prompt": "Find the line perpendicular to l through P(2, 4). Draw it to check.",
+          "formula": "l:\\ y=1 - x",
+          "steps": [
+            {
+              "text": "For two non-vertical perpendicular lines, gradients multiply to -1.",
+              "math": "m_{new}=1"
+            },
+            {
+              "text": "Use P to find the constant.",
+              "math": "4=(1)(2)+b\\quad\\Rightarrow\\quad b=2"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=x + 2"
+            }
+          ],
+          "answer": "y=x + 2",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                4.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "1 - x",
+                "name": "l"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "x + 2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · COORDINATE GEOMETRY",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Midpoint of a segment",
+          "prompt": "Find the midpoint M of AB. Plot M on the segment.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the x-coordinates.",
+              "math": "x_M=\\frac{-4+2}2=-1"
+            },
+            {
+              "text": "Average the y-coordinates.",
+              "math": "y_M=\\frac{-2+2}2=0"
+            }
+          ],
+          "answer": "M=\\left(-1,0\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "B",
+                2.0,
+                2.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "M",
+                -1.0,
+                0.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q040",
+        "mode": "guided",
+        "p": {
+          "title": "A midpoint need not be a grid intersection",
+          "prompt": "Find the midpoint of A(-3, 1) and B(4, 4). Give exact coordinates and plot it.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average each coordinate separately.",
+              "math": "M=\\left(\\frac{1}{2},\\frac{5}{2}\\right)"
+            },
+            {
+              "text": "Half-grid coordinates are valid; do not round them.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(\\frac{1}{2},\\frac{5}{2}\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                1.0
+              ],
+              [
+                "B",
+                4.0,
+                4.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  1
+                ],
+                [
+                  4,
+                  4
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "M",
+                0.5,
+                2.5
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · COORDINATE GEOMETRY",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Recover a missing endpoint",
+          "prompt": "A is (-4, -2) and the midpoint M is (-1, 0). Find B, then plot it.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Twice the midpoint equals the endpoint sum.",
+              "math": "B=2M-A"
+            },
+            {
+              "text": "Work coordinate by coordinate.",
+              "math": "x_B=2(-1)-(-4)=2,\\quad y_B=2(0)-(-2)=2"
+            }
+          ],
+          "answer": "B=\\left(2,2\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "M",
+                -1.0,
+                0.0
+              ]
+            ],
+            "answerpoints": [
+              [
+                "B",
+                2.0,
+                2.0
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Distance from a right triangle",
+          "prompt": "Find the exact length AB. Use horizontal and vertical changes; do not subtract coordinate sums.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the two perpendicular changes.",
+              "math": "\\Delta x=6,\\quad\\Delta y=4"
+            },
+            {
+              "text": "Apply Pythagoras.",
+              "math": "AB=\\sqrt{36+16}=2 \\sqrt{13}"
+            }
+          ],
+          "answer": "2 \\sqrt{13}\\ \\mathrm{units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -7,
+              7,
+              -7,
+              7
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "B",
+                2.0,
+                2.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ]
+              ],
+              [
+                [
+                  2,
+                  -2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · COORDINATE GEOMETRY",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Distance from a right triangle",
+          "prompt": "Find the exact length AB. Use horizontal and vertical changes; do not subtract coordinate sums.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the two perpendicular changes.",
+              "math": "\\Delta x=6,\\quad\\Delta y=8"
+            },
+            {
+              "text": "Apply Pythagoras.",
+              "math": "AB=\\sqrt{36+64}=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -7,
+              7,
+              -7,
+              7
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                -3.0
+              ],
+              [
+                "B",
+                3.0,
+                5.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  3,
+                  5
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  3,
+                  -3
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  5
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "A circle from a diameter",
+          "prompt": "A(-4, 0) and B(2, 0) are ends of a circle diameter. Find its centre and radius. Draw the circle.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The centre is the midpoint of the diameter.",
+              "math": "O=\\left(-1,0\\right)"
+            },
+            {
+              "text": "The radius is half AB.",
+              "math": "r=\\frac{6}{2}=3"
+            }
+          ],
+          "answer": "O=\\left(-1,0\\right),\\quad r=3",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                0.0
+              ],
+              [
+                "B",
+                2.0,
+                0.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "O",
+                -1.0,
+                0.0
+              ]
+            ],
+            "answercircles": [
+              [
+                -1,
+                0,
+                3
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · COORDINATE GEOMETRY",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q045",
+        "mode": "checkout",
+        "p": {
+          "title": "Area and side length",
+          "prompt": "Triangle ABC is shown. Find its area and the exact length AB.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the perpendicular legs.",
+              "math": "AC=6,\\quad BC=4"
+            },
+            {
+              "text": "Find the area.",
+              "math": "A=\\frac12(6)(4)=12"
+            },
+            {
+              "text": "Find the sloping length.",
+              "math": "AB=\\sqrt{6^2+4^2}=2\\sqrt{13}"
+            }
+          ],
+          "answer": "12\\ \\mathrm{square\\ units};\\quad AB=2\\sqrt{13}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                1.0
+              ],
+              [
+                "B",
+                3.0,
+                5.0
+              ],
+              [
+                "C",
+                3.0,
+                1.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  1
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              [
+                [
+                  3,
+                  5
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  3,
+                  1
+                ],
+                [
+                  -3,
+                  1
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "checkout",
+        "p": {
+          "title": "Check a claimed midpoint",
+          "prompt": "A pupil claims N(1, 0) is the midpoint of AB. Explain the error and give the correct midpoint.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the x-coordinates, keeping the negative sign.",
+              "math": "\\frac{-4+2}{2}=-1"
+            },
+            {
+              "text": "Average the y-coordinates.",
+              "math": "M=\\left(-1,0\\right)"
+            }
+          ],
+          "answer": "M=\\left(-1,0\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -2.0
+              ],
+              [
+                "B",
+                2.0,
+                2.0
+              ],
+              [
+                "N",
+                1.0,
+                0.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "M",
+                -1.0,
+                0.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · INTERSECTIONS",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=x - 1,\\quad n:\\ y=3 - x",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "x - 1=3 - x"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "2x=4\\quad\\Rightarrow\\quad x=2"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=1"
+            }
+          ],
+          "answer": "\\left(2,1\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "x - 1",
+                "name": "l"
+              },
+              {
+                "expr": "3 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                2.0,
+                1.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "guided",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=2 x + 1,\\quad n:\\ y=4 - x",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "2 x + 1=4 - x"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "3x=3\\quad\\Rightarrow\\quad x=1"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=3"
+            }
+          ],
+          "answer": "\\left(1,3\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 1",
+                "name": "l"
+              },
+              {
+                "expr": "4 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                1.0,
+                3.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · INTERSECTIONS",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "independent",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=\\frac{x}{2} + 1,\\quad n:\\ y=4 - x",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "\\frac{x}{2} + 1=4 - x"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "\\frac{3}{2}x=3\\quad\\Rightarrow\\quad x=2"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=2"
+            }
+          ],
+          "answer": "\\left(2,2\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "x/2 + 1",
+                "name": "l"
+              },
+              {
+                "expr": "4 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                2.0,
+                2.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "independent",
+        "p": {
+          "title": "No intersection",
+          "prompt": "Explain why these two lines have no point of intersection. Confirm this algebraically.",
+          "formula": "y=x + 1,\\quad y=x - 2",
+          "steps": [
+            {
+              "text": "The gradients are equal and intercepts differ.",
+              "math": null
+            },
+            {
+              "text": "Equating the expressions gives a false statement.",
+              "math": "x+1=x-2\\quad\\Rightarrow\\quad 1=-2"
+            },
+            {
+              "text": "The lines are distinct and parallel.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ solution}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "lines": [
+              {
+                "expr": "x + 1",
+                "name": "l"
+              },
+              {
+                "expr": "x - 2",
+                "name": "n"
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · INTERSECTIONS",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q050",
+        "mode": "independent",
+        "p": {
+          "title": "The same line twice",
+          "prompt": "These equations describe two lines. How many common points do they have? Explain.",
+          "formula": "y=x + 2,\\quad2y=2x+4",
+          "steps": [
+            {
+              "text": "Divide the second equation by 2.",
+              "math": "y=x + 2"
+            },
+            {
+              "text": "Both equations are identical, so every point on the line is shared.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{infinitely\\ many}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "lines": [
+              {
+                "expr": "x + 2",
+                "name": "l = n"
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "independent",
+        "p": {
+          "title": "A horizontal line meets a sloping line",
+          "prompt": "Find the intersection exactly, then mark it on the graph.",
+          "formula": "y=1,\\quad y=2 x - 3",
+          "steps": [
+            {
+              "text": "Use the horizontal line value for y.",
+              "math": "1=2x-3"
+            },
+            {
+              "text": "Solve for x.",
+              "math": "x=2"
+            },
+            {
+              "text": "Pair x with the shared y-value.",
+              "math": "\\left(2,1\\right)"
+            }
+          ],
+          "answer": "\\left(2,1\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "lines": [
+              {
+                "expr": "1",
+                "name": "l"
+              },
+              {
+                "expr": "2*x - 3",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                2.0,
+                1.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · INTERSECTIONS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q052",
+        "mode": "checkout",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=2 x - 1,\\quad n:\\ y=\\frac{x}{2} + 2",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "2 x - 1=\\frac{x}{2} + 2"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "\\frac{3}{2}x=3\\quad\\Rightarrow\\quad x=2"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=3"
+            }
+          ],
+          "answer": "\\left(2,3\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "2*x - 1",
+                "name": "l"
+              },
+              {
+                "expr": "x/2 + 2",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                2.0,
+                3.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "checkout",
+        "p": {
+          "title": "A vertical line meets a sloping line",
+          "prompt": "Find the intersection of the two lines, then mark it on the graph.",
+          "formula": "x=-2,\\quad y=1 - x",
+          "steps": [
+            {
+              "text": "The vertical line fixes the x-coordinate.",
+              "math": "x=-2"
+            },
+            {
+              "text": "Substitute into the other equation.",
+              "math": "y=-(-2)+1=3"
+            }
+          ],
+          "answer": "\\left(-2,3\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "lines": [
+              {
+                "expr": "x=-2",
+                "name": "l"
+              },
+              {
+                "expr": "1 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                -2.0,
+                3.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · QUADRATIC GRAPHS",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Plot a quadratic curve",
+          "prompt": "Complete the table and plot the points. Join them with a smooth curve, not straight chords. State the turning point.",
+          "formula": "y=x^{2} - 4",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(-3)^{2} - 4=5"
+            },
+            {
+              "text": "The turning point lies on the symmetry line.",
+              "math": "V=\\left(0,-4\\right)"
+            },
+            {
+              "text": "Draw a smooth U-shaped curve through the points.",
+              "math": null
+            }
+          ],
+          "answer": "V=\\left(0,-4\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "answerlines": [
+              {
+                "expr": "x**2 - 4",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                0.0,
+                -4.0
+              ]
+            ]
+          },
+          "table": {
+            "xs": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "ys": [
+              "5",
+              "0",
+              "-3",
+              "-4",
+              "-3",
+              "0",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q054",
+        "mode": "guided",
+        "p": {
+          "title": "Plot a quadratic curve",
+          "prompt": "Complete the table and plot the points. Join them with a smooth curve, not straight chords. State the turning point.",
+          "formula": "y=x^{2} - 2 x - 3",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(-2)^{2} - 2 (-2) - 3=5"
+            },
+            {
+              "text": "The turning point lies on the symmetry line.",
+              "math": "V=\\left(1,-4\\right)"
+            },
+            {
+              "text": "Draw a smooth U-shaped curve through the points.",
+              "math": null
+            }
+          ],
+          "answer": "V=\\left(1,-4\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "answerlines": [
+              {
+                "expr": "x**2 - 2*x - 3",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                1.0,
+                -4.0
+              ]
+            ]
+          },
+          "table": {
+            "xs": [
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "ys": [
+              "5",
+              "0",
+              "-3",
+              "-4",
+              "-3",
+              "0",
+              "5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · QUADRATIC GRAPHS",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Plot a quadratic curve",
+          "prompt": "Complete the table and plot the points. Join them with a smooth curve, not straight chords. State the turning point.",
+          "formula": "y=x^{2} + 2 x - 3",
+          "steps": [
+            {
+              "text": "Substitute the first input; repeat for the other columns.",
+              "math": "y=(-4)^{2} + 2 (-4) - 3=5"
+            },
+            {
+              "text": "The turning point lies on the symmetry line.",
+              "math": "V=\\left(-1,-4\\right)"
+            },
+            {
+              "text": "Draw a smooth U-shaped curve through the points.",
+              "math": null
+            }
+          ],
+          "answer": "V=\\left(-1,-4\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "answerlines": [
+              {
+                "expr": "x**2 + 2*x - 3",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                -1.0,
+                -4.0
+              ]
+            ]
+          },
+          "table": {
+            "xs": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "ys": [
+              "5",
+              "0",
+              "-3",
+              "-4",
+              "-3",
+              "0",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Read the roots",
+          "prompt": "Use the graph to estimate the two solutions of y = 0. Then solve exactly by algebra.",
+          "formula": "y=x^{2} - 2 x - 8",
+          "steps": [
+            {
+              "text": "The roots are the x-values where the curve meets the horizontal axis.",
+              "math": null
+            },
+            {
+              "text": "Factorise the quadratic.",
+              "math": "0=\\left(x - 4\\right) \\left(x + 2\\right)"
+            },
+            {
+              "text": "Set each factor equal to zero.",
+              "math": "x=-2,\\ 4"
+            }
+          ],
+          "answer": "x=-2,\\ 4",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "x**2 - 2*x - 8",
+                "name": "f"
+              }
+            ],
+            "answerpoints": [
+              [
+                "A",
+                -2.0,
+                0.0
+              ],
+              [
+                "B",
+                4.0,
+                0.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · QUADRATIC GRAPHS",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "The axis of symmetry",
+          "prompt": "Read the turning point and write the equation of the axis of symmetry.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the lowest point.",
+              "math": "V=\\left(0,-1\\right)"
+            },
+            {
+              "text": "The symmetry line is vertical through that point.",
+              "math": "x=0"
+            }
+          ],
+          "answer": "V=\\left(0,-1\\right);\\ x=0",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "x**2 - 1",
+                "name": "f"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "x=0",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                0.0,
+                -1.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "Move a curve vertically",
+          "prompt": "The graph of f is shown. Sketch g(x) = f(x) + 3 on the same axes, and give its turning point.",
+          "formula": "f(x)=x^{2} - 9",
+          "steps": [
+            {
+              "text": "Add 3 to every y-coordinate.",
+              "math": null
+            },
+            {
+              "text": "The x-coordinate of the turning point does not change.",
+              "math": "V_g=\\left(0,-6\\right)"
+            },
+            {
+              "text": "The curve keeps its shape.",
+              "math": null
+            }
+          ],
+          "answer": "\\left(0,-6\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "x**2 - 9",
+                "name": "f"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "x**2 - 6",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                0.0,
+                -6.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · QUADRATIC GRAPHS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q059",
+        "mode": "checkout",
+        "p": {
+          "title": "Check plotted quadratic points",
+          "prompt": "A pupil plots A(0, -3) and B(3, 5). Which point is incorrect? Correct it and sketch the curve.",
+          "formula": "y=x^{2} - 4",
+          "steps": [
+            {
+              "text": "Substitute x = 0.",
+              "math": "y=-4"
+            },
+            {
+              "text": "Substitute x = 3.",
+              "math": "y=5"
+            },
+            {
+              "text": "A is incorrect; B is correct.",
+              "math": "A=\\left(0,-4\\right)"
+            }
+          ],
+          "answer": "A=\\left(0,-4\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "points": [
+              [
+                "A?",
+                0.0,
+                -3.0
+              ],
+              [
+                "B",
+                3.0,
+                5.0
+              ]
+            ],
+            "answerpoints": [
+              [
+                "A",
+                0.0,
+                -4.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x**2 - 4",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "checkout",
+        "p": {
+          "title": "A downward-opening curve",
+          "prompt": "Use the graph to state the maximum y-value and the x-coordinate where it occurs. Find the y-intercept.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the highest point.",
+              "math": "V=\\left(1,4\\right)"
+            },
+            {
+              "text": "Set x = 0 for the y-intercept.",
+              "math": "y=3"
+            }
+          ],
+          "answer": "\\mathrm{maximum}\\ 4\\ \\mathrm{at}\\ x=1;\\ (0,3)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "-x**2 + 2*x + 3",
+                "name": "g"
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                1.0,
+                4.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · REAL-LIFE GRAPHS",
+    "title": "Model it, then try it",
+    "goal": "Connect the graph with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Distance from the start",
+          "prompt": "A walker distance-from-start graph is shown. Find the outward speed, length of the stop and total distance travelled. Time is in minutes and distance in metres.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use rise divided by time for the outward leg.",
+              "math": "v=60\\div2=30\\ \\mathrm{m/min}"
+            },
+            {
+              "text": "The horizontal segment represents a stop.",
+              "math": "4-2=2\\ \\mathrm{min}"
+            },
+            {
+              "text": "The return is another 60 metres, not a negative distance.",
+              "math": "d=60+60=120\\ \\mathrm{m}"
+            }
+          ],
+          "answer": "30\\ \\mathrm{m/min};\\ 2\\ \\mathrm{min};\\ 120\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              7,
+              0,
+              80
+            ],
+            "paths": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  60
+                ],
+                [
+                  4,
+                  60
+                ],
+                [
+                  6,
+                  0
+                ]
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 20,
+            "xlabel": "Time (min)",
+            "ylabel": "Distance from start (m)"
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "guided",
+        "p": {
+          "title": "A fixed fee and a rate",
+          "prompt": "A delivery charge C dollars is shown against distance d kilometres. Find the fixed fee, charge per km and charge for 5 km. The model is valid for the distances shown.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the vertical intercept.",
+              "math": "\\mathrm{fee}=6"
+            },
+            {
+              "text": "Use the increase per kilometre.",
+              "math": "\\mathrm{rate}=3\\ \\mathrm{dollars/km}"
+            },
+            {
+              "text": "Add the fixed fee to the variable cost.",
+              "math": "C=3(5)+6=21"
+            }
+          ],
+          "answer": "\\$6;\\ \\$3/\\mathrm{km};\\ \\$21",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              7,
+              0,
+              30
+            ],
+            "lines": [
+              {
+                "expr": "3*x + 6",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "P",
+                5.0,
+                21.0
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 5,
+            "xlabel": "Distance (km)",
+            "ylabel": "Charge ($)"
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · REAL-LIFE GRAPHS",
+    "title": "Practise and explain",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "independent",
+        "p": {
+          "title": "A draining tank",
+          "prompt": "A tank starts with 100 litres and drains at 20 litres per minute. Draw volume V against time t until it is empty. State the emptying time.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The volume decreases at a constant rate.",
+              "math": "V=100-20t"
+            },
+            {
+              "text": "Set the volume to zero.",
+              "math": "0=100-20t\\quad\\Rightarrow\\quad t=5"
+            },
+            {
+              "text": "Stop the model at zero volume; negative volume is not physical.",
+              "math": null
+            }
+          ],
+          "answer": "V=100-20t,\\quad0\\leq t\\leq5",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              8,
+              0,
+              160
+            ],
+            "answerpaths": [
+              [
+                [
+                  0,
+                  100
+                ],
+                [
+                  5.0,
+                  0
+                ]
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 20,
+            "xlabel": "Time (min)",
+            "ylabel": "Volume (litres)"
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "independent",
+        "p": {
+          "title": "Compare two tariffs",
+          "prompt": "Two taxi tariffs are A = 4 + 2d and B = 10 + d dollars for d kilometres. Find the break-even distance and the cheaper tariff for a 4 km journey.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Set the charges equal.",
+              "math": "4+2d=10+d\\quad\\Rightarrow\\quad d=6"
+            },
+            {
+              "text": "Substitute d = 4 into both.",
+              "math": "A=12,\\quad B=14"
+            },
+            {
+              "text": "Tariff A is cheaper at 4 km.",
+              "math": null
+            }
+          ],
+          "answer": "6\\ \\mathrm{km};\\ \\mathrm{A\\ at\\ 4\\ km}",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              9,
+              0,
+              25
+            ],
+            "lines": [
+              {
+                "expr": "4+2*x",
+                "name": "A"
+              },
+              {
+                "expr": "10+x",
+                "name": "B"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                6.0,
+                16.0
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 5,
+            "xlabel": "Distance (km)",
+            "ylabel": "Charge ($)"
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · REAL-LIFE GRAPHS",
+    "title": "Choose the next step",
+    "goal": "Read the scales. Label the points or lines you use.",
+    "items": [
+      {
+        "id": "Q064",
+        "mode": "independent",
+        "p": {
+          "title": "Conversion graph and a reverse reading",
+          "prompt": "A conversion graph uses 1 mile = 1.6 km. Draw it using 0 to 5 miles. Then convert 8 km to miles.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Kilometres are 1.6 times miles.",
+              "math": "k=1.6m"
+            },
+            {
+              "text": "For a reverse conversion, divide.",
+              "math": "m=8\\div1.6=5"
+            }
+          ],
+          "answer": "5\\ \\mathrm{miles}",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              6,
+              0,
+              10
+            ],
+            "answerpaths": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  8
+                ]
+              ]
+            ],
+            "answerpoints": [
+              [
+                "P",
+                5.0,
+                8.0
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Miles",
+            "ylabel": "Kilometres"
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "independent",
+        "p": {
+          "title": "Temperature is not proportional to time",
+          "prompt": "The graph shows temperature during a heating experiment. Find the temperature increase in the first 2 minutes and the mean rate of increase over the whole 6 minutes.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the start and 2-minute values.",
+              "math": "45-15=30\\ \\mathrm{degrees\\ C}"
+            },
+            {
+              "text": "Use overall change divided by total time.",
+              "math": "\\frac{75-15}{6}=10\\ \\mathrm{degrees\\ C/min}"
+            },
+            {
+              "text": "The non-zero initial temperature means temperature is not directly proportional to time.",
+              "math": null
+            }
+          ],
+          "answer": "30\\ \\mathrm{degrees\\ C};\\ 10\\ \\mathrm{degrees\\ C/min}",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              7,
+              0,
+              90
+            ],
+            "paths": [
+              [
+                [
+                  0,
+                  15
+                ],
+                [
+                  2,
+                  45
+                ],
+                [
+                  4,
+                  60
+                ],
+                [
+                  6,
+                  75
+                ]
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 15,
+            "xlabel": "Time (min)",
+            "ylabel": "Temperature (degrees C)"
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · REAL-LIFE GRAPHS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q066",
+        "mode": "checkout",
+        "p": {
+          "title": "Speed-time area",
+          "prompt": "A vehicle travels at 6 m/s for 4 seconds, then slows uniformly to rest over the next 2 seconds. Use the graph to find its total distance.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The first area is a rectangle.",
+              "math": "d_1=6\\times4=24\\ \\mathrm{m}"
+            },
+            {
+              "text": "The second area is a triangle.",
+              "math": "d_2=\\frac12(2)(6)=6\\ \\mathrm{m}"
+            },
+            {
+              "text": "Add both areas.",
+              "math": "d=24+6=30\\ \\mathrm{m}"
+            }
+          ],
+          "answer": "30\\ \\mathrm{m}",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              7,
+              0,
+              8
+            ],
+            "paths": [
+              [
+                [
+                  0,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ]
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Time (s)",
+            "ylabel": "Speed (m/s)"
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "checkout",
+        "p": {
+          "title": "A graph is not a picture of a hill",
+          "prompt": "The graph shows distance from home against time for a cyclist. On which interval is the cyclist stationary? When are they returning home? Explain why a downward segment does not mean travelling downhill.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "A horizontal segment has no change in distance.",
+              "math": "2\\leq t\\leq3"
+            },
+            {
+              "text": "A falling distance from home means returning.",
+              "math": "3<t\\leq5"
+            },
+            {
+              "text": "The axes show distance and time, not terrain height.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{stopped}:2\\!\\!\\leq t\\leq3;\\quad\\mathrm{return}:3<t\\leq5",
+          "note": "",
+          "visual": {
+            "window": [
+              0,
+              6,
+              0,
+              60
+            ],
+            "paths": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  40
+                ],
+                [
+                  3,
+                  40
+                ],
+                [
+                  5,
+                  0
+                ]
+              ]
+            ],
+            "xstep": 1,
+            "ystep": 10,
+            "xlabel": "Time (min)",
+            "ylabel": "Distance from home (m)"
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose a method and check that the result agrees with the graph.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "review",
+        "p": {
+          "title": "A gradient and one point",
+          "prompt": "A line has gradient one half and passes through A(-2, -2). Find its equation, then draw it.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Start with the stated gradient.",
+              "math": "y=\\frac12 x+c"
+            },
+            {
+              "text": "Substitute the known point.",
+              "math": "-2=\\frac12(-2)+c\\quad\\Rightarrow\\quad c=-1"
+            },
+            {
+              "text": "Write the equation.",
+              "math": "y=\\frac{x}{2} - 1"
+            }
+          ],
+          "answer": "y=\\frac{x}{2} - 1",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -2.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "x/2 - 1",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "review",
+        "p": {
+          "title": "Perpendicular through a point",
+          "prompt": "Find the line perpendicular to l through P(2, 0). Draw it to check.",
+          "formula": "l:\\ y=2 x + 2",
+          "steps": [
+            {
+              "text": "For two non-vertical perpendicular lines, gradients multiply to -1.",
+              "math": "m_{new}=- \\frac{1}{2}"
+            },
+            {
+              "text": "Use P to find the constant.",
+              "math": "0=(- \\frac{1}{2})(2)+b\\quad\\Rightarrow\\quad b=1"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=1 - \\frac{x}{2}"
+            }
+          ],
+          "answer": "y=1 - \\frac{x}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "P",
+                2.0,
+                0.0
+              ]
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 2",
+                "name": "l"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "1 - x/2",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose a method and check that the result agrees with the graph.",
+    "items": [
+      {
+        "id": "Q070",
+        "mode": "review",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=x,\\quad n:\\ y=4 - x",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "x=4 - x"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "2x=4\\quad\\Rightarrow\\quad x=2"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=2"
+            }
+          ],
+          "answer": "\\left(2,2\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "x",
+                "name": "l"
+              },
+              {
+                "expr": "4 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                2.0,
+                2.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "review",
+        "p": {
+          "title": "The axis of symmetry",
+          "prompt": "Read the turning point and write the equation of the axis of symmetry.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the lowest point.",
+              "math": "V=\\left(0,0\\right)"
+            },
+            {
+              "text": "The symmetry line is vertical through that point.",
+              "math": "x=0"
+            }
+          ],
+          "answer": "V=\\left(0,0\\right);\\ x=0",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "x**2",
+                "name": "f"
+              }
+            ],
+            "answerlines": [
+              {
+                "expr": "x=0",
+                "name": ""
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Keep coordinates exact and include units when needed.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "review",
+        "p": {
+          "title": "Coordinates and triangle area",
+          "prompt": "Find the area of triangle ABC in square grid units. Use its horizontal base and perpendicular height.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the base length and the vertical distance to C.",
+              "math": "b=3-(-3)=6,\\quad h=3-(-2)=5"
+            },
+            {
+              "text": "Use half base times height.",
+              "math": "A=\\frac12(6)(5)=15"
+            }
+          ],
+          "answer": "15\\ \\mathrm{square\\ units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -3.0,
+                -2.0
+              ],
+              [
+                "B",
+                3.0,
+                -2.0
+              ],
+              [
+                "C",
+                2.0,
+                3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  -3,
+                  -2
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "review",
+        "p": {
+          "title": "Gradient as a rate of change",
+          "prompt": "Find the gradient of AB. Show the vertical change divided by the horizontal change.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the same point order for both differences.",
+              "math": "\\Delta y=1-(4)=-3,\\quad\\Delta x=2-(-4)=6"
+            },
+            {
+              "text": "Gradient is rise divided by run.",
+              "math": "m=\\frac{-3}{6}=- \\frac{1}{2}"
+            },
+            {
+              "text": "A negative gradient means y falls as x increases.",
+              "math": null
+            }
+          ],
+          "answer": "m=- \\frac{1}{2}",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -6,
+              6
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                4.0
+              ],
+              [
+                "B",
+                2.0,
+                1.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  4
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Keep coordinates exact and include units when needed.",
+    "items": [
+      {
+        "id": "Q074",
+        "mode": "review",
+        "p": {
+          "title": "Two points define a line",
+          "prompt": "Find the equation of the line through A(-2, -6) and B(2, 6). Draw it to check.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the gradient.",
+              "math": "m=\\frac{12}4=3"
+            },
+            {
+              "text": "Use either point to find c.",
+              "math": "-6=3(-2)+c\\quad\\Rightarrow\\quad c=0"
+            },
+            {
+              "text": "State the equation.",
+              "math": "y=3 x"
+            }
+          ],
+          "answer": "y=3 x",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "points": [
+              [
+                "A",
+                -2.0,
+                -6.0
+              ],
+              [
+                "B",
+                2.0,
+                6.0
+              ]
+            ],
+            "answerlines": [
+              {
+                "expr": "3*x",
+                "name": ""
+              }
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "review",
+        "p": {
+          "title": "Distance from a right triangle",
+          "prompt": "Find the exact length AB. Use horizontal and vertical changes; do not subtract coordinate sums.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the two perpendicular changes.",
+              "math": "\\Delta x=6,\\quad\\Delta y=4"
+            },
+            {
+              "text": "Apply Pythagoras.",
+              "math": "AB=\\sqrt{36+16}=2 \\sqrt{13}"
+            }
+          ],
+          "answer": "2 \\sqrt{13}\\ \\mathrm{units}",
+          "note": "",
+          "visual": {
+            "window": [
+              -7,
+              7,
+              -7,
+              7
+            ],
+            "points": [
+              [
+                "A",
+                -4.0,
+                -1.0
+              ],
+              [
+                "B",
+                2.0,
+                3.0
+              ]
+            ],
+            "segments": [
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            ],
+            "answersegments": [
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ],
+              [
+                [
+                  2,
+                  -1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Keep coordinates exact and include units when needed.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "review",
+        "p": {
+          "title": "Where two lines meet",
+          "prompt": "Estimate the intersection from the graph, then solve the equations exactly. Give one ordered pair.",
+          "formula": "l:\\ y=2 x + 2,\\quad n:\\ y=5 - x",
+          "steps": [
+            {
+              "text": "At the intersection, both y-values are equal.",
+              "math": "2 x + 2=5 - x"
+            },
+            {
+              "text": "Collect x-terms and solve.",
+              "math": "3x=3\\quad\\Rightarrow\\quad x=1"
+            },
+            {
+              "text": "Substitute into either line.",
+              "math": "y=4"
+            }
+          ],
+          "answer": "\\left(1,4\\right)",
+          "note": "",
+          "visual": {
+            "window": [
+              -6,
+              6,
+              -8,
+              8
+            ],
+            "lines": [
+              {
+                "expr": "2*x + 2",
+                "name": "l"
+              },
+              {
+                "expr": "5 - x",
+                "name": "n"
+              }
+            ],
+            "answerpoints": [
+              [
+                "I",
+                1.0,
+                4.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "review",
+        "p": {
+          "title": "A downward-opening curve",
+          "prompt": "Use the graph to state the maximum y-value and the x-coordinate where it occurs. Find the y-intercept.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the highest point.",
+              "math": "V=\\left(1,3\\right)"
+            },
+            {
+              "text": "Set x = 0 for the y-intercept.",
+              "math": "y=2"
+            }
+          ],
+          "answer": "\\mathrm{maximum}\\ 3\\ \\mathrm{at}\\ x=1;\\ (0,2)",
+          "note": "",
+          "visual": {
+            "window": [
+              -5,
+              5,
+              -10,
+              10
+            ],
+            "unequal": true,
+            "ystep": 2,
+            "lines": [
+              {
+                "expr": "-x**2 + 2*x + 2",
+                "name": "g"
+              }
+            ],
+            "answerpoints": [
+              [
+                "V",
+                1.0,
+                3.0
+              ]
+            ]
+          },
+          "table": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "Check the graph, the calculation and the interpretation.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]

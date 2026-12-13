@@ -12,6 +12,7 @@ FONT=Path('/System/Library/Fonts/Supplemental')
 for name,file in [('CoverSans','Arial.ttf'),('CoverBold','Arial Bold.ttf'),('CoverSerif','Georgia.ttf')]:
  if name not in pdfmetrics.getRegisteredFontNames():pdfmetrics.registerFont(TTFont(name,str(FONT/file)))
 BOOKS={
+ 'graphs-coordinate-geometry':dict(title='GRAPHS',subtitle=['Coordinate Geometry','From Points to Connections'],accent='#A8D993',secondary='#A9C9FF',number='07',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'area-perimeter-volume':dict(title='MEASUREMENT',subtitle=['Area & Perimeter','Volume & Surface Area'],accent='#A8C6FF',secondary='#F0BB7D',number='06',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'fractions-proportion':dict(title='FRACTIONS',subtitle=['Decimals & Percentages','Ratio & Proportion'],accent='#8EDDD3',secondary='#FFCE83',number='05',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'angles':dict(title='ANGLES',subtitle=['From Facts','to Reasoning'],accent='#63DFCE',secondary='#E7B86A',number='01',facts='101 practice tasks  /  10 worked examples',checkouts='6 self-assessment checkouts',pages='50-page workbook'),
@@ -62,6 +63,14 @@ def artwork(c,key,accent,secondary):
   for i in range(7):segment(c,(80+i*67,260),(80+i*67,545),faint,.6)
   segment(c,(70,465),(500,465),secondary,1)
   c.setStrokeColor(accent);c.setLineWidth(2);c.arc(350,280,505,435,startAng=10,extent=240)
+ elif key=='graphs-coordinate-geometry':
+  for xx in range(80,520,35):segment(c,(xx,270),(xx,540),faint,.6)
+  for yy in range(280,545,35):segment(c,(65,yy),(520,yy),faint,.6)
+  segment(c,(80,315),(510,315),secondary,1.4);segment(c,(255,270),(255,535),secondary,1.4)
+  segment(c,(100,290),(490,515),accent,3)
+  pts=[(130+j*2,300+((j*2-170)/12)**2) for j in range(171)]
+  for a,b in zip(pts,pts[1:]):segment(c,a,b,secondary,2)
+  for xx,yy in [(170,330),(290,400),(420,475)]:c.setFillColor(accent);c.circle(xx,yy,5,fill=1,stroke=0)
  elif key=='area-perimeter-volume':
   for j in range(4):
    x=90+j*100;y=300+j*35

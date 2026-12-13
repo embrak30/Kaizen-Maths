@@ -33,10 +33,10 @@ for(const file of ['pricing/index.html','our-story/index.html','guides/make-a-wo
 go('#/workbooks');
 assert.equal(doc.querySelector('h1').textContent,'Workbooks');
 assert(doc.querySelector('.sidebar [href="#/ready-made-resources"]').classList.contains('active'));
-assert.equal(doc.querySelectorAll('.workbook-card').length,7);
-assert.equal(doc.querySelectorAll('.workbook-cover img').length,7);
+assert.equal(doc.querySelectorAll('.workbook-card').length,8);
+assert.equal(doc.querySelectorAll('.workbook-cover img').length,8);
 assert.equal(doc.querySelectorAll('.workbook-details[open]').length,0);
-assert.equal(doc.querySelectorAll('.workbook-downloads a').length,21);
+assert.equal(doc.querySelectorAll('.workbook-downloads a').length,24);
 for(const link of doc.querySelectorAll('.workbook-downloads a')) {
   assert(link.hasAttribute('download'));
   assert(fs.statSync(path.join(root,link.getAttribute('href').split('?')[0])).size>1000);
@@ -44,13 +44,14 @@ for(const link of doc.querySelectorAll('.workbook-downloads a')) {
 for(const img of doc.querySelectorAll('.workbook-cover img')) {
   assert(fs.statSync(path.join(root,img.getAttribute('src').split('?')[0])).size>1000);
 }
-for(const id of ['angles','trigonometry','transformations','algebra','fractions-proportion','area-perimeter-volume','grade-4-number']) {
+for(const id of ['angles','trigonometry','transformations','algebra','fractions-proportion','area-perimeter-volume','graphs-coordinate-geometry','grade-4-number']) {
   assert.equal(doc.querySelectorAll(`#${id} .workbook-downloads a`).length,3);
   assert(doc.querySelector(`#${id} .workbook-details summary`));
 }
 assert(doc.querySelector('#trigonometry a[href="#/tools/three-dimensional-trigonometry"]'));
 assert(doc.querySelector('#transformations a[href="#/tools/transformations"]'));
 assert(doc.querySelector('#algebra a[href="#/tools/algebraic-fractions"]'));
+assert(doc.querySelector('#graphs-coordinate-geometry a[href="#/tools/straight-lines"]'));
 assert(doc.querySelector('#grade-4-number').textContent.includes('Pilot'));
 assert(doc.querySelector('#grade-4-number').textContent.includes('19 pages'));
-dom.window.close();console.log('PASS: resource navigation, shared sidebar, seven-workbook gallery, downloadable assets, collapsed topic details and reciprocal tool links.');
+dom.window.close();console.log('PASS: resource navigation, shared sidebar, eight-workbook gallery, downloadable assets, collapsed topic details and reciprocal tool links.');
