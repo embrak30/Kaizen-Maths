@@ -1,0 +1,6480 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Equations & Inequalities",
+    "goal": "From balanced operations to complete solution sets.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Choose a method. Keep each step valid. Check the result.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Write one equivalent equation or inequality on each line.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use the working to decide where to begin.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Undo addition",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x + 7=19",
+          "steps": [
+            {
+              "text": "Subtract 7 on both sides.",
+              "math": "x=12"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=12"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "19=19"
+            }
+          ],
+          "answer": "x=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 7",
+            "right": "19",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "5 x - 9=6",
+          "steps": [
+            {
+              "text": "Add 9 on both sides.",
+              "math": "5 x=15"
+            },
+            {
+              "text": "Divide both sides by 5.",
+              "math": "x=3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x - 9",
+            "right": "6",
+            "roots": [
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "4 x + 3=2 x + 17",
+          "steps": [
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "2 x + 3=17"
+            },
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "2 x=14"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "31=31"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 3",
+            "right": "2*x + 17",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "0.4x+1.2=3.8",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "2 x + 6=19"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "2 x=13"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=\\frac{13}{2}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{19}{5}=\\frac{19}{5}"
+            }
+          ],
+          "answer": "x=\\frac{13}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x/5 + 6/5",
+            "right": "19/5",
+            "roots": [
+              "13/2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose a method",
+    "goal": "Try independently. Use the working to decide where to begin.",
+    "items": [
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A perimeter",
+          "prompt": "A rectangle has width x cm and length x + 5 cm. Its perimeter is 38 cm. Find its width.",
+          "formula": "4 x + 10=38",
+          "steps": [
+            {
+              "text": "Subtract 10 on both sides.",
+              "math": "4 x=28"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=7"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "7\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "7\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 10",
+            "right": "38",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "7 - 2 x\\leq13",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 2 x\\leq6"
+            },
+            {
+              "text": "Divide by -2. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "-3 \\leq x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "-3 \\leq x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-3, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "7 - 2*x <= 13"
+            ],
+            "solution": "Interval(-3, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + y=8,\\quadx - y=1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=8,\\quadx - y=1"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "3 x=9"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=3,\\quad 1y=2"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=3,\\quad y=2"
+            }
+          ],
+          "answer": "x=3,\\ y=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 8",
+              "x - y - 1"
+            ],
+            "solution": [
+              "3",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q008",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 25=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 5\\right) \\left(x + 5\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-5\\ \\mathrm{or}\\ x=5"
+            }
+          ],
+          "answer": "x=-5,\\ 5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 25",
+            "roots": [
+              "-5",
+              "5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · EQUALITY & INVERSE OPERATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Undo addition",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x + 7=19",
+          "steps": [
+            {
+              "text": "Subtract 7 on both sides.",
+              "math": "x=12"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=12"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "19=19"
+            }
+          ],
+          "answer": "x=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 7",
+            "right": "19",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "guided",
+        "p": {
+          "title": "Undo subtraction",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x - 9=4",
+          "steps": [
+            {
+              "text": "Add 9 on both sides.",
+              "math": "x=13"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=13"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "4=4"
+            }
+          ],
+          "answer": "x=13",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x - 9",
+            "right": "4",
+            "roots": [
+              "13"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q010",
+        "mode": "guided",
+        "p": {
+          "title": "Undo multiplication",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "6 x=42",
+          "steps": [
+            {
+              "text": "Divide both sides by 6.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "42=42"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6*x",
+            "right": "42",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "guided",
+        "p": {
+          "title": "Undo division",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{x}{5}=8",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "x=40"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=40"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "8=8"
+            }
+          ],
+          "answer": "x=40",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/5",
+            "right": "8",
+            "roots": [
+              "40"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · EQUALITY & INVERSE OPERATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "p": {
+          "title": "Choose the correct inverse",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "17 - x=6",
+          "steps": [
+            {
+              "text": "Subtract 17 on both sides.",
+              "math": "- x=-11"
+            },
+            {
+              "text": "Divide both sides by -1.",
+              "math": "x=11"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=11",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "17 - x",
+            "right": "6",
+            "roots": [
+              "11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Undo addition",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "- 4 x=28",
+          "steps": [
+            {
+              "text": "Divide both sides by -4.",
+              "math": "x=-7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "28=28"
+            }
+          ],
+          "answer": "x=-7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "-4*x",
+            "right": "28",
+            "roots": [
+              "-7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "Undo subtraction",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x + \\frac{3}{4}=\\frac{7}{4}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 4.",
+              "math": "4 x + 3=7"
+            },
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "4 x=4"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=1"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{7}{4}=\\frac{7}{4}"
+            }
+          ],
+          "answer": "x=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 3/4",
+            "right": "7/4",
+            "roots": [
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Undo multiplication",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x-1.7=2.6",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 10.",
+              "math": "10 x - 17=26"
+            },
+            {
+              "text": "Add 17 on both sides.",
+              "math": "10 x=43"
+            },
+            {
+              "text": "Divide both sides by 10.",
+              "math": "x=\\frac{43}{10}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{13}{5}=\\frac{13}{5}"
+            }
+          ],
+          "answer": "x=\\frac{43}{10}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x - 17/10",
+            "right": "13/5",
+            "roots": [
+              "43/10"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · EQUALITY & INVERSE OPERATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "Undo division",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{3 x}{2}=9",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "3 x=18"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=6"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "9=9"
+            }
+          ],
+          "answer": "x=6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/2",
+            "right": "9",
+            "roots": [
+              "6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q017",
+        "mode": "independent",
+        "p": {
+          "title": "Choose the correct inverse",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{x}{2}=7",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "x=14"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=14"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "7=7"
+            }
+          ],
+          "answer": "x=14",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/2",
+            "right": "7",
+            "roots": [
+              "14"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "independent",
+        "p": {
+          "title": "Check a proposed value",
+          "prompt": "A pupil says x = 11. Check that value, then solve the equation.",
+          "formula": "5 x=60",
+          "steps": [
+            {
+              "text": "Divide both sides by 5.",
+              "math": "x=12"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "60=60"
+            }
+          ],
+          "answer": "x=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x",
+            "right": "60",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "independent",
+        "p": {
+          "title": "Subtracting a negative",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x-(-6)=15",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "x + 6=15"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "x=9"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=9"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "15=15"
+            }
+          ],
+          "answer": "x=9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 6",
+            "right": "15",
+            "roots": [
+              "9"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · EQUALITY & INVERSE OPERATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "checkout",
+        "p": {
+          "title": "The unknown is subtracted",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "8 - x=13",
+          "steps": [
+            {
+              "text": "Subtract 8 on both sides.",
+              "math": "- x=5"
+            },
+            {
+              "text": "Divide both sides by -1.",
+              "math": "x=-5"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "13=13"
+            }
+          ],
+          "answer": "x=-5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "8 - x",
+            "right": "13",
+            "roots": [
+              "-5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "checkout",
+        "p": {
+          "title": "A negative divisor",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{x}{-3}=5",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 3.",
+              "math": "- x=15"
+            },
+            {
+              "text": "Divide both sides by -1.",
+              "math": "x=-15"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "5=5"
+            }
+          ],
+          "answer": "x=-15",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "-x/3",
+            "right": "5",
+            "roots": [
+              "-15"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q022",
+        "mode": "checkout",
+        "p": {
+          "title": "Use an inverse operation",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x+0.85=2.3",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 20.",
+              "math": "20 x + 17=46"
+            },
+            {
+              "text": "Subtract 17 on both sides.",
+              "math": "20 x=29"
+            },
+            {
+              "text": "Divide both sides by 20.",
+              "math": "x=\\frac{29}{20}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{23}{10}=\\frac{23}{10}"
+            }
+          ],
+          "answer": "x=\\frac{29}{20}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 17/20",
+            "right": "23/10",
+            "roots": [
+              "29/20"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · TWO-STEP EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "3 x + 5=26",
+          "steps": [
+            {
+              "text": "Subtract 5 on both sides.",
+              "math": "3 x=21"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "26=26"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 5",
+            "right": "26",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "guided",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "7 - 2 x=15",
+          "steps": [
+            {
+              "text": "Subtract 7 on both sides.",
+              "math": "- 2 x=8"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=-4"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "15=15"
+            }
+          ],
+          "answer": "x=-4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "7 - 2*x",
+            "right": "15",
+            "roots": [
+              "-4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q024",
+        "mode": "guided",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "5 x - 9=6",
+          "steps": [
+            {
+              "text": "Add 9 on both sides.",
+              "math": "5 x=15"
+            },
+            {
+              "text": "Divide both sides by 5.",
+              "math": "x=3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x - 9",
+            "right": "6",
+            "roots": [
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "guided",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{x}{2} + 4=9",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "x + 8=18"
+            },
+            {
+              "text": "Subtract 8 on both sides.",
+              "math": "x=10"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=10"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "9=9"
+            }
+          ],
+          "answer": "x=10",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/2 + 4",
+            "right": "9",
+            "roots": [
+              "10"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · TWO-STEP EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "7 x + 3=-11",
+          "steps": [
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "7 x=-14"
+            },
+            {
+              "text": "Divide both sides by 7.",
+              "math": "x=-2"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-11=-11"
+            }
+          ],
+          "answer": "x=-2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "7*x + 3",
+            "right": "-11",
+            "roots": [
+              "-2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "\\frac{3 x}{2} - 1=8",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "3 x - 2=16"
+            },
+            {
+              "text": "Add 2 on both sides.",
+              "math": "3 x=18"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=6"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "8=8"
+            }
+          ],
+          "answer": "x=6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/2 - 1",
+            "right": "8",
+            "roots": [
+              "6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "4 x - 7=-1",
+          "steps": [
+            {
+              "text": "Add 7 on both sides.",
+              "math": "4 x=6"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=\\frac{3}{2}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-1=-1"
+            }
+          ],
+          "answer": "x=\\frac{3}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x - 7",
+            "right": "-1",
+            "roots": [
+              "3/2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "- 3 x - 8=-23",
+          "steps": [
+            {
+              "text": "Add 8 on both sides.",
+              "math": "- 3 x=-15"
+            },
+            {
+              "text": "Divide both sides by -3.",
+              "math": "x=5"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-23=-23"
+            }
+          ],
+          "answer": "x=5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "-3*x - 8",
+            "right": "-23",
+            "roots": [
+              "5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · TWO-STEP EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "8 x + 13=-11",
+          "steps": [
+            {
+              "text": "Subtract 13 on both sides.",
+              "math": "8 x=-24"
+            },
+            {
+              "text": "Divide both sides by 8.",
+              "math": "x=-3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-11=-11"
+            }
+          ],
+          "answer": "x=-3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "8*x + 13",
+            "right": "-11",
+            "roots": [
+              "-3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q031",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "6 x - 5=-1",
+          "steps": [
+            {
+              "text": "Add 5 on both sides.",
+              "math": "6 x=4"
+            },
+            {
+              "text": "Divide both sides by 6.",
+              "math": "x=\\frac{2}{3}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-1=-1"
+            }
+          ],
+          "answer": "x=\\frac{2}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6*x - 5",
+            "right": "-1",
+            "roots": [
+              "2/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "p": {
+          "title": "Spot the first error",
+          "prompt": "A pupil subtracts the constant, then divides by 5 instead of -5. Explain why the sign matters and solve correctly.",
+          "formula": "4 - 5 x=7",
+          "steps": [
+            {
+              "text": "Subtract 4 on both sides.",
+              "math": "- 5 x=3"
+            },
+            {
+              "text": "Divide both sides by -5.",
+              "math": "x=- \\frac{3}{5}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "7=7"
+            }
+          ],
+          "answer": "x=- \\frac{3}{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4 - 5*x",
+            "right": "7",
+            "roots": [
+              "-3/5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "9 x - 12=6",
+          "steps": [
+            {
+              "text": "Add 12 on both sides.",
+              "math": "9 x=18"
+            },
+            {
+              "text": "Divide both sides by 9.",
+              "math": "x=2"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "9*x - 12",
+            "right": "6",
+            "roots": [
+              "2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · TWO-STEP EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "checkout",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "4 x + 11=-13",
+          "steps": [
+            {
+              "text": "Subtract 11 on both sides.",
+              "math": "4 x=-24"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=-6"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-13=-13"
+            }
+          ],
+          "answer": "x=-6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 11",
+            "right": "-13",
+            "roots": [
+              "-6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "checkout",
+        "p": {
+          "title": "Check a negative coefficient",
+          "prompt": "Solve and check by substituting into the original equation.",
+          "formula": "10 - 7 x=-11",
+          "steps": [
+            {
+              "text": "Subtract 10 on both sides.",
+              "math": "- 7 x=-21"
+            },
+            {
+              "text": "Divide both sides by -7.",
+              "math": "x=3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-11=-11"
+            }
+          ],
+          "answer": "x=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "10 - 7*x",
+            "right": "-11",
+            "roots": [
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q036",
+        "mode": "checkout",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "5 x + 8=1",
+          "steps": [
+            {
+              "text": "Subtract 8 on both sides.",
+              "math": "5 x=-7"
+            },
+            {
+              "text": "Divide both sides by 5.",
+              "math": "x=- \\frac{7}{5}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "1=1"
+            }
+          ],
+          "answer": "x=- \\frac{7}{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x + 8",
+            "right": "1",
+            "roots": [
+              "-7/5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · BRACKETS & BOTH SIDES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "3(x+4)=33",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "3 x + 12=33"
+            },
+            {
+              "text": "Subtract 12 on both sides.",
+              "math": "3 x=21"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "33=33"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 12",
+            "right": "33",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "guided",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "-2(x-5)=18",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "10 - 2 x=18"
+            },
+            {
+              "text": "Subtract 10 on both sides.",
+              "math": "- 2 x=8"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=-4"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "18=18"
+            }
+          ],
+          "answer": "x=-4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "10 - 2*x",
+            "right": "18",
+            "roots": [
+              "-4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q038",
+        "mode": "guided",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "4 x + 3=2 x + 17",
+          "steps": [
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "2 x + 3=17"
+            },
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "2 x=14"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "31=31"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 3",
+            "right": "2*x + 17",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "guided",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "2(x+3)=5 x - 9",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "2 x + 6=5 x - 9"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "6 - 3 x=-9"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 3 x=-15"
+            },
+            {
+              "text": "Divide both sides by -3.",
+              "math": "x=5"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "16=16"
+            }
+          ],
+          "answer": "x=5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x + 6",
+            "right": "5*x - 9",
+            "roots": [
+              "5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · BRACKETS & BOTH SIDES",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q040",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "5(x-2)-3=2 x + 2",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "5 x - 13=2 x + 2"
+            },
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "3 x - 13=2"
+            },
+            {
+              "text": "Add 13 on both sides.",
+              "math": "3 x=15"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=5"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "12=12"
+            }
+          ],
+          "answer": "x=5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x - 13",
+            "right": "2*x + 2",
+            "roots": [
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "7-3(x+2)=2 x + 6",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "1 - 3 x=2 x + 6"
+            },
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "1 - 5 x=6"
+            },
+            {
+              "text": "Subtract 1 on both sides.",
+              "math": "- 5 x=5"
+            },
+            {
+              "text": "Divide both sides by -5.",
+              "math": "x=-1"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "4=4"
+            }
+          ],
+          "answer": "x=-1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "1 - 3*x",
+            "right": "2*x + 6",
+            "roots": [
+              "-1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "2(3x-4)=3 x + 3",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "6 x - 8=3 x + 3"
+            },
+            {
+              "text": "Subtract 3x on both sides.",
+              "math": "3 x - 8=3"
+            },
+            {
+              "text": "Add 8 on both sides.",
+              "math": "3 x=11"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=\\frac{11}{3}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "14=14"
+            }
+          ],
+          "answer": "x=\\frac{11}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6*x - 8",
+            "right": "3*x + 3",
+            "roots": [
+              "11/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "4(x+2)-x=2 x - 2",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "3 x + 8=2 x - 2"
+            },
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "x + 8=-2"
+            },
+            {
+              "text": "Subtract 8 on both sides.",
+              "math": "x=-10"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=-10"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-22=-22"
+            }
+          ],
+          "answer": "x=-10",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 8",
+            "right": "2*x - 2",
+            "roots": [
+              "-10"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · BRACKETS & BOTH SIDES",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "3(2-x)=4 - x",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "6 - 3 x=4 - x"
+            },
+            {
+              "text": "Add 1x on both sides.",
+              "math": "6 - 2 x=4"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 2 x=-2"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=1"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "3=3"
+            }
+          ],
+          "answer": "x=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6 - 3*x",
+            "right": "4 - x",
+            "roots": [
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "p": {
+          "title": "One, none or infinitely many?",
+          "prompt": "Solve, or explain why there is no solution or infinitely many solutions.",
+          "formula": "2 x + 8=2 x + 8",
+          "steps": [
+            {
+              "text": "Expand and collect like terms on both sides.",
+              "math": null
+            },
+            {
+              "text": "The same expression remains on each side.",
+              "math": "0=0"
+            },
+            {
+              "text": "Every real value of x satisfies the equation.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{all\\ real}\\ x",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x + 8",
+            "right": "2*x + 8",
+            "roots": []
+          }
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "p": {
+          "title": "One, none or infinitely many?",
+          "prompt": "Solve, or explain why there is no solution or infinitely many solutions.",
+          "formula": "3 x - 3=3 x + 4",
+          "steps": [
+            {
+              "text": "Expand and cancel the matching variable terms.",
+              "math": "-7=0"
+            },
+            {
+              "text": "This false statement cannot be satisfied by any x.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ solution}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x - 3",
+            "right": "3*x + 4",
+            "roots": []
+          }
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "5x-2(x+3)=x + 10",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "3 x - 6=x + 10"
+            },
+            {
+              "text": "Subtract 1x on both sides.",
+              "math": "2 x - 6=10"
+            },
+            {
+              "text": "Add 6 on both sides.",
+              "math": "2 x=16"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=8"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "18=18"
+            }
+          ],
+          "answer": "x=8",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x - 6",
+            "right": "x + 10",
+            "roots": [
+              "8"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · BRACKETS & BOTH SIDES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "4(2x-1)=5 x + 17",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "8 x - 4=5 x + 17"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "3 x - 4=17"
+            },
+            {
+              "text": "Add 4 on both sides.",
+              "math": "3 x=21"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=7"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "52=52"
+            }
+          ],
+          "answer": "x=7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "8*x - 4",
+            "right": "5*x + 17",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "6 - x=2 x + 6",
+          "steps": [
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "6 - 3 x=6"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 3 x=0"
+            },
+            {
+              "text": "Divide both sides by -3.",
+              "math": "x=0"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=0",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6 - x",
+            "right": "2*x + 6",
+            "roots": [
+              "0"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q050",
+        "mode": "checkout",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "-3(x-2)=2 x - 9",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "6 - 3 x=2 x - 9"
+            },
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "6 - 5 x=-9"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 5 x=-15"
+            },
+            {
+              "text": "Divide both sides by -5.",
+              "math": "x=3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-3=-3"
+            }
+          ],
+          "answer": "x=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "6 - 3*x",
+            "right": "2*x - 9",
+            "roots": [
+              "3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · FRACTIONS & DECIMALS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x+3}{4}=6",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 4.",
+              "math": "x + 3=24"
+            },
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "x=21"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=21"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=21",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/4 + 3/4",
+            "right": "6",
+            "roots": [
+              "21"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "guided",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x}{3}+\\frac{x}{2}=10",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 6.",
+              "math": "5 x=60"
+            },
+            {
+              "text": "Divide both sides by 5.",
+              "math": "x=12"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "10=10"
+            }
+          ],
+          "answer": "x=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5*x/6",
+            "right": "10",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x-2}{5}=\\frac{x}{3} + \\frac{4}{3}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 15.",
+              "math": "3 x - 6=5 x + 20"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "- 2 x - 6=20"
+            },
+            {
+              "text": "Add 6 on both sides.",
+              "math": "- 2 x=26"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=-13"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-3=-3"
+            }
+          ],
+          "answer": "x=-13",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/5 - 2/5",
+            "right": "x/3 + 4/3",
+            "roots": [
+              "-13"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "guided",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "0.4x+1.2=3.8",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "2 x + 6=19"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "2 x=13"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=\\frac{13}{2}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{19}{5}=\\frac{19}{5}"
+            }
+          ],
+          "answer": "x=\\frac{13}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x/5 + 6/5",
+            "right": "19/5",
+            "roots": [
+              "13/2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · FRACTIONS & DECIMALS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q054",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{2x+1}{3}=7",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 3.",
+              "math": "2 x + 1=21"
+            },
+            {
+              "text": "Subtract 1 on both sides.",
+              "math": "2 x=20"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=10"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "7=7"
+            }
+          ],
+          "answer": "x=10",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x/3 + 1/3",
+            "right": "7",
+            "roots": [
+              "10"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x+1}{2}-\\frac{x-3}{4}=5",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 4.",
+              "math": "x + 5=20"
+            },
+            {
+              "text": "Subtract 5 on both sides.",
+              "math": "x=15"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=15"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "5=5"
+            }
+          ],
+          "answer": "x=15",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/4 + 5/4",
+            "right": "5",
+            "roots": [
+              "15"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac35x-\\frac12=\\frac{7}{10}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 10.",
+              "math": "6 x - 5=7"
+            },
+            {
+              "text": "Add 5 on both sides.",
+              "math": "6 x=12"
+            },
+            {
+              "text": "Divide both sides by 6.",
+              "math": "x=2"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{7}{10}=\\frac{7}{10}"
+            }
+          ],
+          "answer": "x=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/5 - 1/2",
+            "right": "7/10",
+            "roots": [
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "1.5(x-0.2)=4.2",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 10.",
+              "math": "15 x - 3=42"
+            },
+            {
+              "text": "Add 3 on both sides.",
+              "math": "15 x=45"
+            },
+            {
+              "text": "Divide both sides by 15.",
+              "math": "x=3"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{21}{5}=\\frac{21}{5}"
+            }
+          ],
+          "answer": "x=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/2 - 3/10",
+            "right": "21/5",
+            "roots": [
+              "3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · FRACTIONS & DECIMALS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x}{4}+2=\\frac{x}{6} + 5",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 12.",
+              "math": "3 x + 24=2 x + 60"
+            },
+            {
+              "text": "Subtract 2x on both sides.",
+              "math": "x + 24=60"
+            },
+            {
+              "text": "Subtract 24 on both sides.",
+              "math": "x=36"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=36"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "11=11"
+            }
+          ],
+          "answer": "x=36",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/4 + 2",
+            "right": "x/6 + 5",
+            "roots": [
+              "36"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{3x-2}{7}=\\frac{x}{2} + \\frac{1}{2}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 14.",
+              "math": "6 x - 4=7 x + 7"
+            },
+            {
+              "text": "Subtract 7x on both sides.",
+              "math": "- x - 4=7"
+            },
+            {
+              "text": "Add 4 on both sides.",
+              "math": "- x=11"
+            },
+            {
+              "text": "Divide both sides by -1.",
+              "math": "x=-11"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-5=-5"
+            }
+          ],
+          "answer": "x=-11",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/7 - 2/7",
+            "right": "x/2 + 1/2",
+            "roots": [
+              "-11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "0.06x+0.15=0.69",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 100.",
+              "math": "6 x + 15=69"
+            },
+            {
+              "text": "Subtract 15 on both sides.",
+              "math": "6 x=54"
+            },
+            {
+              "text": "Divide both sides by 6.",
+              "math": "x=9"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{69}{100}=\\frac{69}{100}"
+            }
+          ],
+          "answer": "x=9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/50 + 3/20",
+            "right": "69/100",
+            "roots": [
+              "9"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "independent",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x-5}{-2}=3",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "5 - x=6"
+            },
+            {
+              "text": "Subtract 5 on both sides.",
+              "math": "- x=1"
+            },
+            {
+              "text": "Divide both sides by -1.",
+              "math": "x=-1"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "3=3"
+            }
+          ],
+          "answer": "x=-1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "5/2 - x/2",
+            "right": "3",
+            "roots": [
+              "-1"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · FRACTIONS & DECIMALS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "checkout",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x+2}{3}+\\frac{x-1}{6}=8",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 6.",
+              "math": "3 x + 3=48"
+            },
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "3 x=45"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=15"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "8=8"
+            }
+          ],
+          "answer": "x=15",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/2 + 1/2",
+            "right": "8",
+            "roots": [
+              "15"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "checkout",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "0.3(x+2)=\\frac{x}{2} - \\frac{9}{5}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 10.",
+              "math": "3 x + 6=5 x - 18"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "6 - 2 x=-18"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 2 x=-24"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=12"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{21}{5}=\\frac{21}{5}"
+            }
+          ],
+          "answer": "x=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/10 + 3/5",
+            "right": "x/2 - 9/5",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q064",
+        "mode": "checkout",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{5x+1}{4}-\\frac{x-2}{3}=6",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 12.",
+              "math": "11 x + 11=72"
+            },
+            {
+              "text": "Subtract 11 on both sides.",
+              "math": "11 x=61"
+            },
+            {
+              "text": "Divide both sides by 11.",
+              "math": "x=\\frac{61}{11}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "6=6"
+            }
+          ],
+          "answer": "x=\\frac{61}{11}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "11*x/12 + 11/12",
+            "right": "6",
+            "roots": [
+              "61/11"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · FORMING EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Cinema tickets",
+          "prompt": "Three tickets at x dollars each plus a $4 booking fee cost $31. Find the price of one ticket.",
+          "formula": "3 x + 4=31",
+          "steps": [
+            {
+              "text": "Subtract 4 on both sides.",
+              "math": "3 x=27"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=9"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "9\\ \\mathrm{dollars}"
+            }
+          ],
+          "answer": "9\\ \\mathrm{dollars}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 4",
+            "right": "31",
+            "roots": [
+              "9"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "guided",
+        "p": {
+          "title": "A perimeter",
+          "prompt": "A rectangle has width x cm and length x + 5 cm. Its perimeter is 38 cm. Find its width.",
+          "formula": "4 x + 10=38",
+          "steps": [
+            {
+              "text": "Subtract 10 on both sides.",
+              "math": "4 x=28"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=7"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "7\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "7\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 10",
+            "right": "38",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q066",
+        "mode": "guided",
+        "p": {
+          "title": "Consecutive integers",
+          "prompt": "Three consecutive integers have sum 72. Let x be the smallest. Find all three.",
+          "formula": "3 x + 3=72",
+          "steps": [
+            {
+              "text": "Subtract 3 on both sides.",
+              "math": "3 x=69"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=23"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "72=72"
+            },
+            {
+              "text": "The other integers are one and two more.",
+              "math": "23, 24, 25"
+            }
+          ],
+          "answer": "23, 24, 25",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 3",
+            "right": "72",
+            "roots": [
+              "23"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "guided",
+        "p": {
+          "title": "A taxi journey",
+          "prompt": "A taxi charges $5 plus $2.40 per kilometre. The fare is $19.4. Find the journey length.",
+          "formula": "\\frac{12 x}{5} + 5=\\frac{97}{5}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "12 x + 25=97"
+            },
+            {
+              "text": "Subtract 25 on both sides.",
+              "math": "12 x=72"
+            },
+            {
+              "text": "Divide both sides by 12.",
+              "math": "x=6"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "6\\ \\mathrm{km}"
+            }
+          ],
+          "answer": "6\\ \\mathrm{km}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "12*x/5 + 5",
+            "right": "97/5",
+            "roots": [
+              "6"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · FORMING EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "p": {
+          "title": "A fraction of a number",
+          "prompt": "Two thirds of a number, increased by 5, is 23. Find the number.",
+          "formula": "\\frac{2 x}{3} + 5=23",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 3.",
+              "math": "2 x + 15=69"
+            },
+            {
+              "text": "Subtract 15 on both sides.",
+              "math": "2 x=54"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=27"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "23=23"
+            }
+          ],
+          "answer": "x=27",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x/3 + 5",
+            "right": "23",
+            "roots": [
+              "27"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "p": {
+          "title": "A saving plan",
+          "prompt": "Ada starts with $18 and saves $7 each week. Ben starts with $46 and saves $3 each week. After how many weeks will their savings be equal?",
+          "formula": "7 x + 18=3 x + 46",
+          "steps": [
+            {
+              "text": "Subtract 3x on both sides.",
+              "math": "4 x + 18=46"
+            },
+            {
+              "text": "Subtract 18 on both sides.",
+              "math": "4 x=28"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=7"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "7\\ \\mathrm{weeks}"
+            }
+          ],
+          "answer": "7\\ \\mathrm{weeks}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "7*x + 18",
+            "right": "3*x + 46",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "p": {
+          "title": "A sale price",
+          "prompt": "After a 20% discount a jacket costs $48. Find the original price.",
+          "formula": "\\frac{4 x}{5}=48",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "4 x=240"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=60"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "60\\ \\mathrm{dollars}"
+            }
+          ],
+          "answer": "60\\ \\mathrm{dollars}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x/5",
+            "right": "48",
+            "roots": [
+              "60"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "independent",
+        "p": {
+          "title": "Sharing a collection",
+          "prompt": "An adult has 12 more cards than a child. Together they have 68 cards. Find the child's number.",
+          "formula": "2 x + 12=68",
+          "steps": [
+            {
+              "text": "Subtract 12 on both sides.",
+              "math": "2 x=56"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=28"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "28\\ \\mathrm{cards}"
+            }
+          ],
+          "answer": "28\\ \\mathrm{cards}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x + 12",
+            "right": "68",
+            "roots": [
+              "28"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · FORMING EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "independent",
+        "p": {
+          "title": "A data plan",
+          "prompt": "Plan A costs $8 plus $3 per unit; plan B costs $20 plus $1 per unit. Find the number of units at which the costs are equal.",
+          "formula": "3 x + 8=x + 20",
+          "steps": [
+            {
+              "text": "Subtract 1x on both sides.",
+              "math": "2 x + 8=20"
+            },
+            {
+              "text": "Subtract 8 on both sides.",
+              "math": "2 x=12"
+            },
+            {
+              "text": "Divide both sides by 2.",
+              "math": "x=6"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "6\\ \\mathrm{units}"
+            }
+          ],
+          "answer": "6\\ \\mathrm{units}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 8",
+            "right": "x + 20",
+            "roots": [
+              "6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "independent",
+        "p": {
+          "title": "A triangle base",
+          "prompt": "A triangle has perpendicular height 8 cm and area 52 square cm. Find its base length.",
+          "formula": "4 x=52",
+          "steps": [
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=13"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "13\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "13\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x",
+            "right": "52",
+            "roots": [
+              "13"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q074",
+        "mode": "independent",
+        "p": {
+          "title": "A water tank",
+          "prompt": "A tank starts with 95 litres and loses 5 litres each minute. After how many minutes will 35 litres remain?",
+          "formula": "95 - 5 x=35",
+          "steps": [
+            {
+              "text": "Subtract 95 on both sides.",
+              "math": "- 5 x=-60"
+            },
+            {
+              "text": "Divide both sides by -5.",
+              "math": "x=12"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "12\\ \\mathrm{minutes}"
+            }
+          ],
+          "answer": "12\\ \\mathrm{minutes}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "95 - 5*x",
+            "right": "35",
+            "roots": [
+              "12"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "independent",
+        "p": {
+          "title": "A reversed operation",
+          "prompt": "I multiply a number by 4, subtract 9, then halve the result. I get 13. Find the starting number.",
+          "formula": "2 x - \\frac{9}{2}=13",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 2.",
+              "math": "4 x - 9=26"
+            },
+            {
+              "text": "Add 9 on both sides.",
+              "math": "4 x=35"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=\\frac{35}{4}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "13=13"
+            }
+          ],
+          "answer": "x=\\frac{35}{4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x - 9/2",
+            "right": "13",
+            "roots": [
+              "35/4"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · FORMING EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "checkout",
+        "p": {
+          "title": "A reading target",
+          "prompt": "A book has 184 pages. After reading 28 pages, Lina reads x pages on each of four days and finishes. Find x.",
+          "formula": "4 x + 28=184",
+          "steps": [
+            {
+              "text": "Subtract 28 on both sides.",
+              "math": "4 x=156"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=39"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "39\\ \\mathrm{pages\\ per\\ day}"
+            }
+          ],
+          "answer": "39\\ \\mathrm{pages\\ per\\ day}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 28",
+            "right": "184",
+            "roots": [
+              "39"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "checkout",
+        "p": {
+          "title": "A shared bill",
+          "prompt": "Five friends share a bill equally after a $15 voucher. Each pays $9. What was the original bill?",
+          "formula": "\\frac{x}{5} - 3=9",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "x - 15=45"
+            },
+            {
+              "text": "Add 15 on both sides.",
+              "math": "x=60"
+            },
+            {
+              "text": "Read the value of x.",
+              "math": "x=60"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "60\\ \\mathrm{dollars}"
+            }
+          ],
+          "answer": "60\\ \\mathrm{dollars}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/5 - 3",
+            "right": "9",
+            "roots": [
+              "60"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q078",
+        "mode": "checkout",
+        "p": {
+          "title": "Comparing lengths",
+          "prompt": "A ribbon of length x cm is cut into a 7 cm piece and two equal pieces of length 11 cm. Find x.",
+          "formula": "x=29",
+          "steps": [
+            {
+              "text": "Read the value of x.",
+              "math": "x=29"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "29\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "29\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x",
+            "right": "29",
+            "roots": [
+              "29"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · LINEAR INEQUALITIES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "3 x + 5<17",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "3 x<12"
+            },
+            {
+              "text": "Divide by 3. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x < 4"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x < 4",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-oo, 4)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 5 < 17"
+            ],
+            "solution": "Interval.open(-oo, 4)"
+          }
+        }
+      },
+      {
+        "id": "Q079",
+        "mode": "guided",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "7 - 2 x\\leq13",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 2 x\\leq6"
+            },
+            {
+              "text": "Divide by -2. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "-3 \\leq x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "-3 \\leq x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-3, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "7 - 2*x <= 13"
+            ],
+            "solution": "Interval(-3, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q080",
+        "mode": "guided",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "5 x - 4>6",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "5 x>10"
+            },
+            {
+              "text": "Divide by 5. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "2 < x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "2 < x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(2, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "5*x - 4 > 6"
+            ],
+            "solution": "Interval.open(2, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q081",
+        "mode": "guided",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "- 4 x - 3\\geq-7",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 4 x\\geq-4"
+            },
+            {
+              "text": "Divide by -4. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x \\leq 1"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x \\leq 1",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-oo, 1)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "-4*x - 3 >= -7"
+            ],
+            "solution": "Interval(-oo, 1)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · LINEAR INEQUALITIES",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q082",
+        "mode": "independent",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "2 x + 9<5",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "2 x<-4"
+            },
+            {
+              "text": "Divide by 2. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x < -2"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x < -2",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-oo, -2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 9 < 5"
+            ],
+            "solution": "Interval.open(-oo, -2)"
+          }
+        }
+      },
+      {
+        "id": "Q083",
+        "mode": "independent",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "4 - 3 x\\leq-11",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 3 x\\leq-15"
+            },
+            {
+              "text": "Divide by -3. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "5 \\leq x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "5 \\leq x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(5, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4 - 3*x <= -11"
+            ],
+            "solution": "Interval(5, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q084",
+        "mode": "independent",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "6 x - 2>7",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "6 x>9"
+            },
+            {
+              "text": "Divide by 6. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "\\frac{3}{2} < x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{3}{2} < x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(3/2, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "6*x - 2 > 7"
+            ],
+            "solution": "Interval.open(3/2, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q085",
+        "mode": "independent",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "6 - 5 x\\geq8",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 5 x\\geq2"
+            },
+            {
+              "text": "Divide by -5. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x \\leq - \\frac{2}{5}"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x \\leq - \\frac{2}{5}",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-oo, -2/5)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "6 - 5*x >= 8"
+            ],
+            "solution": "Interval(-oo, -2/5)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · LINEAR INEQUALITIES",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "independent",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "4 x + 1<13",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "4 x<12"
+            },
+            {
+              "text": "Divide by 4. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x < 3"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x < 3",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-oo, 3)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 1 < 13"
+            ],
+            "solution": "Interval.open(-oo, 3)"
+          }
+        }
+      },
+      {
+        "id": "Q087",
+        "mode": "independent",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "8 - 6 x\\leq-4",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 6 x\\leq-12"
+            },
+            {
+              "text": "Divide by -6. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "2 \\leq x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "2 \\leq x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(2, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "8 - 6*x <= -4"
+            ],
+            "solution": "Interval(2, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q088",
+        "mode": "independent",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "A pupil treats this as an equation and gives only the boundary value. Explain why that is incomplete, then solve.",
+          "formula": "7 x - 3>-10",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "7 x>-7"
+            },
+            {
+              "text": "Divide by 7. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "-1 < x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "-1 < x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-1, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "7*x - 3 > -10"
+            ],
+            "solution": "Interval.open(-1, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q089",
+        "mode": "independent",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "- 2 x - 5\\geq-10",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 2 x\\geq-5"
+            },
+            {
+              "text": "Divide by -2. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x \\leq \\frac{5}{2}"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x \\leq \\frac{5}{2}",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-oo, 5/2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "-2*x - 5 >= -10"
+            ],
+            "solution": "Interval(-oo, 5/2)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · LINEAR INEQUALITIES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q090",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "3 x + 2<17",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "3 x<15"
+            },
+            {
+              "text": "Divide by 3. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x < 5"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x < 5",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-oo, 5)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 2 < 17"
+            ],
+            "solution": "Interval.open(-oo, 5)"
+          }
+        }
+      },
+      {
+        "id": "Q091",
+        "mode": "checkout",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "9 - 4 x\\leq17",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 4 x\\leq8"
+            },
+            {
+              "text": "Divide by -4. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "-2 \\leq x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "-2 \\leq x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-2, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "9 - 4*x <= 17"
+            ],
+            "solution": "Interval(-2, oo)"
+          }
+        }
+      },
+      {
+        "id": "Q092",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "5 x - 7>-3",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "5 x>4"
+            },
+            {
+              "text": "Divide by 5. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "\\frac{4}{5} < x"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{4}{5} < x",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(4/5, oo)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "5*x - 7 > -3"
+            ],
+            "solution": "Interval.open(4/5, oo)"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · COMPOUND INEQUALITIES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-4\\leq2 x + 2<4",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-6\\leq2 x<2"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-3\\leq x<1"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-3\\leq x<1"
+            }
+          ],
+          "answer": "-3\\leq x<1",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-3, 1)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 2 >= -4",
+              "2*x + 2 < 4"
+            ],
+            "solution": "Interval.Ropen(-3, 1)"
+          }
+        }
+      },
+      {
+        "id": "Q093",
+        "mode": "guided",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-3\\leq3 x + 3<12",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-6\\leq3 x<9"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-2\\leq x<3"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-2\\leq x<3"
+            }
+          ],
+          "answer": "-2\\leq x<3",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-2, 3)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 3 >= -3",
+              "3*x + 3 < 12"
+            ],
+            "solution": "Interval.Ropen(-2, 3)"
+          }
+        }
+      },
+      {
+        "id": "Q094",
+        "mode": "guided",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "8\\leq4 x + 4<32",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "4\\leq4 x<28"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "1\\leq x<7"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "1\\leq x<7"
+            }
+          ],
+          "answer": "1\\leq x<7",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(1, 7)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 4 >= 8",
+              "4*x + 4 < 32"
+            ],
+            "solution": "Interval.Ropen(1, 7)"
+          }
+        }
+      },
+      {
+        "id": "Q095",
+        "mode": "guided",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "3<-2x+3\\leq11",
+          "steps": [
+            {
+              "text": "Subtract 3 from all three parts.",
+              "math": "0<-2x\\leq8"
+            },
+            {
+              "text": "Divide all parts by -2, reversing both signs.",
+              "math": "0>x\\geq-4"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-4\\leq x<0"
+            }
+          ],
+          "answer": "-4\\leq x<0",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-4, 0)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3 < 3 - 2*x",
+              "3 - 2*x <= 11"
+            ],
+            "solution": "Interval.Ropen(-4, 0)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · COMPOUND INEQUALITIES",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "2\\leq3 x + 2<17",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "0\\leq3 x<15"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "0\\leq x<5"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "0\\leq x<5"
+            }
+          ],
+          "answer": "0\\leq x<5",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(0, 5)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 2 >= 2",
+              "3*x + 2 < 17"
+            ],
+            "solution": "Interval.Ropen(0, 5)"
+          }
+        }
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-9\\leq4 x + 3<15",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-12\\leq4 x<12"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-3\\leq x<3"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-3\\leq x<3"
+            }
+          ],
+          "answer": "-3\\leq x<3",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-3, 3)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 3 >= -9",
+              "4*x + 3 < 15"
+            ],
+            "solution": "Interval.Ropen(-3, 3)"
+          }
+        }
+      },
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "0\\leq2 x + 4<8",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-4\\leq2 x<4"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-2\\leq x<2"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-2\\leq x<2"
+            }
+          ],
+          "answer": "-2\\leq x<2",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-2, 2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 4 >= 0",
+              "2*x + 4 < 8"
+            ],
+            "solution": "Interval.Ropen(-2, 2)"
+          }
+        }
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "8\\leq3 x + 5<23",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "3\\leq3 x<18"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "1\\leq x<6"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "1\\leq x<6"
+            }
+          ],
+          "answer": "1\\leq x<6",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(1, 6)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 5 >= 8",
+              "3*x + 5 < 23"
+            ],
+            "solution": "Interval.Ropen(1, 6)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · COMPOUND INEQUALITIES",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-1<-2x+3\\leq11",
+          "steps": [
+            {
+              "text": "Subtract 3 from all three parts.",
+              "math": "-4<-2x\\leq8"
+            },
+            {
+              "text": "Divide all parts by -2, reversing both signs.",
+              "math": "2>x\\geq-4"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-4\\leq x<2"
+            }
+          ],
+          "answer": "-4\\leq x<2",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-4, 2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "-1 < 3 - 2*x",
+              "3 - 2*x <= 11"
+            ],
+            "solution": "Interval.Ropen(-4, 2)"
+          }
+        }
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "3\\leq2 x + 3<11",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "0\\leq2 x<8"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "0\\leq x<4"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "0\\leq x<4"
+            }
+          ],
+          "answer": "0\\leq x<4",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(0, 4)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 3 >= 3",
+              "2*x + 3 < 11"
+            ],
+            "solution": "Interval.Ropen(0, 4)"
+          }
+        }
+      },
+      {
+        "id": "Q102",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-5\\leq3 x + 4<10",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-9\\leq3 x<6"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-3\\leq x<2"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-3\\leq x<2"
+            }
+          ],
+          "answer": "-3\\leq x<2",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-3, 2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "3*x + 4 >= -5",
+              "3*x + 4 < 10"
+            ],
+            "solution": "Interval.Ropen(-3, 2)"
+          }
+        }
+      },
+      {
+        "id": "Q103",
+        "mode": "independent",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-3\\leq4 x + 5<21",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-8\\leq4 x<16"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-2\\leq x<4"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-2\\leq x<4"
+            }
+          ],
+          "answer": "-2\\leq x<4",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-2, 4)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 5 >= -3",
+              "4*x + 5 < 21"
+            ],
+            "solution": "Interval.Ropen(-2, 4)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · COMPOUND INEQUALITIES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q104",
+        "mode": "checkout",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "4\\leq2 x + 2<12",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "2\\leq2 x<10"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "1\\leq x<5"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "1\\leq x<5"
+            }
+          ],
+          "answer": "1\\leq x<5",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(1, 5)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 2 >= 4",
+              "2*x + 2 < 12"
+            ],
+            "solution": "Interval.Ropen(1, 5)"
+          }
+        }
+      },
+      {
+        "id": "Q105",
+        "mode": "checkout",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "1<-2x+3\\leq11",
+          "steps": [
+            {
+              "text": "Subtract 3 from all three parts.",
+              "math": "-2<-2x\\leq8"
+            },
+            {
+              "text": "Divide all parts by -2, reversing both signs.",
+              "math": "1>x\\geq-4"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-4\\leq x<1"
+            }
+          ],
+          "answer": "-4\\leq x<1",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-4, 1)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "1 < 3 - 2*x",
+              "3 - 2*x <= 11"
+            ],
+            "solution": "Interval.Ropen(-4, 1)"
+          }
+        }
+      },
+      {
+        "id": "Q106",
+        "mode": "checkout",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "4\\leq4 x + 4<28",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "0\\leq4 x<24"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "0\\leq x<6"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "0\\leq x<6"
+            }
+          ],
+          "answer": "0\\leq x<6",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(0, 6)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 4 >= 4",
+              "4*x + 4 < 28"
+            ],
+            "solution": "Interval.Ropen(0, 6)"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · SIMULTANEOUS EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + y=5,\\quadx - y=-1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + y=5,\\quadx - y=-1"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "2 x=4"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=2,\\quad 1y=3"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=2,\\quad y=3"
+            }
+          ],
+          "answer": "x=2,\\ y=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + y - 5",
+              "x - y + 1"
+            ],
+            "solution": [
+              "2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q107",
+        "mode": "guided",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + y=8,\\quadx - y=1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=8,\\quadx - y=1"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "3 x=9"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=3,\\quad 1y=2"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=3,\\quad y=2"
+            }
+          ],
+          "answer": "x=3,\\ y=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 8",
+              "x - y - 1"
+            ],
+            "solution": [
+              "3",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q108",
+        "mode": "guided",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "3 x + 2 y=14,\\quadx - 2 y=2",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "6 x + 4 y=28,\\quad2 x - 4 y=4"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "8 x=32"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 2y=2"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=1"
+            }
+          ],
+          "answer": "x=4,\\ y=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "3*x + 2*y - 14",
+              "x - 2*y - 2"
+            ],
+            "solution": [
+              "4",
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q109",
+        "mode": "guided",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + 3 y=4,\\quad4 x - y=8",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + 3 y=4,\\quad12 x - 3 y=24"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "14 x=28"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=2,\\quad 3y=0"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=2,\\quad y=0"
+            }
+          ],
+          "answer": "x=2,\\ y=0",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + 3*y - 4",
+              "4*x - y - 8"
+            ],
+            "solution": [
+              "2",
+              "0"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · SIMULTANEOUS EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q110",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + 2 y=9,\\quad3 x - y=6",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + 2 y=9,\\quad6 x - 2 y=12"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "7 x=21"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=3,\\quad 2y=6"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=3,\\quad y=3"
+            }
+          ],
+          "answer": "x=3,\\ y=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + 2*y - 9",
+              "3*x - y - 6"
+            ],
+            "solution": [
+              "3",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q111",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + y=6,\\quadx - y=2",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + y=6,\\quadx - y=2"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "2 x=8"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 1y=2"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=2"
+            }
+          ],
+          "answer": "x=4,\\ y=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + y - 6",
+              "x - y - 2"
+            ],
+            "solution": [
+              "4",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q112",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + y=5,\\quadx - y=1",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=5,\\quadx - y=1"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "3 x=6"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=2,\\quad 1y=1"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=2,\\quad y=1"
+            }
+          ],
+          "answer": "x=2,\\ y=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 5",
+              "x - y - 1"
+            ],
+            "solution": [
+              "2",
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q113",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "3 x + 2 y=9,\\quadx - 2 y=3",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "6 x + 4 y=18,\\quad2 x - 4 y=6"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "8 x=24"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=3,\\quad 2y=0"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=3,\\quad y=0"
+            }
+          ],
+          "answer": "x=3,\\ y=0",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "3*x + 2*y - 9",
+              "x - 2*y - 3"
+            ],
+            "solution": [
+              "3",
+              "0"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · SIMULTANEOUS EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q114",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + 3 y=17,\\quad4 x - y=13",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + 3 y=17,\\quad12 x - 3 y=39"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "14 x=56"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 3y=9"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=3"
+            }
+          ],
+          "answer": "x=4,\\ y=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + 3*y - 17",
+              "4*x - y - 13"
+            ],
+            "solution": [
+              "4",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q115",
+        "mode": "independent",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + 2 y=6,\\quad3 x - y=4",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + 2 y=6,\\quad6 x - 2 y=8"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "7 x=14"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=2,\\quad 2y=4"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=2,\\quad y=2"
+            }
+          ],
+          "answer": "x=2,\\ y=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + 2*y - 6",
+              "3*x - y - 4"
+            ],
+            "solution": [
+              "2",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q116",
+        "mode": "independent",
+        "p": {
+          "title": "One, none or infinitely many?",
+          "prompt": "Classify the system and explain your reasoning.",
+          "formula": "2x+y=5,\\quad4x+2y=10",
+          "steps": [
+            {
+              "text": "Double the first equation.",
+              "math": "4x+2y=10"
+            },
+            {
+              "text": "The second equation is identical: one independent condition.",
+              "math": null
+            },
+            {
+              "text": "There are infinitely many solutions with y = 5 - 2x.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{infinitely\\ many}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 5",
+              "4*x + 2*y - 10"
+            ],
+            "solution": "dependent"
+          }
+        }
+      },
+      {
+        "id": "Q117",
+        "mode": "independent",
+        "p": {
+          "title": "One, none or infinitely many?",
+          "prompt": "Classify the system and explain your reasoning.",
+          "formula": "2x+y=5,\\quad4x+2y=13",
+          "steps": [
+            {
+              "text": "Double the first equation.",
+              "math": "4x+2y=10"
+            },
+            {
+              "text": "The second equation contradicts the first.",
+              "math": null
+            },
+            {
+              "text": "There is no solution.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ solution}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 5",
+              "4*x + 2*y - 13"
+            ],
+            "solution": "none"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · SIMULTANEOUS EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q118",
+        "mode": "checkout",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Two adult tickets and one child ticket cost $13; one adult ticket minus one child ticket costs $2. Let x and y be the two prices. Find both.",
+          "formula": "2 x + y=13,\\quadx - y=2",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=13,\\quadx - y=2"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "3 x=15"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=5,\\quad 1y=3"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=5,\\quad y=3"
+            }
+          ],
+          "answer": "x=5,\\ y=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 13",
+              "x - y - 2"
+            ],
+            "solution": [
+              "5",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q119",
+        "mode": "checkout",
+        "p": {
+          "title": "Dimensions from two facts",
+          "prompt": "A rectangle has length x cm and width y cm. Its semiperimeter is 5 cm and length exceeds width by 1 cm. Find x and y.",
+          "formula": "x+y=5,\\quad x-y=1",
+          "steps": [
+            {
+              "text": "Add the equations to eliminate y.",
+              "math": "2x=6"
+            },
+            {
+              "text": "Divide by 2.",
+              "math": "x=3"
+            },
+            {
+              "text": "Substitute into the sum.",
+              "math": "y=5-3=2"
+            },
+            {
+              "text": "Both lengths are positive.",
+              "math": "x=3\\ \\mathrm{cm},\\quad y=2\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "x=3,\\ y=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + y - 5",
+              "x - y - 1"
+            ],
+            "solution": [
+              "3",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q120",
+        "mode": "checkout",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + 2 y=6,\\quad3 x - y=11",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + 2 y=6,\\quad6 x - 2 y=22"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "7 x=28"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 2y=2"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=1"
+            }
+          ],
+          "answer": "x=4,\\ y=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + 2*y - 6",
+              "3*x - y - 11"
+            ],
+            "solution": [
+              "4",
+              "1"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · QUADRATIC EQUATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own balanced steps.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - x - 6=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 3\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-2\\ \\mathrm{or}\\ x=3"
+            }
+          ],
+          "answer": "x=-2,\\ 3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - x - 6",
+            "roots": [
+              "-2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q121",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 10 x + 25=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 5\\right)^{2}=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=5"
+            }
+          ],
+          "answer": "x=5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 10*x + 25",
+            "roots": [
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q122",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "A pupil divides both sides by x and finds only one root. Explain which solution is lost, then solve correctly.",
+          "formula": "x^{2} + 4 x=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "x \\left(x + 4\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-4\\ \\mathrm{or}\\ x=0"
+            }
+          ],
+          "answer": "x=-4,\\ 0",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 + 4*x",
+            "roots": [
+              "-4",
+              "0"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q123",
+        "mode": "guided",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "2 x^{2} - 7 x + 3=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 3\\right) \\left(2 x - 1\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=\\frac{1}{2}\\ \\mathrm{or}\\ x=3"
+            }
+          ],
+          "answer": "x=\\frac{1}{2},\\ 3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "2*x**2 - 7*x + 3",
+            "roots": [
+              "1/2",
+              "3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · QUADRATIC EQUATIONS",
+    "title": "Practise and explain",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q124",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 25=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 5\\right) \\left(x + 5\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-5\\ \\mathrm{or}\\ x=5"
+            }
+          ],
+          "answer": "x=-5,\\ 5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 25",
+            "roots": [
+              "-5",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q125",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve. Keep the fractional root as an exact fraction.",
+          "formula": "3 x^{2} + 2 x - 1=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x + 1\\right) \\left(3 x - 1\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-1\\ \\mathrm{or}\\ x=\\frac{1}{3}"
+            }
+          ],
+          "answer": "x=-1,\\ \\frac{1}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "3*x**2 + 2*x - 1",
+            "roots": [
+              "-1",
+              "1/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q126",
+        "mode": "independent",
+        "p": {
+          "title": "Complete the square",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} + 2 x - 6=0",
+          "steps": [
+            {
+              "text": "Complete the square.",
+              "math": "(x+1)^2=7"
+            },
+            {
+              "text": "Take both square roots.",
+              "math": "x=-1\\pm\\sqrt{7}"
+            },
+            {
+              "text": "State both exact solutions.",
+              "math": "x=-1 + \\sqrt{7}\\ \\mathrm{or}\\ x=- \\sqrt{7} - 1"
+            }
+          ],
+          "answer": "x=-1 + \\sqrt{7},\\ - \\sqrt{7} - 1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 + 2*x - 6",
+            "roots": [
+              "-1 + sqrt(7)",
+              "-sqrt(7) - 1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q127",
+        "mode": "independent",
+        "p": {
+          "title": "Complete the square",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 6 x + 2=0",
+          "steps": [
+            {
+              "text": "Complete the square.",
+              "math": "(x-3)^2=7"
+            },
+            {
+              "text": "Take both square roots.",
+              "math": "x=3\\pm\\sqrt{7}"
+            },
+            {
+              "text": "State both exact solutions.",
+              "math": "x=3 - \\sqrt{7}\\ \\mathrm{or}\\ x=\\sqrt{7} + 3"
+            }
+          ],
+          "answer": "x=3 - \\sqrt{7},\\ \\sqrt{7} + 3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 6*x + 2",
+            "roots": [
+              "3 - sqrt(7)",
+              "sqrt(7) + 3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · QUADRATIC EQUATIONS",
+    "title": "Choose the next step",
+    "goal": "Keep every step equivalent. Check solutions in the original problem.",
+    "items": [
+      {
+        "id": "Q128",
+        "mode": "independent",
+        "p": {
+          "title": "Are there real solutions?",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} + 9=0",
+          "steps": [
+            {
+              "text": "Find the discriminant.",
+              "math": "b^2-4ac=-36"
+            },
+            {
+              "text": "A negative discriminant gives no real roots.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ real\\ solution}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 + 9",
+            "roots": []
+          }
+        }
+      },
+      {
+        "id": "Q129",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} + 5 x + 6=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x + 2\\right) \\left(x + 3\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-3\\ \\mathrm{or}\\ x=-2"
+            }
+          ],
+          "answer": "x=-3,\\ -2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 + 5*x + 6",
+            "roots": [
+              "-3",
+              "-2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q130",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "2 x^{2} - 8=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "2 \\left(x - 2\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-2\\ \\mathrm{or}\\ x=2"
+            }
+          ],
+          "answer": "x=-2,\\ 2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "2*x**2 - 8",
+            "roots": [
+              "-2",
+              "2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q131",
+        "mode": "independent",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "4 x^{2} - 12 x + 9=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(2 x - 3\\right)^{2}=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=\\frac{3}{2}"
+            }
+          ],
+          "answer": "x=\\frac{3}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "4*x**2 - 12*x + 9",
+            "roots": [
+              "3/2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · QUADRATIC EQUATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q132",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 7 x + 10=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 5\\right) \\left(x - 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=2\\ \\mathrm{or}\\ x=5"
+            }
+          ],
+          "answer": "x=2,\\ 5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 7*x + 10",
+            "roots": [
+              "2",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q133",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 2 x - 8=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 4\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-2\\ \\mathrm{or}\\ x=4"
+            }
+          ],
+          "answer": "x=-2,\\ 4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 2*x - 8",
+            "roots": [
+              "-2",
+              "4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q134",
+        "mode": "checkout",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "3 x^{2} - 5 x - 2=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 2\\right) \\left(3 x + 1\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=- \\frac{1}{3}\\ \\mathrm{or}\\ x=2"
+            }
+          ],
+          "answer": "x=- \\frac{1}{3},\\ 2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "3*x**2 - 5*x - 2",
+            "roots": [
+              "-1/3",
+              "2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose the method before calculating. Explain any special case.",
+    "items": [
+      {
+        "id": "Q135",
+        "mode": "review",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "2(x+3)=5 x - 8",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "2 x + 6=5 x - 8"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "6 - 3 x=-8"
+            },
+            {
+              "text": "Subtract 6 on both sides.",
+              "math": "- 3 x=-14"
+            },
+            {
+              "text": "Divide both sides by -3.",
+              "math": "x=\\frac{14}{3}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{46}{3}=\\frac{46}{3}"
+            }
+          ],
+          "answer": "x=\\frac{14}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "2*x + 6",
+            "right": "5*x - 8",
+            "roots": [
+              "14/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q136",
+        "mode": "review",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac35x-\\frac12=\\frac{17}{10}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 10.",
+              "math": "6 x - 5=17"
+            },
+            {
+              "text": "Add 5 on both sides.",
+              "math": "6 x=22"
+            },
+            {
+              "text": "Divide both sides by 6.",
+              "math": "x=\\frac{11}{3}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{17}{10}=\\frac{17}{10}"
+            }
+          ],
+          "answer": "x=\\frac{11}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x/5 - 1/2",
+            "right": "17/10",
+            "roots": [
+              "11/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q137",
+        "mode": "review",
+        "p": {
+          "title": "A saving plan",
+          "prompt": "Ada starts with $18 and saves $7 each week. Ben starts with $46 and saves $3 each week. After how many weeks will their savings be equal?",
+          "formula": "7 x + 18=3 x + 46",
+          "steps": [
+            {
+              "text": "Subtract 3x on both sides.",
+              "math": "4 x + 18=46"
+            },
+            {
+              "text": "Subtract 18 on both sides.",
+              "math": "4 x=28"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=7"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "7\\ \\mathrm{weeks}"
+            }
+          ],
+          "answer": "7\\ \\mathrm{weeks}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "7*x + 18",
+            "right": "3*x + 46",
+            "roots": [
+              "7"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q138",
+        "mode": "review",
+        "p": {
+          "title": "Reverse the sign?",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "- 4 x - 3\\geq-11",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "- 4 x\\geq-8"
+            },
+            {
+              "text": "Divide by -4. Reverse the sign because the divisor is negative.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x \\leq 2"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x \\leq 2",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval(-oo, 2)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "-4*x - 3 >= -11"
+            ],
+            "solution": "Interval(-oo, 2)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose the method before calculating. Explain any special case.",
+    "items": [
+      {
+        "id": "Q139",
+        "mode": "review",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "12\\leq4 x + 4<36",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "8\\leq4 x<32"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "2\\leq x<8"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "2\\leq x<8"
+            }
+          ],
+          "answer": "2\\leq x<8",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(2, 8)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 4 >= 12",
+              "4*x + 4 < 36"
+            ],
+            "solution": "Interval.Ropen(2, 8)"
+          }
+        }
+      },
+      {
+        "id": "Q140",
+        "mode": "review",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "x + 2 y=10,\\quad3 x - y=9",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "x + 2 y=10,\\quad6 x - 2 y=18"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "7 x=28"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 2y=6"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=3"
+            }
+          ],
+          "answer": "x=4,\\ y=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "x + 2*y - 10",
+              "3*x - y - 9"
+            ],
+            "solution": [
+              "4",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q141",
+        "mode": "review",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 2 x - 8=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 4\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-2\\ \\mathrm{or}\\ x=4"
+            }
+          ],
+          "answer": "x=-2,\\ 4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 2*x - 8",
+            "roots": [
+              "-2",
+              "4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q142",
+        "mode": "review",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "- 3 x - 8=-26",
+          "steps": [
+            {
+              "text": "Add 8 on both sides.",
+              "math": "- 3 x=-18"
+            },
+            {
+              "text": "Divide both sides by -3.",
+              "math": "x=6"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-26=-26"
+            }
+          ],
+          "answer": "x=6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "-3*x - 8",
+            "right": "-26",
+            "roots": [
+              "6"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give a complete solution set and interpret contexts.",
+    "items": [
+      {
+        "id": "Q143",
+        "mode": "review",
+        "p": {
+          "title": "Use an inverse operation",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "x+0.85=3.3",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 20.",
+              "math": "20 x + 17=66"
+            },
+            {
+              "text": "Subtract 17 on both sides.",
+              "math": "20 x=49"
+            },
+            {
+              "text": "Divide both sides by 20.",
+              "math": "x=\\frac{49}{20}"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "\\frac{33}{10}=\\frac{33}{10}"
+            }
+          ],
+          "answer": "x=\\frac{49}{20}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x + 17/20",
+            "right": "33/10",
+            "roots": [
+              "49/20"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q144",
+        "mode": "review",
+        "p": {
+          "title": "Two inverse operations",
+          "prompt": "Solve. Show each balanced operation.",
+          "formula": "3 x + 5=32",
+          "steps": [
+            {
+              "text": "Subtract 5 on both sides.",
+              "math": "3 x=27"
+            },
+            {
+              "text": "Divide both sides by 3.",
+              "math": "x=9"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "32=32"
+            }
+          ],
+          "answer": "x=9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x + 5",
+            "right": "32",
+            "roots": [
+              "9"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q145",
+        "mode": "review",
+        "p": {
+          "title": "Expand and balance",
+          "prompt": "Solve. Expand carefully, then collect the unknown terms.",
+          "formula": "-2(x-5)=22",
+          "steps": [
+            {
+              "text": "Expand each bracket.",
+              "math": "10 - 2 x=22"
+            },
+            {
+              "text": "Subtract 10 on both sides.",
+              "math": "- 2 x=12"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=-6"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "22=22"
+            }
+          ],
+          "answer": "x=-6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "10 - 2*x",
+            "right": "22",
+            "roots": [
+              "-6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q146",
+        "mode": "review",
+        "p": {
+          "title": "Fractions and decimals",
+          "prompt": "Solve exactly. Multiply every term when clearing denominators.",
+          "formula": "\\frac{x-2}{5}=\\frac{x}{3} + \\frac{10}{3}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 15.",
+              "math": "3 x - 6=5 x + 50"
+            },
+            {
+              "text": "Subtract 5x on both sides.",
+              "math": "- 2 x - 6=50"
+            },
+            {
+              "text": "Add 6 on both sides.",
+              "math": "- 2 x=56"
+            },
+            {
+              "text": "Divide both sides by -2.",
+              "math": "x=-28"
+            },
+            {
+              "text": "Check in the original equation: both sides agree.",
+              "math": "-6=-6"
+            }
+          ],
+          "answer": "x=-28",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "x/5 - 2/5",
+            "right": "x/3 + 10/3",
+            "roots": [
+              "-28"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give a complete solution set and interpret contexts.",
+    "items": [
+      {
+        "id": "Q147",
+        "mode": "review",
+        "p": {
+          "title": "A taxi journey",
+          "prompt": "A taxi charges $5 plus $2.40 per kilometre. The fare is $24.2. Find the journey length.",
+          "formula": "\\frac{12 x}{5} + 5=\\frac{121}{5}",
+          "steps": [
+            {
+              "text": "Multiply every term on both sides by 5.",
+              "math": "12 x + 25=121"
+            },
+            {
+              "text": "Subtract 25 on both sides.",
+              "math": "12 x=96"
+            },
+            {
+              "text": "Divide both sides by 12.",
+              "math": "x=8"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "8\\ \\mathrm{km}"
+            }
+          ],
+          "answer": "8\\ \\mathrm{km}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "12*x/5 + 5",
+            "right": "121/5",
+            "roots": [
+              "8"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q148",
+        "mode": "review",
+        "p": {
+          "title": "Solve and show the set",
+          "prompt": "Solve and represent the solution on the number line.",
+          "formula": "2 x + 9<9",
+          "steps": [
+            {
+              "text": "Subtract the constant from both sides.",
+              "math": "2 x<0"
+            },
+            {
+              "text": "Divide by 2. Keep the sign because the divisor is positive.",
+              "math": null
+            },
+            {
+              "text": "State the complete solution set.",
+              "math": "x < 0"
+            },
+            {
+              "text": "Use an open endpoint for a strict inequality; a filled endpoint includes the boundary.",
+              "math": null
+            }
+          ],
+          "answer": "x < 0",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.open(-oo, 0)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "2*x + 9 < 9"
+            ],
+            "solution": "Interval.open(-oo, 0)"
+          }
+        }
+      },
+      {
+        "id": "Q149",
+        "mode": "review",
+        "p": {
+          "title": "Two boundaries at once",
+          "prompt": "Solve the compound inequality and show the solution on the number line.",
+          "formula": "-1\\leq4 x + 3<23",
+          "steps": [
+            {
+              "text": "Subtract the same constant from every part.",
+              "math": "-4\\leq4 x<20"
+            },
+            {
+              "text": "Divide all parts by the positive coefficient.",
+              "math": "-1\\leq x<5"
+            },
+            {
+              "text": "Show which endpoint is included and which is excluded.",
+              "math": "-1\\leq x<5"
+            }
+          ],
+          "answer": "-1\\leq x<5",
+          "note": "",
+          "visual": {
+            "kind": "numberline",
+            "interval": "Interval.Ropen(-1, 5)"
+          },
+          "audit": {
+            "kind": "inequality",
+            "relations": [
+              "4*x + 3 >= -1",
+              "4*x + 3 < 23"
+            ],
+            "solution": "Interval.Ropen(-1, 5)"
+          }
+        }
+      },
+      {
+        "id": "Q150",
+        "mode": "review",
+        "p": {
+          "title": "Two equations, two unknowns",
+          "prompt": "Solve the simultaneous equations. Show elimination or substitution.",
+          "formula": "2 x + y=9,\\quadx - y=3",
+          "steps": [
+            {
+              "text": "Scale the equations to match the y-coefficients.",
+              "math": "2 x + y=9,\\quadx - y=3"
+            },
+            {
+              "text": "Add or subtract to eliminate y.",
+              "math": "3 x=12"
+            },
+            {
+              "text": "Divide, then substitute into the first equation.",
+              "math": "x=4,\\quad 1y=1"
+            },
+            {
+              "text": "Solve for y and check both equations.",
+              "math": "x=4,\\quad y=1"
+            }
+          ],
+          "answer": "x=4,\\ y=1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "system",
+            "equations": [
+              "2*x + y - 9",
+              "x - y - 3"
+            ],
+            "solution": [
+              "4",
+              "1"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give a complete solution set and interpret contexts.",
+    "items": [
+      {
+        "id": "Q151",
+        "mode": "review",
+        "p": {
+          "title": "Factorise, then solve",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 3 x - 10=0",
+          "steps": [
+            {
+              "text": "Factorise the expression.",
+              "math": "\\left(x - 5\\right) \\left(x + 2\\right)=0"
+            },
+            {
+              "text": "At least one factor must be zero.",
+              "math": null
+            },
+            {
+              "text": "Solve each factor and check in the original equation.",
+              "math": "x=-2\\ \\mathrm{or}\\ x=5"
+            }
+          ],
+          "answer": "x=-2,\\ 5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 3*x - 10",
+            "roots": [
+              "-2",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q152",
+        "mode": "review",
+        "p": {
+          "title": "One, none or infinitely many?",
+          "prompt": "Solve, or explain why there is no solution or infinitely many solutions.",
+          "formula": "3 x - 3=3 x + 4",
+          "steps": [
+            {
+              "text": "Expand and cancel the matching variable terms.",
+              "math": "-7=0"
+            },
+            {
+              "text": "This false statement cannot be satisfied by any x.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no\\ solution}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "3*x - 3",
+            "right": "3*x + 4",
+            "roots": []
+          }
+        }
+      },
+      {
+        "id": "Q153",
+        "mode": "review",
+        "p": {
+          "title": "A reading target",
+          "prompt": "A book has 192 pages. After reading 28 pages, Lina reads x pages on each of four days and finishes. Find x.",
+          "formula": "4 x + 28=192",
+          "steps": [
+            {
+              "text": "Subtract 28 on both sides.",
+              "math": "4 x=164"
+            },
+            {
+              "text": "Divide both sides by 4.",
+              "math": "x=41"
+            },
+            {
+              "text": "Interpret the solution in context.",
+              "math": "41\\ \\mathrm{pages\\ per\\ day}"
+            }
+          ],
+          "answer": "41\\ \\mathrm{pages\\ per\\ day}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "linear",
+            "left": "4*x + 28",
+            "right": "192",
+            "roots": [
+              "41"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q154",
+        "mode": "review",
+        "p": {
+          "title": "Complete the square",
+          "prompt": "Solve over the real numbers. Give all roots exactly.",
+          "formula": "x^{2} - 6 x + 2=0",
+          "steps": [
+            {
+              "text": "Complete the square.",
+              "math": "(x-3)^2=7"
+            },
+            {
+              "text": "Take both square roots.",
+              "math": "x=3\\pm\\sqrt{7}"
+            },
+            {
+              "text": "State both exact solutions.",
+              "math": "x=3 - \\sqrt{7}\\ \\mathrm{or}\\ x=\\sqrt{7} + 3"
+            }
+          ],
+          "answer": "x=3 - \\sqrt{7},\\ \\sqrt{7} + 3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "quadratic",
+            "expression": "x**2 - 6*x + 2",
+            "roots": [
+              "3 - sqrt(7)",
+              "sqrt(7) + 3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "Check operations, boundary points and all roots.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]

@@ -1,0 +1,46 @@
+KAIZEN MATHEMATICS: EQUATIONS AND INEQUALITIES
+
+Two matching A4 editions, 50 pages each.
+154 practice tasks, 9 worked examples, 9 self-assessment checkouts.
+
+1 Cover
+2 Contents
+3 How to use
+4-5 Starting check
+6-9 Equality and inverse operations
+10-13 Two-step equations and negative values
+14-17 Brackets and unknowns on both sides
+18-21 Fractional and decimal equations
+22-25 Word problems and modelling
+26-29 Linear inequalities and negative coefficients
+30-33 Compound inequalities and number lines
+34-37 Simultaneous equations
+38-41 Quadratic equations and exact roots
+42-43 Mixed retrieval
+44-46 Final independent check
+47 Section checkout key
+48 Starting and final check key
+49 Progress record
+50 Reflection and teacher check-in
+
+Use the student edition for paper practice. Keep teacher solutions separate
+until pupils have tried the questions. Checkouts offer Independent / Needed
+a reminder / Need help, with a correction and a specific revisit page.
+These are self-assessments, not automatically awarded mastery grades.
+
+All unknowns are real unless the context restricts them. Later sections
+include compound inequalities and irrational quadratic roots. Select the
+practice suitable for the learner. Accept equivalent exact answers and
+valid alternative methods. No calculator is required for the exact work.
+
+Print A4 at actual size or fit to printable area. Mathematics is rendered
+at 450 dpi with STIX notation and embedded Georgia/Arial prose fonts.
+Permission for educational printing and copying is granted by Kaizen Mathematics.
+
+Rebuild using scripts/workbooks/build-equations-inequalities-workbook.py
+with the bundled Python runtime. The generator verifies all 163 tasks and
+examples using exact symbolic solution sets, checks page counts and IDs,
+and protects existing published workbooks from changes.
+
+The new workbook is linked in the local Workbooks gallery. This task did
+not deploy the site or alter the database.

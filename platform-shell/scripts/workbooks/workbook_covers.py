@@ -12,6 +12,7 @@ FONT=Path('/System/Library/Fonts/Supplemental')
 for name,file in [('CoverSans','Arial.ttf'),('CoverBold','Arial Bold.ttf'),('CoverSerif','Georgia.ttf')]:
  if name not in pdfmetrics.getRegisteredFontNames():pdfmetrics.registerFont(TTFont(name,str(FONT/file)))
 BOOKS={
+ 'equations-inequalities':dict(title='EQUATIONS',subtitle=['& Inequalities','From Balance to Solutions'],accent='#FFB38E',secondary='#A8DFCB',number='10',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'sequences-indices-standard-form':dict(title='SEQUENCES',subtitle=['Indices & Standard Form','From Patterns to Powers'],accent='#D0B7FF',secondary='#8CDECE',number='09',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'statistics-probability':dict(title='STATISTICS',subtitle=['Probability & Data','From Evidence to Decisions'],accent='#F0C27C',secondary='#9ADBCF',number='08',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'graphs-coordinate-geometry':dict(title='GRAPHS',subtitle=['Coordinate Geometry','From Points to Connections'],accent='#A8D993',secondary='#A9C9FF',number='07',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
@@ -98,7 +99,7 @@ def artwork(c,key,accent,secondary):
   for row,parts in enumerate([2,4,8]):
    for j in range(parts):
     c.setFillColor(accent if j<parts*3//4 else secondary);c.setStrokeColor(NAVY);c.setLineWidth(4);c.rect(80+j*430/parts,300+row*78,430/parts,56,fill=1,stroke=1)
- elif key=='algebra':
+ elif key in ['algebra','equations-inequalities']:
   widths=[68,113,68];heights=[67,105,67];base=(135,285)
   for row,hh in enumerate(heights):
    for col,ww in enumerate(widths):
