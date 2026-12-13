@@ -12,6 +12,7 @@ FONT=Path('/System/Library/Fonts/Supplemental')
 for name,file in [('CoverSans','Arial.ttf'),('CoverBold','Arial Bold.ttf'),('CoverSerif','Georgia.ttf')]:
  if name not in pdfmetrics.getRegisteredFontNames():pdfmetrics.registerFont(TTFont(name,str(FONT/file)))
 BOOKS={
+ 'sequences-indices-standard-form':dict(title='SEQUENCES',subtitle=['Indices & Standard Form','From Patterns to Powers'],accent='#D0B7FF',secondary='#8CDECE',number='09',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'statistics-probability':dict(title='STATISTICS',subtitle=['Probability & Data','From Evidence to Decisions'],accent='#F0C27C',secondary='#9ADBCF',number='08',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'graphs-coordinate-geometry':dict(title='GRAPHS',subtitle=['Coordinate Geometry','From Points to Connections'],accent='#A8D993',secondary='#A9C9FF',number='07',facts='77 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
  'area-perimeter-volume':dict(title='MEASUREMENT',subtitle=['Area & Perimeter','Volume & Surface Area'],accent='#A8C6FF',secondary='#F0BB7D',number='06',facts='154 practice tasks  /  9 worked examples',checkouts='9 self-assessment checkouts',pages='50-page workbook'),
@@ -64,6 +65,15 @@ def artwork(c,key,accent,secondary):
   for i in range(7):segment(c,(80+i*67,260),(80+i*67,545),faint,.6)
   segment(c,(70,465),(500,465),secondary,1)
   c.setStrokeColor(accent);c.setLineWidth(2);c.arc(350,280,505,435,startAng=10,extent=240)
+ elif key=='sequences-indices-standard-form':
+  for j in range(5):
+   xx=85+j*90;yy=285;side=22+j*8
+   for row in range(j+1):
+    for col in range(2):
+     c.setFillColor(accent if row%2 else secondary);c.rect(xx+col*19,yy+row*28,14,22,fill=1,stroke=0)
+  for j,(xx,yy) in enumerate([(110,485),(240,450),(380,500)]):
+   label(c,xx,yy,'10',35,'CoverSerif',secondary);label(c,xx+40,yy+18,str(j+2),17,'CoverSans',accent)
+  segment(c,(70,270),(520,270),accent,1.2)
  elif key=='statistics-probability':
   for j,h in enumerate([75,135,110,190,155]):
    c.setFillColor(accent if j%2 else secondary);c.rect(80+j*51,285,32,h,fill=1,stroke=0)

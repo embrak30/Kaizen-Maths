@@ -1,0 +1,5351 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Sequences, Indices & Standard Form",
+    "goal": "From patterns to powers and scale.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Build rules, use powers and compare scales.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Identify the rule or index law, then show one calculation per line.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A constant-difference pattern",
+          "prompt": "The common difference is constant. Give the next two terms.",
+          "formula": "6,11,16,21",
+          "steps": [
+            {
+              "text": "Find and repeat the difference.",
+              "math": "d=5"
+            },
+            {
+              "text": "Continue.",
+              "math": "26,31"
+            }
+          ],
+          "answer": "26,31",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "5*n + 1",
+            "first": [
+              "6",
+              "11",
+              "16",
+              "21"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Use an nth-term rule",
+          "prompt": "Find the fifteenth term.",
+          "formula": "u_n=2n+7",
+          "steps": [
+            {
+              "text": "Substitute n = 15.",
+              "math": "u_{15}=2(15)+7=37"
+            }
+          ],
+          "answer": "37",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "2*15+7",
+            "right": "37"
+          }
+        }
+      },
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Multiply powers",
+          "prompt": "Simplify as one power.",
+          "formula": "x^2x^5",
+          "steps": [
+            {
+              "text": "Add the exponents.",
+              "math": "x^{2+5}=x^7"
+            }
+          ],
+          "answer": "x^7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**2*x**5",
+            "right": "x**7"
+          }
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A reciprocal power",
+          "prompt": "Evaluate exactly.",
+          "formula": "3^{-2}",
+          "steps": [
+            {
+              "text": "Rewrite as a reciprocal.",
+              "math": "3^{-2}=\\frac1{3^2}=\\frac19"
+            }
+          ],
+          "answer": "\\frac19",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(3)**(-2)",
+            "right": "1/9"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Check the position or the power",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q005",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A square-root power",
+          "prompt": "Evaluate.",
+          "formula": "49^{\\frac12}",
+          "steps": [
+            {
+              "text": "The exponent one half means square root.",
+              "math": "\\sqrt{49}=7"
+            }
+          ],
+          "answer": "7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(49)**Rational(1,2)",
+            "right": "7"
+          }
+        }
+      },
+      {
+        "id": "Q006",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A large ordinary number",
+          "prompt": "Write in standard form.",
+          "formula": "3600000",
+          "steps": [
+            {
+              "text": "Normalise the coefficient and count places.",
+              "math": "3.6\\times10^6"
+            }
+          ],
+          "answer": "3.6\\times10^6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "3600000",
+            "coefficient": "18/5",
+            "exponent": 6
+          }
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A small standard-form number",
+          "prompt": "Write as an ordinary decimal.",
+          "formula": "4.2\\times10^{-3}",
+          "steps": [
+            {
+              "text": "Use thousandths.",
+              "math": "0.0042"
+            }
+          ],
+          "answer": "0.0042",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "21/5000",
+            "coefficient": "21/5",
+            "exponent": -3
+          }
+        }
+      },
+      {
+        "id": "Q008",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A geometric multiplier",
+          "prompt": "The sequence has a constant ratio. Give the next term and the ratio.",
+          "formula": "4,12,36,108",
+          "steps": [
+            {
+              "text": "Each term is three times the previous one.",
+              "math": "108\\times3=324"
+            }
+          ],
+          "answer": "324;\\ r=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "4",
+              "12",
+              "36",
+              "108"
+            ],
+            "ratio": "3"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · SEQUENCE STRUCTURE",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Continue a constant difference",
+          "prompt": "The sequence has a constant difference. Write the next two terms and state the term-to-term rule.",
+          "formula": "3,\\ 7,\\ 11,\\ 15",
+          "steps": [
+            {
+              "text": "Subtract one term from the next.",
+              "math": "d=7-3=4"
+            },
+            {
+              "text": "Apply the same change twice.",
+              "math": "19,\\ 23"
+            }
+          ],
+          "answer": "19,\\ 23;\\ d=4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "4*n - 1",
+            "first": [
+              "3",
+              "7",
+              "11",
+              "15"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "guided",
+        "p": {
+          "title": "Continue a constant difference",
+          "prompt": "The sequence has a constant difference. Write the next two terms and state the term-to-term rule.",
+          "formula": "18,\\ 15,\\ 12,\\ 9",
+          "steps": [
+            {
+              "text": "Subtract one term from the next.",
+              "math": "d=15-18=-3"
+            },
+            {
+              "text": "Apply the same change twice.",
+              "math": "6,\\ 3"
+            }
+          ],
+          "answer": "6,\\ 3;\\ d=-3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "21 - 3*n",
+            "first": [
+              "18",
+              "15",
+              "12",
+              "9"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q010",
+        "mode": "guided",
+        "p": {
+          "title": "Continue a constant difference",
+          "prompt": "The sequence has a constant difference. Write the next two terms and state the term-to-term rule.",
+          "formula": "\\frac{1}{2},\\ \\frac{5}{4},\\ 2,\\ \\frac{11}{4}",
+          "steps": [
+            {
+              "text": "Subtract one term from the next.",
+              "math": "d=\\frac{5}{4}-\\frac{1}{2}=\\frac{3}{4}"
+            },
+            {
+              "text": "Apply the same change twice.",
+              "math": "\\frac{7}{2},\\ \\frac{17}{4}"
+            }
+          ],
+          "answer": "\\frac{7}{2},\\ \\frac{17}{4};\\ d=\\frac{3}{4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n/4 - 1/4",
+            "first": [
+              "1/2",
+              "5/4",
+              "2",
+              "11/4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "guided",
+        "p": {
+          "title": "Continue a constant ratio",
+          "prompt": "The sequence has a constant ratio. State the multiplier and write the next two terms.",
+          "formula": "2,\\ 6,\\ 18,\\ 54",
+          "steps": [
+            {
+              "text": "Divide a term by the previous term.",
+              "math": "r=\\frac{6}{2}=3"
+            },
+            {
+              "text": "Multiply each new term by this ratio.",
+              "math": "162,\\ 486"
+            }
+          ],
+          "answer": "162,\\ 486;\\ r=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "2",
+              "6",
+              "18",
+              "54"
+            ],
+            "ratio": "3"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · SEQUENCE STRUCTURE",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q012",
+        "mode": "independent",
+        "p": {
+          "title": "Continue a constant ratio",
+          "prompt": "The sequence has a constant ratio. State the multiplier and write the next two terms.",
+          "formula": "64,\\ 32,\\ 16,\\ 8",
+          "steps": [
+            {
+              "text": "Divide a term by the previous term.",
+              "math": "r=\\frac{32}{64}=\\frac{1}{2}"
+            },
+            {
+              "text": "Multiply each new term by this ratio.",
+              "math": "4,\\ 2"
+            }
+          ],
+          "answer": "4,\\ 2;\\ r=\\frac{1}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "64",
+              "32",
+              "16",
+              "8"
+            ],
+            "ratio": "1/2"
+          }
+        }
+      },
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Continue a constant ratio",
+          "prompt": "The sequence has a constant ratio. State the multiplier and write the next two terms.",
+          "formula": "3,\\ -6,\\ 12,\\ -24",
+          "steps": [
+            {
+              "text": "Divide a term by the previous term.",
+              "math": "r=\\frac{-6}{3}=-2"
+            },
+            {
+              "text": "Multiply each new term by this ratio.",
+              "math": "48,\\ -96"
+            }
+          ],
+          "answer": "48,\\ -96;\\ r=-2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "3",
+              "-6",
+              "12",
+              "-24"
+            ],
+            "ratio": "-2"
+          }
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "Use the two preceding terms",
+          "prompt": "Each term after the first two is their sum. Find the next two terms. Do not use a constant-difference rule.",
+          "formula": "2,\\ 3,\\ 5,\\ 8",
+          "steps": [
+            {
+              "text": "Add the final two given terms.",
+              "math": "5+8=13"
+            },
+            {
+              "text": "Use the newest two terms for the next sum.",
+              "math": "8+13=21"
+            }
+          ],
+          "answer": "13,\\ 21",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "recurrence",
+            "first": [
+              2,
+              3,
+              5,
+              8
+            ],
+            "next": [
+              13,
+              21
+            ],
+            "rule": "sum"
+          }
+        }
+      },
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Square-number structure",
+          "prompt": "Term n is n squared plus 0. Find the next two terms and the tenth term.",
+          "formula": "1,\\ 4,\\ 9,\\ 16",
+          "steps": [
+            {
+              "text": "Use the next two position numbers.",
+              "math": "u_5=5^2+0=25,\\quad u_6=6^2+0=36"
+            },
+            {
+              "text": "Substitute the required position.",
+              "math": "u_{10}=10^2+0=100"
+            }
+          ],
+          "answer": "25,\\ 36;\\ u_{10}=100",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n**2",
+            "first": [
+              "1",
+              "4",
+              "9",
+              "16"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · SEQUENCE STRUCTURE",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "Triangular numbers",
+          "prompt": "The triangular numbers count 1 + 2 + ... + n. Find terms 5 and 6, and give the increase from term 6 to term 7.",
+          "formula": "1,\\ 3,\\ 6,\\ 10",
+          "steps": [
+            {
+              "text": "The next row adds the next position number.",
+              "math": "u_5=10+5=15,\\quad u_6=15+6=21"
+            },
+            {
+              "text": "Moving from term 6 to term 7 adds 7.",
+              "math": null
+            }
+          ],
+          "answer": "15,21;\\ \\mathrm{increase}\\ 7",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n*(n + 1)/2",
+            "first": [
+              "1",
+              "3",
+              "6",
+              "10"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q017",
+        "mode": "independent",
+        "p": {
+          "title": "A missing internal term",
+          "prompt": "This sequence is arithmetic. Find the missing second term and the common difference.",
+          "formula": "4,\\ ?,\\ 14,\\ 19",
+          "steps": [
+            {
+              "text": "The final adjacent terms differ by 5.",
+              "math": "d=5"
+            },
+            {
+              "text": "Add 5 to the first term.",
+              "math": "u_2=4+5=9"
+            }
+          ],
+          "answer": "9;\\ d=5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "5*n - 1",
+            "first": [
+              "4",
+              "9",
+              "14",
+              "19"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "independent",
+        "p": {
+          "title": "Difference is not a term number",
+          "prompt": "A pupil says the common difference is the third term because it is found using two consecutive terms. Explain the difference between position, term and common difference.",
+          "formula": "5,\\ 7,\\ 9,\\ 11",
+          "steps": [
+            {
+              "text": "Positions are 1, 2, 3, 4; terms are the displayed values.",
+              "math": null
+            },
+            {
+              "text": "The common difference is the change between adjacent terms.",
+              "math": "d=2"
+            },
+            {
+              "text": "The third term is found at position 3.",
+              "math": "u_3=9"
+            }
+          ],
+          "answer": "d=2;\\ u_3=9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "2*n + 3",
+            "first": [
+              "5",
+              "7",
+              "9",
+              "11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "independent",
+        "p": {
+          "title": "Arithmetic or geometric?",
+          "prompt": "Classify the sequence as arithmetic, geometric or neither. Justify the classification using differences and ratios.",
+          "formula": "3,\\ 6,\\ 12,\\ 24",
+          "steps": [
+            {
+              "text": "The differences are not constant.",
+              "math": "3,\\ 6,\\ 12"
+            },
+            {
+              "text": "Every ratio of consecutive terms is 2.",
+              "math": null
+            },
+            {
+              "text": "It is geometric, not arithmetic.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{geometric};\\ r=2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "3",
+              "6",
+              "12",
+              "24"
+            ],
+            "ratio": "2"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · SEQUENCE STRUCTURE",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "checkout",
+        "p": {
+          "title": "Increasing differences",
+          "prompt": "Continue this pattern by increasing the amount added by 1 each time. Find the next two terms and state the two additions used.",
+          "formula": "1,\\ 2,\\ 4,\\ 7,\\ 11",
+          "steps": [
+            {
+              "text": "The existing additions are 1, 2, 3, 4.",
+              "math": null
+            },
+            {
+              "text": "Next add 5, then add 6.",
+              "math": "11+5=16,\\quad16+6=22"
+            }
+          ],
+          "answer": "16,22;\\ +5,+6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n*(n - 1)/2 + 1",
+            "first": [
+              "1",
+              "2",
+              "4",
+              "7",
+              "11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "checkout",
+        "p": {
+          "title": "A two-operation recursive rule",
+          "prompt": "The first term is 10. To find each new term, multiply the previous term by 2, then subtract 3. Find terms 2 to 5.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Apply both operations in the given order.",
+              "math": "u_2=2(10)-3=17,\\quad u_3=2(17)-3=31"
+            },
+            {
+              "text": "Continue with the newest term.",
+              "math": "u_4=59,\\quad u_5=2(59)-3=115"
+            }
+          ],
+          "answer": "17,\\ 31,\\ 59,\\ 115",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "recurrence",
+            "first": [
+              10,
+              17,
+              31,
+              59
+            ],
+            "next": [
+              115
+            ],
+            "rule": "double_minus3"
+          }
+        }
+      },
+      {
+        "id": "Q022",
+        "mode": "checkout",
+        "p": {
+          "title": "A finite list does not force one rule",
+          "prompt": "Two rules below agree at n = 1, 2, 3, 4. Find each fifth term. Explain why a few terms alone cannot prove a unique rule.",
+          "formula": "u_n=n,\\quad v_n=n+(n-1)(n-2)(n-3)(n-4)",
+          "steps": [
+            {
+              "text": "For the first four positions, one of the product factors is zero.",
+              "math": null
+            },
+            {
+              "text": "At n = 5 the product is 4 times 3 times 2 times 1.",
+              "math": "u_5=5,\\quad v_5=5+24=29"
+            },
+            {
+              "text": "Different rules can share a finite initial list.",
+              "math": null
+            }
+          ],
+          "answer": "5,29",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "finite_rules",
+            "first": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "fifth": [
+              5,
+              29
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · ARITHMETIC SEQUENCES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "Find an arithmetic nth term",
+          "prompt": "Find an nth-term rule, then calculate the term at the position shown.",
+          "formula": "5,\\ 9,\\ 13,\\ 17;\\ n=10",
+          "steps": [
+            {
+              "text": "The constant difference is the coefficient of n.",
+              "math": "d=4"
+            },
+            {
+              "text": "Compare the first term with d times 1.",
+              "math": "c=5-(4)=1"
+            },
+            {
+              "text": "Use the rule at the required position.",
+              "math": "u_n=4 n + 1,\\quad u_{10}=41"
+            }
+          ],
+          "answer": "u_n=4 n + 1;\\ 41",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "4*n + 1",
+            "first": [
+              "5",
+              "9",
+              "13",
+              "17"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "guided",
+        "p": {
+          "title": "Find an arithmetic nth term",
+          "prompt": "Find an nth-term rule, then calculate the term at the position shown.",
+          "formula": "17,\\ 14,\\ 11,\\ 8;\\ n=8",
+          "steps": [
+            {
+              "text": "The constant difference is the coefficient of n.",
+              "math": "d=-3"
+            },
+            {
+              "text": "Compare the first term with d times 1.",
+              "math": "c=17-(-3)=20"
+            },
+            {
+              "text": "Use the rule at the required position.",
+              "math": "u_n=20 - 3 n,\\quad u_{8}=-4"
+            }
+          ],
+          "answer": "u_n=20 - 3 n;\\ -4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "20 - 3*n",
+            "first": [
+              "17",
+              "14",
+              "11",
+              "8"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q024",
+        "mode": "guided",
+        "p": {
+          "title": "Find an arithmetic nth term",
+          "prompt": "Find an nth-term rule, then calculate the term at the position shown.",
+          "formula": "\\frac{7}{2},\\ 4,\\ \\frac{9}{2},\\ 5;\\ n=10",
+          "steps": [
+            {
+              "text": "The constant difference is the coefficient of n.",
+              "math": "d=\\frac{1}{2}"
+            },
+            {
+              "text": "Compare the first term with d times 1.",
+              "math": "c=\\frac{7}{2}-(\\frac{1}{2})=3"
+            },
+            {
+              "text": "Use the rule at the required position.",
+              "math": "u_n=\\frac{n}{2} + 3,\\quad u_{10}=8"
+            }
+          ],
+          "answer": "u_n=\\frac{n}{2} + 3;\\ 8",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n/2 + 3",
+            "first": [
+              "7/2",
+              "4",
+              "9/2",
+              "5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "guided",
+        "p": {
+          "title": "Use a position, not a previous term",
+          "prompt": "Find term 7 using the nth-term rule.",
+          "formula": "u_n=3 n + 2",
+          "steps": [
+            {
+              "text": "Substitute the position number for n.",
+              "math": "u_{7}=3(7)+2"
+            },
+            {
+              "text": "Multiply, then add.",
+              "math": "u_{7}=23"
+            }
+          ],
+          "answer": "23",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 2",
+            "first": [
+              "5",
+              "8",
+              "11",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · ARITHMETIC SEQUENCES",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q026",
+        "mode": "independent",
+        "p": {
+          "title": "Use a position, not a previous term",
+          "prompt": "Find term 25 using the nth-term rule.",
+          "formula": "u_n=3 n + 2",
+          "steps": [
+            {
+              "text": "Substitute the position number for n.",
+              "math": "u_{25}=3(25)+2"
+            },
+            {
+              "text": "Multiply, then add.",
+              "math": "u_{25}=77"
+            }
+          ],
+          "answer": "77",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 2",
+            "first": [
+              "5",
+              "8",
+              "11",
+              "14",
+              "17"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Use a position, not a previous term",
+          "prompt": "Find term 50 using the nth-term rule.",
+          "formula": "u_n=3 n + 2",
+          "steps": [
+            {
+              "text": "Substitute the position number for n.",
+              "math": "u_{50}=3(50)+2"
+            },
+            {
+              "text": "Multiply, then add.",
+              "math": "u_{50}=152"
+            }
+          ],
+          "answer": "152",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 2",
+            "first": [
+              "5",
+              "8",
+              "11",
+              "14",
+              "17"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Is it a term?",
+          "prompt": "Decide whether the target is a term of this sequence. If it is, give its position.",
+          "formula": "u_n=3 n + 2;\\ \\mathrm{target}=38",
+          "steps": [
+            {
+              "text": "Set the nth term equal to the target.",
+              "math": "3n+2=38"
+            },
+            {
+              "text": "Solve for the position.",
+              "math": "n=\\frac{38-2}{3}=12"
+            },
+            {
+              "text": "A sequence position must be a positive integer. This position is valid.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{yes},\\ n=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "member",
+            "expression": "3*n + 2",
+            "target": 38,
+            "position": "12",
+            "member": true
+          }
+        }
+      },
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Is it a term?",
+          "prompt": "Decide whether the target is a term of this sequence. If it is, give its position.",
+          "formula": "u_n=3 n + 2;\\ \\mathrm{target}=39",
+          "steps": [
+            {
+              "text": "Set the nth term equal to the target.",
+              "math": "3n+2=39"
+            },
+            {
+              "text": "Solve for the position.",
+              "math": "n=\\frac{39-2}{3}=\\frac{37}{3}"
+            },
+            {
+              "text": "A sequence position must be a positive integer. This is not a valid position.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "member",
+            "expression": "3*n + 2",
+            "target": 39,
+            "position": "37/3",
+            "member": false
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · ARITHMETIC SEQUENCES",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "When do terms stop being positive?",
+          "prompt": "Find the first term that is zero or negative. Give its position and value.",
+          "formula": "u_n=18 - 3 n",
+          "steps": [
+            {
+              "text": "Find when the rule is no longer positive.",
+              "math": "18-3n\\leq0\\quad\\Rightarrow\\quad n\\geq6"
+            },
+            {
+              "text": "Use the smallest integer at or above this value.",
+              "math": "n=6,\\quad u_n=0"
+            }
+          ],
+          "answer": "n=6;\\ 0",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "18 - 3*n",
+            "first": [
+              "15",
+              "12",
+              "9",
+              "6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q031",
+        "mode": "independent",
+        "p": {
+          "title": "Correct an off-by-one rule",
+          "prompt": "The sequence begins 7, 11, 15, 19. A pupil writes u_n = 7 + 4n. Explain and correct the rule.",
+          "formula": "7,11,15,19",
+          "steps": [
+            {
+              "text": "The first term is at n = 1; only n - 1 jumps have occurred.",
+              "math": null
+            },
+            {
+              "text": "Add four for each jump after the first term.",
+              "math": "u_n=7+4(n-1)=4n+3"
+            },
+            {
+              "text": "Check the first term.",
+              "math": "u_1=4(1)+3=7"
+            }
+          ],
+          "answer": "u_n=4n+3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "4*n + 3",
+            "first": [
+              "7",
+              "11",
+              "15",
+              "19"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "independent",
+        "p": {
+          "title": "Two non-adjacent terms",
+          "prompt": "An arithmetic sequence has third term 14 and eighth term 34. Find its common difference and nth-term rule.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "There are five steps between positions 3 and 8.",
+              "math": "d=\\frac{34-14}{8-3}=4"
+            },
+            {
+              "text": "Use the third term to recover the constant.",
+              "math": "14=4(3)+c\\quad\\Rightarrow\\quad c=2"
+            },
+            {
+              "text": "State the rule.",
+              "math": "u_n=4 n + 2"
+            }
+          ],
+          "answer": "d=4;\\ u_n=4 n + 2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "4*n + 2",
+            "first": [
+              "6",
+              "10",
+              "14",
+              "18",
+              "22"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "independent",
+        "p": {
+          "title": "Two sequences share a term at one position",
+          "prompt": "At what common position do the two rules give the same value? Find that value.",
+          "formula": "u_n=5 n - 2,\\quad v_n=2 n + 10",
+          "steps": [
+            {
+              "text": "Equate values at the same position.",
+              "math": "5n-2=2n+10"
+            },
+            {
+              "text": "Solve the linear equation.",
+              "math": "3n=12\\quad\\Rightarrow\\quad n=4"
+            },
+            {
+              "text": "Substitute back.",
+              "math": "u_4=v_4=18"
+            }
+          ],
+          "answer": "n=4;\\ 18",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "intersection",
+            "expressions": [
+              "5*n - 2",
+              "2*n + 10"
+            ],
+            "position": 4,
+            "value": "18"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · ARITHMETIC SEQUENCES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "checkout",
+        "p": {
+          "title": "Equal differences, different sequences",
+          "prompt": "The two arithmetic sequences have the same common difference. Find v_n - u_n, and explain whether their values can coincide at the same position.",
+          "formula": "u_n=4 n + 1,\\quad v_n=4 n + 9",
+          "steps": [
+            {
+              "text": "Subtract the expressions.",
+              "math": "v_n-u_n=(4n+9)-(4n+1)=8"
+            },
+            {
+              "text": "The difference is always 8, never zero.",
+              "math": null
+            }
+          ],
+          "answer": "8;\\ \\mathrm{never\\ at\\ the\\ same\\ position}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "difference",
+            "expressions": [
+              "4*n + 1",
+              "4*n + 9"
+            ],
+            "difference": "8"
+          }
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "checkout",
+        "p": {
+          "title": "The first term above a boundary",
+          "prompt": "Find the first term greater than the target and give its position.",
+          "formula": "u_n=3 n - 1;\\ \\mathrm{target}=40",
+          "steps": [
+            {
+              "text": "Use a strict inequality.",
+              "math": "3n-1>40\\quad\\Rightarrow\\quad n>\\frac{41}{3}"
+            },
+            {
+              "text": "The smallest valid integer position is 14.",
+              "math": "u_{14}=41"
+            }
+          ],
+          "answer": "n=14;\\ 41",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n - 1",
+            "first": [
+              "2",
+              "5",
+              "8",
+              "11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q036",
+        "mode": "checkout",
+        "p": {
+          "title": "Half-integer differences",
+          "prompt": "Find an nth-term rule for the sequence, then find term 20.",
+          "formula": "1,\\ \\frac{5}{2},\\ 4,\\ \\frac{11}{2}",
+          "steps": [
+            {
+              "text": "The common difference is three halves.",
+              "math": "d=\\frac32"
+            },
+            {
+              "text": "Compare the first term with three halves.",
+              "math": "c=- \\frac{1}{2}"
+            },
+            {
+              "text": "Use the nth-term rule.",
+              "math": "u_n=\\frac{3 n}{2} - \\frac{1}{2},\\quad u_{20}=\\frac{59}{2}"
+            }
+          ],
+          "answer": "u_n=\\frac{3 n}{2} - \\frac{1}{2};\\ \\frac{59}{2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n/2 - 1/2",
+            "first": [
+              "1",
+              "5/2",
+              "4",
+              "11/2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · GEOMETRIC & QUADRATIC RULES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "A geometric nth term",
+          "prompt": "State the constant ratio, write an nth-term rule, and find the term at the given position.",
+          "formula": "3,\\ 6,\\ 12,\\ 24;\\ n=6",
+          "steps": [
+            {
+              "text": "Divide a term by its predecessor.",
+              "math": "r=2"
+            },
+            {
+              "text": "There are n - 1 multiplications after term 1.",
+              "math": "u_n=3(2)^{n-1}"
+            },
+            {
+              "text": "Substitute the required position.",
+              "math": "u_{6}=3(2)^{5}=96"
+            }
+          ],
+          "answer": "u_n=3(2)^{n-1};\\ 96",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "3",
+              "6",
+              "12",
+              "24"
+            ],
+            "ratio": "2"
+          }
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "guided",
+        "p": {
+          "title": "A geometric nth term",
+          "prompt": "State the constant ratio, write an nth-term rule, and find the term at the given position.",
+          "formula": "81,\\ 27,\\ 9,\\ 3;\\ n=6",
+          "steps": [
+            {
+              "text": "Divide a term by its predecessor.",
+              "math": "r=\\frac{1}{3}"
+            },
+            {
+              "text": "There are n - 1 multiplications after term 1.",
+              "math": "u_n=81(\\frac{1}{3})^{n-1}"
+            },
+            {
+              "text": "Substitute the required position.",
+              "math": "u_{6}=81(\\frac{1}{3})^{5}=\\frac{1}{3}"
+            }
+          ],
+          "answer": "u_n=81(\\frac{1}{3})^{n-1};\\ \\frac{1}{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "81",
+              "27",
+              "9",
+              "3"
+            ],
+            "ratio": "1/3"
+          }
+        }
+      },
+      {
+        "id": "Q038",
+        "mode": "guided",
+        "p": {
+          "title": "A geometric nth term",
+          "prompt": "State the constant ratio, write an nth-term rule, and find the term at the given position.",
+          "formula": "2,\\ -6,\\ 18,\\ -54;\\ n=5",
+          "steps": [
+            {
+              "text": "Divide a term by its predecessor.",
+              "math": "r=-3"
+            },
+            {
+              "text": "There are n - 1 multiplications after term 1.",
+              "math": "u_n=2(-3)^{n-1}"
+            },
+            {
+              "text": "Substitute the required position.",
+              "math": "u_{5}=2(-3)^{4}=162"
+            }
+          ],
+          "answer": "u_n=2(-3)^{n-1};\\ 162",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "2",
+              "-6",
+              "18",
+              "-54"
+            ],
+            "ratio": "-3"
+          }
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "guided",
+        "p": {
+          "title": "Recover a geometric first term",
+          "prompt": "A geometric sequence has ratio 3 and fourth term 162. Find its first term and fifth term.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Three multiplications connect the first and fourth terms.",
+              "math": "a\\times3^3=162"
+            },
+            {
+              "text": "Undo them by division.",
+              "math": "a=162\\div27=6"
+            },
+            {
+              "text": "Multiply the fourth term once more.",
+              "math": "u_5=162\\times3=486"
+            }
+          ],
+          "answer": "6;\\ 486",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "6*3**3",
+            "right": "162"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · GEOMETRIC & QUADRATIC RULES",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q040",
+        "mode": "independent",
+        "p": {
+          "title": "Find a geometric position",
+          "prompt": "The nth term is given. At which position does the term equal 384?",
+          "formula": "u_n=3\\times2^{n-1}",
+          "steps": [
+            {
+              "text": "Remove the first-term factor.",
+              "math": "2^{n-1}=384\\div3=128"
+            },
+            {
+              "text": "Recognise a power of 2.",
+              "math": "128=2^7"
+            },
+            {
+              "text": "Equate exponents.",
+              "math": "n-1=7\\quad\\Rightarrow\\quad n=8"
+            }
+          ],
+          "answer": "n=8",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "3*2**7",
+            "right": "384"
+          }
+        }
+      },
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Find a quadratic nth term",
+          "prompt": "The sequence is quadratic. Find its nth-term rule using second differences.",
+          "formula": "4,\\ 9,\\ 16,\\ 25,\\ 36",
+          "steps": [
+            {
+              "text": "The constant second difference is twice the quadratic coefficient.",
+              "math": "\\Delta^2u=2\\quad\\Rightarrow\\quad a=1"
+            },
+            {
+              "text": "Subtract a times n squared. The remaining terms are linear.",
+              "math": "3,\\ 5,\\ 7,\\ 9,\\ 11"
+            },
+            {
+              "text": "The remaining linear rule has the difference as its n-coefficient.",
+              "math": "v_n=2 n + 1"
+            },
+            {
+              "text": "Combine the quadratic and linear parts.",
+              "math": "u_n=n^{2} + 2 n + 1"
+            }
+          ],
+          "answer": "u_n=n^{2} + 2 n + 1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n**2 + 2*n + 1",
+            "first": [
+              "4",
+              "9",
+              "16",
+              "25",
+              "36"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Find a quadratic nth term",
+          "prompt": "The sequence is quadratic. Find its nth-term rule using second differences.",
+          "formula": "6,\\ 13,\\ 24,\\ 39,\\ 58",
+          "steps": [
+            {
+              "text": "The constant second difference is twice the quadratic coefficient.",
+              "math": "\\Delta^2u=4\\quad\\Rightarrow\\quad a=2"
+            },
+            {
+              "text": "Subtract a times n squared. The remaining terms are linear.",
+              "math": "4,\\ 5,\\ 6,\\ 7,\\ 8"
+            },
+            {
+              "text": "The remaining linear rule has the difference as its n-coefficient.",
+              "math": "v_n=n + 3"
+            },
+            {
+              "text": "Combine the quadratic and linear parts.",
+              "math": "u_n=2 n^{2} + n + 3"
+            }
+          ],
+          "answer": "u_n=2 n^{2} + n + 3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "2*n**2 + n + 3",
+            "first": [
+              "6",
+              "13",
+              "24",
+              "39",
+              "58"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Find a quadratic nth term",
+          "prompt": "The sequence is quadratic. Find its nth-term rule using second differences.",
+          "formula": "2,\\ 2,\\ 4,\\ 8,\\ 14",
+          "steps": [
+            {
+              "text": "The constant second difference is twice the quadratic coefficient.",
+              "math": "\\Delta^2u=2\\quad\\Rightarrow\\quad a=1"
+            },
+            {
+              "text": "Subtract a times n squared. The remaining terms are linear.",
+              "math": "1,\\ -2,\\ -5,\\ -8,\\ -11"
+            },
+            {
+              "text": "The remaining linear rule has the difference as its n-coefficient.",
+              "math": "v_n=4 - 3 n"
+            },
+            {
+              "text": "Combine the quadratic and linear parts.",
+              "math": "u_n=n^{2} - 3 n + 4"
+            }
+          ],
+          "answer": "u_n=n^{2} - 3 n + 4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n**2 - 3*n + 4",
+            "first": [
+              "2",
+              "2",
+              "4",
+              "8",
+              "14"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · GEOMETRIC & QUADRATIC RULES",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Find a quadratic nth term",
+          "prompt": "The sequence is quadratic. Find its nth-term rule using second differences.",
+          "formula": "1,\\ 10,\\ 25,\\ 46,\\ 73",
+          "steps": [
+            {
+              "text": "The constant second difference is twice the quadratic coefficient.",
+              "math": "\\Delta^2u=6\\quad\\Rightarrow\\quad a=3"
+            },
+            {
+              "text": "Subtract a times n squared. The remaining terms are linear.",
+              "math": "-2,\\ -2,\\ -2,\\ -2,\\ -2"
+            },
+            {
+              "text": "The remaining linear rule has the difference as its n-coefficient.",
+              "math": "v_n=-2"
+            },
+            {
+              "text": "Combine the quadratic and linear parts.",
+              "math": "u_n=3 n^{2} - 2"
+            }
+          ],
+          "answer": "u_n=3 n^{2} - 2",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n**2 - 2",
+            "first": [
+              "1",
+              "10",
+              "25",
+              "46",
+              "73"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q045",
+        "mode": "independent",
+        "p": {
+          "title": "Evaluate a quadratic term",
+          "prompt": "Find term 10. Show the square before multiplying.",
+          "formula": "u_n=2 n^{2} + 3 n + 1",
+          "steps": [
+            {
+              "text": "Substitute the position.",
+              "math": "u_{10}=2(10)^2+3(10)+1"
+            },
+            {
+              "text": "Square first, then combine.",
+              "math": "u_{10}=200+30+1=231"
+            }
+          ],
+          "answer": "231",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "2*n**2 + 3*n + 1",
+            "first": [
+              "6",
+              "15",
+              "28",
+              "45"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "independent",
+        "p": {
+          "title": "Geometric is not quadratic",
+          "prompt": "A pupil says 2, 4, 8, 16, 32 is quadratic because the terms grow quickly. Use differences or ratios to correct the classification.",
+          "formula": "2,4,8,16,32",
+          "steps": [
+            {
+              "text": "The second differences are not constant.",
+              "math": "\\Delta u:2,4,8,16;\\quad\\Delta^2u:2,4,8"
+            },
+            {
+              "text": "The ratio of consecutive terms is always 2.",
+              "math": null
+            },
+            {
+              "text": "It is geometric, with rule shown.",
+              "math": "u_n=2^n"
+            }
+          ],
+          "answer": "\\mathrm{geometric};\\ u_n=2^n",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "2",
+              "4",
+              "8",
+              "16",
+              "32"
+            ],
+            "ratio": "2"
+          }
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "independent",
+        "p": {
+          "title": "A rectangular dot pattern",
+          "prompt": "Pattern n has n rows and n + 1 dots in each row. Find the dot count in pattern 4 and write an nth-term rule.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Multiply rows by dots per row.",
+              "math": "u_n=n(n+1)"
+            },
+            {
+              "text": "Expand if useful.",
+              "math": "u_n=n^2+n"
+            },
+            {
+              "text": "Use four rows of five dots.",
+              "math": "u_4=4\\times5=20"
+            }
+          ],
+          "answer": "20;\\ u_n=n(n+1)",
+          "note": "",
+          "visual": {
+            "kind": "dots"
+          },
+          "audit": {
+            "kind": "sequence",
+            "expression": "n*(n + 1)",
+            "first": [
+              "2",
+              "6",
+              "12",
+              "20"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · GEOMETRIC & QUADRATIC RULES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "checkout",
+        "p": {
+          "title": "Membership in a quadratic sequence",
+          "prompt": "Is 48 a term? Give its position if it is.",
+          "formula": "u_n=n^{2} + 2 n",
+          "steps": [
+            {
+              "text": "Set the rule equal to 48.",
+              "math": "n^2+2n-48=0"
+            },
+            {
+              "text": "Factorise.",
+              "math": "(n+8)(n-6)=0"
+            },
+            {
+              "text": "Reject the negative position and retain the positive integer.",
+              "math": "n=6"
+            }
+          ],
+          "answer": "\\mathrm{yes};\\ n=6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "6**2+2*6",
+            "right": "48"
+          }
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "checkout",
+        "p": {
+          "title": "Reject a non-integer position",
+          "prompt": "Is 50 a square-number term u_n = n squared? Explain using the neighbouring squares.",
+          "formula": "u_n=n^2",
+          "steps": [
+            {
+              "text": "Compare neighbouring squares.",
+              "math": "7^2=49,\\quad8^2=64"
+            },
+            {
+              "text": "50 lies strictly between them, so no positive integer position gives 50.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "7**2",
+            "right": "49"
+          }
+        }
+      },
+      {
+        "id": "Q050",
+        "mode": "checkout",
+        "p": {
+          "title": "A wrong geometric exponent",
+          "prompt": "For 5, 15, 45, 135, a pupil writes u_n = 5 times 3 to the power n. Explain the error and correct the rule.",
+          "formula": "5,15,45,135",
+          "steps": [
+            {
+              "text": "At n = 1 the proposed formula gives 15, not 5.",
+              "math": null
+            },
+            {
+              "text": "Only n - 1 multiplications by 3 are required.",
+              "math": "u_n=5\\times3^{n-1}"
+            },
+            {
+              "text": "Check the first term.",
+              "math": "u_1=5\\times3^0=5"
+            }
+          ],
+          "answer": "u_n=5\\times3^{n-1}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "geometric",
+            "first": [
+              "5",
+              "15",
+              "45",
+              "135"
+            ],
+            "ratio": "3"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · POSITIVE INDEX LAWS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Multiply equal bases",
+          "prompt": "Simplify as one power. State the index law you use.",
+          "formula": "x^{3}\\times x^{4}",
+          "steps": [
+            {
+              "text": "Keep the base and add the exponents.",
+              "math": "x^{3+4}"
+            },
+            {
+              "text": "Combine the exponents.",
+              "math": "x^{7}"
+            }
+          ],
+          "answer": "x^{7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**7",
+            "right": "x**7"
+          }
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "guided",
+        "p": {
+          "title": "Multiply equal bases",
+          "prompt": "Simplify as one power. State the index law you use.",
+          "formula": "a^{3}\\times a^{4}",
+          "steps": [
+            {
+              "text": "Keep the base and add the exponents.",
+              "math": "a^{3+4}"
+            },
+            {
+              "text": "Combine the exponents.",
+              "math": "a^{7}"
+            }
+          ],
+          "answer": "a^{7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "a**7",
+            "right": "a**7"
+          }
+        }
+      },
+      {
+        "id": "Q052",
+        "mode": "guided",
+        "p": {
+          "title": "Multiply equal bases",
+          "prompt": "Simplify as one power. State the index law you use.",
+          "formula": "3^{3}\\times 3^{4}",
+          "steps": [
+            {
+              "text": "Keep the base and add the exponents.",
+              "math": "3^{3+4}"
+            },
+            {
+              "text": "Combine the exponents.",
+              "math": "3^{7}"
+            }
+          ],
+          "answer": "3^{7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "2187",
+            "right": "2187"
+          }
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "guided",
+        "p": {
+          "title": "Divide equal non-zero bases",
+          "prompt": "Simplify using the division law.",
+          "formula": "\\frac{x^{9}}{x^{4}}",
+          "steps": [
+            {
+              "text": "Subtract the denominator exponent from the numerator exponent.",
+              "math": "x^{9-4}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "x^{5}"
+            }
+          ],
+          "answer": "x^{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**5",
+            "right": "x**5"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · POSITIVE INDEX LAWS",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q054",
+        "mode": "independent",
+        "p": {
+          "title": "Divide equal non-zero bases",
+          "prompt": "Simplify using the division law.",
+          "formula": "\\frac{5^{9}}{5^{4}}",
+          "steps": [
+            {
+              "text": "Subtract the denominator exponent from the numerator exponent.",
+              "math": "5^{9-4}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "3125"
+            }
+          ],
+          "answer": "3125",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "3125",
+            "right": "3125"
+          }
+        }
+      },
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "A power raised to a power",
+          "prompt": "Simplify. Be careful to multiply the exponents rather than add them.",
+          "formula": "\\left(x^{3}\\right)^{4}",
+          "steps": [
+            {
+              "text": "Each of the repeated groups contributes the same power.",
+              "math": "3\\times4=12"
+            },
+            {
+              "text": "Use the power-of-a-power law.",
+              "math": "x^{12}"
+            }
+          ],
+          "answer": "x^{12}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**12",
+            "right": "x**12"
+          }
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "A power raised to a power",
+          "prompt": "Simplify. Be careful to multiply the exponents rather than add them.",
+          "formula": "\\left((ab)^{3}\\right)^{4}",
+          "steps": [
+            {
+              "text": "Each of the repeated groups contributes the same power.",
+              "math": "3\\times4=12"
+            },
+            {
+              "text": "Use the power-of-a-power law.",
+              "math": "a^{12} b^{12}"
+            }
+          ],
+          "answer": "a^{12} b^{12}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "a**12*b**12",
+            "right": "a**12*b**12"
+          }
+        }
+      },
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Apply a power to every factor",
+          "prompt": "Expand the power, then simplify.",
+          "formula": "(2x^2)^3",
+          "steps": [
+            {
+              "text": "Cube the coefficient and multiply the variable exponent.",
+              "math": "2^3(x^2)^3"
+            },
+            {
+              "text": "Evaluate and combine.",
+              "math": "8x^6"
+            }
+          ],
+          "answer": "8x^6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(2*x**2)**3",
+            "right": "8*x**6"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · POSITIVE INDEX LAWS",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "Collect coefficients and powers",
+          "prompt": "Simplify completely.",
+          "formula": "3a^2b^3\\times4a^3b",
+          "steps": [
+            {
+              "text": "Multiply coefficients; group matching bases.",
+              "math": "(3\\times4)a^{2+3}b^{3+1}"
+            },
+            {
+              "text": "Simplify the exponents.",
+              "math": "12a^5b^4"
+            }
+          ],
+          "answer": "12a^5b^4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "3*a**2*b**3*4*a**3*b",
+            "right": "12*a**5*b**4"
+          }
+        }
+      },
+      {
+        "id": "Q059",
+        "mode": "independent",
+        "p": {
+          "title": "Divide coefficients and powers",
+          "prompt": "Simplify the fraction.",
+          "formula": "\\frac{18x^8}{6x^3}",
+          "steps": [
+            {
+              "text": "Divide the coefficients and subtract exponents.",
+              "math": "\\frac{18}{6}x^{8-3}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "3x^5"
+            }
+          ],
+          "answer": "3x^5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "18*x**8/(6*x**3)",
+            "right": "3*x**5"
+          }
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "independent",
+        "p": {
+          "title": "Addition is not multiplication",
+          "prompt": "Simplify both expressions and explain why they give different results.",
+          "formula": "x^3+x^3,\\qquad x^3\\times x^3",
+          "steps": [
+            {
+              "text": "Addition collects two like terms.",
+              "math": "x^3+x^3=2x^3"
+            },
+            {
+              "text": "Multiplication combines equal bases by adding exponents.",
+              "math": "x^3\\times x^3=x^6"
+            }
+          ],
+          "answer": "2x^3;\\ x^6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**3+x**3",
+            "right": "2*x**3"
+          }
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "independent",
+        "p": {
+          "title": "Correct a power-of-a-power error",
+          "prompt": "A pupil simplifies (x cubed) to the power 4 as x to the power 7. Explain and correct the mistake.",
+          "formula": "(x^3)^4",
+          "steps": [
+            {
+              "text": "The outer power means four copies of x cubed.",
+              "math": "x^3x^3x^3x^3"
+            },
+            {
+              "text": "Add four exponents, or multiply 3 by 4.",
+              "math": "x^{3\\times4}=x^{12}"
+            }
+          ],
+          "answer": "x^{12}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(x**3)**4",
+            "right": "x**12"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · POSITIVE INDEX LAWS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "checkout",
+        "p": {
+          "title": "Different bases need care",
+          "prompt": "Can the index multiplication law be used to turn this into 10 to the power 6? Simplify correctly and justify.",
+          "formula": "2^3\\times5^3",
+          "steps": [
+            {
+              "text": "The bases differ, but the exponents are the same.",
+              "math": null
+            },
+            {
+              "text": "Group corresponding factors.",
+              "math": "2^3\\times5^3=(2\\times5)^3=10^3"
+            },
+            {
+              "text": "There is no reason to add exponents with different bases.",
+              "math": null
+            }
+          ],
+          "answer": "10^3=1000",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "2**3*5**3",
+            "right": "1000"
+          }
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "checkout",
+        "p": {
+          "title": "A missing exponent",
+          "prompt": "Find the missing integer exponent.",
+          "formula": "7^p\\times7^3=7^{11}",
+          "steps": [
+            {
+              "text": "Add exponents for the equal base.",
+              "math": "p+3=11"
+            },
+            {
+              "text": "Solve.",
+              "math": "p=8"
+            }
+          ],
+          "answer": "p=8",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "7**8*7**3",
+            "right": "7**11"
+          }
+        }
+      },
+      {
+        "id": "Q064",
+        "mode": "checkout",
+        "p": {
+          "title": "Combine several laws",
+          "prompt": "Simplify completely.",
+          "formula": "\\frac{(2a^3)^2a^4}{4a^5}",
+          "steps": [
+            {
+              "text": "Evaluate the bracket power.",
+              "math": "(2a^3)^2=4a^6"
+            },
+            {
+              "text": "Combine the numerator, then divide.",
+              "math": "\\frac{4a^{6+4}}{4a^5}=a^{10-5}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "a^5"
+            }
+          ],
+          "answer": "a^5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(2*a**3)**2*a**4/(4*a**5)",
+            "right": "a**5"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · ZERO & NEGATIVE INDICES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "A zero exponent",
+          "prompt": "Evaluate and explain using division of equal powers. The base is non-zero.",
+          "formula": "7^0",
+          "steps": [
+            {
+              "text": "Divide a power by itself.",
+              "math": "\\frac{7^4}{7^4}=1"
+            },
+            {
+              "text": "The division law gives exponent zero.",
+              "math": "7^{4-4}=7^0=1"
+            }
+          ],
+          "answer": "1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "7**0",
+            "right": "1"
+          }
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "guided",
+        "p": {
+          "title": "A zero power in a sum",
+          "prompt": "Evaluate the whole expression.",
+          "formula": "12^0+4^0+2^3",
+          "steps": [
+            {
+              "text": "Each non-zero base to power zero equals 1.",
+              "math": "1+1+8"
+            },
+            {
+              "text": "Add the values.",
+              "math": "10"
+            }
+          ],
+          "answer": "10",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "12**0+4**0+2**3",
+            "right": "10"
+          }
+        }
+      },
+      {
+        "id": "Q066",
+        "mode": "guided",
+        "p": {
+          "title": "A zero exponent on a bracket",
+          "prompt": "Evaluate. The power acts on the complete non-zero bracket.",
+          "formula": "(3+5)^0",
+          "steps": [
+            {
+              "text": "The bracket is a non-zero number.",
+              "math": null
+            },
+            {
+              "text": "Its zeroth power is 1.",
+              "math": null
+            }
+          ],
+          "answer": "1",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(3+5)**0",
+            "right": "1"
+          }
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "guided",
+        "p": {
+          "title": "Negative means reciprocal",
+          "prompt": "Evaluate exactly as a fraction. A negative exponent does not make the result negative.",
+          "formula": "2^{-4}",
+          "steps": [
+            {
+              "text": "Use the reciprocal of the positive power.",
+              "math": "2^{-4}=\\frac1{2^{4}}"
+            },
+            {
+              "text": "Evaluate the denominator.",
+              "math": "\\frac{1}{16}"
+            }
+          ],
+          "answer": "\\frac{1}{16}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(2)**(-4)",
+            "right": "1/16"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · ZERO & NEGATIVE INDICES",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "independent",
+        "p": {
+          "title": "Negative means reciprocal",
+          "prompt": "Evaluate exactly as a fraction. A negative exponent does not make the result negative.",
+          "formula": "5^{-3}",
+          "steps": [
+            {
+              "text": "Use the reciprocal of the positive power.",
+              "math": "5^{-3}=\\frac1{5^{3}}"
+            },
+            {
+              "text": "Evaluate the denominator.",
+              "math": "\\frac{1}{125}"
+            }
+          ],
+          "answer": "\\frac{1}{125}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(5)**(-3)",
+            "right": "1/125"
+          }
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "independent",
+        "p": {
+          "title": "Negative means reciprocal",
+          "prompt": "Evaluate exactly as a fraction. A negative exponent does not make the result negative.",
+          "formula": "10^{-5}",
+          "steps": [
+            {
+              "text": "Use the reciprocal of the positive power.",
+              "math": "10^{-5}=\\frac1{10^{5}}"
+            },
+            {
+              "text": "Evaluate the denominator.",
+              "math": "\\frac{1}{100000}"
+            }
+          ],
+          "answer": "\\frac{1}{100000}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(10)**(-5)",
+            "right": "1/100000"
+          }
+        }
+      },
+      {
+        "id": "Q070",
+        "mode": "independent",
+        "p": {
+          "title": "A fractional base with a negative exponent",
+          "prompt": "Evaluate exactly.",
+          "formula": "\\left(\\frac23\\right)^{-2}",
+          "steps": [
+            {
+              "text": "Invert the entire base and use a positive power.",
+              "math": "\\left(\\frac32\\right)^2"
+            },
+            {
+              "text": "Square numerator and denominator.",
+              "math": "\\frac94"
+            }
+          ],
+          "answer": "\\frac94",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(Rational(2,3))**(-2)",
+            "right": "9/4"
+          }
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "independent",
+        "p": {
+          "title": "Write with positive exponents",
+          "prompt": "Simplify and write the answer with positive indices.",
+          "formula": "\\frac{x^3}{x^8}",
+          "steps": [
+            {
+              "text": "Subtract exponents.",
+              "math": "x^{3-8}=x^{-5}"
+            },
+            {
+              "text": "Rewrite the negative power as a reciprocal.",
+              "math": "\\frac1{x^5}"
+            }
+          ],
+          "answer": "\\frac1{x^5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**3/x**8",
+            "right": "1/x**5"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · ZERO & NEGATIVE INDICES",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "independent",
+        "p": {
+          "title": "Combine negative and positive powers",
+          "prompt": "Simplify, writing positive exponents only.",
+          "formula": "x^{-3}x^7",
+          "steps": [
+            {
+              "text": "Add the signed exponents.",
+              "math": "x^{-3+7}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "x^4"
+            }
+          ],
+          "answer": "x^4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**(-3)*x**7",
+            "right": "x**4"
+          }
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "independent",
+        "p": {
+          "title": "Dividing by a negative power",
+          "prompt": "Simplify.",
+          "formula": "\\frac{a^2}{a^{-4}}",
+          "steps": [
+            {
+              "text": "Subtract the denominator exponent, including its sign.",
+              "math": "a^{2-(-4)}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "a^6"
+            }
+          ],
+          "answer": "a^6",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "a**2/a**(-4)",
+            "right": "a**6"
+          }
+        }
+      },
+      {
+        "id": "Q074",
+        "mode": "independent",
+        "p": {
+          "title": "A product inside a negative power",
+          "prompt": "Write with positive exponents and simplify.",
+          "formula": "(3x^2)^{-2}",
+          "steps": [
+            {
+              "text": "Invert the complete product.",
+              "math": "\\frac1{(3x^2)^2}"
+            },
+            {
+              "text": "Apply the power to coefficient and variable.",
+              "math": "\\frac1{9x^4}"
+            }
+          ],
+          "answer": "\\frac1{9x^4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(3*x**2)**(-2)",
+            "right": "1/(9*x**4)"
+          }
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "independent",
+        "p": {
+          "title": "Brackets change a negative base",
+          "prompt": "Evaluate both expressions. Explain the role of the brackets.",
+          "formula": "(-3)^2,\\qquad-3^2",
+          "steps": [
+            {
+              "text": "With brackets, both factors are -3.",
+              "math": "(-3)^2=(-3)(-3)=9"
+            },
+            {
+              "text": "Without brackets, square 3 before applying the leading minus.",
+              "math": "-3^2=-(3^2)=-9"
+            }
+          ],
+          "answer": "9,-9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(-3)**2",
+            "right": "9"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · ZERO & NEGATIVE INDICES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "checkout",
+        "p": {
+          "title": "An odd power of a negative base",
+          "prompt": "Evaluate and compare with a negative exponent on a positive base.",
+          "formula": "(-2)^3,\\qquad2^{-3}",
+          "steps": [
+            {
+              "text": "Three negative factors give a negative product.",
+              "math": "(-2)^3=-8"
+            },
+            {
+              "text": "The negative exponent gives a positive reciprocal.",
+              "math": "2^{-3}=\\frac18"
+            }
+          ],
+          "answer": "-8,\\ \\frac18",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(-2)**3",
+            "right": "-8"
+          }
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "checkout",
+        "p": {
+          "title": "Correct a reciprocal error",
+          "prompt": "A pupil writes 4 to the power -2 as -16. Correct the value and explain the mistake.",
+          "formula": "4^{-2}",
+          "steps": [
+            {
+              "text": "The minus is in the exponent, not in front of the power.",
+              "math": null
+            },
+            {
+              "text": "Use the reciprocal of the square.",
+              "math": "4^{-2}=\\frac1{4^2}=\\frac1{16}"
+            }
+          ],
+          "answer": "\\frac1{16}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(4)**(-2)",
+            "right": "1/16"
+          }
+        }
+      },
+      {
+        "id": "Q078",
+        "mode": "checkout",
+        "p": {
+          "title": "Check a forbidden zero base",
+          "prompt": "Can 0 to the power -1 be evaluated as a real number? Justify your answer using the reciprocal rule.",
+          "formula": "0^{-1}",
+          "steps": [
+            {
+              "text": "A negative exponent would require dividing by the base.",
+              "math": "\\frac10\\ \\mathrm{is\\ undefined}"
+            },
+            {
+              "text": "Division by zero is undefined; the negative-power rule needs a non-zero base.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{undefined}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "undefined_zero"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · FRACTIONAL INDICES",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "16^{\\frac{1}{2}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt{16}=4"
+            },
+            {
+              "text": "The numerator is 1, so no further power is needed.",
+              "math": "4"
+            }
+          ],
+          "answer": "4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(16)**Rational(1,2)",
+            "right": "4"
+          }
+        }
+      },
+      {
+        "id": "Q079",
+        "mode": "guided",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "27^{\\frac{1}{3}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt[3]{27}=3"
+            },
+            {
+              "text": "The numerator is 1, so no further power is needed.",
+              "math": "3"
+            }
+          ],
+          "answer": "3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(27)**Rational(1,3)",
+            "right": "3"
+          }
+        }
+      },
+      {
+        "id": "Q080",
+        "mode": "guided",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "81^{\\frac{3}{4}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt[4]{81}=3"
+            },
+            {
+              "text": "Raise the root to the numerator power.",
+              "math": "3^{3}=27"
+            }
+          ],
+          "answer": "27",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(81)**Rational(3,4)",
+            "right": "27"
+          }
+        }
+      },
+      {
+        "id": "Q081",
+        "mode": "guided",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "32^{\\frac{2}{5}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt[5]{32}=2"
+            },
+            {
+              "text": "Raise the root to the numerator power.",
+              "math": "2^{2}=4"
+            }
+          ],
+          "answer": "4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(32)**Rational(2,5)",
+            "right": "4"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · FRACTIONAL INDICES",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q082",
+        "mode": "independent",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "64^{\\frac{2}{3}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt[3]{64}=4"
+            },
+            {
+              "text": "Raise the root to the numerator power.",
+              "math": "4^{2}=16"
+            }
+          ],
+          "answer": "16",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(64)**Rational(2,3)",
+            "right": "16"
+          }
+        }
+      },
+      {
+        "id": "Q083",
+        "mode": "independent",
+        "p": {
+          "title": "Roots and fractional powers",
+          "prompt": "Evaluate exactly. Use the denominator of the exponent to choose the root.",
+          "formula": "125^{\\frac{2}{3}}",
+          "steps": [
+            {
+              "text": "Take the indicated root first.",
+              "math": "\\sqrt[3]{125}=5"
+            },
+            {
+              "text": "Raise the root to the numerator power.",
+              "math": "5^{2}=25"
+            }
+          ],
+          "answer": "25",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(125)**Rational(2,3)",
+            "right": "25"
+          }
+        }
+      },
+      {
+        "id": "Q084",
+        "mode": "independent",
+        "p": {
+          "title": "Negative fractional powers",
+          "prompt": "Evaluate exactly as a fraction.",
+          "formula": "16^{\\frac{-3}{4}}",
+          "steps": [
+            {
+              "text": "Use the root from the denominator of the exponent.",
+              "math": "\\sqrt[4]{16}=2"
+            },
+            {
+              "text": "The negative sign calls for a reciprocal.",
+              "math": "\\frac1{2^{3}}=\\frac{1}{8}"
+            }
+          ],
+          "answer": "\\frac{1}{8}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(16)**Rational(-3,4)",
+            "right": "1/8"
+          }
+        }
+      },
+      {
+        "id": "Q085",
+        "mode": "independent",
+        "p": {
+          "title": "Negative fractional powers",
+          "prompt": "Evaluate exactly as a fraction.",
+          "formula": "27^{\\frac{-2}{3}}",
+          "steps": [
+            {
+              "text": "Use the root from the denominator of the exponent.",
+              "math": "\\sqrt[3]{27}=3"
+            },
+            {
+              "text": "The negative sign calls for a reciprocal.",
+              "math": "\\frac1{3^{2}}=\\frac{1}{9}"
+            }
+          ],
+          "answer": "\\frac{1}{9}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(27)**Rational(-2,3)",
+            "right": "1/9"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · FRACTIONAL INDICES",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q086",
+        "mode": "independent",
+        "p": {
+          "title": "A fractional base and a fractional index",
+          "prompt": "Evaluate exactly.",
+          "formula": "\\left(\\frac{81}{16}\\right)^{\\frac34}",
+          "steps": [
+            {
+              "text": "Take the fourth root of numerator and denominator.",
+              "math": "\\left(\\frac{81}{16}\\right)^{\\frac14}=\\frac32"
+            },
+            {
+              "text": "Cube the result.",
+              "math": "\\left(\\frac32\\right)^3=\\frac{27}{8}"
+            }
+          ],
+          "answer": "\\frac{27}{8}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(81,16)**Rational(3,4)",
+            "right": "27/8"
+          }
+        }
+      },
+      {
+        "id": "Q087",
+        "mode": "independent",
+        "p": {
+          "title": "A root is not division by the index",
+          "prompt": "A pupil evaluates 25 to the power one half as 12.5 by dividing 25 by 2. Explain and correct the method.",
+          "formula": "25^{\\frac12}",
+          "steps": [
+            {
+              "text": "The exponent one half means square root, not half the base.",
+              "math": null
+            },
+            {
+              "text": "Choose the non-negative square root.",
+              "math": "25^{\\frac12}=\\sqrt{25}=5"
+            }
+          ],
+          "answer": "5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(25)**Rational(1,2)",
+            "right": "5"
+          }
+        }
+      },
+      {
+        "id": "Q088",
+        "mode": "independent",
+        "p": {
+          "title": "Combine fractional indices",
+          "prompt": "Simplify to one power.",
+          "formula": "x^{\\frac23}x^{\\frac56}",
+          "steps": [
+            {
+              "text": "Use a common denominator when adding indices.",
+              "math": "\\frac23+\\frac56=\\frac46+\\frac56=\\frac96=\\frac32"
+            },
+            {
+              "text": "Keep the base.",
+              "math": "x^{\\frac32}"
+            }
+          ],
+          "answer": "x^{\\frac32}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**Rational(2,3)*x**Rational(5,6)",
+            "right": "x**Rational(3,2)"
+          }
+        }
+      },
+      {
+        "id": "Q089",
+        "mode": "independent",
+        "p": {
+          "title": "Divide fractional powers",
+          "prompt": "Simplify with positive exponents.",
+          "formula": "\\frac{a^{\\frac54}}{a^{\\frac12}}",
+          "steps": [
+            {
+              "text": "Subtract the indices.",
+              "math": "\\frac54-\\frac12=\\frac34"
+            },
+            {
+              "text": "Write the resulting power.",
+              "math": "a^{\\frac34}"
+            }
+          ],
+          "answer": "a^{\\frac34}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "a**Rational(5,4)/a**Rational(1,2)",
+            "right": "a**Rational(3,4)"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · FRACTIONAL INDICES",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q090",
+        "mode": "checkout",
+        "p": {
+          "title": "Solve for a positive base",
+          "prompt": "Find the positive value of x.",
+          "formula": "x^{\\frac32}=27",
+          "steps": [
+            {
+              "text": "Write the power as square root, then cube.",
+              "math": "(\\sqrt{x})^3=27"
+            },
+            {
+              "text": "Take the cube root, then square.",
+              "math": "\\sqrt{x}=3\\quad\\Rightarrow\\quad x=9"
+            }
+          ],
+          "answer": "x=9",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(9)**Rational(3,2)",
+            "right": "27"
+          }
+        }
+      },
+      {
+        "id": "Q091",
+        "mode": "checkout",
+        "p": {
+          "title": "A square-root power on a positive variable",
+          "prompt": "Simplify. The variable x is positive.",
+          "formula": "(x^{\\frac12})^6",
+          "steps": [
+            {
+              "text": "Multiply the exponents.",
+              "math": "x^{\\frac12\\times6}"
+            },
+            {
+              "text": "Simplify.",
+              "math": "x^3"
+            }
+          ],
+          "answer": "x^3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(x**Rational(1,2))**6",
+            "right": "x**3"
+          }
+        }
+      },
+      {
+        "id": "Q092",
+        "mode": "checkout",
+        "p": {
+          "title": "Translate a radical into index notation",
+          "prompt": "Write using one fractional exponent, then evaluate.",
+          "formula": "\\sqrt[3]{64^2}",
+          "steps": [
+            {
+              "text": "The cube root contributes exponent one third.",
+              "math": "(64^2)^{\\frac13}=64^{\\frac23}"
+            },
+            {
+              "text": "Take the cube root before squaring.",
+              "math": "(\\sqrt[3]{64})^2=4^2=16"
+            }
+          ],
+          "answer": "64^{\\frac23}=16",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(64)**Rational(2,3)",
+            "right": "16"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · STANDARD-FORM REPRESENTATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "720000",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=7.2"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=5"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "7.2\\times10^{5}"
+            }
+          ],
+          "answer": "7.2\\times10^{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "720000",
+            "coefficient": "36/5",
+            "exponent": 5
+          }
+        }
+      },
+      {
+        "id": "Q093",
+        "mode": "guided",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "48000000",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=4.8"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=7"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "4.8\\times10^{7}"
+            }
+          ],
+          "answer": "4.8\\times10^{7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "48000000",
+            "coefficient": "24/5",
+            "exponent": 7
+          }
+        }
+      },
+      {
+        "id": "Q094",
+        "mode": "guided",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "6050000000",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=6.05"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=9"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "6.05\\times10^{9}"
+            }
+          ],
+          "answer": "6.05\\times10^{9}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "6050000000",
+            "coefficient": "121/20",
+            "exponent": 9
+          }
+        }
+      },
+      {
+        "id": "Q095",
+        "mode": "guided",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "0.00056",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=5.6"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=-4"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "5.6\\times10^{-4}"
+            }
+          ],
+          "answer": "5.6\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "7/12500",
+            "coefficient": "28/5",
+            "exponent": -4
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · STANDARD-FORM REPRESENTATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q096",
+        "mode": "independent",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "0.000000048",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=4.8"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=-8"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "4.8\\times10^{-8}"
+            }
+          ],
+          "answer": "4.8\\times10^{-8}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "3/62500000",
+            "coefficient": "24/5",
+            "exponent": -8
+          }
+        }
+      },
+      {
+        "id": "Q097",
+        "mode": "independent",
+        "p": {
+          "title": "Write in standard form",
+          "prompt": "Write the number in standard form.",
+          "formula": "0.0072",
+          "steps": [
+            {
+              "text": "Place the decimal point so the positive coefficient is at least 1 and less than 10.",
+              "math": "a=7.2"
+            },
+            {
+              "text": "Count the place-value changes; the power compensates.",
+              "math": "n=-3"
+            },
+            {
+              "text": "State the standard form.",
+              "math": "7.2\\times10^{-3}"
+            }
+          ],
+          "answer": "7.2\\times10^{-3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "9/1250",
+            "coefficient": "36/5",
+            "exponent": -3
+          }
+        }
+      },
+      {
+        "id": "Q098",
+        "mode": "independent",
+        "p": {
+          "title": "Return to an ordinary number",
+          "prompt": "Write as an ordinary decimal number.",
+          "formula": "3.84\\times10^{6}",
+          "steps": [
+            {
+              "text": "Use the sign of the exponent to determine the place value.",
+              "math": null
+            },
+            {
+              "text": "Move the decimal point; include placeholder zeros.",
+              "math": "3840000"
+            }
+          ],
+          "answer": "3840000",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "3840000",
+            "coefficient": "96/25",
+            "exponent": 6
+          }
+        }
+      },
+      {
+        "id": "Q099",
+        "mode": "independent",
+        "p": {
+          "title": "Return to an ordinary number",
+          "prompt": "Write as an ordinary decimal number.",
+          "formula": "6.07\\times10^{-5}",
+          "steps": [
+            {
+              "text": "Use the sign of the exponent to determine the place value.",
+              "math": null
+            },
+            {
+              "text": "Move the decimal point; include placeholder zeros.",
+              "math": "0.0000607"
+            }
+          ],
+          "answer": "0.0000607",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "607/10000000",
+            "coefficient": "607/100",
+            "exponent": -5
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · STANDARD-FORM REPRESENTATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q100",
+        "mode": "independent",
+        "p": {
+          "title": "Return to an ordinary number",
+          "prompt": "Write as an ordinary decimal number.",
+          "formula": "8.25\\times10^{0}",
+          "steps": [
+            {
+              "text": "Use the sign of the exponent to determine the place value.",
+              "math": null
+            },
+            {
+              "text": "Move the decimal point; include placeholder zeros.",
+              "math": "8.25"
+            }
+          ],
+          "answer": "8.25",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "33/4",
+            "coefficient": "33/4",
+            "exponent": 0
+          }
+        }
+      },
+      {
+        "id": "Q101",
+        "mode": "independent",
+        "p": {
+          "title": "Normalise the coefficient",
+          "prompt": "The expression has the right value but is not in standard form. Rewrite it correctly.",
+          "formula": "47.2\\times10^{5}",
+          "steps": [
+            {
+              "text": "The coefficient magnitude must be at least 1 and less than 10.",
+              "math": null
+            },
+            {
+              "text": "Change the coefficient and compensate with the power of ten.",
+              "math": "4.72\\times10^{6}"
+            }
+          ],
+          "answer": "4.72\\times10^{6}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "4720000",
+            "coefficient": "118/25",
+            "exponent": 6
+          }
+        }
+      },
+      {
+        "id": "Q102",
+        "mode": "independent",
+        "p": {
+          "title": "Normalise the coefficient",
+          "prompt": "The expression has the right value but is not in standard form. Rewrite it correctly.",
+          "formula": "0.063\\times10^{-4}",
+          "steps": [
+            {
+              "text": "The coefficient magnitude must be at least 1 and less than 10.",
+              "math": null
+            },
+            {
+              "text": "Change the coefficient and compensate with the power of ten.",
+              "math": "6.3\\times10^{-6}"
+            }
+          ],
+          "answer": "6.3\\times10^{-6}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "63/10000000",
+            "coefficient": "63/10",
+            "exponent": -6
+          }
+        }
+      },
+      {
+        "id": "Q103",
+        "mode": "independent",
+        "p": {
+          "title": "Order large standard-form values",
+          "prompt": "Put the three numbers in ascending order. Show how you compare the powers of ten first.",
+          "formula": "3.2\\times10^{5},\\quad4.1\\times10^{4},\\quad2.9\\times10^{5}",
+          "steps": [
+            {
+              "text": "The value with power 4 is smaller than either value with power 5.",
+              "math": null
+            },
+            {
+              "text": "For equal powers, compare the coefficients.",
+              "math": "2.9<3.2"
+            },
+            {
+              "text": "Write the order.",
+              "math": "4.1\\times10^{4}<2.9\\times10^{5}<3.2\\times10^{5}"
+            }
+          ],
+          "answer": "4.1\\times10^{4}<2.9\\times10^{5}<3.2\\times10^{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "order",
+            "values": [
+              "320000",
+              "41000",
+              "290000"
+            ],
+            "ordered": [
+              "41000",
+              "290000",
+              "320000"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · STANDARD-FORM REPRESENTATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q104",
+        "mode": "checkout",
+        "p": {
+          "title": "Compare small quantities",
+          "prompt": "Put these positive values in ascending order. Do not compare the coefficients without their powers.",
+          "formula": "9\\times10^{-5},\\quad1.2\\times10^{-4},\\quad6.5\\times10^{-5}",
+          "steps": [
+            {
+              "text": "Rewrite all values with the same power.",
+              "math": "6.5\\times10^{-5},\\quad9\\times10^{-5},\\quad12\\times10^{-5}"
+            },
+            {
+              "text": "Now compare the coefficients.",
+              "math": "6.5\\times10^{-5}<9\\times10^{-5}<1.2\\times10^{-4}"
+            }
+          ],
+          "answer": "6.5\\times10^{-5}<9\\times10^{-5}<1.2\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "order",
+            "values": [
+              "9/100000",
+              "3/25000",
+              "13/200000"
+            ],
+            "ordered": [
+              "13/200000",
+              "9/100000",
+              "3/25000"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q105",
+        "mode": "checkout",
+        "p": {
+          "title": "A signed standard-form value",
+          "prompt": "Write the negative number in standard form. Keep the coefficient sign and normalise its magnitude.",
+          "formula": "-0.00072",
+          "steps": [
+            {
+              "text": "The magnitude of the coefficient is 7.2.",
+              "math": null
+            },
+            {
+              "text": "The negative sign belongs to the coefficient, not the exponent.",
+              "math": "-7.2\\times10^{-4}"
+            }
+          ],
+          "answer": "-7.2\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "-9/12500",
+            "coefficient": "-36/5",
+            "exponent": -4
+          }
+        }
+      },
+      {
+        "id": "Q106",
+        "mode": "checkout",
+        "p": {
+          "title": "Round the coefficient",
+          "prompt": "Write the number in standard form to 3 significant figures.",
+          "formula": "0.00062874",
+          "steps": [
+            {
+              "text": "First convert without rounding.",
+              "math": "6.2874\\times10^{-4}"
+            },
+            {
+              "text": "Retain three significant digits and use the next digit to round.",
+              "math": "6.29\\times10^{-4}"
+            }
+          ],
+          "answer": "6.29\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "rounded_standard",
+            "value": "31437/50000000",
+            "rounded": "629/1000000",
+            "digits": 3
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · STANDARD-FORM OPERATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Multiply standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "(2.4\\times10^{5})(3\\times10^{4})",
+          "steps": [
+            {
+              "text": "Multiply the coefficients and add the powers.",
+              "math": "7.2\\times10^{5+(4)}"
+            },
+            {
+              "text": "Simplify the power and normalise the coefficient.",
+              "math": "7.2\\times10^{9}"
+            }
+          ],
+          "answer": "7.2\\times10^{9}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "240000",
+            "right": "30000",
+            "operation": "*",
+            "result": "7200000000"
+          }
+        }
+      },
+      {
+        "id": "Q107",
+        "mode": "guided",
+        "p": {
+          "title": "Multiply standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "(6\\times10^{5})(4\\times10^{7})",
+          "steps": [
+            {
+              "text": "Multiply the coefficients and add the powers.",
+              "math": "24\\times10^{5+(7)}"
+            },
+            {
+              "text": "Simplify the power and normalise the coefficient.",
+              "math": "2.4\\times10^{13}"
+            }
+          ],
+          "answer": "2.4\\times10^{13}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "600000",
+            "right": "40000000",
+            "operation": "*",
+            "result": "24000000000000"
+          }
+        }
+      },
+      {
+        "id": "Q108",
+        "mode": "guided",
+        "p": {
+          "title": "Multiply standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "(3.2\\times10^{-4})(2.5\\times10^{-3})",
+          "steps": [
+            {
+              "text": "Multiply the coefficients and add the powers.",
+              "math": "8\\times10^{-4+(-3)}"
+            },
+            {
+              "text": "Simplify the power and normalise the coefficient.",
+              "math": "8\\times10^{-7}"
+            }
+          ],
+          "answer": "8\\times10^{-7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "1/3125",
+            "right": "1/400",
+            "operation": "*",
+            "result": "1/1250000"
+          }
+        }
+      },
+      {
+        "id": "Q109",
+        "mode": "guided",
+        "p": {
+          "title": "Multiply standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "(8\\times10^{8})(5\\times10^{-6})",
+          "steps": [
+            {
+              "text": "Multiply the coefficients and add the powers.",
+              "math": "40\\times10^{8+(-6)}"
+            },
+            {
+              "text": "Simplify the power and normalise the coefficient.",
+              "math": "4\\times10^{3}"
+            }
+          ],
+          "answer": "4\\times10^{3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "800000000",
+            "right": "1/200000",
+            "operation": "*",
+            "result": "4000"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · STANDARD-FORM OPERATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q110",
+        "mode": "independent",
+        "p": {
+          "title": "Divide standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "\\frac{8.4\\times10^{7}}{2.1\\times10^{3}}",
+          "steps": [
+            {
+              "text": "Divide coefficients and subtract the entire denominator exponent.",
+              "math": "\\frac{8.4}{2.1}\\times10^{7-(3)}"
+            },
+            {
+              "text": "Simplify and normalise.",
+              "math": "4\\times10^{4}"
+            }
+          ],
+          "answer": "4\\times10^{4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "84000000",
+            "right": "2100",
+            "operation": "/",
+            "result": "40000"
+          }
+        }
+      },
+      {
+        "id": "Q111",
+        "mode": "independent",
+        "p": {
+          "title": "Divide standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "\\frac{3\\times10^{5}}{6\\times10^{8}}",
+          "steps": [
+            {
+              "text": "Divide coefficients and subtract the entire denominator exponent.",
+              "math": "\\frac{3}{6}\\times10^{5-(8)}"
+            },
+            {
+              "text": "Simplify and normalise.",
+              "math": "5\\times10^{-4}"
+            }
+          ],
+          "answer": "5\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "300000",
+            "right": "600000000",
+            "operation": "/",
+            "result": "1/2000"
+          }
+        }
+      },
+      {
+        "id": "Q112",
+        "mode": "independent",
+        "p": {
+          "title": "Divide standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "\\frac{7.2\\times10^{-3}}{9\\times10^{2}}",
+          "steps": [
+            {
+              "text": "Divide coefficients and subtract the entire denominator exponent.",
+              "math": "\\frac{7.2}{9}\\times10^{-3-(2)}"
+            },
+            {
+              "text": "Simplify and normalise.",
+              "math": "8\\times10^{-6}"
+            }
+          ],
+          "answer": "8\\times10^{-6}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "9/1250",
+            "right": "900",
+            "operation": "/",
+            "result": "1/125000"
+          }
+        }
+      },
+      {
+        "id": "Q113",
+        "mode": "independent",
+        "p": {
+          "title": "Divide standard-form numbers",
+          "prompt": "Calculate and give the answer in standard form.",
+          "formula": "\\frac{9\\times10^{-6}}{3\\times10^{-2}}",
+          "steps": [
+            {
+              "text": "Divide coefficients and subtract the entire denominator exponent.",
+              "math": "\\frac{9}{3}\\times10^{-6-(-2)}"
+            },
+            {
+              "text": "Simplify and normalise.",
+              "math": "3\\times10^{-4}"
+            }
+          ],
+          "answer": "3\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "9/1000000",
+            "right": "3/100",
+            "operation": "/",
+            "result": "3/10000"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · STANDARD-FORM OPERATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q114",
+        "mode": "independent",
+        "p": {
+          "title": "Add or subtract matching place values",
+          "prompt": "Calculate in standard form. First express both values using the same power of ten.",
+          "formula": "2.4\\times10^{6}+3.5\\times10^{6}",
+          "steps": [
+            {
+              "text": "Align the powers before combining coefficients.",
+              "math": "(2.4+3.5)\\times10^{6}"
+            },
+            {
+              "text": "Calculate and normalise.",
+              "math": "5.9\\times10^{6}"
+            }
+          ],
+          "answer": "5.9\\times10^{6}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "2400000",
+            "right": "3500000",
+            "operation": "+",
+            "result": "5900000"
+          }
+        }
+      },
+      {
+        "id": "Q115",
+        "mode": "independent",
+        "p": {
+          "title": "Add or subtract matching place values",
+          "prompt": "Calculate in standard form. First express both values using the same power of ten.",
+          "formula": "7.2\\times10^{5}-4.8\\times10^{4}",
+          "steps": [
+            {
+              "text": "Align the powers before combining coefficients.",
+              "math": "(7.2-0.48)\\times10^{5}"
+            },
+            {
+              "text": "Calculate and normalise.",
+              "math": "6.72\\times10^{5}"
+            }
+          ],
+          "answer": "6.72\\times10^{5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "720000",
+            "right": "48000",
+            "operation": "-",
+            "result": "672000"
+          }
+        }
+      },
+      {
+        "id": "Q116",
+        "mode": "independent",
+        "p": {
+          "title": "Add or subtract matching place values",
+          "prompt": "Calculate in standard form. First express both values using the same power of ten.",
+          "formula": "3.6\\times10^{-4}+7.5\\times10^{-5}",
+          "steps": [
+            {
+              "text": "Align the powers before combining coefficients.",
+              "math": "(3.6+0.75)\\times10^{-4}"
+            },
+            {
+              "text": "Calculate and normalise.",
+              "math": "4.35\\times10^{-4}"
+            }
+          ],
+          "answer": "4.35\\times10^{-4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "9/25000",
+            "right": "3/40000",
+            "operation": "+",
+            "result": "87/200000"
+          }
+        }
+      },
+      {
+        "id": "Q117",
+        "mode": "independent",
+        "p": {
+          "title": "Square a standard-form number",
+          "prompt": "Evaluate the square and normalise the result.",
+          "formula": "(3.5\\times10^4)^2",
+          "steps": [
+            {
+              "text": "Square the coefficient and multiply the exponent by 2.",
+              "math": "3.5^2\\times10^{4\\times2}=12.25\\times10^8"
+            },
+            {
+              "text": "Normalise the coefficient.",
+              "math": "1.225\\times10^9"
+            }
+          ],
+          "answer": "1.225\\times10^{9}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "1225000000",
+            "coefficient": "49/40",
+            "exponent": 9
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · STANDARD-FORM OPERATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q118",
+        "mode": "checkout",
+        "p": {
+          "title": "Correct an addition error",
+          "prompt": "A pupil adds 2 times 10 cubed and 3 times 10 to the fourth as 5 times 10 to the seventh. Explain and correct the calculation.",
+          "formula": "2\\times10^3+3\\times10^4",
+          "steps": [
+            {
+              "text": "The product index law does not apply to addition.",
+              "math": null
+            },
+            {
+              "text": "Use a common power of ten.",
+              "math": "(0.2+3)\\times10^4"
+            },
+            {
+              "text": "Add the coefficients.",
+              "math": "3.2\\times10^4"
+            }
+          ],
+          "answer": "3.2\\times10^4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "2000",
+            "right": "30000",
+            "operation": "+",
+            "result": "32000"
+          }
+        }
+      },
+      {
+        "id": "Q119",
+        "mode": "checkout",
+        "p": {
+          "title": "A multi-step standard-form expression",
+          "prompt": "Evaluate the numerator before dividing. Give the final answer in standard form.",
+          "formula": "\\frac{2.5\\times10^7+4.5\\times10^6}{5\\times10^2}",
+          "steps": [
+            {
+              "text": "Add using matching powers.",
+              "math": "2.5\\times10^7+0.45\\times10^7=2.95\\times10^7"
+            },
+            {
+              "text": "Divide the coefficient and subtract exponents.",
+              "math": "\\frac{2.95}{5}\\times10^{7-2}=0.59\\times10^5"
+            },
+            {
+              "text": "Normalise.",
+              "math": "5.9\\times10^4"
+            }
+          ],
+          "answer": "5.9\\times10^{4}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(25000000+4500000)/500",
+            "right": "59000"
+          }
+        }
+      },
+      {
+        "id": "Q120",
+        "mode": "checkout",
+        "p": {
+          "title": "How many times as large?",
+          "prompt": "How many times as large is A as B? Give the factor in standard form and as an ordinary number.",
+          "formula": "A=6.4\\times10^8,\\quad B=8\\times10^4",
+          "steps": [
+            {
+              "text": "Divide A by B.",
+              "math": "\\frac{6.4}{8}\\times10^{8-4}=0.8\\times10^4"
+            },
+            {
+              "text": "Normalise and convert.",
+              "math": "8\\times10^3=8000"
+            }
+          ],
+          "answer": "8\\times10^3=8000",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "640000000/80000",
+            "right": "8000"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Model it, then try it",
+    "goal": "Read the example, then show your own method.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "Joined matchstick squares",
+          "prompt": "Pattern n consists of n unit squares joined in one row, sharing sides. Find the matchsticks in pattern 30 and an nth-term rule.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The first square uses 4 sticks; each additional square shares one side.",
+              "math": "u_n=4+3(n-1)"
+            },
+            {
+              "text": "Simplify the rule and substitute.",
+              "math": "u_n=3n+1,\\quad u_{30}=91"
+            }
+          ],
+          "answer": "u_n=3n+1;\\ 91",
+          "note": "",
+          "visual": {
+            "kind": "sticks"
+          },
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 1",
+            "first": [
+              "4",
+              "7",
+              "10",
+              "13"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q121",
+        "mode": "guided",
+        "p": {
+          "title": "Work back from a pattern count",
+          "prompt": "The joined-square pattern uses 3n + 1 matchsticks. Can a pattern use exactly 100 sticks? Find its position if possible.",
+          "formula": "u_n=3n+1",
+          "steps": [
+            {
+              "text": "Equate the count to 100.",
+              "math": "3n+1=100"
+            },
+            {
+              "text": "Subtract 1, then divide by 3.",
+              "math": "n=99\\div3=33"
+            },
+            {
+              "text": "33 is a positive integer position.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{yes};\\ n=33",
+          "note": "",
+          "visual": {
+            "kind": "sticks"
+          },
+          "audit": {
+            "kind": "identity",
+            "left": "3*33+1",
+            "right": "100"
+          }
+        }
+      },
+      {
+        "id": "Q122",
+        "mode": "guided",
+        "p": {
+          "title": "Rows of seats",
+          "prompt": "A theatre has 12 seats in row 1, with 3 more seats in each successive row. Find the seats in row 20 and the row containing 60 seats.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Model the seats in a row, not the cumulative total.",
+              "math": "u_n=12+3(n-1)=3n+9"
+            },
+            {
+              "text": "Substitute row 20.",
+              "math": "u_{20}=69"
+            },
+            {
+              "text": "Solve for the row with 60 seats.",
+              "math": "3n+9=60\\quad\\Rightarrow\\quad n=17"
+            }
+          ],
+          "answer": "69;\\ \\mathrm{row}\\ 17",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 9",
+            "first": [
+              "12",
+              "15",
+              "18",
+              "21"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q123",
+        "mode": "guided",
+        "p": {
+          "title": "Deposits are not the balance",
+          "prompt": "A pupil deposits $5 in month 1, $8 in month 2, $11 in month 3, continuing arithmetically. Find the deposit in month 10. Is this the total balance after ten months?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The question asks for one deposit.",
+              "math": "d_n=5+3(n-1)=3n+2"
+            },
+            {
+              "text": "Substitute month 10.",
+              "math": "d_{10}=32"
+            },
+            {
+              "text": "The total balance would require adding all deposits; it is not $32.",
+              "math": null
+            }
+          ],
+          "answer": "\\$32;\\ \\mathrm{not\\ the\\ total\\ balance}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "3*n + 2",
+            "first": [
+              "5",
+              "8",
+              "11",
+              "14"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Practise and explain",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q124",
+        "mode": "independent",
+        "p": {
+          "title": "Doubling from time zero",
+          "prompt": "A model starts with 200 cells at hour 0 and doubles every hour. Find the model count at hour 5, in ordinary notation and standard form.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Five hours means five doublings from the initial count.",
+              "math": "N=200\\times2^5"
+            },
+            {
+              "text": "Evaluate, then convert.",
+              "math": "N=6400=6.4\\times10^3"
+            }
+          ],
+          "answer": "6400=6.4\\times10^3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "200*2**5",
+            "right": "6400"
+          }
+        }
+      },
+      {
+        "id": "Q125",
+        "mode": "independent",
+        "p": {
+          "title": "Recover a doubling time",
+          "prompt": "A model has 200 cells at hour 0 and doubles every hour. After how many whole hours will it first reach 25 600 cells?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide by the starting count.",
+              "math": "2^t=25600\\div200=128"
+            },
+            {
+              "text": "Recognise the power of 2.",
+              "math": "128=2^7\\quad\\Rightarrow\\quad t=7"
+            }
+          ],
+          "answer": "7\\ \\mathrm{hours}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "200*2**7",
+            "right": "25600"
+          }
+        }
+      },
+      {
+        "id": "Q126",
+        "mode": "independent",
+        "p": {
+          "title": "A repeated halving interval",
+          "prompt": "A model quantity starts at 80 g and halves every 6 hours. Find the quantity after 18 hours.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Count the number of halving intervals.",
+              "math": "18\\div6=3"
+            },
+            {
+              "text": "Apply the factor one half three times.",
+              "math": "80\\left(\\frac12\\right)^3=10"
+            }
+          ],
+          "answer": "10\\ \\mathrm{g}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "80*Rational(1,2)**3",
+            "right": "10"
+          }
+        }
+      },
+      {
+        "id": "Q127",
+        "mode": "independent",
+        "p": {
+          "title": "A power in compound growth",
+          "prompt": "An account starts with $1000 and earns 5% interest each year, compounded annually. No money is added or withdrawn. Find the balance after 3 years, to the nearest cent.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "A 5% increase uses multiplier 1.05.",
+              "math": null
+            },
+            {
+              "text": "Apply the multiplier once per year.",
+              "math": "A=1000(1.05)^3=1157.625"
+            },
+            {
+              "text": "Round money only at the end.",
+              "math": "A=\\$1157.63"
+            }
+          ],
+          "answer": "\\$1157.63",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "1000*Rational(105,100)**3",
+            "right": "9261/8"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Choose the next step",
+    "goal": "Identify the position, the base or the power of ten. Check the result.",
+    "items": [
+      {
+        "id": "Q128",
+        "mode": "independent",
+        "p": {
+          "title": "Travel time in a model",
+          "prompt": "A model journey uses the distance and speed below. Find the travel time in seconds, in standard form.",
+          "formula": "d=1.5\\times10^{11}\\ \\mathrm{m},\\quad v=3\\times10^8\\ \\mathrm{m/s}",
+          "steps": [
+            {
+              "text": "Time is distance divided by speed.",
+              "math": "t=\\frac{1.5\\times10^{11}}{3\\times10^8}"
+            },
+            {
+              "text": "Divide coefficients and subtract powers.",
+              "math": "t=0.5\\times10^3"
+            },
+            {
+              "text": "Normalise.",
+              "math": "t=5\\times10^2\\ \\mathrm{s}"
+            }
+          ],
+          "answer": "5\\times10^2\\ \\mathrm{s}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "150000000000/300000000",
+            "right": "500"
+          }
+        }
+      },
+      {
+        "id": "Q129",
+        "mode": "independent",
+        "p": {
+          "title": "Storage capacity",
+          "prompt": "A device has capacity C bytes and each file uses f bytes. Ignoring overhead, how many complete files fit?",
+          "formula": "C=2.4\\times10^9,\\quad f=4\\times10^6",
+          "steps": [
+            {
+              "text": "Divide capacity by file size.",
+              "math": "\\frac{2.4\\times10^9}{4\\times10^6}"
+            },
+            {
+              "text": "Simplify and convert to a count.",
+              "math": "0.6\\times10^3=600"
+            }
+          ],
+          "answer": "600\\ \\mathrm{files}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "2400000000/4000000",
+            "right": "600"
+          }
+        }
+      },
+      {
+        "id": "Q130",
+        "mode": "independent",
+        "p": {
+          "title": "A microscope image",
+          "prompt": "An object has length l and magnification factor M as given. Find the image length in metres and centimetres.",
+          "formula": "l=2.5\\times10^{-6}\\ \\mathrm{m},\\quad M=4\\times10^3",
+          "steps": [
+            {
+              "text": "Multiply actual length by magnification.",
+              "math": "(2.5\\times10^{-6})(4\\times10^3)=10\\times10^{-3}"
+            },
+            {
+              "text": "Normalise.",
+              "math": "1\\times10^{-2}\\ \\mathrm{m}"
+            },
+            {
+              "text": "Use 100 cm per metre.",
+              "math": "0.01\\times100=1\\ \\mathrm{cm}"
+            }
+          ],
+          "answer": "1\\times10^{-2}\\ \\mathrm{m};\\ 1\\ \\mathrm{cm}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Rational(25,10**7)*4000",
+            "right": "1/100"
+          }
+        }
+      },
+      {
+        "id": "Q131",
+        "mode": "independent",
+        "p": {
+          "title": "Count equal-mass particles",
+          "prompt": "A model has sample mass m grams and mass p grams per particle. Estimate the number of equal-mass particles in standard form.",
+          "formula": "m=7.2\\times10^{-3},\\quad p=4.8\\times10^{-23}",
+          "steps": [
+            {
+              "text": "Divide total mass by mass per particle.",
+              "math": "\\frac{7.2\\times10^{-3}}{4.8\\times10^{-23}}"
+            },
+            {
+              "text": "Subtract the negative denominator exponent.",
+              "math": "1.5\\times10^{-3-(-23)}=1.5\\times10^{20}"
+            }
+          ],
+          "answer": "1.5\\times10^{20}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "150000000000000000000",
+            "coefficient": "3/2",
+            "exponent": 20
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · MIXED APPLICATIONS",
+    "title": "Section checkout",
+    "goal": "Complete all three independently before checking.",
+    "items": [
+      {
+        "id": "Q132",
+        "mode": "checkout",
+        "p": {
+          "title": "A tiny cube",
+          "prompt": "A cube has the side length below. Find its volume in cubic metres, in standard form.",
+          "formula": "s=2\\times10^{-3}\\ \\mathrm{m}",
+          "steps": [
+            {
+              "text": "Cube the complete side length.",
+              "math": "V=(2\\times10^{-3})^3"
+            },
+            {
+              "text": "Cube the coefficient and multiply the exponent by 3.",
+              "math": "V=8\\times10^{-9}\\ \\mathrm{m^3}"
+            }
+          ],
+          "answer": "8\\times10^{-9}\\ \\mathrm{m^3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(Rational(2,1000))**3",
+            "right": "8/10**9"
+          }
+        }
+      },
+      {
+        "id": "Q133",
+        "mode": "checkout",
+        "p": {
+          "title": "Area from two standard-form lengths",
+          "prompt": "A rectangular region has the lengths below. Find its area in square metres, in standard form.",
+          "formula": "a=3\\times10^4\\ \\mathrm{m},\\quad b=2\\times10^3\\ \\mathrm{m}",
+          "steps": [
+            {
+              "text": "Multiply length by width.",
+              "math": "A=(3\\times10^4)(2\\times10^3)"
+            },
+            {
+              "text": "Multiply coefficients and add exponents.",
+              "math": "A=6\\times10^7\\ \\mathrm{m^2}"
+            }
+          ],
+          "answer": "6\\times10^7\\ \\mathrm{m^2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "30000*2000",
+            "right": "60000000"
+          }
+        }
+      },
+      {
+        "id": "Q134",
+        "mode": "checkout",
+        "p": {
+          "title": "A positive side from a volume",
+          "prompt": "A cube has volume 125 cubic cm. Use a fractional power to find its positive side length, then find its surface area.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Take the cube root of the volume.",
+              "math": "s=125^{\\frac13}=5\\ \\mathrm{cm}"
+            },
+            {
+              "text": "There are six square faces.",
+              "math": "S=6(5)^2=150\\ \\mathrm{cm^2}"
+            }
+          ],
+          "answer": "5\\ \\mathrm{cm};\\ 150\\ \\mathrm{cm^2}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(125)**Rational(1,3)",
+            "right": "5"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q135",
+        "mode": "review",
+        "p": {
+          "title": "Arithmetic membership",
+          "prompt": "Is 83 a term of this sequence? Find its position if so.",
+          "formula": "u_n=7n-1",
+          "steps": [
+            {
+              "text": "Set the rule equal to 83.",
+              "math": "7n-1=83"
+            },
+            {
+              "text": "Solve for n.",
+              "math": "n=84\\div7=12"
+            }
+          ],
+          "answer": "\\mathrm{yes};\\ n=12",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "7*12-1",
+            "right": "83"
+          }
+        }
+      },
+      {
+        "id": "Q136",
+        "mode": "review",
+        "p": {
+          "title": "Fractional powers in a quotient",
+          "prompt": "Simplify with positive exponents.",
+          "formula": "\\frac{x^{\\frac74}}{x^{\\frac12}}",
+          "steps": [
+            {
+              "text": "Subtract with a common denominator.",
+              "math": "\\frac74-\\frac12=\\frac54"
+            },
+            {
+              "text": "Keep the base.",
+              "math": "x^{\\frac54}"
+            }
+          ],
+          "answer": "x^{\\frac54}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "x**Rational(7,4)/x**Rational(1,2)",
+            "right": "x**Rational(5,4)"
+          }
+        }
+      },
+      {
+        "id": "Q137",
+        "mode": "review",
+        "p": {
+          "title": "A standard-form difference",
+          "prompt": "Calculate in standard form.",
+          "formula": "5.6\\times10^{-3}-8\\times10^{-4}",
+          "steps": [
+            {
+              "text": "Align powers.",
+              "math": "(5.6-0.8)\\times10^{-3}"
+            },
+            {
+              "text": "Subtract.",
+              "math": "4.8\\times10^{-3}"
+            }
+          ],
+          "answer": "4.8\\times10^{-3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "56/10000",
+            "right": "8/10000",
+            "operation": "-",
+            "result": "48/10000"
+          }
+        }
+      },
+      {
+        "id": "Q138",
+        "mode": "review",
+        "p": {
+          "title": "A later geometric term",
+          "prompt": "Find the seventh term.",
+          "formula": "u_n=5\\times2^{n-1}",
+          "steps": [
+            {
+              "text": "Substitute the position and evaluate the exponent.",
+              "math": "u_7=5\\times2^6"
+            },
+            {
+              "text": "Calculate.",
+              "math": "u_7=320"
+            }
+          ],
+          "answer": "320",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "5*2**6",
+            "right": "320"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose a method before calculating. Keep intermediate values exact.",
+    "items": [
+      {
+        "id": "Q139",
+        "mode": "review",
+        "p": {
+          "title": "Normalise a product",
+          "prompt": "Calculate and give standard form.",
+          "formula": "(7.5\\times10^4)(4\\times10^{-2})",
+          "steps": [
+            {
+              "text": "Multiply coefficients and add exponents.",
+              "math": "30\\times10^2"
+            },
+            {
+              "text": "Normalise.",
+              "math": "3\\times10^3"
+            }
+          ],
+          "answer": "3\\times10^3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "75000",
+            "right": "1/25",
+            "operation": "*",
+            "result": "3000"
+          }
+        }
+      },
+      {
+        "id": "Q140",
+        "mode": "review",
+        "p": {
+          "title": "A mixed index fraction",
+          "prompt": "Simplify with positive exponents.",
+          "formula": "\\frac{(3a^2)^2}{9a^7}",
+          "steps": [
+            {
+              "text": "Expand the numerator.",
+              "math": "\\frac{9a^4}{9a^7}"
+            },
+            {
+              "text": "Subtract exponents, then use a reciprocal.",
+              "math": "a^{-3}=\\frac1{a^3}"
+            }
+          ],
+          "answer": "\\frac1{a^3}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(3*a**2)**2/(9*a**7)",
+            "right": "1/a**3"
+          }
+        }
+      },
+      {
+        "id": "Q141",
+        "mode": "review",
+        "p": {
+          "title": "A shifted square sequence",
+          "prompt": "Find the nth-term rule. The sequence is quadratic.",
+          "formula": "4,7,12,19,28",
+          "steps": [
+            {
+              "text": "The second difference is 2, so the coefficient of n squared is 1.",
+              "math": null
+            },
+            {
+              "text": "Subtract the square-number sequence.",
+              "math": "3,3,3,3,3"
+            },
+            {
+              "text": "Combine.",
+              "math": "u_n=n^2+3"
+            }
+          ],
+          "answer": "u_n=n^2+3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "n**2 + 3",
+            "first": [
+              "4",
+              "7",
+              "12",
+              "19",
+              "28"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q142",
+        "mode": "review",
+        "p": {
+          "title": "A negative fractional power",
+          "prompt": "Evaluate exactly.",
+          "formula": "32^{-\\frac25}",
+          "steps": [
+            {
+              "text": "Take the fifth root, then square.",
+              "math": "(\\sqrt[5]{32})^2=2^2=4"
+            },
+            {
+              "text": "Take the reciprocal.",
+              "math": "32^{-\\frac25}=\\frac14"
+            }
+          ],
+          "answer": "\\frac14",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(32)**Rational(-2,5)",
+            "right": "1/4"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q143",
+        "mode": "review",
+        "p": {
+          "title": "An arithmetic rule",
+          "prompt": "Find an nth-term rule, then term 30.",
+          "formula": "8,13,18,23",
+          "steps": [
+            {
+              "text": "The difference is 5, and the offset from 5n is 3.",
+              "math": "u_n=5n+3"
+            },
+            {
+              "text": "Substitute.",
+              "math": "u_{30}=5(30)+3=153"
+            }
+          ],
+          "answer": "u_n=5n+3;\\ 153",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "5*n + 3",
+            "first": [
+              "8",
+              "13",
+              "18",
+              "23"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q144",
+        "mode": "review",
+        "p": {
+          "title": "Reject an invalid position",
+          "prompt": "Is 70 a term of u_n = 4n + 3? Justify.",
+          "formula": "u_n=4n+3",
+          "steps": [
+            {
+              "text": "Solve for the position.",
+              "math": "n=\\frac{70-3}{4}=\\frac{67}{4}"
+            },
+            {
+              "text": "This is not a positive integer position.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{no}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "member",
+            "expression": "4*n+3",
+            "target": 70,
+            "position": "67/4",
+            "member": false
+          }
+        }
+      },
+      {
+        "id": "Q145",
+        "mode": "review",
+        "p": {
+          "title": "A geometric rule",
+          "prompt": "Find the fifth term and the constant ratio.",
+          "formula": "u_n=4\\times3^{n-1}",
+          "steps": [
+            {
+              "text": "Read the multiplier, then substitute n = 5.",
+              "math": "r=3,\\quad u_5=4\\times3^4"
+            },
+            {
+              "text": "Evaluate.",
+              "math": "u_5=324"
+            }
+          ],
+          "answer": "324;\\ r=3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "4*3**4",
+            "right": "324"
+          }
+        }
+      },
+      {
+        "id": "Q146",
+        "mode": "review",
+        "p": {
+          "title": "A quadratic sequence",
+          "prompt": "Find an nth-term rule for this quadratic sequence.",
+          "formula": "5,11,21,35,53",
+          "steps": [
+            {
+              "text": "Second differences are 4, giving coefficient 2 for n squared.",
+              "math": null
+            },
+            {
+              "text": "Subtract 2n squared to obtain a linear sequence.",
+              "math": "3,3,3,3,3"
+            },
+            {
+              "text": "Combine.",
+              "math": "u_n=2n^2+3"
+            }
+          ],
+          "answer": "u_n=2n^2+3",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "sequence",
+            "expression": "2*n**2 + 3",
+            "first": [
+              "5",
+              "11",
+              "21",
+              "35",
+              "53"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q147",
+        "mode": "review",
+        "p": {
+          "title": "Index laws combined",
+          "prompt": "Simplify fully.",
+          "formula": "\\frac{(2x^3)^3}{4x^5}",
+          "steps": [
+            {
+              "text": "Evaluate the numerator power.",
+              "math": "\\frac{8x^9}{4x^5}"
+            },
+            {
+              "text": "Divide coefficients and subtract exponents.",
+              "math": "2x^4"
+            }
+          ],
+          "answer": "2x^4",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "(2*x**3)**3/(4*x**5)",
+            "right": "2*x**4"
+          }
+        }
+      },
+      {
+        "id": "Q148",
+        "mode": "review",
+        "p": {
+          "title": "Negative powers in a quotient",
+          "prompt": "Simplify with positive exponents.",
+          "formula": "\\frac{a^{-2}}{a^3}",
+          "steps": [
+            {
+              "text": "Subtract the denominator exponent.",
+              "math": "a^{-2-3}=a^{-5}"
+            },
+            {
+              "text": "Use a reciprocal.",
+              "math": "\\frac1{a^5}"
+            }
+          ],
+          "answer": "\\frac1{a^5}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "a**(-2)/a**3",
+            "right": "1/a**5"
+          }
+        }
+      },
+      {
+        "id": "Q149",
+        "mode": "review",
+        "p": {
+          "title": "A negative root power",
+          "prompt": "Evaluate as an exact fraction.",
+          "formula": "64^{-\\frac23}",
+          "steps": [
+            {
+              "text": "The cube root is 4, and its square is 16.",
+              "math": null
+            },
+            {
+              "text": "Use the reciprocal.",
+              "math": "64^{-\\frac23}=\\frac1{16}"
+            }
+          ],
+          "answer": "\\frac1{16}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "Integer(64)**Rational(-2,3)",
+            "right": "1/16"
+          }
+        }
+      },
+      {
+        "id": "Q150",
+        "mode": "review",
+        "p": {
+          "title": "Convert a small number",
+          "prompt": "Write in standard form.",
+          "formula": "0.000000915",
+          "steps": [
+            {
+              "text": "Normalise the coefficient and use the compensating negative power.",
+              "math": "9.15\\times10^{-7}"
+            }
+          ],
+          "answer": "9.15\\times10^{-7}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard",
+            "value": "183/200000000",
+            "coefficient": "183/20",
+            "exponent": -7
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give units and sensible context-based answers.",
+    "items": [
+      {
+        "id": "Q151",
+        "mode": "review",
+        "p": {
+          "title": "A standard-form quotient",
+          "prompt": "Calculate in standard form.",
+          "formula": "\\frac{6.3\\times10^9}{9\\times10^{-3}}",
+          "steps": [
+            {
+              "text": "Divide coefficients and subtract the negative exponent.",
+              "math": "0.7\\times10^{9-(-3)}"
+            },
+            {
+              "text": "Normalise.",
+              "math": "7\\times10^{11}"
+            }
+          ],
+          "answer": "7\\times10^{11}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "6300000000",
+            "right": "9/1000",
+            "operation": "/",
+            "result": "700000000000"
+          }
+        }
+      },
+      {
+        "id": "Q152",
+        "mode": "review",
+        "p": {
+          "title": "A standard-form sum",
+          "prompt": "Calculate in standard form.",
+          "formula": "4.8\\times10^5+3.5\\times10^4",
+          "steps": [
+            {
+              "text": "Use the same power.",
+              "math": "(4.8+0.35)\\times10^5"
+            },
+            {
+              "text": "Add coefficients.",
+              "math": "5.15\\times10^5"
+            }
+          ],
+          "answer": "5.15\\times10^5",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "480000",
+            "right": "35000",
+            "operation": "+",
+            "result": "515000"
+          }
+        }
+      },
+      {
+        "id": "Q153",
+        "mode": "review",
+        "p": {
+          "title": "A different joined-square count",
+          "prompt": "A row of n joined squares uses 3n + 1 sticks. Find the largest complete pattern possible with 80 sticks and the number left over.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Do not exceed the available count.",
+              "math": "3n+1\\leq80\\quad\\Rightarrow\\quad n\\leq\\frac{79}{3}"
+            },
+            {
+              "text": "The largest integer position is 26.",
+              "math": "u_{26}=79"
+            },
+            {
+              "text": "Subtract the used sticks.",
+              "math": "80-79=1"
+            }
+          ],
+          "answer": "n=26;\\ 1\\ \\mathrm{left}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "identity",
+            "left": "3*26+1",
+            "right": "79"
+          }
+        }
+      },
+      {
+        "id": "Q154",
+        "mode": "review",
+        "p": {
+          "title": "A length from scientific data",
+          "prompt": "Use distance d and time t below to find the constant speed in metres per second, in standard form.",
+          "formula": "d=9.6\\times10^6\\ \\mathrm{m},\\quad t=3.2\\times10^3\\ \\mathrm{s}",
+          "steps": [
+            {
+              "text": "Divide distance by time.",
+              "math": "v=\\frac{9.6\\times10^6}{3.2\\times10^3}"
+            },
+            {
+              "text": "Divide coefficients and subtract powers.",
+              "math": "v=3\\times10^3\\ \\mathrm{m/s}"
+            }
+          ],
+          "answer": "3\\times10^3\\ \\mathrm{m/s}",
+          "note": "",
+          "visual": null,
+          "audit": {
+            "kind": "standard_operation",
+            "left": "9600000",
+            "right": "3200",
+            "operation": "/",
+            "result": "3000"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "Check the rule, the law and the final form.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]
