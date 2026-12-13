@@ -23261,7 +23261,7 @@ function renderClassTasks() {
     ${pageHeader(
       "Pupil Module",
       "Create fixed online tasks or timed practice rooms for your school or tutor organisation.",
-      `<a class="button" href="#/worksheet-generator">Worksheet Builder</a>`
+      `<a class="button" href="#/angles-course">Angles course pilot</a><a class="button" href="#/worksheet-generator">Worksheet Builder</a>`
     )}
     <section class="class-task-workspace" data-class-task-workspace data-class-task-phase="${classTaskWorkspacePhase()}">
       ${classTaskPhaseTabsHtml()}
@@ -31216,6 +31216,8 @@ function updateRouteSeo(parts) {
       title: routeTitle("Pupil Module"),
       description: "Create controlled online Kaizen Maths pupil tasks for enabled school and tutor organisations, using join codes and alias-only pupil submissions."
     },
+    "angles-course": { title: routeTitle("Angles course pilot"), description: "Core angle facts, paper practice and teacher check-ins." },
+    "pupil-course": { title: routeTitle("Your Angles course"), description: "Open your teacher-assigned paper-first Angles course." },
     "pupil": {
       title: routeTitle("Pupil Task"),
       description: "Join a Kaizen Maths pupil task using a teacher-provided code and alias."
@@ -31284,7 +31286,7 @@ function renderRoute() {
   closeMobileNav();
   updateAdminNavVisibility();
   const parts = routeParts();
-  document.body.classList.toggle("pupil-shell-active", parts[0] === "pupil");
+  document.body.classList.toggle("pupil-shell-active", parts[0] === "pupil" || parts[0] === "pupil-course");
   document.body.classList.toggle("classroom-remote-active", parts[0] === "classroom-remote");
   setActiveNav();
   document.body.classList.toggle("classroom-active", parts[0] === "classroom");
@@ -31412,6 +31414,22 @@ function renderRoute() {
     renderClassTasks();
   } else if (parts[0] === "classroom-remote") {
     renderClassroomRemotePage(parts[1] || "");
+  } else if (parts[0] === "angles-course" || parts[0] === "pupil-course") {
+    const mode = parts[0] === "pupil-course" ? "pupil" : parts[1] === "preview" ? "preview" : "teacher";
+    if (mode === "teacher" && isAuthChecking()) {
+      app.innerHTML = checkingAccessCallout("Checking course access");
+      return;
+    }
+    if (mode === "teacher" && (!isSignedIn() || !hasPupilModuleAccess())) {
+      app.innerHTML = pageHeader("Angles course pilot", "Paper-first activities with teacher check-ins.", `<a class="button" href="#/angles-course/preview">Explore sample course</a><a class="button" href="#/class-tasks">Pupil Module access</a>`) + (!isSignedIn() ? signInCallout("Teacher sign-in required") : `<p class="panel">Class assignments require an enabled school or administrator account.</p>`);
+      bindAuthActions();
+      return;
+    }
+    app.innerHTML = '<div id="angles-course-root"></div>';
+    window.KaizenAnglesPilot.mount(document.getElementById("angles-course-root"), {
+      mode, code: parts[1] || "", token: currentAccessToken,
+      groups: () => classTaskApi("list-groups", { auth: true })
+    });
   } else if (parts[0] === "pupil") {
     renderPupilJoin(parts[1] || "");
   } else if (parts[0] === "tutor-workspace") {
@@ -31655,6 +31673,7 @@ function renderWorkbooks() {
             <a href="${asset(book.teacher)}" download aria-label="${book.title}: Worked Teacher Solutions PDF">Teacher PDF <span aria-hidden="true">↓</span></a>
             <a class="workbook-zip" href="${asset(book.zip)}" download>Both PDFs (ZIP) ↓</a>
           </nav>
+          ${book.id === "angles" ? `<p class="workbook-meta"><a href="#/angles-course/preview">Try the online course pilot</a> · <a href="#/angles-course">Assign to a class</a></p>` : ""}
           <details class="workbook-details"><summary>Topics &amp; tools</summary><p>${book.topics}</p><p class="workbook-tools">${book.tools.map(([name,href]) => `<a href="${href}">${name}</a>`).join(" · ")}</p></details>
         </div>
       </article>`).join("")}</div>
