@@ -1,0 +1,5606 @@
+[
+  {
+    "page": 1,
+    "section": "WELCOME",
+    "title": "Statistics & Probability",
+    "goal": "From data to informed decisions.",
+    "items": [],
+    "kind": "cover"
+  },
+  {
+    "page": 2,
+    "section": "YOUR ROUTE",
+    "title": "A manageable path",
+    "goal": "Summarise, represent, reason and interpret.",
+    "items": [],
+    "kind": "contents"
+  },
+  {
+    "page": 3,
+    "section": "HOW TO USE",
+    "title": "Try. Check. Choose.",
+    "goal": "Identify the population, the total or the condition before calculating.",
+    "items": [],
+    "kind": "how"
+  },
+  {
+    "page": 4,
+    "section": "STARTING CHECK",
+    "title": "What do you already know?",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q001",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Mean, median, mode and range",
+          "prompt": "Find the mean, median, mode and range of these data.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all values and divide by the number of values.",
+              "math": "\\mathrm{mean}=\\frac{35}{5}=7"
+            },
+            {
+              "text": "Order the values; choose the middle value and most frequent value.",
+              "math": "\\mathrm{median}=7,\\quad\\mathrm{mode}=9"
+            },
+            {
+              "text": "Subtract the smallest from the largest.",
+              "math": "\\mathrm{range}=9-4=5"
+            }
+          ],
+          "answer": "7,\\ 7,\\ 9,\\ 5",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              4,
+              6,
+              7,
+              9,
+              9
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              4,
+              6,
+              7,
+              9,
+              9
+            ],
+            "mean": "7",
+            "median": "7",
+            "range": 5
+          }
+        }
+      },
+      {
+        "id": "Q002",
+        "mode": "diagnostic",
+        "p": {
+          "title": "A mean from frequencies",
+          "prompt": "The table records books read by pupils. Find the number of pupils and the mean number of books read.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add frequencies, not the book labels.",
+              "math": "n=3+3+4+3+2=15"
+            },
+            {
+              "text": "Multiply each book count by its frequency, then add.",
+              "math": "\\sum xf=28"
+            },
+            {
+              "text": "Divide weighted total by total frequency.",
+              "math": "\\mathrm{mean}=\\frac{28}{15}=\\frac{28}{15}"
+            }
+          ],
+          "answer": "n=15;\\ \\mathrm{mean}=\\frac{28}{15}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Books read",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "freqs": [
+              3,
+              3,
+              4,
+              3,
+              2
+            ],
+            "total": 15,
+            "weighted": 28
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 5,
+    "section": "STARTING CHECK",
+    "title": "Choose the correct total",
+    "goal": "Try independently. Use your working to choose a starting section.",
+    "items": [
+      {
+        "id": "Q003",
+        "mode": "diagnostic",
+        "p": {
+          "title": "Use the complement",
+          "prompt": "One counter is chosen at random from the bag. Find the probability it is not red.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the total number of counters.",
+              "math": "n=6+3+2=11"
+            },
+            {
+              "text": "Either subtract the red chance from 1 or count the other colours.",
+              "math": "P=1-\\frac{6}{11}=\\frac{5}{11}"
+            }
+          ],
+          "answer": "\\frac{5}{11}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Colour",
+              "Counters"
+            ],
+            "rows": [
+              [
+                "Red",
+                6
+              ],
+              [
+                "Blue",
+                3
+              ],
+              [
+                "Green",
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              5
+            ],
+            "totals": [
+              11
+            ],
+            "expected": [
+              "5/11"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q004",
+        "mode": "diagnostic",
+        "p": {
+          "title": "With replacement",
+          "prompt": "A bag has 4 red and 2 blue counters. Draw twice at random, replacing and mixing after draw 1. Find the chance of two reds.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Replacement restores the original colour probabilities.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=6"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{2}{3}\\times\\frac{2}{3}=\\frac{4}{9}"
+            }
+          ],
+          "answer": "\\frac{4}{9}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "2/3",
+              "1/3"
+            ],
+            "second": [
+              [
+                "2/3",
+                "1/3"
+              ],
+              [
+                "2/3",
+                "1/3"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 4,
+            "blue": 2,
+            "replacement": true,
+            "indices": [
+              0
+            ],
+            "expected": "4/9"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 6,
+    "section": "01 · SUMMARISING DATA",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E01",
+        "mode": "worked",
+        "p": {
+          "title": "Mean, median, mode and range",
+          "prompt": "Find the mean, median, mode and range of these data.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all values and divide by the number of values.",
+              "math": "\\mathrm{mean}=\\frac{30}{5}=6"
+            },
+            {
+              "text": "Order the values; choose the middle value and most frequent value.",
+              "math": "\\mathrm{median}=6,\\quad\\mathrm{mode}=8"
+            },
+            {
+              "text": "Subtract the smallest from the largest.",
+              "math": "\\mathrm{range}=8-3=5"
+            }
+          ],
+          "answer": "6,\\ 6,\\ 8,\\ 5",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              3,
+              5,
+              6,
+              8,
+              8
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              3,
+              5,
+              6,
+              8,
+              8
+            ],
+            "mean": "6",
+            "median": "6",
+            "range": 5
+          }
+        }
+      },
+      {
+        "id": "Q005",
+        "mode": "guided",
+        "p": {
+          "title": "Order before finding a median",
+          "prompt": "Find the median and range. Explain why using the middle two values in the displayed order would be incorrect.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Put the data in ascending order.",
+              "math": "3,\\ 4,\\ 7,\\ 9,\\ 11,\\ 12"
+            },
+            {
+              "text": "Average the middle two ordered values.",
+              "math": "\\mathrm{median}=\\frac{7+9}{2}=8"
+            },
+            {
+              "text": "Find the range.",
+              "math": "12-3=9"
+            }
+          ],
+          "answer": "8;\\ \\mathrm{range}=9",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              12,
+              4,
+              9,
+              7,
+              3,
+              11
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              12,
+              4,
+              9,
+              7,
+              3,
+              11
+            ],
+            "mean": "23/3",
+            "median": "8",
+            "range": 9
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 7,
+    "section": "01 · SUMMARISING DATA",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q006",
+        "mode": "independent",
+        "p": {
+          "title": "More than one mode",
+          "prompt": "Find the median and all modes. A pupil says there must be exactly one mode. Explain the error.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the middle two values.",
+              "math": "\\mathrm{median}=\\frac{4+6}{2}=5"
+            },
+            {
+              "text": "Two values tie for greatest frequency.",
+              "math": "\\mathrm{modes}=4,\\ 6"
+            }
+          ],
+          "answer": "\\mathrm{median}=5;\\ \\mathrm{modes}=4,6",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              2,
+              4,
+              4,
+              6,
+              6,
+              8
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              2,
+              4,
+              4,
+              6,
+              6,
+              8
+            ],
+            "mean": "5",
+            "median": "5",
+            "range": 6
+          }
+        }
+      },
+      {
+        "id": "Q007",
+        "mode": "independent",
+        "p": {
+          "title": "An outlier changes the mean",
+          "prompt": "Find the mean and median. Which better describes a typical value in this set? Explain using the unusually large value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Calculate both averages.",
+              "math": "\\mathrm{mean}=10,\\quad\\mathrm{median}=7"
+            },
+            {
+              "text": "The unusually large value pulls the mean upwards.",
+              "math": null
+            },
+            {
+              "text": "The median is less affected and is more representative of the cluster.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{mean}=10;\\ \\mathrm{median}=7",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              5,
+              6,
+              7,
+              8,
+              24
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              5,
+              6,
+              7,
+              8,
+              24
+            ],
+            "mean": "10",
+            "median": "7",
+            "range": 19
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 8,
+    "section": "01 · SUMMARISING DATA",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q008",
+        "mode": "independent",
+        "p": {
+          "title": "Recover a missing value",
+          "prompt": "These four values and one missing value have mean 8. Find the missing value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Mean times count gives the total needed.",
+              "math": "8\\times5=40"
+            },
+            {
+              "text": "Subtract the four known values.",
+              "math": "40-28=12"
+            }
+          ],
+          "answer": "12",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              4,
+              6,
+              8,
+              10
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "missing_mean",
+            "known": [
+              4,
+              6,
+              8,
+              10
+            ],
+            "target": 8,
+            "count": 5,
+            "missing": 12
+          }
+        }
+      },
+      {
+        "id": "Q009",
+        "mode": "independent",
+        "p": {
+          "title": "Add a new observation",
+          "prompt": "One further value, 12, is added to the data. Find the new mean. Do not average the old mean and the new value.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the old total, then add the new observation.",
+              "math": "30+12=42"
+            },
+            {
+              "text": "Divide by the new count.",
+              "math": "\\mathrm{mean}=\\frac{42}{6}=7"
+            }
+          ],
+          "answer": "7",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              2,
+              5,
+              6,
+              7,
+              10
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              2,
+              5,
+              6,
+              7,
+              10,
+              12
+            ],
+            "mean": "7"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 9,
+    "section": "01 · SUMMARISING DATA",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q010",
+        "mode": "checkout",
+        "p": {
+          "title": "Shift every value",
+          "prompt": "Every observation increases by 3. Find the new mean and new range without listing all the new observations. Explain.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The total increases by 3 times the count, so the mean rises by 3.",
+              "math": "8+3=11"
+            },
+            {
+              "text": "The largest and smallest increase equally, leaving the range unchanged.",
+              "math": "\\mathrm{range}=4"
+            }
+          ],
+          "answer": "\\mathrm{mean}=11;\\ \\mathrm{range}=4",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "mean": "11",
+            "range": 4
+          }
+        }
+      },
+      {
+        "id": "Q011",
+        "mode": "checkout",
+        "p": {
+          "title": "Mean is not necessarily a data value",
+          "prompt": "Find the mean. Must the mean be one of the observations? Use this set to justify your answer.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide the total by the count.",
+              "math": "\\mathrm{mean}=\\frac{56}{5}=\\frac{56}{5}"
+            },
+            {
+              "text": "This mean is not in the original list. An average need not be an observed value.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{56}{5};\\ \\mathrm{no}",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              8,
+              10,
+              11,
+              11,
+              16
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              8,
+              10,
+              11,
+              11,
+              16
+            ],
+            "mean": "56/5",
+            "median": "11",
+            "range": 8
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 6
+  },
+  {
+    "page": 10,
+    "section": "02 · FREQUENCY TABLES",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E02",
+        "mode": "worked",
+        "p": {
+          "title": "A mean from frequencies",
+          "prompt": "The table records books read by pupils. Find the number of pupils and the mean number of books read.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add frequencies, not the book labels.",
+              "math": "n=2+3+4+3+2=14"
+            },
+            {
+              "text": "Multiply each book count by its frequency, then add.",
+              "math": "\\sum xf=28"
+            },
+            {
+              "text": "Divide weighted total by total frequency.",
+              "math": "\\mathrm{mean}=\\frac{28}{14}=2"
+            }
+          ],
+          "answer": "n=14;\\ \\mathrm{mean}=2",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Books read",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "freqs": [
+              2,
+              3,
+              4,
+              3,
+              2
+            ],
+            "total": 14,
+            "weighted": 28
+          }
+        }
+      },
+      {
+        "id": "Q012",
+        "mode": "guided",
+        "p": {
+          "title": "Median and mode in a frequency table",
+          "prompt": "Find the median and modal number of books. Show how cumulative counts locate the median.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the frequencies to locate the middle position or positions.",
+              "math": "n=14"
+            },
+            {
+              "text": "Locate the middle values in the ordered data.",
+              "math": "\\mathrm{median}=2"
+            },
+            {
+              "text": "The largest frequency is 4 for the value 2.",
+              "math": "\\mathrm{mode}=2"
+            }
+          ],
+          "answer": "\\mathrm{median}=2;\\ \\mathrm{mode}=2",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Books read",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "freqs": [
+              2,
+              3,
+              4,
+              3,
+              2
+            ],
+            "total": 14,
+            "weighted": 28
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 11,
+    "section": "02 · FREQUENCY TABLES",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q013",
+        "mode": "independent",
+        "p": {
+          "title": "Frequency becomes probability",
+          "prompt": "Choose one pupil at random from the table. Find the probability they read at least two books.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Include 2, 3 and 4 books.",
+              "math": "4+3+2=9"
+            },
+            {
+              "text": "Divide by the total number of pupils.",
+              "math": "P=\\frac{9}{14}=\\frac{9}{14}"
+            }
+          ],
+          "answer": "\\frac{9}{14}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Books read",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "freqs": [
+              2,
+              3,
+              4,
+              3,
+              2
+            ],
+            "total": 14,
+            "weighted": 28
+          }
+        }
+      },
+      {
+        "id": "Q014",
+        "mode": "independent",
+        "p": {
+          "title": "Combine groups of different sizes",
+          "prompt": "Group A has 12 pupils and mean score 4. Group B has 18 pupils and mean score 7. Find the combined mean.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Recover each group total.",
+              "math": "T_A=12\\times4=48,\\quad T_B=18\\times7=126"
+            },
+            {
+              "text": "Add totals and divide by the combined count.",
+              "math": "\\mathrm{mean}=\\frac{48+126}{12+18}=\\frac{29}{5}"
+            }
+          ],
+          "answer": "\\frac{29}{5}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Group",
+              "Count",
+              "Mean"
+            ],
+            "rows": [
+              [
+                "A",
+                12,
+                4
+              ],
+              [
+                "B",
+                18,
+                7
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "combined_mean",
+            "counts": [
+              12,
+              18
+            ],
+            "means": [
+              4,
+              7
+            ],
+            "mean": "29/5"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 12,
+    "section": "02 · FREQUENCY TABLES",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q015",
+        "mode": "independent",
+        "p": {
+          "title": "Estimate a grouped mean",
+          "prompt": "Estimate the mean time. Explain why the original exact mean cannot be recovered from these grouped data.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use each class midpoint.",
+              "math": "5,\\ 15,\\ 25,\\ 35"
+            },
+            {
+              "text": "Find midpoint times frequency totals.",
+              "math": "\\sum mf=430,\\quad\\sum f=20"
+            },
+            {
+              "text": "Divide. The estimate assumes each class is represented by its midpoint.",
+              "math": "\\mathrm{estimate}=\\frac{430}{20}=\\frac{43}{2}"
+            }
+          ],
+          "answer": "\\frac{43}{2}\\ \\mathrm{min}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Time t (min)",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                "0 < t ≤ 10",
+                3
+              ],
+              [
+                "10 < t ≤ 20",
+                5
+              ],
+              [
+                "20 < t ≤ 30",
+                8
+              ],
+              [
+                "30 < t ≤ 40",
+                4
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              5,
+              15,
+              25,
+              35
+            ],
+            "freqs": [
+              3,
+              5,
+              8,
+              4
+            ],
+            "total": 20,
+            "weighted": 430
+          }
+        }
+      },
+      {
+        "id": "Q016",
+        "mode": "independent",
+        "p": {
+          "title": "Modal class and median class",
+          "prompt": "State the modal class and the class containing the median. Do not claim an exact median from grouped data.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The largest frequency is 8 in the third class.",
+              "math": null
+            },
+            {
+              "text": "Cumulative frequencies are shown below.",
+              "math": "3,\\ 8,\\ 16,\\ 20"
+            },
+            {
+              "text": "The middle observation positions lie in the third class.",
+              "math": null
+            }
+          ],
+          "answer": "20<t\\leq30\\ \\mathrm{for\\ both}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Time t (min)",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                "0 < t ≤ 10",
+                3
+              ],
+              [
+                "10 < t ≤ 20",
+                5
+              ],
+              [
+                "20 < t ≤ 30",
+                8
+              ],
+              [
+                "30 < t ≤ 40",
+                4
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              5,
+              15,
+              25,
+              35
+            ],
+            "freqs": [
+              3,
+              5,
+              8,
+              4
+            ],
+            "total": 20,
+            "weighted": 430
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 13,
+    "section": "02 · FREQUENCY TABLES",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q017",
+        "mode": "checkout",
+        "p": {
+          "title": "A missing frequency",
+          "prompt": "The frequency for 20 < t ≤ 30 is missing. There were 20 observations altogether. Find it, then find the fraction of observations longer than 20 minutes.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Subtract the known frequencies from the total.",
+              "math": "20-(3+5+4)=8"
+            },
+            {
+              "text": "Include the third and fourth classes.",
+              "math": "P=\\frac{8+4}{20}=\\frac{3}{5}"
+            }
+          ],
+          "answer": "8;\\ \\frac{3}{5}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Time t (min)",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                "0 < t ≤ 10",
+                3
+              ],
+              [
+                "10 < t ≤ 20",
+                5
+              ],
+              [
+                "20 < t ≤ 30",
+                "?"
+              ],
+              [
+                "30 < t ≤ 40",
+                4
+              ]
+            ],
+            "solution_rows": [
+              [
+                "0 < t ≤ 10",
+                3
+              ],
+              [
+                "10 < t ≤ 20",
+                5
+              ],
+              [
+                "20 < t ≤ 30",
+                8
+              ],
+              [
+                "30 < t ≤ 40",
+                4
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              5,
+              15,
+              25,
+              35
+            ],
+            "freqs": [
+              3,
+              5,
+              8,
+              4
+            ],
+            "total": 20,
+            "weighted": 430
+          }
+        }
+      },
+      {
+        "id": "Q018",
+        "mode": "checkout",
+        "p": {
+          "title": "Spot an unweighted mean",
+          "prompt": "A pupil adds the five book labels and divides by 5 to estimate the mean for this table. Explain why this method fails and calculate the correct mean.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The rows represent different numbers of pupils.",
+              "math": null
+            },
+            {
+              "text": "Use the frequency-weighted total and pupil count.",
+              "math": "\\mathrm{mean}=\\frac{28}{14}=2"
+            }
+          ],
+          "answer": "2",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Books read",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "freqs": [
+              2,
+              3,
+              4,
+              3,
+              2
+            ],
+            "total": 14,
+            "weighted": 28
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 10
+  },
+  {
+    "page": 14,
+    "section": "03 · STATISTICAL CHARTS",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E03",
+        "mode": "worked",
+        "p": {
+          "title": "Read a bar chart",
+          "prompt": "The chart shows travel to school. Find the total number of pupils and the fraction travelling by bus or cycle.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add all four category counts.",
+              "math": "n=20"
+            },
+            {
+              "text": "Bus and cycle are separate categories.",
+              "math": "P=\\frac{6+2}{20}=\\frac{2}{5}"
+            }
+          ],
+          "answer": "20;\\ \\frac{2}{5}",
+          "note": "",
+          "visual": {
+            "kind": "bar",
+            "labels": [
+              "Walk",
+              "Bus",
+              "Car",
+              "Cycle"
+            ],
+            "values": [
+              8,
+              6,
+              4,
+              2
+            ],
+            "ylabel": "Pupils",
+            "ymax": 14,
+            "step": 2,
+            "draw": true
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              8,
+              6,
+              4,
+              2
+            ],
+            "total": 20
+          }
+        }
+      },
+      {
+        "id": "Q019",
+        "mode": "guided",
+        "p": {
+          "title": "Draw a bar chart",
+          "prompt": "Use the frequency table to draw a bar chart on the labelled axes. Keep the bars equally wide and separate. Label each category.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the frequency scale on the vertical axis.",
+              "math": null
+            },
+            {
+              "text": "Draw the four separate bars to these heights.",
+              "math": "8,\\ 6,\\ 4,\\ 2"
+            },
+            {
+              "text": "Keep a zero baseline and label the categories.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{heights}:\\ 8,\\ 6,\\ 4,\\ 2",
+          "note": "",
+          "visual": {
+            "kind": "bar",
+            "labels": [
+              "Walk",
+              "Bus",
+              "Car",
+              "Cycle"
+            ],
+            "values": [
+              8,
+              6,
+              4,
+              2
+            ],
+            "ylabel": "Pupils",
+            "ymax": 14,
+            "step": 2,
+            "draw": false,
+            "source": {
+              "kind": "table",
+              "headers": [
+                "Travel",
+                "Pupils"
+              ],
+              "rows": [
+                [
+                  "Walk",
+                  8
+                ],
+                [
+                  "Bus",
+                  6
+                ],
+                [
+                  "Car",
+                  4
+                ],
+                [
+                  "Cycle",
+                  2
+                ]
+              ]
+            }
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              8,
+              6,
+              4,
+              2
+            ],
+            "total": 20
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 15,
+    "section": "03 · STATISTICAL CHARTS",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q020",
+        "mode": "independent",
+        "p": {
+          "title": "Plan a pie chart",
+          "prompt": "The table shows club choices. Calculate the three sector angles and use them to draw a pie chart. Check that the angles sum to 360 degrees.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Divide each frequency by the total.",
+              "math": "n=24"
+            },
+            {
+              "text": "Multiply each fraction by 360.",
+              "math": "180,\\ 120,\\ 60"
+            },
+            {
+              "text": "Check the full turn.",
+              "math": "\\mathrm{total}=360^\\circ"
+            }
+          ],
+          "answer": "180,\\ 120,\\ 60\\ \\mathrm{degrees}",
+          "note": "",
+          "visual": {
+            "kind": "pie",
+            "labels": [
+              "Art",
+              "Music",
+              "Sport"
+            ],
+            "counts": [
+              12,
+              8,
+              4
+            ],
+            "draw": false,
+            "source": {
+              "kind": "table",
+              "headers": [
+                "Club",
+                "Pupils"
+              ],
+              "rows": [
+                [
+                  "Art",
+                  12
+                ],
+                [
+                  "Music",
+                  8
+                ],
+                [
+                  "Sport",
+                  4
+                ]
+              ]
+            }
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              12,
+              8,
+              4
+            ],
+            "total": 24
+          }
+        }
+      },
+      {
+        "id": "Q021",
+        "mode": "independent",
+        "p": {
+          "title": "Read a pie-chart sector",
+          "prompt": "The pie chart represents 60 pupils. How many chose Music? Explain why a sector angle is not itself the number of pupils.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The Music sector is 120 degrees, or one third of a full turn.",
+              "math": "\\frac{120}{360}=\\frac13"
+            },
+            {
+              "text": "Multiply that fraction by the pupil total.",
+              "math": "\\frac13\\times60=20"
+            }
+          ],
+          "answer": "20\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": {
+            "kind": "pie",
+            "labels": [
+              "Art",
+              "Music",
+              "Sport"
+            ],
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "draw": true,
+            "angle_labels": true
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "total": 6
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 16,
+    "section": "03 · STATISTICAL CHARTS",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q022",
+        "mode": "independent",
+        "p": {
+          "title": "Read a time-series chart",
+          "prompt": "The line chart shows daily orders from Monday to Friday. Find the largest day-to-day increase and the total orders for the week.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Compare consecutive differences.",
+              "math": "6,\\ -3,\\ 6,\\ 3"
+            },
+            {
+              "text": "The largest increase is 6, on Tue and Thu.",
+              "math": null
+            },
+            {
+              "text": "Add all five daily totals.",
+              "math": "\\mathrm{total}=90"
+            }
+          ],
+          "answer": "6;\\ 90\\ \\mathrm{orders}",
+          "note": "",
+          "visual": {
+            "kind": "series",
+            "labels": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "values": [
+              12,
+              18,
+              15,
+              21,
+              24
+            ],
+            "ymax": 30,
+            "step": 5,
+            "ylabel": "Orders"
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              12,
+              18,
+              15,
+              21,
+              24
+            ],
+            "total": 90
+          }
+        }
+      },
+      {
+        "id": "Q023",
+        "mode": "independent",
+        "p": {
+          "title": "A misleading baseline",
+          "prompt": "These bars use a vertical axis that starts at 40. A pupil says Group B has twice as many members as Group A. Explain why this is misleading and give the actual difference.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the values rather than comparing the visible bar heights.",
+              "math": "A=48,\\quad B=56"
+            },
+            {
+              "text": "The truncated baseline exaggerates the visual difference.",
+              "math": "B-A=56-48=8"
+            },
+            {
+              "text": "A zero baseline is appropriate when comparing bar lengths.",
+              "math": null
+            }
+          ],
+          "answer": "8\\ \\mathrm{members};\\ \\mathrm{not\\ double}",
+          "note": "",
+          "visual": {
+            "kind": "bar",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "values": [
+              48,
+              56
+            ],
+            "ymin": 40,
+            "ymax": 60,
+            "step": 5,
+            "ylabel": "Members"
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              48,
+              56
+            ],
+            "total": 104
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 17,
+    "section": "03 · STATISTICAL CHARTS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q024",
+        "mode": "checkout",
+        "p": {
+          "title": "Unequal-width histogram classes",
+          "prompt": "The histogram shows journey times. Find the frequencies in the three classes and the total. Use area, not bar height, to compare frequencies.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Frequency equals class width times density.",
+              "math": "f=w\\times d"
+            },
+            {
+              "text": "Calculate each area.",
+              "math": "10(0.6)=6,\\quad20(0.6)=12,\\quad10(1)=10"
+            },
+            {
+              "text": "Add the frequencies.",
+              "math": "n=6+12+10=28"
+            }
+          ],
+          "answer": "6,12,10;\\ n=28",
+          "note": "",
+          "visual": {
+            "kind": "histogram",
+            "bounds": [
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                30,
+                40
+              ]
+            ],
+            "freqs": [
+              6,
+              12,
+              10
+            ],
+            "ymax": 1.2,
+            "step": 0.2
+          },
+          "audit": {
+            "kind": "histogram",
+            "bounds": [
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                30,
+                40
+              ]
+            ],
+            "freqs": [
+              6,
+              12,
+              10
+            ],
+            "densities": [
+              "3/5",
+              "3/5",
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q025",
+        "mode": "checkout",
+        "p": {
+          "title": "Compare proportions, not just counts",
+          "prompt": "School A has 30 cyclists out of 120 pupils. School B has 24 cyclists out of 80 pupils. Which school has the larger cycling proportion?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Convert both counts to proportions.",
+              "math": "A=\\frac{30}{120}=25\\%,\\quad B=\\frac{24}{80}=30\\%"
+            },
+            {
+              "text": "A larger raw count need not mean a larger proportion.",
+              "math": null
+            },
+            {
+              "text": "School B has the greater cycling proportion.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{B}:30\\%\\ \\mathrm{vs}\\ 25\\%",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "School",
+              "Cyclists",
+              "Total"
+            ],
+            "rows": [
+              [
+                "A",
+                30,
+                120
+              ],
+              [
+                "B",
+                24,
+                80
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              30,
+              24
+            ],
+            "totals": [
+              120,
+              80
+            ],
+            "expected": [
+              "1/4",
+              "3/10"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 14
+  },
+  {
+    "page": 18,
+    "section": "04 · QUARTILES & CUMULATIVE FREQUENCY",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E04",
+        "mode": "worked",
+        "p": {
+          "title": "Read a box plot",
+          "prompt": "Read the median, range and interquartile range from the box plot.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The centre line is the median.",
+              "math": "\\mathrm{median}=10"
+            },
+            {
+              "text": "Subtract the minimum from the maximum.",
+              "math": "\\mathrm{range}=18"
+            },
+            {
+              "text": "Subtract Q1 from Q3.",
+              "math": "\\mathrm{IQR}=14-6=8"
+            }
+          ],
+          "answer": "10;\\ 18;\\ 8",
+          "note": "",
+          "visual": {
+            "kind": "box",
+            "summaries": [
+              [
+                2,
+                6,
+                10,
+                14,
+                20
+              ]
+            ],
+            "labels": [
+              "Group A"
+            ],
+            "limit": [
+              0,
+              24
+            ]
+          },
+          "audit": {
+            "kind": "five_number",
+            "summary": [
+              2,
+              6,
+              10,
+              14,
+              20
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q026",
+        "mode": "guided",
+        "p": {
+          "title": "Construct a box plot",
+          "prompt": "A set has minimum 2, lower quartile 6, median 10, upper quartile 14 and maximum 20. Draw its box plot on the axis.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Mark the five summary positions.",
+              "math": "2,\\ 6,\\ 10,\\ 14,\\ 20"
+            },
+            {
+              "text": "Draw the box from Q1 to Q3, with a line at the median.",
+              "math": null
+            },
+            {
+              "text": "Whiskers extend to the stated minimum and maximum.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{five\\ positions}:\\ 2,\\ 6,\\ 10,\\ 14,\\ 20",
+          "note": "",
+          "visual": {
+            "kind": "box",
+            "summaries": [
+              [
+                2,
+                6,
+                10,
+                14,
+                20
+              ]
+            ],
+            "labels": [
+              "Data"
+            ],
+            "limit": [
+              0,
+              24
+            ],
+            "draw": false
+          },
+          "audit": {
+            "kind": "five_number",
+            "summary": [
+              2,
+              6,
+              10,
+              14,
+              20
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 19,
+    "section": "04 · QUARTILES & CUMULATIVE FREQUENCY",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q027",
+        "mode": "independent",
+        "p": {
+          "title": "Compare centre and spread",
+          "prompt": "Compare the median and consistency of the two groups. Use interquartile range as your measure of spread; do not compare only the ranges.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read both medians.",
+              "math": "A=10,\\quad B=12"
+            },
+            {
+              "text": "Calculate both interquartile ranges.",
+              "math": "\\mathrm{IQR}_A=8,\\quad\\mathrm{IQR}_B=5"
+            },
+            {
+              "text": "B has the higher median and the smaller middle-half spread.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{B:\\ higher\\ median,\\ smaller\\ IQR}",
+          "note": "",
+          "visual": {
+            "kind": "box",
+            "summaries": [
+              [
+                2,
+                6,
+                10,
+                14,
+                20
+              ],
+              [
+                1,
+                8,
+                12,
+                13,
+                21
+              ]
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "limit": [
+              0,
+              24
+            ]
+          },
+          "audit": {
+            "kind": "five_number",
+            "summary": [
+              1,
+              8,
+              12,
+              13,
+              21
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q028",
+        "mode": "independent",
+        "p": {
+          "title": "Quartiles from ordered observations",
+          "prompt": "Find Q1, median, Q3 and IQR. For this workbook, exclude the overall median when dividing an odd-sized set into two halves.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The fifth observation is the median.",
+              "math": "\\mathrm{median}=7"
+            },
+            {
+              "text": "Find the median of each four-value half.",
+              "math": "Q_1=\\frac{7}{2},\\quad Q_3=12"
+            },
+            {
+              "text": "Subtract quartiles.",
+              "math": "\\mathrm{IQR}=\\frac{17}{2}"
+            }
+          ],
+          "answer": "\\frac{7}{2},\\ 7,\\ 12;\\ \\mathrm{IQR}=\\frac{17}{2}",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              9,
+              11,
+              13,
+              16
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "quartiles",
+            "data": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              9,
+              11,
+              13,
+              16
+            ],
+            "expected": [
+              "7/2",
+              "7",
+              "12"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 20,
+    "section": "04 · QUARTILES & CUMULATIVE FREQUENCY",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q029",
+        "mode": "independent",
+        "p": {
+          "title": "Estimate a median from cumulative frequency",
+          "prompt": "The cumulative-frequency graph represents 40 journey times. Estimate the median time and the number of journeys taking at most 30 minutes.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The median is read at half the final cumulative frequency.",
+              "math": "40\\div2=20"
+            },
+            {
+              "text": "At cumulative frequency 20, read the time.",
+              "math": "\\mathrm{median}=20\\ \\mathrm{min}"
+            },
+            {
+              "text": "At 30 minutes, read the cumulative total.",
+              "math": "n=32"
+            }
+          ],
+          "answer": "20\\ \\mathrm{min};\\ 32",
+          "note": "",
+          "visual": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "xmax": 40,
+            "ymax": 40,
+            "xstep": 10,
+            "ystep": 10,
+            "read_y": [
+              20
+            ]
+          },
+          "audit": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "total": 40
+          }
+        }
+      },
+      {
+        "id": "Q030",
+        "mode": "independent",
+        "p": {
+          "title": "Estimate an interquartile range",
+          "prompt": "Estimate Q1, Q3 and IQR from the cumulative-frequency graph. Use straight-line interpolation between plotted points and round the final estimates to 1 decimal place.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read at cumulative frequencies 10 and 30.",
+              "math": "Q_1=10+\\frac{2}{12}(10)\\approx11.7"
+            },
+            {
+              "text": "Interpolate for the upper quartile.",
+              "math": "Q_3=20+\\frac{10}{12}(10)\\approx28.3"
+            },
+            {
+              "text": "Subtract unrounded values, then round.",
+              "math": "\\mathrm{IQR}=\\frac{85}{3}-\\frac{35}{3}\\approx16.7"
+            }
+          ],
+          "answer": "11.7,\\ 28.3;\\ 16.7\\ \\mathrm{min}",
+          "note": "",
+          "visual": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "xmax": 40,
+            "ymax": 40,
+            "xstep": 10,
+            "ystep": 10,
+            "read_y": [
+              10,
+              30
+            ]
+          },
+          "audit": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "total": 40
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 21,
+    "section": "04 · QUARTILES & CUMULATIVE FREQUENCY",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q031",
+        "mode": "checkout",
+        "p": {
+          "title": "An interval is a difference of totals",
+          "prompt": "How many journey times satisfy 10 < t ≤ 30 minutes? Explain why reading only the cumulative value at 30 minutes would overcount.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the cumulative counts at both endpoints.",
+              "math": "F(30)=32,\\quad F(10)=8"
+            },
+            {
+              "text": "Subtract the lower cumulative count.",
+              "math": "32-8=24"
+            }
+          ],
+          "answer": "24",
+          "note": "",
+          "visual": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "xmax": 40,
+            "ymax": 40,
+            "xstep": 10,
+            "ystep": 10
+          },
+          "audit": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "total": 40
+          }
+        }
+      },
+      {
+        "id": "Q032",
+        "mode": "checkout",
+        "p": {
+          "title": "The 80th percentile",
+          "prompt": "Estimate the time at the 80th percentile from the cumulative-frequency graph. Explain what the percentile means in this context.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Locate 80% of the total count.",
+              "math": "0.80\\times40=32"
+            },
+            {
+              "text": "Read the time at cumulative frequency 32.",
+              "math": "t=30\\ \\mathrm{min}"
+            },
+            {
+              "text": "About 80% of the observed times are at most 30 minutes.",
+              "math": null
+            }
+          ],
+          "answer": "30\\ \\mathrm{min}",
+          "note": "",
+          "visual": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "xmax": 40,
+            "ymax": 40,
+            "xstep": 10,
+            "ystep": 10,
+            "read_y": [
+              32
+            ]
+          },
+          "audit": {
+            "kind": "cf",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                40,
+                40
+              ]
+            ],
+            "total": 40
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 18
+  },
+  {
+    "page": 22,
+    "section": "05 · SAMPLING & ASSOCIATION",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E05",
+        "mode": "worked",
+        "p": {
+          "title": "Describe association",
+          "prompt": "Describe the correlation between practice sessions and score. Does this scatter graph prove that extra practice caused the higher scores?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The scores generally rise as the session count rises.",
+              "math": null
+            },
+            {
+              "text": "There is positive correlation, with some scatter.",
+              "math": null
+            },
+            {
+              "text": "An observational association alone does not prove causation.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{positive;\\ not\\ proof\\ of\\ causation}",
+          "note": "",
+          "visual": {
+            "kind": "scatter",
+            "points": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "xmax": 8,
+            "ymax": 16,
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Practice sessions",
+            "ylabel": "Score (out of 20)"
+          },
+          "audit": {
+            "kind": "points",
+            "points": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q033",
+        "mode": "guided",
+        "p": {
+          "title": "Negative correlation",
+          "prompt": "Describe the correlation shown. A pupil says negative correlation means the scores must be negative. Explain the mistake.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The general trend falls as the horizontal variable increases.",
+              "math": null
+            },
+            {
+              "text": "Negative describes the direction of association, not the sign of the scores.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{negative\\ correlation}",
+          "note": "",
+          "visual": {
+            "kind": "scatter",
+            "points": [
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                3
+              ]
+            ],
+            "xmax": 8,
+            "ymax": 16,
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Missed sessions",
+            "ylabel": "Score (out of 20)"
+          },
+          "audit": {
+            "kind": "points",
+            "points": [
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                3
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 23,
+    "section": "05 · SAMPLING & ASSOCIATION",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q034",
+        "mode": "independent",
+        "p": {
+          "title": "No clear linear trend",
+          "prompt": "Describe the strength of the linear association. Would a precise score prediction from a straight line be reliable?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The points do not follow a clear rising or falling straight-line pattern.",
+              "math": null
+            },
+            {
+              "text": "There is little or no linear correlation.",
+              "math": null
+            },
+            {
+              "text": "A precise straight-line prediction is not well supported.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{little/no\\ linear\\ correlation}",
+          "note": "",
+          "visual": {
+            "kind": "scatter",
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "xmax": 8,
+            "ymax": 16,
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Practice sessions",
+            "ylabel": "Score (out of 20)"
+          },
+          "audit": {
+            "kind": "points",
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                6,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q035",
+        "mode": "independent",
+        "p": {
+          "title": "Estimate from a line of best fit",
+          "prompt": "Draw a sensible straight line of best fit. Use it to estimate the score at 4.5 sessions. Explain why predicting a score at 20 sessions would be less reliable.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "One sensible fitted line is shown; other reasonable fits are possible.",
+              "math": "y\\approx1.5x+1"
+            },
+            {
+              "text": "Read or calculate the within-range estimate.",
+              "math": "y\\approx1.5(4.5)+1=7.75"
+            },
+            {
+              "text": "20 sessions is outside the data range: extrapolation is less reliable.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{about}\\ 7.75\\ \\mathrm{(reasonable\\ fits\\ accepted)}",
+          "note": "",
+          "visual": {
+            "kind": "scatter",
+            "points": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "xmax": 8,
+            "ymax": 16,
+            "xstep": 1,
+            "ystep": 2,
+            "xlabel": "Practice sessions",
+            "ylabel": "Score (out of 20)",
+            "fit": [
+              1.5,
+              1
+            ]
+          },
+          "audit": {
+            "kind": "points",
+            "points": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 24,
+    "section": "05 · SAMPLING & ASSOCIATION",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q036",
+        "mode": "independent",
+        "p": {
+          "title": "A convenient sample can be biased",
+          "prompt": "A school wants pupils views on lunch choices. A teacher asks only pupils queuing for the vegetarian option. Explain the sampling problem and suggest a better method.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The sample excludes pupils choosing other meals or bringing lunch.",
+              "math": null
+            },
+            {
+              "text": "Those sampled may have different preferences from the school population.",
+              "math": null
+            },
+            {
+              "text": "Randomly select pupils from a complete pupil list, with a plan to handle non-response.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{biased\\ selection;\\ random\\ whole\\!\\ school\\ sample}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Survey plan",
+              "Who can be selected?"
+            ],
+            "rows": [
+              [
+                "Current",
+                "Vegetarian queue only"
+              ],
+              [
+                "Better",
+                "Complete pupil list"
+              ]
+            ]
+          },
+          "audit": null
+        }
+      },
+      {
+        "id": "Q037",
+        "mode": "independent",
+        "p": {
+          "title": "Use a random sampling frame",
+          "prompt": "A school has 240 pupils on a numbered list. Describe how to select a simple random sample of 24 different pupils. Explain how to handle repeated random numbers.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Number the complete list from 1 to 240.",
+              "math": null
+            },
+            {
+              "text": "Use a random-number generator to select numbers in that range.",
+              "math": null
+            },
+            {
+              "text": "Reject duplicates and continue until 24 distinct pupils are selected. Each pupil has the same selection chance.",
+              "math": null
+            }
+          ],
+          "answer": "24\\ \\mathrm{distinct\\ random\\ labels\\ from}\\ 1\\!\\!:\\!240",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Population",
+              "Sample size"
+            ],
+            "rows": [
+              [
+                240,
+                24
+              ]
+            ]
+          },
+          "audit": null
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 25,
+    "section": "05 · SAMPLING & ASSOCIATION",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q038",
+        "mode": "checkout",
+        "p": {
+          "title": "A proportionate stratified sample",
+          "prompt": "A school has the year-group counts in the table. Allocate a sample of 24 pupils in proportion to group size.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use sample size times group fraction.",
+              "math": "n_j=24\\times\\frac{N_j}{240}"
+            },
+            {
+              "text": "Calculate each allocation.",
+              "math": "12,\\ 8,\\ 4"
+            },
+            {
+              "text": "Check that the allocations add to the sample size.",
+              "math": "\\mathrm{total}=24"
+            }
+          ],
+          "answer": "12,\\ 8,\\ 4",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Year group",
+              "Pupils"
+            ],
+            "rows": [
+              [
+                "4",
+                120
+              ],
+              [
+                "5",
+                80
+              ],
+              [
+                "6",
+                40
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "allocation",
+            "counts": [
+              120,
+              80,
+              40
+            ],
+            "sample": 24,
+            "expected": [
+              "12",
+              "8",
+              "4"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q039",
+        "mode": "checkout",
+        "p": {
+          "title": "A larger sample does not cure selection bias",
+          "prompt": "Two surveys ask about a new library service. Survey A asks 200 library visitors; Survey B randomly selects 80 pupils from the complete school list. Which better represents all pupils, and what further limitation remains?",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Library visitors may be unusually interested in the service.",
+              "math": null
+            },
+            {
+              "text": "Survey B has a better sampling frame for all pupils, despite its smaller size.",
+              "math": null
+            },
+            {
+              "text": "Non-response and question wording can still introduce bias. Neither sample guarantees exact population results.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{B;\\ check\\ non\\!\\ response\\ and\\ wording}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Survey",
+              "Size",
+              "Selection"
+            ],
+            "rows": [
+              [
+                "A",
+                200,
+                "Library visitors"
+              ],
+              [
+                "B",
+                80,
+                "Random school list"
+              ]
+            ]
+          },
+          "audit": null
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 22
+  },
+  {
+    "page": 26,
+    "section": "06 · PROBABILITY FOUNDATIONS",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E06",
+        "mode": "worked",
+        "p": {
+          "title": "Equally likely die outcomes",
+          "prompt": "A fair six-sided die is rolled once. Find the probability of a prime number. Explain why 1 is not counted.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The prime outcomes are 2, 3 and 5.",
+              "math": null
+            },
+            {
+              "text": "Divide favourable outcomes by all equally likely outcomes.",
+              "math": "P=\\frac36=\\frac12"
+            },
+            {
+              "text": "1 has only one positive factor, so it is not prime.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac12",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "heading": "Fair die outcomes"
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              3
+            ],
+            "totals": [
+              6
+            ],
+            "expected": [
+              "1/2"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q040",
+        "mode": "guided",
+        "p": {
+          "title": "Use the complement",
+          "prompt": "One counter is chosen at random from the bag. Find the probability it is not red.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Find the total number of counters.",
+              "math": "n=5+3+2=10"
+            },
+            {
+              "text": "Either subtract the red chance from 1 or count the other colours.",
+              "math": "P=1-\\frac{5}{10}=\\frac{1}{2}"
+            }
+          ],
+          "answer": "\\frac{1}{2}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Colour",
+              "Counters"
+            ],
+            "rows": [
+              [
+                "Red",
+                5
+              ],
+              [
+                "Blue",
+                3
+              ],
+              [
+                "Green",
+                2
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              5
+            ],
+            "totals": [
+              10
+            ],
+            "expected": [
+              "1/2"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 27,
+    "section": "06 · PROBABILITY FOUNDATIONS",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q041",
+        "mode": "independent",
+        "p": {
+          "title": "Recover a total from a probability",
+          "prompt": "A bag has 6 red counters and some blue counters. The chance of red is one third. Find the total counters and the number of blue counters.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Red is one of three equal probability parts.",
+              "math": "n=3\\times6=18"
+            },
+            {
+              "text": "Subtract the red count.",
+              "math": "\\mathrm{blue}=18-6=12"
+            }
+          ],
+          "answer": "18\\ \\mathrm{total};\\ 12\\ \\mathrm{blue}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Colour",
+              "Counters"
+            ],
+            "rows": [
+              [
+                "Red",
+                6
+              ],
+              [
+                "Blue",
+                "?"
+              ]
+            ],
+            "solution_rows": [
+              [
+                "Red",
+                6
+              ],
+              [
+                "Blue",
+                12
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              6
+            ],
+            "totals": [
+              18
+            ],
+            "expected": [
+              "1/3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q042",
+        "mode": "independent",
+        "p": {
+          "title": "Expected is not guaranteed",
+          "prompt": "A fair five-sector spinner has one winning sector. It is spun 200 times. Find the expected wins and explain whether exactly that number must occur.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The chance of a win is one fifth.",
+              "math": null
+            },
+            {
+              "text": "Multiply trials by the win probability.",
+              "math": "E=200\\times\\frac15=40"
+            },
+            {
+              "text": "Random variation means this is a long-run expectation, not a guarantee.",
+              "math": null
+            }
+          ],
+          "answer": "40;\\ \\mathrm{not\\ guaranteed}",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              "Win",
+              "Lose",
+              "Lose",
+              "Lose",
+              "Lose"
+            ],
+            "heading": "Five equal spinner sectors"
+          },
+          "audit": {
+            "kind": "expectation",
+            "trials": 200,
+            "p": "1/5",
+            "expected": "40"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 28,
+    "section": "06 · PROBABILITY FOUNDATIONS",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q043",
+        "mode": "independent",
+        "p": {
+          "title": "Estimate using relative frequency",
+          "prompt": "A game wins 18 times in 60 trials. Estimate the win probability and the expected wins in another 300 trials if conditions stay the same.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use observed wins divided by trials.",
+              "math": "\\widehat{P}=\\frac{18}{60}=\\frac{3}{10}"
+            },
+            {
+              "text": "Multiply the estimate by the new trial count.",
+              "math": "E=300\\times\\frac{3}{10}=90"
+            },
+            {
+              "text": "An estimate can change with further evidence.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{3}{10};\\ 90",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Result",
+              "Trials"
+            ],
+            "rows": [
+              [
+                "Win",
+                18
+              ],
+              [
+                "Lose",
+                42
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "expectation",
+            "trials": 300,
+            "p": "3/10",
+            "expected": "90"
+          }
+        }
+      },
+      {
+        "id": "Q044",
+        "mode": "independent",
+        "p": {
+          "title": "Impossible, uncertain and certain",
+          "prompt": "For one fair die roll, classify each event as impossible, uncertain or certain: A = roll 7; B = roll an even number; C = roll a number less than 7. Give their probabilities.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "No outcome is 7.",
+              "math": "P(A)=0"
+            },
+            {
+              "text": "Three of six outcomes are even.",
+              "math": "P(B)=\\frac12"
+            },
+            {
+              "text": "All outcomes are below 7.",
+              "math": "P(C)=1"
+            }
+          ],
+          "answer": "A:0;\\ B:\\frac12;\\ C:1",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "heading": "Fair die outcomes"
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              0,
+              3,
+              6
+            ],
+            "totals": [
+              6,
+              6,
+              6
+            ],
+            "expected": [
+              "0",
+              "1/2",
+              "1"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 29,
+    "section": "06 · PROBABILITY FOUNDATIONS",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q045",
+        "mode": "checkout",
+        "p": {
+          "title": "Mutually exclusive categories",
+          "prompt": "One pupil is chosen from a club. The probabilities of their single selected activity are Art 0.35, Music 0.25 and Sport 0.40. Find the chance of Art or Music, and explain why addition is valid.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "A pupil selects exactly one category; the events cannot overlap.",
+              "math": null
+            },
+            {
+              "text": "Add the disjoint probabilities.",
+              "math": "0.35+0.25=0.60=\\frac35"
+            }
+          ],
+          "answer": "\\frac35",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Activity",
+              "Probability"
+            ],
+            "rows": [
+              [
+                "Art",
+                "0.35"
+              ],
+              [
+                "Music",
+                "0.25"
+              ],
+              [
+                "Sport",
+                "0.40"
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              60
+            ],
+            "totals": [
+              100
+            ],
+            "expected": [
+              "3/5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q046",
+        "mode": "checkout",
+        "p": {
+          "title": "Compare chances fairly",
+          "prompt": "Game A wins on 3 of 8 equally likely outcomes. Game B wins on 4 of 12 equally likely outcomes. Which has the greater win probability? Show an exact comparison.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Write both probabilities.",
+              "math": "P(A)=\\frac38,\\quad P(B)=\\frac4{12}=\\frac13"
+            },
+            {
+              "text": "Use a common denominator.",
+              "math": "\\frac38=\\frac9{24}>\\frac8{24}=\\frac13"
+            },
+            {
+              "text": "Game A has the higher win probability.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{A}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Game",
+              "Win outcomes",
+              "All outcomes"
+            ],
+            "rows": [
+              [
+                "A",
+                3,
+                8
+              ],
+              [
+                "B",
+                4,
+                12
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              3,
+              4
+            ],
+            "totals": [
+              8,
+              12
+            ],
+            "expected": [
+              "3/8",
+              "1/3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 26
+  },
+  {
+    "page": 30,
+    "section": "07 · COMBINED OUTCOMES",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E07",
+        "mode": "worked",
+        "p": {
+          "title": "List ordered coin outcomes",
+          "prompt": "Two independent fair coins are tossed. List the four equally likely ordered outcomes, then find the chance of two heads.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Distinguish which coin gives each result.",
+              "math": "HH,\\ HT,\\ TH,\\ TT"
+            },
+            {
+              "text": "Count the favourable ordered outcomes.",
+              "math": "P=\\frac14"
+            }
+          ],
+          "answer": "\\frac{1}{4}",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              "H",
+              "T"
+            ],
+            "collabels": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "hide": true,
+            "highlight": [
+              "HH"
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              "H",
+              "T"
+            ],
+            "cols": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "favourable": [
+              "HH"
+            ],
+            "p": "1/4"
+          }
+        }
+      },
+      {
+        "id": "Q047",
+        "mode": "guided",
+        "p": {
+          "title": "List ordered coin outcomes",
+          "prompt": "Two independent fair coins are tossed. List the four equally likely ordered outcomes, then find the chance of exactly one head.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Distinguish which coin gives each result.",
+              "math": "HH,\\ HT,\\ TH,\\ TT"
+            },
+            {
+              "text": "Count the favourable ordered outcomes.",
+              "math": "P=\\frac24=\\frac12"
+            }
+          ],
+          "answer": "\\frac{1}{2}",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              "H",
+              "T"
+            ],
+            "collabels": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "hide": true,
+            "highlight": [
+              "HT",
+              "TH"
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              "H",
+              "T"
+            ],
+            "cols": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "favourable": [
+              "HT",
+              "TH"
+            ],
+            "p": "1/2"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 31,
+    "section": "07 · COMBINED OUTCOMES",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q048",
+        "mode": "independent",
+        "p": {
+          "title": "Two fair dice: sums",
+          "prompt": "Two independent fair six-sided dice are rolled. Complete the sum sample space and find the probability of total 7. Explain why the possible sums are not equally likely.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "There are 6 times 6 equally likely ordered pairs.",
+              "math": "n=36"
+            },
+            {
+              "text": "Count cells with the required sum.",
+              "math": "\\mathrm{favourable}=6"
+            },
+            {
+              "text": "Some sums have more corresponding pairs than others.",
+              "math": "P=\\frac{6}{36}=\\frac{1}{6}"
+            }
+          ],
+          "answer": "\\frac{1}{6}",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "collabels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "operation": "sum",
+            "hide": true,
+            "highlight": [
+              7
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "cols": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "operation": "sum",
+            "favourable": [
+              7
+            ],
+            "p": "1/6"
+          }
+        }
+      },
+      {
+        "id": "Q049",
+        "mode": "independent",
+        "p": {
+          "title": "Two fair dice: sums",
+          "prompt": "Two independent fair six-sided dice are rolled. Complete the sum sample space and find the probability of total 10. Explain why the possible sums are not equally likely.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "There are 6 times 6 equally likely ordered pairs.",
+              "math": "n=36"
+            },
+            {
+              "text": "Count cells with the required sum.",
+              "math": "\\mathrm{favourable}=3"
+            },
+            {
+              "text": "Some sums have more corresponding pairs than others.",
+              "math": "P=\\frac{3}{36}=\\frac{1}{12}"
+            }
+          ],
+          "answer": "\\frac{1}{12}",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "collabels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "operation": "sum",
+            "hide": true,
+            "highlight": [
+              10
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "cols": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "operation": "sum",
+            "favourable": [
+              10
+            ],
+            "p": "1/12"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 32,
+    "section": "07 · COMBINED OUTCOMES",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q050",
+        "mode": "independent",
+        "p": {
+          "title": "A spinner and a fair coin",
+          "prompt": "A fair spinner has three equal sectors numbered 1, 2 and 3. A fair coin is tossed independently. Find the chance of an even spinner number and heads.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "List six equally likely ordered outcomes.",
+              "math": "1H,1T,2H,2T,3H,3T"
+            },
+            {
+              "text": "Only 2H meets both conditions.",
+              "math": "P=\\frac16"
+            }
+          ],
+          "answer": "\\frac16",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              1,
+              2,
+              3
+            ],
+            "collabels": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "hide": true,
+            "highlight": [
+              "2H"
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              1,
+              2,
+              3
+            ],
+            "cols": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "favourable": [
+              "2H"
+            ],
+            "p": "1/6"
+          }
+        }
+      },
+      {
+        "id": "Q051",
+        "mode": "independent",
+        "p": {
+          "title": "Products, not sums",
+          "prompt": "One card is chosen uniformly from {1, 2, 3} and independently one from {2, 4}. Complete a product sample space. Find the chance that the product is greater than 6.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The six ordered choices are equally likely.",
+              "math": null
+            },
+            {
+              "text": "List products by row.",
+              "math": "2,4;\\quad4,8;\\quad6,12"
+            },
+            {
+              "text": "Only 8 and 12 exceed 6.",
+              "math": "P=\\frac26=\\frac13"
+            }
+          ],
+          "answer": "\\frac13",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              1,
+              2,
+              3
+            ],
+            "collabels": [
+              2,
+              4
+            ],
+            "operation": "product",
+            "hide": true,
+            "highlight": [
+              8,
+              12
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              1,
+              2,
+              3
+            ],
+            "cols": [
+              2,
+              4
+            ],
+            "operation": "product",
+            "favourable": [
+              8,
+              12
+            ],
+            "p": "1/3"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 33,
+    "section": "07 · COMBINED OUTCOMES",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q052",
+        "mode": "checkout",
+        "p": {
+          "title": "At least one: use a complement",
+          "prompt": "Two independent fair coins are tossed. Find the probability of at least one head. Explain why it is not the same as exactly one head.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The only outcome with no heads is TT.",
+              "math": "P(\\mathrm{no\\ heads})=\\frac14"
+            },
+            {
+              "text": "Subtract from 1.",
+              "math": "P(\\mathrm{at\\ least\\ one})=1-\\frac14=\\frac34"
+            },
+            {
+              "text": "HH is included for at least one, but excluded for exactly one.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac34",
+          "note": "",
+          "visual": {
+            "kind": "space",
+            "rowlabels": [
+              "H",
+              "T"
+            ],
+            "collabels": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "hide": false,
+            "highlight": [
+              "HH",
+              "HT",
+              "TH"
+            ]
+          },
+          "audit": {
+            "kind": "space",
+            "rows": [
+              "H",
+              "T"
+            ],
+            "cols": [
+              "H",
+              "T"
+            ],
+            "operation": "concat",
+            "favourable": [
+              "HH",
+              "HT",
+              "TH"
+            ],
+            "p": "3/4"
+          }
+        }
+      },
+      {
+        "id": "Q053",
+        "mode": "checkout",
+        "p": {
+          "title": "Overlapping events on one die",
+          "prompt": "A fair die is rolled once. Let A be even and B be greater than 3. Find P(A or B). Explain why adding P(A) and P(B) without adjustment is incorrect.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "List the union, counting each outcome once.",
+              "math": "A\\cup B=\\{2,4,5,6\\}"
+            },
+            {
+              "text": "4 and 6 are in both events and would be counted twice.",
+              "math": null
+            },
+            {
+              "text": "Count the distinct favourable outcomes.",
+              "math": "P=\\frac46=\\frac23"
+            }
+          ],
+          "answer": "\\frac23",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "heading": "Fair die outcomes"
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              4
+            ],
+            "totals": [
+              6
+            ],
+            "expected": [
+              "2/3"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 30
+  },
+  {
+    "page": 34,
+    "section": "08 · SETS & CONDITIONAL PROBABILITY",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E08",
+        "mode": "worked",
+        "p": {
+          "title": "Inclusive or in a Venn diagram",
+          "prompt": "One person is selected at random from the diagram. Find P(A or B), including people in both sets, and P(neither).",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Add A only, both and B only.",
+              "math": "n(A\\cup B)=12+8+10=30"
+            },
+            {
+              "text": "Divide by the full population, including neither.",
+              "math": "P(A\\cup B)=\\frac{30}{40},\\quad P(\\mathrm{neither})=\\frac{10}{40}"
+            }
+          ],
+          "answer": "\\frac{3}{4};\\ \\frac{1}{4}",
+          "note": "",
+          "visual": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "draw": true
+          },
+          "audit": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "total": 40
+          }
+        }
+      },
+      {
+        "id": "Q054",
+        "mode": "guided",
+        "p": {
+          "title": "Exactly one set",
+          "prompt": "Find the probability of being in exactly one of A and B. Explain why the intersection is excluded.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use A only and B only.",
+              "math": "n=12+10=22"
+            },
+            {
+              "text": "People in both do not satisfy exactly one.",
+              "math": "P=\\frac{22}{40}=\\frac{11}{20}"
+            }
+          ],
+          "answer": "\\frac{11}{20}",
+          "note": "",
+          "visual": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "draw": true
+          },
+          "audit": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "total": 40
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 35,
+    "section": "08 · SETS & CONDITIONAL PROBABILITY",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q055",
+        "mode": "independent",
+        "p": {
+          "title": "Fill a Venn diagram",
+          "prompt": "In a group of 40, 20 belong to A, 18 belong to B, and 8 belong to both. Complete all four regions of the Venn diagram.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Put the intersection in first.",
+              "math": "\\mathrm{both}=8"
+            },
+            {
+              "text": "Subtract the intersection from each set total.",
+              "math": "\\mathrm{A\\ only}=20-8=12,\\quad\\mathrm{B\\ only}=18-8=10"
+            },
+            {
+              "text": "Subtract the union from the population.",
+              "math": "\\mathrm{neither}=40-(12+8+10)=10"
+            }
+          ],
+          "answer": "12,\\ 8,\\ 10,\\ 10",
+          "note": "",
+          "visual": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "draw": false
+          },
+          "audit": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "total": 40
+          }
+        }
+      },
+      {
+        "id": "Q056",
+        "mode": "independent",
+        "p": {
+          "title": "Conditional means a smaller sample space",
+          "prompt": "A person is selected at random from those in A. Find the probability they are also in B. Explain why the denominator is not the full group size.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Restrict the sample space to members of A.",
+              "math": "n(A)=20"
+            },
+            {
+              "text": "The favourable region is the intersection.",
+              "math": "P(B\\mid A)=\\frac8{20}=\\frac{2}{5}"
+            }
+          ],
+          "answer": "\\frac{2}{5}",
+          "note": "",
+          "visual": {
+            "kind": "venn",
+            "regions": [
+              12,
+              8,
+              10,
+              10
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "draw": true
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              8
+            ],
+            "totals": [
+              20
+            ],
+            "expected": [
+              "2/5"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 36,
+    "section": "08 · SETS & CONDITIONAL PROBABILITY",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q057",
+        "mode": "independent",
+        "p": {
+          "title": "Read a two-way table",
+          "prompt": "One pupil is selected at random from the table. Find P(bus and club) and P(bus or club). Count the overlap only once.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the bus-and-club cell.",
+              "math": "P(\\mathrm{bus\\ and\\ club})=\\frac6{40}"
+            },
+            {
+              "text": "Add marginal totals and subtract their intersection.",
+              "math": "P(\\mathrm{bus\\ or\\ club})=\\frac{20+18-6}{40}=\\frac{4}{5}"
+            }
+          ],
+          "answer": "\\frac{3}{20};\\ \\frac{4}{5}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Travel",
+              "Club",
+              "No club",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Walk",
+                12,
+                8,
+                20
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                20
+              ],
+              [
+                "Total",
+                18,
+                22,
+                40
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "two_way",
+            "counts": [
+              [
+                12,
+                8
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q058",
+        "mode": "independent",
+        "p": {
+          "title": "A conditional two-way probability",
+          "prompt": "A pupil who travels by bus is selected at random. Find the probability they attend the club. Compare with the probability for a walker.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the bus row total as the conditional denominator.",
+              "math": "P(\\mathrm{club}\\mid\\mathrm{bus})=\\frac6{20}=\\frac3{10}"
+            },
+            {
+              "text": "Use the walk row total for the comparison.",
+              "math": "P(\\mathrm{club}\\mid\\mathrm{walk})=\\frac{12}{20}"
+            },
+            {
+              "text": "Walkers have the larger club-attendance proportion in this sample.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac3{10};\\ \\frac{3}{5}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Travel",
+              "Club",
+              "No club",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Walk",
+                12,
+                8,
+                20
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                20
+              ],
+              [
+                "Total",
+                18,
+                22,
+                40
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "two_way",
+            "counts": [
+              [
+                12,
+                8
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 37,
+    "section": "08 · SETS & CONDITIONAL PROBABILITY",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q059",
+        "mode": "checkout",
+        "p": {
+          "title": "Complete missing table totals",
+          "prompt": "Complete the missing entries. Then find the probability of choosing a pupil who does not attend the club.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use row and column addition.",
+              "math": "\\mathrm{bus\\ total}=6+14=20,\\quad\\mathrm{club\\ total}=18"
+            },
+            {
+              "text": "Find the no-club total and grand total.",
+              "math": "\\mathrm{no\\ club}=8+14=22,\\quad n=40"
+            },
+            {
+              "text": "Divide the no-club total by the grand total.",
+              "math": "P=\\frac{22}{40}"
+            }
+          ],
+          "answer": "20,18,22,40;\\ \\frac{11}{20}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Travel",
+              "Club",
+              "No club",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Walk",
+                12,
+                8,
+                20
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                "?"
+              ],
+              [
+                "Total",
+                "?",
+                "?",
+                "?"
+              ]
+            ],
+            "solution_rows": [
+              [
+                "Walk",
+                12,
+                8,
+                20
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                20
+              ],
+              [
+                "Total",
+                18,
+                22,
+                40
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "two_way",
+            "counts": [
+              [
+                12,
+                8
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q060",
+        "mode": "checkout",
+        "p": {
+          "title": "Mutually exclusive or independent?",
+          "prompt": "For the two-way table, are bus travel and club attendance mutually exclusive? Are they independent? Use probabilities to justify each answer.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Six pupils satisfy both, so the events are not mutually exclusive.",
+              "math": null
+            },
+            {
+              "text": "Compare the conditional club probability with the overall club probability.",
+              "math": "P(\\mathrm{club}\\mid\\mathrm{bus})=\\frac3{10},\\quad P(\\mathrm{club})=\\frac{18}{40}"
+            },
+            {
+              "text": "These differ, so the events are not independent in this table.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{neither\\ mutually\\ exclusive\\ nor\\ independent}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Travel",
+              "Club",
+              "No club",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Walk",
+                12,
+                8,
+                20
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                20
+              ],
+              [
+                "Total",
+                18,
+                22,
+                40
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "two_way",
+            "counts": [
+              [
+                12,
+                8
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 34
+  },
+  {
+    "page": 38,
+    "section": "09 · PROBABILITY TREES",
+    "title": "Model it, then try it",
+    "goal": "Connect the representation with one clear calculation at a time.",
+    "items": [
+      {
+        "id": "E09",
+        "mode": "worked",
+        "p": {
+          "title": "With replacement",
+          "prompt": "A bag has 3 red and 2 blue counters. Draw twice at random, replacing and mixing after draw 1. Find the chance of two reds.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Replacement restores the original colour probabilities.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=5"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{3}{5}=\\frac{9}{25}"
+            }
+          ],
+          "answer": "\\frac{9}{25}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "3/5",
+                "2/5"
+              ],
+              [
+                "3/5",
+                "2/5"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": true,
+            "indices": [
+              0
+            ],
+            "expected": "9/25"
+          }
+        }
+      },
+      {
+        "id": "Q061",
+        "mode": "guided",
+        "p": {
+          "title": "Without replacement",
+          "prompt": "A bag has 3 red and 2 blue counters. Draw two counters at random without replacement. Complete the second-stage branch probabilities and find the chance of two reds.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the correct second-draw counts.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=4"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{1}{2}=\\frac{3}{10}"
+            }
+          ],
+          "answer": "\\frac{3}{10}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/4",
+                "1/4"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": true,
+            "highlight": [
+              0
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": false,
+            "indices": [
+              0
+            ],
+            "expected": "3/10"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 39,
+    "section": "09 · PROBABILITY TREES",
+    "title": "Practise and explain",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q062",
+        "mode": "independent",
+        "p": {
+          "title": "Different colours: two paths",
+          "prompt": "A bag has 3 red and 2 blue counters. Draw twice without replacement. Find the chance of different colours, in either order.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the correct second-draw counts.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=4"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{1}{2}=\\frac{3}{10},\\quad\\frac{2}{5}\\times\\frac{3}{4}=\\frac{3}{10}"
+            },
+            {
+              "text": "Add the disjoint matching paths.",
+              "math": "P=\\frac{3}{5}"
+            }
+          ],
+          "answer": "\\frac{3}{5}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/4",
+                "1/4"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              1,
+              2
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": false,
+            "indices": [
+              1,
+              2
+            ],
+            "expected": "3/5"
+          }
+        }
+      },
+      {
+        "id": "Q063",
+        "mode": "independent",
+        "p": {
+          "title": "At least one red",
+          "prompt": "A bag has 3 red and 2 blue counters. Draw twice with replacement. Find the chance of at least one red. You may also use the complement of BB.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Replacement restores the original colour probabilities.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=5"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{3}{5}=\\frac{9}{25},\\quad\\frac{3}{5}\\times\\frac{2}{5}=\\frac{6}{25},\\quad\\frac{2}{5}\\times\\frac{3}{5}=\\frac{6}{25}"
+            },
+            {
+              "text": "Add the disjoint matching paths.",
+              "math": "P=\\frac{21}{25}"
+            }
+          ],
+          "answer": "\\frac{21}{25}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "3/5",
+                "2/5"
+              ],
+              [
+                "3/5",
+                "2/5"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": true,
+            "indices": [
+              0,
+              1,
+              2
+            ],
+            "expected": "21/25"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 40,
+    "section": "09 · PROBABILITY TREES",
+    "title": "Choose the next step",
+    "goal": "Use the data and state the total or reference group.",
+    "items": [
+      {
+        "id": "Q064",
+        "mode": "independent",
+        "p": {
+          "title": "Same colour without replacement",
+          "prompt": "A bag has 3 red and 2 blue counters. Draw twice without replacement. Find the chance the two colours match.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the correct second-draw counts.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=4"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{1}{2}=\\frac{3}{10},\\quad\\frac{2}{5}\\times\\frac{1}{4}=\\frac{1}{10}"
+            },
+            {
+              "text": "Add the disjoint matching paths.",
+              "math": "P=\\frac{2}{5}"
+            }
+          ],
+          "answer": "\\frac{2}{5}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/4",
+                "1/4"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0,
+              3
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": false,
+            "indices": [
+              0,
+              3
+            ],
+            "expected": "2/5"
+          }
+        }
+      },
+      {
+        "id": "Q065",
+        "mode": "independent",
+        "p": {
+          "title": "Condition on a known first draw",
+          "prompt": "A bag has 3 red and 2 blue counters. The first counter was blue and is not replaced. Find the probability the second is red.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Remove the known blue counter.",
+              "math": "\\mathrm{red}=3,\\quad\\mathrm{total}=4"
+            },
+            {
+              "text": "Conditioning means no first-branch probability is multiplied in.",
+              "math": "P(R_2\\mid B_1)=\\frac{3}{4}=\\frac{3}{4}"
+            }
+          ],
+          "answer": "\\frac{3}{4}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/4",
+                "1/4"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "highlight": [
+              2
+            ]
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              3
+            ],
+            "totals": [
+              4
+            ],
+            "expected": [
+              "3/4"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 41,
+    "section": "09 · PROBABILITY TREES",
+    "title": "Section checkout",
+    "goal": "Complete both questions independently before checking.",
+    "items": [
+      {
+        "id": "Q066",
+        "mode": "checkout",
+        "p": {
+          "title": "Spot an unchanged-denominator error",
+          "prompt": "A bag has 3 red and 2 blue counters. Two are drawn without replacement. A pupil uses the original fraction for red on both draws to find RR. Explain the error and calculate the correct probability.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the correct second-draw counts.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=4"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{3}{5}\\times\\frac{1}{2}=\\frac{3}{10}"
+            }
+          ],
+          "answer": "\\frac{3}{10}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "3/5",
+              "2/5"
+            ],
+            "second": [
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "3/4",
+                "1/4"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 3,
+            "blue": 2,
+            "replacement": false,
+            "indices": [
+              0
+            ],
+            "expected": "3/10"
+          }
+        }
+      },
+      {
+        "id": "Q067",
+        "mode": "checkout",
+        "p": {
+          "title": "Choose a bag, then a counter",
+          "prompt": "Choose bag A or B with equal probability. Bag A has 3 red and 1 blue; bag B has 1 red and 4 blue. Draw one counter from the chosen bag. Find the probability of red. Explain why pooling all counters would give the wrong model.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use each bag choice probability.",
+              "math": "P(A)=P(B)=\\frac12"
+            },
+            {
+              "text": "Multiply along both red paths.",
+              "math": "P(R)=\\frac12\\times\\frac34+\\frac12\\times\\frac15"
+            },
+            {
+              "text": "Add the disjoint routes. The bags, not individual pooled counters, are selected equally.",
+              "math": "P(R)=\\frac{19}{40}"
+            }
+          ],
+          "answer": "\\frac{19}{40}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "1/2",
+              "1/2"
+            ],
+            "second": [
+              [
+                "3/4",
+                "1/4"
+              ],
+              [
+                "1/5",
+                "4/5"
+              ]
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "endlabels": [
+              "R",
+              "B"
+            ],
+            "legend": "A/B = bag; R/B = counter colour",
+            "highlight": [
+              0,
+              2
+            ],
+            "stages": [
+              "Bag",
+              "Counter"
+            ]
+          },
+          "audit": {
+            "kind": "tree_model",
+            "first": [
+              "1/2",
+              "1/2"
+            ],
+            "second": [
+              [
+                "3/4",
+                "1/4"
+              ],
+              [
+                "1/5",
+                "4/5"
+              ]
+            ],
+            "indices": [
+              0,
+              2
+            ],
+            "expected": "19/40"
+          }
+        }
+      }
+    ],
+    "kind": "checkout",
+    "revisit": 38
+  },
+  {
+    "page": 42,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 1",
+    "goal": "Choose the appropriate summary, diagram or probability model.",
+    "items": [
+      {
+        "id": "Q068",
+        "mode": "review",
+        "p": {
+          "title": "Order before finding a median",
+          "prompt": "Find the median and range. Explain why using the middle two values in the displayed order would be incorrect.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Put the data in ascending order.",
+              "math": "4,\\ 5,\\ 8,\\ 10,\\ 12,\\ 13"
+            },
+            {
+              "text": "Average the middle two ordered values.",
+              "math": "\\mathrm{median}=\\frac{8+10}{2}=9"
+            },
+            {
+              "text": "Find the range.",
+              "math": "13-4=9"
+            }
+          ],
+          "answer": "9;\\ \\mathrm{range}=9",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              13,
+              5,
+              10,
+              8,
+              4,
+              12
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              13,
+              5,
+              10,
+              8,
+              4,
+              12
+            ],
+            "mean": "26/3",
+            "median": "9",
+            "range": 9
+          }
+        }
+      },
+      {
+        "id": "Q069",
+        "mode": "review",
+        "p": {
+          "title": "Combine groups of different sizes",
+          "prompt": "Group A has 13 pupils and mean score 4. Group B has 18 pupils and mean score 7. Find the combined mean.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Recover each group total.",
+              "math": "T_A=13\\times4=52,\\quad T_B=18\\times7=126"
+            },
+            {
+              "text": "Add totals and divide by the combined count.",
+              "math": "\\mathrm{mean}=\\frac{52+126}{13+18}=\\frac{178}{31}"
+            }
+          ],
+          "answer": "\\frac{178}{31}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Group",
+              "Count",
+              "Mean"
+            ],
+            "rows": [
+              [
+                "A",
+                13,
+                4
+              ],
+              [
+                "B",
+                18,
+                7
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "combined_mean",
+            "counts": [
+              13,
+              18
+            ],
+            "means": [
+              4,
+              7
+            ],
+            "mean": "178/31"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 43,
+    "section": "MIXED RETRIEVAL",
+    "title": "Connect the methods 2",
+    "goal": "Choose the appropriate summary, diagram or probability model.",
+    "items": [
+      {
+        "id": "Q070",
+        "mode": "review",
+        "p": {
+          "title": "Estimate using relative frequency",
+          "prompt": "A game wins 19 times in 60 trials. Estimate the win probability and the expected wins in another 300 trials if conditions stay the same.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use observed wins divided by trials.",
+              "math": "\\widehat{P}=\\frac{19}{60}=\\frac{19}{60}"
+            },
+            {
+              "text": "Multiply the estimate by the new trial count.",
+              "math": "E=300\\times\\frac{19}{60}=95"
+            },
+            {
+              "text": "An estimate can change with further evidence.",
+              "math": null
+            }
+          ],
+          "answer": "\\frac{19}{60};\\ 95",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Result",
+              "Trials"
+            ],
+            "rows": [
+              [
+                "Win",
+                19
+              ],
+              [
+                "Lose",
+                41
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "expectation",
+            "trials": 300,
+            "p": "19/60",
+            "expected": "95"
+          }
+        }
+      },
+      {
+        "id": "Q071",
+        "mode": "review",
+        "p": {
+          "title": "Conditional means a smaller sample space",
+          "prompt": "A person is selected at random from those in A. Find the probability they are also in B. Explain why the denominator is not the full group size.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Restrict the sample space to members of A.",
+              "math": "n(A)=21"
+            },
+            {
+              "text": "The favourable region is the intersection.",
+              "math": "P(B\\mid A)=\\frac8{21}=\\frac{8}{21}"
+            }
+          ],
+          "answer": "\\frac{8}{21}",
+          "note": "",
+          "visual": {
+            "kind": "venn",
+            "regions": [
+              13,
+              8,
+              10,
+              10
+            ],
+            "labels": [
+              "A",
+              "B"
+            ],
+            "draw": true
+          },
+          "audit": {
+            "kind": "probability",
+            "favourable": [
+              8
+            ],
+            "totals": [
+              21
+            ],
+            "expected": [
+              "8/21"
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 44,
+    "section": "FINAL CHECK",
+    "title": "Independent review 1",
+    "goal": "Work independently. Give exact probabilities and include context in interpretations.",
+    "items": [
+      {
+        "id": "Q072",
+        "mode": "review",
+        "p": {
+          "title": "More than one mode",
+          "prompt": "Find the median and all modes. A pupil says there must be exactly one mode. Explain the error.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Average the middle two values.",
+              "math": "\\mathrm{median}=\\frac{5+7}{2}=6"
+            },
+            {
+              "text": "Two values tie for greatest frequency.",
+              "math": "\\mathrm{modes}=5,\\ 7"
+            }
+          ],
+          "answer": "\\mathrm{median}=6;\\ \\mathrm{modes}=5,7",
+          "note": "",
+          "visual": {
+            "kind": "data",
+            "values": [
+              3,
+              5,
+              5,
+              7,
+              7,
+              9
+            ],
+            "heading": "Data values"
+          },
+          "audit": {
+            "kind": "summary",
+            "data": [
+              3,
+              5,
+              5,
+              7,
+              7,
+              9
+            ],
+            "mean": "6",
+            "median": "6",
+            "range": 6
+          }
+        }
+      },
+      {
+        "id": "Q073",
+        "mode": "review",
+        "p": {
+          "title": "Estimate a grouped mean",
+          "prompt": "Estimate the mean time. Explain why the original exact mean cannot be recovered from these grouped data.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use each class midpoint.",
+              "math": "5,\\ 15,\\ 25,\\ 35"
+            },
+            {
+              "text": "Find midpoint times frequency totals.",
+              "math": "\\sum mf=435,\\quad\\sum f=21"
+            },
+            {
+              "text": "Divide. The estimate assumes each class is represented by its midpoint.",
+              "math": "\\mathrm{estimate}=\\frac{435}{21}=\\frac{145}{7}"
+            }
+          ],
+          "answer": "\\frac{145}{7}\\ \\mathrm{min}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Time t (min)",
+              "Frequency"
+            ],
+            "rows": [
+              [
+                "0 < t ≤ 10",
+                4
+              ],
+              [
+                "10 < t ≤ 20",
+                5
+              ],
+              [
+                "20 < t ≤ 30",
+                8
+              ],
+              [
+                "30 < t ≤ 40",
+                4
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "frequency",
+            "values": [
+              5,
+              15,
+              25,
+              35
+            ],
+            "freqs": [
+              4,
+              5,
+              8,
+              4
+            ],
+            "total": 21,
+            "weighted": 435
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 45,
+    "section": "FINAL CHECK",
+    "title": "Independent review 2",
+    "goal": "Work independently. Give exact probabilities and include context in interpretations.",
+    "items": [
+      {
+        "id": "Q074",
+        "mode": "review",
+        "p": {
+          "title": "Read a pie-chart sector",
+          "prompt": "The pie chart represents 72 pupils. How many chose Music? Explain why a sector angle is not itself the number of pupils.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "The Music sector is 120 degrees, or one third of a full turn.",
+              "math": "\\frac{120}{360}=\\frac13"
+            },
+            {
+              "text": "Multiply that fraction by the pupil total.",
+              "math": "\\frac13\\times72=24"
+            }
+          ],
+          "answer": "24\\ \\mathrm{pupils}",
+          "note": "",
+          "visual": {
+            "kind": "pie",
+            "labels": [
+              "Art",
+              "Music",
+              "Sport"
+            ],
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "draw": true,
+            "angle_labels": true
+          },
+          "audit": {
+            "kind": "categorical",
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "total": 6
+          }
+        }
+      },
+      {
+        "id": "Q075",
+        "mode": "review",
+        "p": {
+          "title": "Construct a box plot",
+          "prompt": "A set has minimum 3, lower quartile 7, median 11, upper quartile 15 and maximum 21. Draw its box plot on the axis.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Mark the five summary positions.",
+              "math": "3,\\ 7,\\ 11,\\ 15,\\ 21"
+            },
+            {
+              "text": "Draw the box from Q1 to Q3, with a line at the median.",
+              "math": null
+            },
+            {
+              "text": "Whiskers extend to the stated minimum and maximum.",
+              "math": null
+            }
+          ],
+          "answer": "\\mathrm{five\\ positions}:\\ 3,\\ 7,\\ 11,\\ 15,\\ 21",
+          "note": "",
+          "visual": {
+            "kind": "box",
+            "summaries": [
+              [
+                3,
+                7,
+                11,
+                15,
+                21
+              ]
+            ],
+            "labels": [
+              "Data"
+            ],
+            "limit": [
+              0,
+              24
+            ],
+            "draw": false
+          },
+          "audit": {
+            "kind": "five_number",
+            "summary": [
+              3,
+              7,
+              11,
+              15,
+              21
+            ]
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 46,
+    "section": "FINAL CHECK",
+    "title": "Independent review 3",
+    "goal": "Work independently. Give exact probabilities and include context in interpretations.",
+    "items": [
+      {
+        "id": "Q076",
+        "mode": "review",
+        "p": {
+          "title": "Read a two-way table",
+          "prompt": "One pupil is selected at random from the table. Find P(bus and club) and P(bus or club). Count the overlap only once.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Read the bus-and-club cell.",
+              "math": "P(\\mathrm{bus\\ and\\ club})=\\frac6{41}"
+            },
+            {
+              "text": "Add marginal totals and subtract their intersection.",
+              "math": "P(\\mathrm{bus\\ or\\ club})=\\frac{20+19-6}{41}=\\frac{33}{41}"
+            }
+          ],
+          "answer": "\\frac{6}{41};\\ \\frac{33}{41}",
+          "note": "",
+          "visual": {
+            "kind": "table",
+            "headers": [
+              "Travel",
+              "Club",
+              "No club",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Walk",
+                13,
+                8,
+                21
+              ],
+              [
+                "Bus",
+                6,
+                14,
+                20
+              ],
+              [
+                "Total",
+                19,
+                22,
+                41
+              ]
+            ]
+          },
+          "audit": {
+            "kind": "two_way",
+            "counts": [
+              [
+                13,
+                8
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q077",
+        "mode": "review",
+        "p": {
+          "title": "Same colour without replacement",
+          "prompt": "A bag has 4 red and 2 blue counters. Draw twice without replacement. Find the chance the two colours match.",
+          "formula": null,
+          "steps": [
+            {
+              "text": "Use the correct second-draw counts.",
+              "math": "\\mathrm{denominator\\ on\\ draw\\ 2}=5"
+            },
+            {
+              "text": "Multiply along each required path.",
+              "math": "\\frac{2}{3}\\times\\frac{3}{5}=\\frac{2}{5},\\quad\\frac{1}{3}\\times\\frac{1}{5}=\\frac{1}{15}"
+            },
+            {
+              "text": "Add the disjoint matching paths.",
+              "math": "P=\\frac{7}{15}"
+            }
+          ],
+          "answer": "\\frac{7}{15}",
+          "note": "",
+          "visual": {
+            "kind": "tree",
+            "first": [
+              "2/3",
+              "1/3"
+            ],
+            "second": [
+              [
+                "3/5",
+                "2/5"
+              ],
+              [
+                "4/5",
+                "1/5"
+              ]
+            ],
+            "labels": [
+              "R",
+              "B"
+            ],
+            "legend": "R = red; B = blue",
+            "hide": false,
+            "highlight": [
+              0,
+              3
+            ]
+          },
+          "audit": {
+            "kind": "draws",
+            "red": 4,
+            "blue": 2,
+            "replacement": false,
+            "indices": [
+              0,
+              3
+            ],
+            "expected": "7/15"
+          }
+        }
+      }
+    ],
+    "kind": "questions"
+  },
+  {
+    "page": 47,
+    "section": "CHECKOUT KEY",
+    "title": "Check your section answers",
+    "goal": "Cover the key while working. Use the teacher edition to compare methods.",
+    "items": [],
+    "kind": "keys"
+  },
+  {
+    "page": 48,
+    "section": "CHECKOUT KEY",
+    "title": "Check your start and finish",
+    "goal": "Check the calculation and the interpretation, not only the final number.",
+    "items": [],
+    "kind": "finalkeys"
+  },
+  {
+    "page": 49,
+    "section": "MY PROGRESS",
+    "title": "What is becoming secure?",
+    "goal": "Choose a status after checking your work.",
+    "items": [],
+    "kind": "progress"
+  },
+  {
+    "page": 50,
+    "section": "MY NEXT STEP",
+    "title": "Keep the progress going",
+    "goal": "Choose one helpful next action.",
+    "items": [],
+    "kind": "reflection"
+  }
+]
