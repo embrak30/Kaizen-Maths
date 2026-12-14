@@ -1402,10 +1402,10 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-based circle theorem practice for angles at the centre and circumference, semicircles, same-segment angles, cyclic quadrilaterals, tangents, alternate segments, algebra, and proof-style reasoning.",
     tags: ["geometry", "circle theorems", "circles", "angles", "cyclic quadrilateral", "tangent", "alternate segment theorem", "semicircle", "same segment", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/circle-theorems/index.html?v=geometry-clarity-2",
+    toolPath: "tools/circle-theorems/index.html?v=circle-variation-1",
     imported: true,
     teacherNotes: [
-      "Level 1 isolates the core circle theorems one at a time.",
+      "Level 1 isolates the core circle theorems using varied point positions, rotations and reflections; the numerical angles agree with the geometry.",
       "Level 2 connects circle theorems with triangle angle facts, radii, and tangents.",
       "Level 3 adds algebraic angle equations, theorem chains, and short proof-style reasoning."
     ]
@@ -2007,15 +2007,15 @@ const tools = [
     type: "Practice Generator",
     access: "Free",
     status: "Imported",
-    description: "Generate probability tree practice covering independent events, without-replacement contexts, total probability, and reverse conditional probability.",
-    tags: ["statistics", "probability", "tree diagrams", "conditional probability", "independent events", "without replacement", "bayes"],
-    toolPath: "tools/tree-diagrams-conditional-probability/index.html?v=step-structure-1",
+    description: "Generate varied probability trees with two or three stages, three outcomes, stopping rules, missing branches, replacement, total probability and reverse conditional probability. Highlight matching paths and complete missing probabilities.",
+    tags: ["statistics", "probability", "tree diagrams", "conditional probability", "independent events", "without replacement", "bayes", "three stage", "three outcomes", "stopping tree", "missing probabilities", "with replacement"],
+    toolPath: "tools/tree-diagrams-conditional-probability/index.html?v=tree-variation-1",
     imported: true,
     teacherNotes: [
-      "Uses four-problem 2x2 sets so compact tree diagrams fit comfortably in front-of-class projection.",
-      "Level 1 builds independent two-stage tree fluency, including exactly one and at least one success.",
-      "Level 2 focuses on changing probabilities in conditional and without-replacement contexts.",
-      "Level 3 introduces total probability and reverse conditional probability using path totals.",
+      "Two large questions at a time. Trees vary in depth, branching, outcome order, orientation and context; branches use vertical fractions.",
+      "Level 1 compares two and three independent trials and three-outcome trees, including exactly one and at least one success.",
+      "Level 2 includes three draws without replacement, stopping trees, missing branches and conditional contexts.",
+      "Level 3 includes two- and three-source models, total probability and reverse conditional probability using path totals.",
       "Worked steps reinforce multiplying along branches, adding separate paths, and dividing for conditional probabilities."
     ]
   },
