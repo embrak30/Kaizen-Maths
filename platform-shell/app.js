@@ -149,7 +149,8 @@ const tools = [
   },
   {
     slug: "differentiation-polynomials",
-    title: "Basic Differentiation of Polynomials",
+    title: "Differentiation: Polynomials, Tangents and Normals",
+    searchAliases: ["Basic Differentiation of Polynomials", "Differentiation of Polynomials"],
     category: "Algebra",
     level: "GCSE / A-Level",
     type: "Practice Generator",
@@ -157,7 +158,7 @@ const tools = [
     status: "Imported",
     description: "Generate polynomial differentiation questions using the power rule, gradients, tangent lines, and normal lines.",
     tags: ["algebra", "calculus", "differentiation", "derivatives", "polynomials", "tangents", "normals"],
-    toolPath: "tools/differentiation-polynomials/index.html?v=calculus-supported-steps-2",
+    toolPath: "tools/differentiation-polynomials/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Builds from single-term power rule fluency into multi-term polynomials.",
@@ -167,7 +168,8 @@ const tools = [
   },
   {
     slug: "integration",
-    title: "Basic Integration and Definite Integrals",
+    title: "Integration: Indefinite and Definite Integrals",
+    searchAliases: ["Basic Integration and Definite Integrals", "Integration Teaching Tool"],
     category: "Algebra",
     level: "GCSE / A-Level",
     type: "Practice Generator",
@@ -175,7 +177,7 @@ const tools = [
     status: "Imported",
     description: "Generate foundation integration practice covering reverse differentiation, indefinite integrals, definite integrals, and the trapezium rule.",
     tags: ["algebra", "calculus", "integration", "integrals", "trapezium rule", "area under curve"],
-    toolPath: "tools/integration/index.html?v=cross-section-link-1",
+    toolPath: "tools/integration/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Starts with integration as reverse differentiation and the constant of integration.",
@@ -203,7 +205,8 @@ const tools = [
   },
   {
     slug: "limits-first-principles",
-    title: "Limits and First Principles",
+    title: "Limits, Continuity and Differentiation from First Principles",
+    searchAliases: ["Limits and First Principles"],
     category: "Algebra",
     level: "A-Level / Further Maths",
     type: "Practice Generator",
@@ -211,7 +214,7 @@ const tools = [
     status: "Imported",
     description: "Generate calculus practice for limits of functions, one-sided limits, continuity, parameter limits, and differentiation from first principles.",
     tags: ["algebra", "calculus", "limits", "first principles", "differentiation", "continuity", "one-sided limits", "A-Level Pure", "Further Maths", "CAPE"],
-    toolPath: "tools/limits-first-principles/index.html?v=limits-first-principles-1",
+    toolPath: "tools/limits-first-principles/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 evaluates direct, factorised, rationalised, and quotient-law limits while keeping limit notation in place until evaluation.",
@@ -352,7 +355,8 @@ const tools = [
   },
   {
     slug: "advanced-matrices",
-    title: "Advanced Matrices: Transformations and Eigenvalues",
+    title: "Matrix Transformations and Eigenvalues",
+    searchAliases: ["Advanced Matrices: Transformations and Eigenvalues", "Advanced Matrices"],
     category: "Algebra",
     level: "A-Level Further Maths",
     type: "Practice Generator",
@@ -360,7 +364,7 @@ const tools = [
     status: "Imported",
     description: "Generate advanced matrix practice covering transformations, eigenvalues, eigenvectors, diagonalisation, Cayley-Hamilton, powers, and matrix systems.",
     tags: ["algebra", "further maths", "advanced matrices", "eigenvalues", "eigenvectors", "diagonalisation", "Cayley-Hamilton", "matrix transformations", "systems"],
-    toolPath: "tools/advanced-matrices/index.html?v=advanced-matrices-render-1",
+    toolPath: "tools/advanced-matrices/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 covers matrix transformations, composite transformations, and fixed lines.",
@@ -390,7 +394,8 @@ const tools = [
   },
   {
     slug: "further-vectors",
-    title: "Further Vectors: Lines, Planes and Products",
+    title: "3D Vectors: Lines, Planes and Products",
+    searchAliases: ["Further Vectors: Lines, Planes and Products", "Further Maths Vectors"],
     category: "Algebra",
     level: "A-Level Further Maths",
     type: "Practice Generator",
@@ -398,7 +403,7 @@ const tools = [
     status: "Imported",
     description: "Generate Further Maths vector practice covering 3D vectors, scalar products, vector equations of lines, planes, cross products, projections, and intersections.",
     tags: ["algebra", "further maths", "vectors", "3D vectors", "scalar product", "dot product", "cross product", "planes", "vector lines", "projections"],
-    toolPath: "tools/further-vectors/index.html?v=further-vectors-1",
+    toolPath: "tools/further-vectors/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 covers 3D position vectors, displacement vectors, magnitudes, unit vectors, and ratio points.",
@@ -561,7 +566,8 @@ const tools = [
   },
   {
     slug: "differentiation-rules",
-    title: "Product, Quotient and Chain Rule",
+    title: "Differentiation: Product, Quotient and Chain Rules",
+    searchAliases: ["Product, Quotient and Chain Rule", "Differentiation Rules Teaching Tool"],
     category: "Algebra",
     level: "A-Level",
     type: "Practice Generator",
@@ -569,7 +575,7 @@ const tools = [
     status: "Imported",
     description: "Generate general differentiation practice for product rule, quotient rule, chain rule, trigonometric, logarithmic, tangent, normal, and turning-point problems.",
     tags: ["algebra", "calculus", "differentiation", "power rule", "product rule", "quotient rule", "chain rule", "trigonometry", "logarithms"],
-    toolPath: "tools/differentiation-rules-general/index.html?v=differentiation-access-4",
+    toolPath: "tools/differentiation-rules-general/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Extends polynomial differentiation into product, quotient, chain, trigonometric, and logarithmic rules.",
@@ -579,7 +585,8 @@ const tools = [
   },
   {
     slug: "trig-differentiation-rules",
-    title: "Trigonometric Differentiation",
+    title: "Differentiation: Trigonometric Functions",
+    searchAliases: ["Trigonometric Differentiation", "Differentiation Rules Teaching Tool"],
     category: "Algebra",
     level: "A-Level",
     type: "Practice Generator",
@@ -587,7 +594,7 @@ const tools = [
     status: "Imported",
     description: "Generate trigonometric differentiation practice with chain rule, product rule, quotient rule, and mixed-rule challenges.",
     tags: ["algebra", "calculus", "differentiation", "trigonometry", "chain rule", "product rule", "quotient rule"],
-    toolPath: "tools/differentiation-rules/index.html?v=differentiation-access-4",
+    toolPath: "tools/differentiation-rules/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Focuses on trigonometric differentiation from core derivatives through composite, product, and quotient rule tasks.",
@@ -597,7 +604,8 @@ const tools = [
   },
   {
     slug: "inverse-trig-differentiation",
-    title: "Inverse Trig Differentiation",
+    title: "Differentiation: Inverse Trigonometric Functions",
+    searchAliases: ["Inverse Trig Differentiation"],
     category: "Algebra",
     level: "A-Level",
     type: "Practice Generator",
@@ -605,7 +613,7 @@ const tools = [
     status: "Imported",
     description: "Practise derivatives of inverse trigonometric functions, including chain rule, evaluated gradients, tangents, and normals.",
     tags: ["algebra", "calculus", "differentiation", "inverse trigonometry", "chain rule", "tangents", "normals"],
-    toolPath: "tools/inverse-trig-differentiation/index.html?v=calculus-supported-steps-2",
+    toolPath: "tools/inverse-trig-differentiation/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Covers sin^-1, cos^-1, tan^-1, cot^-1, sec^-1, and csc^-1 derivative forms.",
@@ -716,7 +724,8 @@ const tools = [
   },
   {
     slug: "advanced-differentiation",
-    title: "Advanced Differentiation",
+    title: "Implicit and Parametric Differentiation",
+    searchAliases: ["Advanced Differentiation", "Implicit and Parametric Differentiation Teaching Tool"],
     category: "Algebra",
     level: "A-Level",
     type: "Practice Generator",
@@ -724,7 +733,7 @@ const tools = [
     status: "Imported",
     description: "Generate implicit and parametric differentiation practice, including second derivatives, tangent and normal lines, related rates, and parameter slope analysis.",
     tags: ["algebra", "calculus", "differentiation", "implicit differentiation", "parametric differentiation", "tangents", "normals"],
-    toolPath: "tools/advanced-differentiation/index.html?v=calculus-supported-steps-2",
+    toolPath: "tools/advanced-differentiation/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 covers implicit dy/dx, slopes at points, second derivatives, tangent lines, and related rates.",
@@ -845,7 +854,8 @@ const tools = [
   },
   {
     slug: "missing-number-boxes",
-    title: "Missing Number Boxes",
+    title: "Missing Numbers: Four Operations",
+    searchAliases: ["Missing Number Boxes"],
     category: "Numbers",
     level: "Primary / KS2 / KS3",
     type: "Practice Generator",
@@ -853,7 +863,7 @@ const tools = [
     status: "Imported",
     description: "Find the missing number in addition, subtraction, multiplication and division statements. Choose the box position, practise whole numbers, decimals or fractions, and download 50- or 100-question papers with writable boxes and answer keys.",
     tags: ["numbers", "missing numbers", "boxes", "inverse operations", "addition", "subtraction", "multiplication", "division", "decimals", "fractions", "starter", "quiz"],
-    toolPath: "tools/missing-number-boxes/index.html?v=missing-boxes-vertical-2",
+    toolPath: "tools/missing-number-boxes/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Choose the operation and whether the first number, second number or result is missing. Mix box positions within one operation, or use mixed practice across all four operations.",
@@ -920,7 +930,8 @@ const tools = [
   },
   {
     slug: "simple-percentage-tasks",
-    title: "Percentage Fluency",
+    title: "Percentages: Amounts, Change and Reverse Problems",
+    searchAliases: ["Percentage Fluency", "Simple Percentage Tasks"],
     category: "Numbers",
     level: "KS3 / GCSE",
     type: "Practice Generator",
@@ -928,7 +939,7 @@ const tools = [
     status: "Imported",
     description: "Generate percentage practice across conversions, expressing quantities as percentages, percentage of amounts, percentage change, and reverse percentage problems.",
     tags: ["numbers", "percentages", "conversions", "percentage change", "reverse percentages"],
-    toolPath: "tools/simple-percentage-tasks/index.html?v=step-structure-1",
+    toolPath: "tools/simple-percentage-tasks/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 practises percentage, decimal, and fraction conversions.",
@@ -1008,7 +1019,8 @@ const tools = [
   },
   {
     slug: "measurement-explorer",
-    title: "Measurement Explorer",
+    title: "Measuring Length, Angles, Mass and Volume",
+    searchAliases: ["Measurement Explorer"],
     category: "Geometry",
     level: "Primary / KS3 / Geometry",
     type: "Interactive Explainer",
@@ -1016,7 +1028,7 @@ const tools = [
     status: "Imported",
     description: "Teach length, angles, mass and liquid volume with draggable rulers, a dual-scale protractor, weighing scales and a measuring jug. Animate instrument alignment, count the gaps and reveal readings, including non-zero ruler starts and eye-level meniscus reading.",
     tags: ["measurement", "measuring", "ruler", "protractor", "length", "millimetres", "centimetres", "angles", "mass", "weighing scales", "grams", "kilograms", "capacity", "volume", "litres", "millilitres", "meniscus", "scale reading", "visual manipulative"],
-    toolPath: "tools/measurement-explorer/index.html?v=1",
+    toolPath: "tools/measurement-explorer/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: ["Four consistent instrument views separate placing the instrument, finding interval values and reading the measurement. Animate, step, scrub or manipulate the handles.", "Length includes non-zero starts and a magnified centimetre. The dual-scale protractor supports left and right starting arms and refuses a final reading when misaligned.", "Mass scales and measuring jugs have selectable ranges; the same pointer or fill position can represent different quantities. Water is read at the bottom of the concave meniscus, with an animated eye-level sight line.", "Teacher explanations are available in a side drawer. The SVG instruments are simulations; their centimetres are not physical on-screen centimetres."]
   },
@@ -1280,7 +1292,8 @@ const tools = [
   },
   {
     slug: "earth-geometry",
-    title: "Earth Geometry",
+    title: "Latitude, Longitude and Earth Distances",
+    searchAliases: ["Earth Geometry"],
     category: "Geometry",
     level: "GCSE / IGCSE / CSEC",
     type: "Practice Generator",
@@ -1288,7 +1301,7 @@ const tools = [
     status: "Imported",
     description: "Generate Earth geometry practice for latitude, longitude, distances along meridians and parallels, small circles, route lengths, inverse problems, and time differences.",
     tags: ["geometry", "earth geometry", "latitude", "longitude", "great circles", "small circles", "meridians", "parallels", "time zones", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/earth-geometry/index.html?v=earth-geometry-5",
+    toolPath: "tools/earth-geometry/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 covers coordinates, latitude differences, meridian distances, and equator distances.",
@@ -1366,7 +1379,8 @@ const tools = [
   },
   {
     slug: "advanced-angle-challenges",
-    title: "Advanced Angle Challenges",
+    title: "Angles: Mixed Problems and Circle Theorems",
+    searchAliases: ["Advanced Angle Challenges"],
     category: "Geometry",
     level: "GCSE Higher / IGCSE / CSEC Extension",
     type: "Practice Generator",
@@ -1374,7 +1388,7 @@ const tools = [
     status: "Imported",
     description: "Generate multi-step angle chases connecting nested triangles, bisectors, parallel lines, rhombuses, cyclic quadrilaterals, tangents and intersecting chords. Includes algebra and spot-the-error challenges, two large diagrams, step-by-step solutions and printable questions.",
     tags: ["geometry", "angles", "advanced", "challenge", "mixed methods", "circle theorems", "tangents", "cyclic quadrilateral", "bisectors", "algebra", "spot the error"],
-    toolPath: "tools/advanced-angle-challenges/index.html?v=advanced-1",
+    toolPath: "tools/advanced-angle-challenges/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: ["Twelve parameterised problem families: numbers and geometry vary together, with rotated and reflected diagrams.", "Complete mixed practice selects two different families. Choose linked angle facts, circle connections, or algebra and error analysis.", "Reveal each deduction independently. Print questions two per A4 page and worked solutions one per page, or use Worksheet Builder."]
   },
@@ -1529,7 +1543,8 @@ const tools = [
   },
   {
     slug: "surd-structure-visualiser",
-    title: "Surd Structure Visualiser",
+    title: "Simplifying Surds: A Square-Area Model",
+    searchAliases: ["Surd Structure Visualiser"],
     category: "Algebra",
     level: "KS3 / GCSE",
     type: "Interactive Display",
@@ -1537,7 +1552,7 @@ const tools = [
     status: "Imported",
     description: "Use a square-area model to show why simplifying radicals works, connecting square factors to side lengths such as root 40 equals 2 root 10.",
     tags: ["algebra", "surds", "radicals", "roots", "visual maths", "structure of mathematics", "conceptual understanding", "area model", "simplifying"],
-    toolPath: "tools/surd-structure-visualiser/index.html?v=surd-structure-3",
+    toolPath: "tools/surd-structure-visualiser/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for teacher-led explanation before pupils use the shortcut for simplifying radicals.",
@@ -2063,7 +2078,8 @@ const tools = [
   },
   {
     slug: "advanced-factorisation",
-    title: "Advanced Factorisation: Grouping, Difference of Squares and Cubics",
+    title: "Factorising: Grouping, Difference of Squares and Cubics",
+    searchAliases: ["Advanced Factorisation: Grouping, Difference of Squares and Cubics", "Advanced Factorisation Teaching Tool"],
     category: "Algebra",
     level: "GCSE / A-Level",
     type: "Practice Generator",
@@ -2071,7 +2087,7 @@ const tools = [
     status: "Imported",
     description: "Generate graduated factorisation practice covering multivariable HCF, difference of two squares, grouping, advanced quadratics, and complete cubic factorisation.",
     tags: ["algebra", "factorisation", "factorising", "highest common factor", "difference of squares", "grouping", "quadratics", "cubics", "complete factorisation"],
-    toolPath: "tools/advanced-factorisation/index.html?v=advanced-factorisation-5",
+    toolPath: "tools/advanced-factorisation/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Extends beyond basic quadratic factorisation into multivariable HCF, hidden difference of squares, and complete factorisation.",
@@ -2263,7 +2279,8 @@ const tools = [
   },
   {
     slug: "simultaneous-applications",
-    title: "Simultaneous Applications",
+    title: "Simultaneous Equations: Word Problems",
+    searchAliases: ["Simultaneous Applications", "Simultaneous Equations Applications"],
     category: "Algebra",
     level: "KS3 / GCSE",
     type: "Context Practice",
@@ -2271,7 +2288,7 @@ const tools = [
     status: "Imported",
     description: "Generate contextual simultaneous-equation problems, from two-variable applications to three-variable and quadratic modelling.",
     tags: ["algebra", "simultaneous equations", "word problems", "applications", "modelling", "elimination", "quadratics", "KaTeX"],
-    toolPath: "tools/simultaneous-applications/index.html?v=step-structure-1",
+    toolPath: "tools/simultaneous-applications/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Mixed sets focus on forming equations from context before solving.",
@@ -2350,7 +2367,8 @@ const tools = [
   },
   {
     slug: "financial-real-life-maths",
-    title: "Financial Real-Life Maths",
+    title: "Money and Finance: Interest, Loans and Budgets",
+    searchAliases: ["Financial Real-Life Maths"],
     category: "Numbers",
     level: "KS3 / GCSE / IGCSE / CSEC",
     type: "Practice Generator",
@@ -2358,7 +2376,7 @@ const tools = [
     status: "Imported",
     description: "Generate practical finance questions for best buys, discounts, VAT, exchange rates, wages, commission, profit, interest, depreciation, loans, hire purchase, budgeting, and comparison decisions.",
     tags: ["numbers", "financial maths", "money", "best buys", "VAT", "discounts", "exchange rates", "wages", "commission", "profit", "interest", "depreciation", "loans", "hire purchase", "budgeting", "GCSE", "IGCSE", "CSEC"],
-    toolPath: "tools/financial-real-life-maths/index.html?v=financial-real-life-1",
+    toolPath: "tools/financial-real-life-maths/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Level 1 covers everyday money decisions including best buys, discounts, VAT, and exchange rates.",
@@ -2405,7 +2423,8 @@ const tools = [
   },
   {
     slug: "dynamic-classroom-displays",
-    title: "Dynamic Classroom Displays",
+    title: "Graphs, Transformations and Calculus: Animated Displays",
+    searchAliases: ["Dynamic Classroom Displays"],
     category: "Classroom Tools",
     level: "GCSE / A-Level",
     type: "Interactive Display",
@@ -2413,7 +2432,7 @@ const tools = [
     status: "Imported",
     description: "Open dynamic board-ready displays for animated graph transformations, animated shape transformations, equations of circles, circle theorems, trigonometric graphs, complex numbers, and calculus visualisations.",
     tags: ["classroom", "dynamic displays", "interactive graphs", "graph transformations", "animated transformations", "rotation", "translation", "reflection", "enlargement", "shear", "equation of a circle", "circle theorems", "trigonometric graphs", "complex numbers", "calculus", "visual maths", "board"],
-    toolPath: "tools/dynamic-classroom-displays/index.html?v=dynamic-classroom-displays-6",
+    toolPath: "tools/dynamic-classroom-displays/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed as a selective dynamic layer for topics where movement and live adjustment strengthen understanding.",
@@ -2447,7 +2466,8 @@ const tools = [
   },
   {
     slug: "concept-explainer",
-    title: "Concept Explainer",
+    title: "Shapes, Solids and Algebra: Explanation Boards",
+    searchAliases: ["Concept Explainer"],
     category: "Classroom Tools",
     level: "KS2 / KS3 / GCSE",
     type: "Interactive Display",
@@ -2455,7 +2475,7 @@ const tools = [
     status: "Imported",
     description: "Open teacher-led explanation boards for revealing properties, labels, and notation on shapes, circle parts, 3D solids, and algebra language.",
     tags: ["classroom", "explanation", "concept explainer", "visual maths", "properties", "quadrilaterals", "circle parts", "3D solids", "algebra language", "vocabulary", "notation"],
-    toolPath: "tools/concept-explainer/index.html?v=concept-explainer-1",
+    toolPath: "tools/concept-explainer/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for the beginning of a topic when teachers need to introduce vocabulary, notation, and key properties clearly.",
@@ -2466,7 +2486,8 @@ const tools = [
   },
   {
     slug: "anchor-charts",
-    title: "Elementary Maths Anchor Charts",
+    title: "Primary Maths Reference Charts",
+    searchAliases: ["Elementary Maths Anchor Charts"],
     category: "Classroom Tools",
     level: "Primary / Elementary",
     type: "Interactive Display",
@@ -2474,7 +2495,7 @@ const tools = [
     status: "Imported",
     description: "Open teacher-led elementary maths anchor charts for number bonds, place value, operation language, fractions, arrays, time, money, shape properties, measurement, and bar-model reasoning.",
     tags: ["classroom", "primary", "elementary", "anchor charts", "visual maths", "number bonds", "place value", "operation language", "fractions", "arrays", "time", "money", "shape properties", "measurement", "bar models", "reference charts"],
-    toolPath: "tools/anchor-charts/index.html?v=anchor-charts-3",
+    toolPath: "tools/anchor-charts/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed as a teacher-led reference board for building key elementary maths ideas gradually.",
@@ -2485,7 +2506,8 @@ const tools = [
   },
   {
     slug: "elementary-manipulatives",
-    title: "Primary and Elementary Maths Manipulatives",
+    title: "Primary Maths Manipulatives",
+    searchAliases: ["Primary and Elementary Maths Manipulatives", "Elementary Maths Manipulatives"],
     category: "Classroom Tools",
     level: "Primary / Elementary",
     type: "Interactive Display",
@@ -2493,7 +2515,7 @@ const tools = [
     status: "Imported",
     description: "A board-ready manipulative tray for primary and elementary maths, including base-ten blocks, ten frames, counters, arrays, fraction bars, number lines, place value charts, and clock faces.",
     tags: ["classroom", "primary", "elementary", "manipulatives", "base ten", "ten frames", "counters", "arrays", "fractions", "number line", "place value", "clock"],
-    toolPath: "tools/elementary-manipulatives/index.html?v=elementary-manipulatives-2",
+    toolPath: "tools/elementary-manipulatives/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed as a visual modelling tool for younger learners rather than a question generator.",
@@ -2503,7 +2525,8 @@ const tools = [
   },
   {
     slug: "build-add-take-away",
-    title: "Build, Add & Take Away",
+    title: "Counting, Addition and Subtraction: Build and Take Away",
+    searchAliases: ["Build, Add & Take Away"],
     category: "Classroom Tools",
     level: "Primary / Elementary",
     type: "Interactive Display",
@@ -2511,7 +2534,7 @@ const tools = [
     status: "Imported",
     description: "Build colourful collections for Grades 1–3. Add objects and count on, move or cross out objects for subtraction, and compare two groups on the classroom board.",
     tags: ["primary", "lower primary", "elementary", "grade 1", "grade 2", "grade 3", "addition", "subtraction", "counting", "count on", "compare", "sweets", "stars", "visual maths", "manipulatives"],
-    toolPath: "tools/build-add-take-away/index.html?v=board-fit-2",
+    toolPath: "tools/build-add-take-away/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "A teacher-led Grades 1–3 board with sweets, stars, apples and counters, for collections from 0 to 30.",
@@ -2522,7 +2545,8 @@ const tools = [
   },
   {
     slug: "elementary-starter-board",
-    title: "Primary and Elementary Starter Board",
+    title: "Primary Maths Starters",
+    searchAliases: ["Primary and Elementary Starter Board", "Elementary Starter Board"],
     category: "Classroom Tools",
     level: "Primary / Elementary",
     type: "Classroom Routine",
@@ -2530,7 +2554,7 @@ const tools = [
     status: "Imported",
     description: "Generate quick visual starter questions for counting, number bonds, whole-number and decimal place value, comparing numbers, missing numbers, arrays, fractions, time, money, shapes, and Four Ops number reasoning.",
     tags: ["classroom", "primary", "elementary", "starter", "bell work", "number sense", "four operations", "place value", "decimal place value", "fractions", "time", "money", "shapes"],
-    toolPath: "tools/elementary-starter-board/index.html?v=elementary-starter-board-5",
+    toolPath: "tools/elementary-starter-board/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for short start-of-lesson routines with answers hidden until the teacher is ready to reveal them.",
@@ -2540,7 +2564,8 @@ const tools = [
   },
   {
     slug: "elementary-maths-playground",
-    title: "Elementary Maths Playground",
+    title: "Primary Maths: Number, Time, Money and Shape",
+    searchAliases: ["Elementary Maths Playground"],
     category: "Classroom Tools",
     level: "Primary / Elementary",
     type: "Interactive Display",
@@ -2548,7 +2573,7 @@ const tools = [
     status: "Imported",
     description: "Open colourful teacher-led elementary maths tasks for number bonds, place value, arrays, fractions, clocks, money, shape sorting, and missing-sign puzzles, with large visuals and hidden answers for classroom discussion.",
     tags: ["classroom", "primary", "elementary", "number bonds", "place value", "arrays", "fractions", "clocks", "money", "shapes", "missing signs", "visual maths", "starter", "retrieval"],
-    toolPath: "tools/elementary-maths-playground/index.html?v=elementary-geometry-6",
+    toolPath: "tools/elementary-maths-playground/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed as a colourful board-ready activity space for younger learners.",
@@ -2587,7 +2612,8 @@ const tools = [
   },
   {
     slug: "number-trails",
-    title: "Number Trails",
+    title: "Number Trails: Four Operations",
+    searchAliases: ["Number Trails"],
     category: "Classroom Tools",
     level: "Primary / KS3",
     type: "Interactive Display",
@@ -2595,13 +2621,14 @@ const tools = [
     status: "Imported",
     description: "Follow a branching number trail with changing starting numbers and operations. Three levels, exact whole-number division, individual answer reveals and printable challenges.",
     tags: ["number trails", "number maze", "function machines", "four operations", "addition", "subtraction", "multiplication", "division", "mental maths", "negative numbers", "primary"],
-    toolPath: "tools/number-trails/index.html?v=number-trails-pdf-2",
+    toolPath: "tools/number-trails/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: ["Follow each arrow from its source circle. Branches use the same source value independently.", "Choose a random challenge or set a starting number. First steps uses addition and subtraction; mixed operations includes exact division; integer challenge allows negative answers.", "Reveal one circle at a time or show all answers. Download a sharp vector PDF: a blank question sheet with an optional separate answer key."]
   },
   {
     slug: "number-web",
-    title: "Number Web",
+    title: "Number Web: Missing-Number Addition",
+    searchAliases: ["Number Web"],
     category: "Classroom Tools",
     level: "Lower Primary / Primary / KS3",
     type: "Interactive Display",
@@ -2609,7 +2636,7 @@ const tools = [
     status: "Imported",
     description: "Complete a hexagon number web: three numbers on each branch add to the centre target. Six levels, individual answer checks and a PDF of the same puzzle with an optional answer key.",
     tags: ["number web", "hexagon", "number bonds", "missing numbers", "addition", "subtraction", "mental maths", "primary", "decimals", "negative numbers", "printable puzzle"],
-    toolPath: "tools/number-web/index.html?v=number-web-click-2",
+    toolPath: "tools/number-web/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: ["Each branch has three numbers adding to the centre target; exactly one is missing. The near-centre number is part of the sum, not a subtotal.", "Four-, six- and eight-branch webs progress from bonds to 10 and lower-primary numbers to larger whole numbers, tenths and negative integers.", "Download the current puzzle as an A4 PDF, with an optional separate answer key. The question page preserves its original blanks even after on-screen answers are revealed."]
   },
@@ -2629,7 +2656,8 @@ const tools = [
   },
   {
     slug: "fraction-snap",
-    title: "Fraction Snap: Rename and Add",
+    title: "Fraction Snap: Equivalent Fractions and Addition",
+    searchAliases: ["Fraction Snap: Rename and Add", "Fraction Snap: Rename & Add"],
     category: "Classroom Tools",
     level: "Primary / Elementary / KS3",
     type: "Interactive Display",
@@ -2637,13 +2665,14 @@ const tools = [
     status: "Imported",
     description: "Drag equal-sized fraction cards into outlines, lock common-unit tiles into original pieces, rename both addends and combine them into wholes. Includes LCM, two-eighths-to-a-quarter grouping, twentieths, mixed numbers and undo.",
     tags: ["fractions", "adding fractions", "equivalent fractions", "common denominator", "lowest common multiple", "fraction bars", "fraction cards", "mixed numbers", "manipulatives", "drag and drop"],
-    toolPath: "tools/fraction-snap/index.html?v=fraction-snap-1",
+    toolPath: "tools/fraction-snap/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: ["Four freely selectable stages: original fractions, find/build a common unit, rename original pieces and snap the sum together.", "All wholes are equal in size. Each original piece has exactly the same width as its renamed common-unit tiles. Join/split makes the equivalence visible without stretching.", "Drag or tap to snap, or use Place next tile. The final inventory is finite, with individual returns, undo, stage restart, mixed numbers and simplest form. LCM is capped at 24 for clear classroom display."]
   },
   {
     slug: "bar-models",
-    title: "Bar Models",
+    title: "Fractions, Percentages and Ratio: Bar Models",
+    searchAliases: ["Bar Models"],
     category: "Classroom Tools",
     level: "Primary / Elementary / KS3",
     type: "Interactive Display",
@@ -2651,7 +2680,7 @@ const tools = [
     status: "Imported",
     description: "Show colourful teacher-led bar models for fractions, percentages of amounts, percentage change, reverse percentages, ratio sharing, reverse ratio, comparison problems, and simple equations, with printable conceptual practice sheets.",
     tags: ["classroom", "primary", "elementary", "bar models", "visual problem models", "visual maths", "fractions", "percentages", "ratio", "proportion", "comparison", "equations", "Singapore maths"],
-    toolPath: "tools/bar-models/index.html?v=bar-models-15",
+    toolPath: "tools/bar-models/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for live conceptual modelling with one example on screen at a time.",
@@ -2663,7 +2692,8 @@ const tools = [
   },
   {
     slug: "area-models",
-    title: "Area Models",
+    title: "Multiplication and Algebra: Area Models",
+    searchAliases: ["Area Models"],
     category: "Classroom Tools",
     level: "Primary / Elementary / KS3 / GCSE",
     type: "Interactive Display",
@@ -2671,7 +2701,7 @@ const tools = [
     status: "Imported",
     description: "Use teacher-led rectangular area models for arrays, partitioned multiplication, fractions, percentages, expanding brackets, and factorising.",
     tags: ["classroom", "primary", "elementary", "area models", "arrays", "multiplication", "partitioning", "fractions", "percentages", "expanding brackets", "factorising", "algebra"],
-    toolPath: "tools/area-models/index.html?v=area-models-3",
+    toolPath: "tools/area-models/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for live conceptual modelling with one example on screen at a time.",
@@ -2683,7 +2713,8 @@ const tools = [
   },
   {
     slug: "maths-structure-lab",
-    title: "Maths Structure Lab",
+    title: "Fractions and Multiplication: Visual Methods",
+    searchAliases: ["Maths Structure Lab"],
     category: "Classroom Tools",
     level: "Primary / Elementary / KS3 / GCSE",
     type: "Interactive Display",
@@ -2691,7 +2722,7 @@ const tools = [
     status: "Imported",
     description: "Use teacher-led visual methods to reveal the structure behind fraction division, equivalent fractions, adding fractions, area multiplication, and percentages.",
     tags: ["classroom", "visual maths", "structure of mathematics", "conceptual understanding", "fractions", "fraction division", "equivalent fractions", "area models", "percentages", "teacher training"],
-    toolPath: "tools/maths-structure-lab/index.html?v=maths-structure-lab-5",
+    toolPath: "tools/maths-structure-lab/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Designed for modelling why key mathematical methods work before pupils use the shortcut.",
@@ -2758,7 +2789,8 @@ const tools = [
   },
   {
     slug: "math-in-a-minute",
-    title: "Maths in a Minute",
+    title: "Target Number: Maths in a Minute",
+    searchAliases: ["Maths in a Minute", "Math in a Minute"],
     category: "Classroom Tools",
     level: "All",
     type: "Number Game",
@@ -2766,7 +2798,7 @@ const tools = [
     status: "Imported",
     description: "A one-minute target-number challenge where students combine five numbers using operations to hit or get close to a target.",
     tags: ["classroom", "game", "number sense", "operations", "mental maths", "target number"],
-    toolPath: "tools/math-in-a-minute/index.html?v=mobile-board-3",
+    toolPath: "tools/math-in-a-minute/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Useful as a starter, plenary, or fast whole-class number fluency challenge.",
@@ -2795,7 +2827,8 @@ const tools = [
   },
   {
     slug: "fractions-table",
-    title: "Classroom Starter Tables",
+    title: "Maths Starter Tables: Reveal and Complete",
+    searchAliases: ["Classroom Starter Tables"],
     category: "Classroom Tools",
     level: "KS2 / KS3 / GCSE",
     type: "Starter Table Generator",
@@ -2803,7 +2836,7 @@ const tools = [
     status: "Imported",
     description: "A flexible classroom starter table with revealable cells for fractions, area, volume, surface area, algebra, sequences, ratio, standard form, probability, and right-triangle practice.",
     tags: ["classroom", "starter", "tables", "fractions", "area", "volume", "surface area", "algebra", "sequences", "ratio", "probability", "standard form", "pythagoras", "trigonometry"],
-    toolPath: "tools/fractions-table/index.html?v=starter-tables-1",
+    toolPath: "tools/fractions-table/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Use the table type dropdown to switch between starter tables for different topics.",
@@ -2814,7 +2847,8 @@ const tools = [
   },
   {
     slug: "twenty4",
-    title: "Ninja Maths Challenge",
+    title: "Make 24: Four-Number Challenge",
+    searchAliases: ["Ninja Maths Challenge", "Ninja Math Challenge"],
     category: "Classroom Tools",
     level: "All",
     type: "Number Game",
@@ -2822,7 +2856,7 @@ const tools = [
     status: "Imported",
     description: "A 24-style number challenge where students combine four numbers with operations to make 24 before the timer runs out.",
     tags: ["classroom", "game", "24 game", "number sense", "operations", "mental maths"],
-    toolPath: "tools/twenty4/index.html?v=ninja-math-1",
+    toolPath: "tools/twenty4/index.html?v=tool-names-20261214",
     imported: true,
     teacherNotes: [
       "Students use each of the four numbers once and combine them with operations to make 24.",
@@ -5519,13 +5553,39 @@ function categorySlug(category) {
   return normalise(category).replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 
+// Search names and mathematics, independently of display order and regional spelling.
+function normaliseToolSearch(value) {
+  const equivalents = {
+    differentiate: "differentiation", derivative: "differentiation", derivatives: "differentiation",
+    integrate: "integration", integral: "integration", integrals: "integration",
+    factorise: "factorisation", factorize: "factorisation", factorising: "factorisation", factoring: "factorisation", factorization: "factorisation",
+    slope: "gradient", slopes: "gradient", gradients: "gradient",
+    exponent: "index", exponents: "index", indices: "index",
+    percent: "percentage", percentages: "percentage", fractions: "fraction",
+    pythagorean: "pythagoras", math: "maths", mathematics: "maths",
+    gcd: "hcf", gcf: "hcf", simultaneous: "simultaneous", systems: "simultaneous"
+  };
+  return String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/\b(highest|greatest) common (factor|divisor)\b/g, "hcf")
+    .replace(/\b(lowest|least) common multiple\b/g, "lcm")
+    .replace(/\bn[- ]th\b/g, "nth")
+    .replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/)
+    .map(word => equivalents[word] || word).join(" ");
+}
+
+function toolMatchesSearch(tool, query) {
+  const ignored = new Set(["the", "and", "of", "for", "with", "to", "a", "an", "in", "on"]);
+  const words = normaliseToolSearch(query).split(" ").filter(word => word && !ignored.has(word));
+  const haystack = normaliseToolSearch([tool.title, ...(tool.searchAliases || []), tool.category,
+    toolSubjectGroup(tool), tool.level, tool.type, tool.description, ...allToolTags(tool)].join(" "));
+  return words.every(word => haystack.includes(word));
+}
+
 function filteredTools(extraCategory) {
   return tools.filter((tool) => {
     if (!isVisibleTool(tool)) return false;
-    const haystack = normalise([tool.title, tool.category, toolSubjectGroup(tool), tool.level, tool.type, tool.description, allToolTags(tool).join(" ")].join(" "));
-    const matchesQuery = !state.query || haystack.includes(normalise(state.query));
     const matchesCategory = extraCategory ? categorySlug(tool.category) === extraCategory : true;
-    return matchesQuery && matchesCategory;
+    return matchesCategory && toolMatchesSearch(tool, state.query);
   });
 }
 
@@ -31662,7 +31722,7 @@ function renderReadyMadeResources() {
 function renderWorkbooks() {
   const edition = "equations-workbook-1";
   const books = [
-    {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Advanced angle challenges","#/tools/advanced-angle-challenges"],["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
+    {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Mixed angle and circle theorem problems","#/tools/advanced-angle-challenges"],["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
     {id:"trigonometry", title:"Trigonometry", image:"trigonometry-preview.jpg", student:"trigonometry-student.pdf", teacher:"trigonometry-teacher.pdf", zip:"trigonometry-complete.zip", meta:"50 pages · 77 tasks", tone:"blue", topics:"Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D problems, exact values and quadrant signs.", tools:[["Pythagoras","#/tools/pythagoras-theorem"],["Right-angled trig","#/tools/trigonometric-ratios"],["Sine & cosine rules","#/tools/sine-cosine-rule"],["3D trigonometry","#/tools/three-dimensional-trigonometry"],["Unit circle","#/tools/unit-circle-explainer"]]},
     {id:"transformations", title:"Transformations", image:"transformations-preview.jpg", student:"transformations-student.pdf", teacher:"transformations-teacher.pdf", zip:"transformations-complete.zip", meta:"50 pages · 77 tasks", tone:"lilac", topics:"Translations, reflections, rotations, positive, fractional and negative enlargements, inverses, combined transformations and area changes.", tools:[["Transformations","#/tools/transformations"],["Similarity & scale","#/tools/similarity-explorer"]]},
     {id:"equations-inequalities", title:"Equations & Inequalities", image:"equations-inequalities-preview.jpg", student:"equations-inequalities-student.pdf", teacher:"equations-inequalities-teacher.pdf", zip:"equations-inequalities-complete.zip", meta:"50 pages · 154 tasks", tone:"coral", topics:"Inverse operations, two-step equations, brackets and unknowns on both sides, fractions and decimals, word problems, linear and compound inequalities, number lines, simultaneous equations and quadratics. Nine worked examples and nine self-assessment checkouts, with complete solution sets and worked teacher solutions.", tools:[["Linear equations","#/tools/linear-equations"],["Inequalities","#/tools/inequalities"],["Simultaneous equations","#/tools/simultaneous-equations"],["Quadratic equations","#/tools/quadratic-equations"]]},

@@ -4,6 +4,8 @@
 **Purpose:** a source-grounded briefing for educational video production, teaching-resource design and accurate promotional content.  
 **Scope:** the current checkout, not a live production/account audit. Only this inventory document was added. No application, database, billing, access configuration or production service was changed.
 
+> **Tool-name update, 14 December 2026:** 34 display names have since been clarified, and the catalogue now has 154 entries. This document remains the 11 December feature/resource snapshot; use [the complete naming audit](docs/TOOL_NAMING_AUDIT.md) for current names. Existing tool URLs are unchanged.
+
 ## How to use this inventory
 
 Start with sections 1–8 for the platform and its audience. Section 9 contains an individual profile for **every one of the 153 central catalogue entries**, including the hidden legacy entry. Section 10 inventories the published ready-made resource catalogues, their topic-level resources and the workbook pilot. Sections 11–13 explain limitations, safe content claims and audit evidence.

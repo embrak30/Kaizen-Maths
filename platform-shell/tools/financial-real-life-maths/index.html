@@ -4,7 +4,7 @@
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial Real-Life Maths</title>
+  <title>Money and Finance: Interest, Loans and Budgets | Kaizen Maths</title>
   <link rel="stylesheet" href="../_shared/math-look.css?v=math-font-1">
   <style>
     *{box-sizing:border-box;margin:0;padding:0}
@@ -75,7 +75,7 @@
   <div class="teacher-tab" onclick="toggleSidebar()">TEACHER INSTRUCTIONS</div>
   <div class="sidebar-overlay" onclick="closeSidebar()"></div>
   <aside class="sidebar" id="sidebar">
-    <div class="sidebar-header">Financial Real-Life Maths</div>
+    <div class="sidebar-header">Money and Finance: Interest, Loans and Budgets</div>
     <div class="sidebar-content">
       <h3>Overview</h3>
       <p>This tool practises practical financial mathematics for GCSE, IGCSE, CSEC, and functional real-life number work.</p>
@@ -105,7 +105,7 @@
 
   <main class="container">
     <header class="header">
-      <h1>Financial Real-Life Maths</h1>
+      <h1>Money and Finance: Interest, Loans and Budgets</h1>
       <p>Money, wages, best buys, tax, interest, loans, exchange rates, and finance decisions</p>
     </header>
     <nav class="tabs">
@@ -410,7 +410,7 @@
     function typeChanged(){currentType=document.getElementById('type-dropdown').value;currentType==='select'?showBlankPage():generateNewSet()}
     function showBlankPage(){document.getElementById('problem-set-header').classList.remove('visible');document.getElementById('set-instruction').classList.remove('visible');document.getElementById('problem-list').innerHTML='<li style="grid-column:1/-1;text-align:center;padding:38px;color:#64748b;font-size:1.05em">Please select a financial maths question type to begin.</li>'}
     function generateNewSet(){if(currentType==='select'){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;const seen=new Set();for(let i=0;i<5;i++){let p=generateProblem(),attempts=0;while(seen.has(p.question)&&attempts<50){p=generateProblem();attempts++}seen.add(p.question);problems.push(p)}renderProblems()}
-    function renderProblems(){const list=document.getElementById('problem-list'),header=document.getElementById('problem-set-header');list.innerHTML='';header.textContent=typeDisplayNames[currentType]||'Financial Real-Life Maths';header.className='problem-set-header visible';setInstructionForType();problems.forEach((p,i)=>{const li=document.createElement('li');li.className='problem-item';const steps=(p.steps||[]).map(s=>/=|&times;|&divide;|\d+\s*%|\d+\.\d+p/i.test(String(s))?'<div class="step-equation">'+s+'</div>':'<div class="step">'+s+'</div>').join('');li.innerHTML='<div class="problem-header"><div class="problem-left"><div class="problem-number">'+(i+1)+'</div><div class="question-text"><span class="context-badge">'+badgeText(p.badge)+'</span><br>'+p.prompt+'</div></div><div class="problem-answer" id="quick-answer-'+i+'">'+p.answer+'</div></div><div class="steps-section" id="steps-'+i+'"><div class="answer-label">Solution Steps:</div><div class="solution-steps">'+steps+'<div class="final-answer">'+p.answer+'</div></div></div>';list.appendChild(li)})}
+    function renderProblems(){const list=document.getElementById('problem-list'),header=document.getElementById('problem-set-header');list.innerHTML='';header.textContent=typeDisplayNames[currentType]||'Money and Finance: Interest, Loans and Budgets';header.className='problem-set-header visible';setInstructionForType();problems.forEach((p,i)=>{const li=document.createElement('li');li.className='problem-item';const steps=(p.steps||[]).map(s=>/=|&times;|&divide;|\d+\s*%|\d+\.\d+p/i.test(String(s))?'<div class="step-equation">'+s+'</div>':'<div class="step">'+s+'</div>').join('');li.innerHTML='<div class="problem-header"><div class="problem-left"><div class="problem-number">'+(i+1)+'</div><div class="question-text"><span class="context-badge">'+badgeText(p.badge)+'</span><br>'+p.prompt+'</div></div><div class="problem-answer" id="quick-answer-'+i+'">'+p.answer+'</div></div><div class="steps-section" id="steps-'+i+'"><div class="answer-label">Solution Steps:</div><div class="solution-steps">'+steps+'<div class="final-answer">'+p.answer+'</div></div></div>';list.appendChild(li)})}
     function showAnswers(){answersVisible=!answersVisible;problems.forEach((_,i)=>document.getElementById('quick-answer-'+i)?.classList.toggle('visible',answersVisible))}
     function showSteps(){stepsVisible=!stepsVisible;problems.forEach((_,i)=>document.getElementById('steps-'+i)?.classList.toggle('visible',stepsVisible))}
     function startTimer(m){if(timerActive)stopTimer();timeRemaining=m*60;timerActive=true;updateTimerDisplay();timerInterval=setInterval(()=>{timeRemaining--;updateTimerDisplay();if(timeRemaining<=0)timerFinished()},1000)}
