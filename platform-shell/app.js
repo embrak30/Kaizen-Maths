@@ -31720,7 +31720,7 @@ function renderReadyMadeResources() {
 }
 
 function renderWorkbooks() {
-  const edition = "equations-workbook-1";
+  const edition = "textbook-covers-20261214";
   const books = [
     {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Mixed angle and circle theorem problems","#/tools/advanced-angle-challenges"],["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
     {id:"trigonometry", title:"Trigonometry", image:"trigonometry-preview.jpg", student:"trigonometry-student.pdf", teacher:"trigonometry-teacher.pdf", zip:"trigonometry-complete.zip", meta:"50 pages · 77 tasks", tone:"blue", topics:"Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D problems, exact values and quadrant signs.", tools:[["Pythagoras","#/tools/pythagoras-theorem"],["Right-angled trig","#/tools/trigonometric-ratios"],["Sine & cosine rules","#/tools/sine-cosine-rule"],["3D trigonometry","#/tools/three-dimensional-trigonometry"],["Unit circle","#/tools/unit-circle-explainer"]]},
