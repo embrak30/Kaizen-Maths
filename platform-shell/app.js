@@ -1365,6 +1365,20 @@ const tools = [
     ]
   },
   {
+    slug: "advanced-angle-challenges",
+    title: "Advanced Angle Challenges",
+    category: "Geometry",
+    level: "GCSE Higher / IGCSE / CSEC Extension",
+    type: "Practice Generator",
+    access: "Free",
+    status: "Imported",
+    description: "Generate multi-step angle chases connecting nested triangles, bisectors, parallel lines, rhombuses, cyclic quadrilaterals, tangents and intersecting chords. Includes algebra and spot-the-error challenges, two large diagrams, step-by-step solutions and printable questions.",
+    tags: ["geometry", "angles", "advanced", "challenge", "mixed methods", "circle theorems", "tangents", "cyclic quadrilateral", "bisectors", "algebra", "spot the error"],
+    toolPath: "tools/advanced-angle-challenges/index.html?v=advanced-1",
+    imported: true,
+    teacherNotes: ["Twelve parameterised problem families: numbers and geometry vary together, with rotated and reflected diagrams.", "Complete mixed practice selects two different families. Choose linked angle facts, circle connections, or algebra and error analysis.", "Reveal each deduction independently. Print questions two per A4 page and worked solutions one per page, or use Worksheet Builder."]
+  },
+  {
     slug: "circle-theorems",
     title: "Circle Theorems",
     category: "Geometry",
@@ -2937,6 +2951,7 @@ const subjectToolGroups = {
     "missing-angles": "Angles and Shape Geometry",
     "parallel-lines-angles": "Angles and Shape Geometry",
     "polygons-angles": "Angles and Shape Geometry",
+    "advanced-angle-challenges": "Angles and Shape Geometry",
     "circle-theorems": "Angles and Shape Geometry"
   },
   Statistics: {
@@ -31647,7 +31662,7 @@ function renderReadyMadeResources() {
 function renderWorkbooks() {
   const edition = "equations-workbook-1";
   const books = [
-    {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
+    {id:"angles", title:"Angles", image:"angles-expanded-preview.jpg", student:"angles-expanded-student.pdf", teacher:"angles-expanded-teacher.pdf", zip:"angles-expanded-complete.zip", meta:"50 pages · 101 tasks", tone:"mint", topics:"Angle facts, triangles, parallel lines, polygons, algebraic angles and connected challenges. Includes an optional circle-theorem extension.", tools:[["Advanced angle challenges","#/tools/advanced-angle-challenges"],["Angle practice cards","#/reusable-practice-cards"],["Geometry tools","#/collections/geometry"]]},
     {id:"trigonometry", title:"Trigonometry", image:"trigonometry-preview.jpg", student:"trigonometry-student.pdf", teacher:"trigonometry-teacher.pdf", zip:"trigonometry-complete.zip", meta:"50 pages · 77 tasks", tone:"blue", topics:"Pythagoras, SOHCAHTOA, elevation and depression, sine and cosine rules, triangle area, 3D problems, exact values and quadrant signs.", tools:[["Pythagoras","#/tools/pythagoras-theorem"],["Right-angled trig","#/tools/trigonometric-ratios"],["Sine & cosine rules","#/tools/sine-cosine-rule"],["3D trigonometry","#/tools/three-dimensional-trigonometry"],["Unit circle","#/tools/unit-circle-explainer"]]},
     {id:"transformations", title:"Transformations", image:"transformations-preview.jpg", student:"transformations-student.pdf", teacher:"transformations-teacher.pdf", zip:"transformations-complete.zip", meta:"50 pages · 77 tasks", tone:"lilac", topics:"Translations, reflections, rotations, positive, fractional and negative enlargements, inverses, combined transformations and area changes.", tools:[["Transformations","#/tools/transformations"],["Similarity & scale","#/tools/similarity-explorer"]]},
     {id:"equations-inequalities", title:"Equations & Inequalities", image:"equations-inequalities-preview.jpg", student:"equations-inequalities-student.pdf", teacher:"equations-inequalities-teacher.pdf", zip:"equations-inequalities-complete.zip", meta:"50 pages · 154 tasks", tone:"coral", topics:"Inverse operations, two-step equations, brackets and unknowns on both sides, fractions and decimals, word problems, linear and compound inequalities, number lines, simultaneous equations and quadratics. Nine worked examples and nine self-assessment checkouts, with complete solution sets and worked teacher solutions.", tools:[["Linear equations","#/tools/linear-equations"],["Inequalities","#/tools/inequalities"],["Simultaneous equations","#/tools/simultaneous-equations"],["Quadratic equations","#/tools/quadratic-equations"]]},
