@@ -1704,7 +1704,7 @@ const tools = [
     status: "Imported",
     description: "Generate mechanics practice on average speed, acceleration, deceleration, distance-time graphs, velocity-time graphs, distance travelled, and constant acceleration formulae.",
     tags: ["mechanics", "motion graphs", "constant acceleration", "distance-time graphs", "velocity-time graphs", "average speed", "acceleration", "deceleration", "distance travelled", "kinematics"],
-    toolPath: "tools/motion-graphs-constant-acceleration/index.html?v=motion-graphs-1",
+    toolPath: "tools/motion-graphs-constant-acceleration/index.html?v=motion-graphs-20261215",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on average speed, acceleration, deceleration, and basic distance-time or velocity-time graph facts.",
