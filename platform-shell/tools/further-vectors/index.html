@@ -26,6 +26,50 @@
     @media (max-width:760px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.problem-header{flex-direction:column}.question-text{font-size:1.05em}.vector-question{grid-template-columns:1fr}.level-info{min-width:0;width:100%}.type-dropdown{max-width:100%}}
   </style>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
+  <style>
+    /* Fixed classroom panels: reviewing an answer never resizes the diagram or the next card. */
+    #problem-list .problem-item{padding:14px;gap:0;min-width:0}
+    #problem-list .problem-header{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:start;gap:12px}
+    #problem-list .vector-question{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:stretch;min-width:0}
+    #problem-list .vector-diagram{height:326px;padding:0;min-width:0;border:1px solid #d5e2e9;border-radius:8px;background:#fff;overflow:hidden}
+    #problem-list .vector-diagram svg{width:100%;height:100%;display:block}
+    #problem-list .vector-copy{position:relative;height:326px;min-width:0;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+    #problem-list .vector-prompt{flex:1;min-height:0;overflow:auto;scrollbar-gutter:stable;padding:8px 8px 8px 0;font-family:var(--kaizen-ui-font)!important;font-size:1.08rem;font-weight:450;line-height:1.65;overflow-wrap:normal;color:#172033}
+    #problem-list .problem-answer{flex:none;max-width:none;max-height:138px;margin:0;padding:10px 12px;overflow:auto;font-family:var(--kaizen-ui-font)!important;font-size:1rem;font-weight:500;line-height:1.5;background:#edf8f3;color:#145c41;border:1px solid #c7e5d7;border-radius:7px}
+    #problem-list .steps-section{position:absolute;inset:0;z-index:1;margin:0;padding:12px;overflow:auto;scrollbar-gutter:stable;background:#f1f6fb;border:1px solid #d4e1ed;border-radius:8px}
+    #problem-list .review-header{position:sticky;top:-12px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;background:#f1f6fb;z-index:2}
+    #problem-list .answer-label{margin:0;font-family:var(--kaizen-ui-font)!important;font-size:.95rem}
+    #problem-list .review-close{padding:7px 10px;min-height:34px;border:1px solid #b8ccd9;border-radius:6px;background:#fff;color:#20576a;font:600 .84rem var(--kaizen-ui-font);cursor:pointer;box-shadow:none}
+    #problem-list .solution-steps .step,#problem-list .solution-steps .step-equation,#problem-list .final-answer{font-family:var(--kaizen-ui-font)!important;font-size:1rem;font-weight:450;line-height:1.6;text-align:left;overflow-wrap:normal}
+    #problem-list .solution-steps .step{margin:0 0 10px;padding:0 0 10px;border:0;border-bottom:1px solid #dce5ed;background:transparent;color:#253d51}
+    #problem-list .cvec,#problem-list .vfrac,#problem-list .vector-equation,#problem-list .coordinate-pair{font-family:var(--kaizen-math-font,var(--math-font))!important;font-weight:400;font-style:normal}
+    #problem-list .cvec{margin:0 5px;white-space:nowrap;font-size:1.08em}
+    #problem-list .cvec .bracket{min-height:3.2em;border-width:1.4px}
+    #problem-list .cvec .entries{gap:2px;line-height:1.05;font-weight:400}
+    #problem-list .coordinate-pair{white-space:nowrap}
+    #problem-list .vector-equation{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;white-space:nowrap}
+    #problem-set-header{min-height:38px}
+    #set-instruction{min-height:42px;display:flex;align-items:center;justify-content:center}
+    #set-instruction:not(.visible){display:none}
+    .controls .level-info p{min-height:20px}
+    html{scrollbar-gutter:stable}
+    @media(max-width:760px){
+      #problem-list .problem-header{grid-template-columns:26px minmax(0,1fr);gap:8px}
+      #problem-list .problem-number{min-width:26px;width:26px;height:26px}
+      #problem-list .vector-question{grid-template-columns:minmax(0,1fr);gap:10px}
+      #problem-list .vector-diagram{height:230px}
+      #problem-list .vector-copy{height:310px}
+      #problem-list .vector-prompt{font-size:1rem;line-height:1.6}
+      #problem-list .problem-item{padding:10px}
+      #problem-list .vector-equation{max-width:100%;overflow-x:auto}
+    }
+    @media print{
+      #problem-list .vector-copy,#problem-list .vector-diagram{height:auto;overflow:visible}
+      #problem-list .vector-prompt{overflow:visible}
+      #problem-list .steps-section.visible{position:static;max-height:none;overflow:visible}
+      #problem-list .review-close{display:none}
+    }
+  </style>
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
@@ -48,6 +92,7 @@
       <h3>Teaching Focus</h3>
       <ul>
         <li>Diagrams show the given vectors and geometric relationships in a projected 3D view. Lengths and angles on the screen are schematic; calculate using the coordinates.</li>
+        <li>Answers and worked solutions open in the fixed question panel beside each diagram. Use Back to question to return; longer solutions scroll within their panel.</li>
         <li>Two diagrammed questions are shown per set. Use the worksheet builder for longer practice.</li>
         <li>Use component notation consistently in 3D.</li>
         <li>Use a · b = |a||b| cos θ for angles.</li>
@@ -168,7 +213,7 @@
     function frac(n,d){return `<span class="vfrac"><span>${n}</span><span>${d}</span></span>`}
     function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){const t=b;b=a%b;a=t}return a||1}
     function simpleFrac(n,d){if(d<0){n=-n;d=-d}const g=gcd(n,d);n/=g;d/=g;if(d===1)return String(n);return frac(n,d)}
-    function pointText(a){return `(${a.x}, ${a.y}, ${a.z})`}
+    function pointText(a){return `<span class="coordinate-pair">(${a.x}, ${a.y}, ${a.z})</span>`}
     function columnVector(x,y,z){return `<span class="cvec" aria-label="column vector ${stripTags(x)}, ${stripTags(y)}, ${stripTags(z)}"><span class="bracket left"></span><span class="entries"><span>${x}</span><span>${y}</span><span>${z}</span></span><span class="bracket right"></span></span>`}
     function vLetter(name){return `<span class="vec">${name}</span>`}
     function stripTags(html){return String(html).replace(/<sup>(.*?)<\/sup>/gi,'^$1').replace(/<sub>(.*?)<\/sub>/gi,'_$1').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()}
@@ -197,7 +242,7 @@
       if(isFirst)return value<0?`−${term}`:term;
       return value<0?` − ${term}`:` + ${term}`;
     }
-    function lineEquation(point,dir,param='λ'){return `r = ${vectorText(point)} + ${param}${vectorText(dir)}`}
+    function lineEquation(point,dir,param='λ'){return `<span class="vector-equation">r = ${vectorText(point)} + ${param}${vectorText(dir)}</span>`}
     function planeEquation(n,c){
       const terms=[
         formatLinearTerm(n.x,'x',true),
@@ -211,15 +256,32 @@
       const diagram=geometry?vectorScene(geometry):'';
       const richPrompt=diagram?`<div class="vector-question"><div class="vector-diagram">${diagram}</div><div class="vector-prompt">${prompt}</div></div>`:prompt;
       const instruction=typeInstructions[currentType]||'Answer each question.';
-      return {prompt:richPrompt,question:stripTags(prompt),answer,steps,geometry,diagram,typeLabel:typeDisplayNames[currentType]||'Question',instruction,instructionText:instruction};
+      return {plainPrompt:prompt,prompt:richPrompt,question:stripTags(prompt),answer,steps,geometry,diagram,typeLabel:typeDisplayNames[currentType]||'Question',instruction,instructionText:instruction};
     }
 
     function vectorScene(scene){
-      const origin={x:0,y:0,z:0}, teal='#146e80', purple='#794998';
-      const az=scene.view ?? choice([-.4,-.65,-.9,-1.15]), elevation=.55;
-      const project=p=>({x:Math.cos(az)*p.x-Math.sin(az)*p.y,y:Math.sin(elevation)*(Math.sin(az)*p.x+Math.cos(az)*p.y)-Math.cos(elevation)*p.z});
-      const nodes=scene.points||[], edges=scene.edges||[], faces=scene.faces||[];
-      const objects=nodes.map(p=>p.at).concat(edges.flatMap(e=>[e.from,e.to]),faces.flat());
+      const teal='#146e80';
+      const nodes=scene.points||[],edges=scene.edges||[],faces=scene.faces||[];
+      const objects=nodes.map(p=>p.at).concat(edges.flatMap(e=>[e.from,e.to]),faces.flat(),(scene.rightAngles||[]).flatMap(c=>{
+        const size=Math.min(Math.sqrt(magSq(c.u)),Math.sqrt(magSq(c.v)))*.14;
+        const u=scale(size/Math.sqrt(magSq(c.u)),c.u),v=scale(size/Math.sqrt(magSq(c.v)),c.v);
+        return [add(c.at,u),add(c.at,v),add(add(c.at,u),v)];
+      }));
+      const projection=az=>p=>({x:Math.cos(az)*p.x-Math.sin(az)*p.y,y:Math.sin(.55)*(Math.sin(az)*p.x+Math.cos(az)*p.y)-Math.cos(.55)*p.z});
+      // Choose a reproducible view that keeps distinct labelled vertices apart.
+      // This avoids an almost edge-on cuboid diagonal or overlapping vector tips.
+      const candidates=scene.view!==undefined?[scene.view]:[-.65,-.4,-.9,-1.15];
+      const quality=az=>{
+        const project=projection(az),ps=objects.map(project);
+        const width=Math.max(1,Math.max(...ps.map(p=>p.x))-Math.min(...ps.map(p=>p.x))),height=Math.max(1,Math.max(...ps.map(p=>p.y))-Math.min(...ps.map(p=>p.y)));
+        const scale=Math.min(350/width,205/height);let separation=100;
+        for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+          if(magSq(sub(nodes[i].at,nodes[j].at))<1e-12)continue;
+          const a=project(nodes[i].at),b=project(nodes[j].at);separation=Math.min(separation,Math.hypot(a.x-b.x,a.y-b.y)*scale);
+        }
+        return separation-Math.abs(az+.65)*.5;
+      };
+      const az=candidates.reduce((best,next)=>quality(next)>quality(best)?next:best,candidates[0]),project=projection(az);
       const projected=objects.map(project), xs=projected.map(p=>p.x), ys=projected.map(p=>p.y);
       const loX=Math.min(...xs),hiX=Math.max(...xs),loY=Math.min(...ys),hiY=Math.max(...ys);
       const factor=Math.min(350/Math.max(hiX-loX,1),205/Math.max(hiY-loY,1));
@@ -233,7 +295,16 @@
       };
       let out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="${escapeHtml(scene.title||'Three-dimensional vector diagram')}"><title>${escapeHtml(scene.title||'Three-dimensional vector diagram')}</title><rect width="500" height="320" fill="white"/><g data-vector-scene="true">`;
       for(const face of faces) out+=`<polygon points="${face.map(p=>xy(screen(p))).join(' ')}" fill="#e7f1f4" fill-opacity=".85" stroke="#89acb7" stroke-width="1.5"/>`;
-      for(const e of edges)out+=line(e.from,e.to,e.color||teal,e.dashed,e.arrow);
+      for(const e of edges){
+        const hidden=scene.hiddenAt&&e.color==='#8195a9'&&(magSq(sub(e.from,scene.hiddenAt))<1e-12||magSq(sub(e.to,scene.hiddenAt))<1e-12);
+        out+=line(e.from,e.to,e.color||teal,e.dashed||hidden,e.arrow);
+      }
+      for(const corner of scene.rightAngles||[]){
+        const size=Math.min(Math.sqrt(magSq(corner.u)),Math.sqrt(magSq(corner.v)))*.14;
+        const u=scale(size/Math.sqrt(magSq(corner.u)),corner.u),v=scale(size/Math.sqrt(magSq(corner.v)),corner.v);
+        const a=add(corner.at,u),b=add(a,v),c=add(corner.at,v);
+        out+=line(a,b,'#526176')+line(b,c,'#526176');
+      }
       const boxes=[];
       for(const node of nodes){
         const p=screen(node.at),label=node.label||'', width=Math.max(18,label.length*8+8),height=21;
@@ -242,10 +313,20 @@
         const candidates=offsets.map(([dx,dy])=>({x:p.x+dx,y:p.y+dy-15,w:width,h:height}));
         const inside=b=>b.x>=12&&b.x+b.w<=488&&b.y>=8&&b.y+b.h<=263;
         const overlap=(a,b)=>a.x<b.x+b.w+3&&a.x+a.w+3>b.x&&a.y<b.y+b.h+3&&a.y+a.h+3>b.y;
-        box=candidates.find(b=>inside(b)&&!boxes.some(o=>overlap(b,o)))||candidates.find(inside)||candidates[0];
+        const hitsEdge=b=>edges.filter(e=>{
+          const a=screen(e.from),z=screen(e.to);let low=0,high=1;
+          for(const [d,q] of [[a.x-z.x,a.x-b.x+3],[z.x-a.x,b.x+b.w+3-a.x],[a.y-z.y,a.y-b.y+3],[z.y-a.y,b.y+b.h+3-a.y]]){
+            if(d===0){if(q<0)return false}else{const t=q/d;if(d<0)low=Math.max(low,t);else high=Math.min(high,t);if(low>high)return false}
+          }return true;
+        }).length;
+        const choices=candidates.filter(inside);
+        box=(choices.length?choices:candidates).reduce((best,next)=>{
+          const score=b=>boxes.filter(o=>overlap(b,o)).length*100+hitsEdge(b)*15+Math.hypot(b.x-p.x,b.y-p.y)*.02;
+          return score(next)<score(best)?next:best;
+        });
         boxes.push(box);
         out+=`<circle cx="${val(p.x)}" cy="${val(p.y)}" r="4" fill="${node.color||'#24356f'}" stroke="white" stroke-width="1.5"/>`;
-        if(label)out+=`<text x="${val(box.x+4)}" y="${val(box.y+15)}" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#24356f" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">${escapeHtml(label)}</text>`;
+        if(label)out+=`<text x="${val(box.x+4)}" y="${val(box.y+15)}" font-family="Segoe UI,Tahoma,sans-serif" font-size="16" font-weight="600" fill="#24356f" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">${escapeHtml(label)}</text>`;
       }
       out+='</g>';
       // A separate orientation key avoids implying that a translated diagram starts at O.
@@ -363,7 +444,7 @@
         `b · b = ${bs}`,
         `proj<sub>b</sub>a = ${frac(dp,bs)}${vectorText(b)}`,
         answer
-      ], {title:'Projection onto a vector',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',a),vectorPoint('B',b),vectorPoint('H',scale(dp/bs,b))],edges:[vectorEdge({x:0,y:0,z:0},a),vectorEdge({x:0,y:0,z:0},b,true,false,'#794998'),vectorEdge(a,scale(dp/bs,b),false,true),vectorEdge({x:0,y:0,z:0},scale(dp/bs,b),true,false,'#b56c1c')]});
+      ], {title:'Projection onto a vector',rightAngles:[{at:scale(dp/bs,b),u:b,v:sub(a,scale(dp/bs,b))}],points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',a),vectorPoint('B',b),vectorPoint('H',scale(dp/bs,b))],edges:[vectorEdge({x:0,y:0,z:0},a),vectorEdge({x:0,y:0,z:0},b,true,false,'#794998'),vectorEdge(a,scale(dp/bs,b),false,true),vectorEdge({x:0,y:0,z:0},scale(dp/bs,b),true,false,'#b56c1c')]});
     }
 
     function genLineThroughPoints(){
@@ -451,7 +532,7 @@
         `PH² = |AP|² − ${frac('(AP · d)²','|d|²')} = ${magSq(AP)} − ${frac(dp*dp,dd)} = ${simpleFrac(numerator,dd)}.`,
         `PH = √(${simpleFrac(numerator,dd)}) ≈ ${decimal(distance)}.`,
         `Check: (P − H) · d = 0, so this is the shortest distance, not the distance to the base point A.`
-      ],{title:'Perpendicular distance from a point to a line',A,P,d,H,points:[vectorPoint('A',A),vectorPoint('P',P),vectorPoint('H',H)],edges:[vectorEdge(add(A,scale(Math.min(0,dp/dd)-.6,d)),add(A,scale(Math.max(0,dp/dd)+.6,d)),false),vectorEdge(P,H,false,true,'#794998')]});
+      ],{title:'Perpendicular distance from a point to a line',A,P,d,H,rightAngles:[{at:H,u:d,v:sub(P,H)}],points:[vectorPoint('A',A),vectorPoint('P',P),vectorPoint('H',H)],edges:[vectorEdge(add(A,scale(Math.min(0,dp/dd)-.6,d)),add(A,scale(Math.max(0,dp/dd)+.6,d)),false),vectorEdge(P,H,false,true,'#794998')]});
     }
 
     function genCrossProduct(){
@@ -525,7 +606,7 @@
         `OF · OB = ${a}² + ${b}² + (${c})(0) = ${a*a+b*b}.`,
         `cos θ = ${frac(a*a+b*b,`${magText(F)} × ${magText(B)}`)}.`,
         `θ ≈ ${decimal(angle,1)}°. This is the angle with the base plane, measured using the projection OB.`
-      ],{title:'Space diagonal and projection of a cuboid',a,b,c,points:[vectorPoint('O',O),vectorPoint('A',A),vectorPoint('B',B),vectorPoint('C',C),vectorPoint('D',D),vectorPoint('F',F)],edges:[...[[O,A],[A,B],[B,C],[C,O],[D,E],[E,F],[F,G],[G,D],[O,D],[A,E],[B,F],[C,G]].map(([x,y])=>vectorEdge(x,y,false,false,'#8195a9')),vectorEdge(O,F,true,false,'#146e80'),vectorEdge(O,B,true,true,'#794998')]});
+      ],{title:'Space diagonal and projection of a cuboid',a,b,c,hiddenAt:A,faces:[[D,E,F,G]],points:[vectorPoint('O',O),vectorPoint('A',A),vectorPoint('B',B),vectorPoint('C',C),vectorPoint('D',D),vectorPoint('F',F)],edges:[...[[O,A],[A,B],[B,C],[C,O],[D,E],[E,F],[F,G],[G,D],[O,D],[A,E],[B,F],[C,G]].map(([x,y])=>vectorEdge(x,y,false,false,'#8195a9')),vectorEdge(O,F,true,false,'#146e80'),vectorEdge(O,B,true,true,'#794998')]});
     }
 
     function generateProblem(){
@@ -611,28 +692,30 @@
       problems.forEach((p,index)=>{
         const li=document.createElement('li');
         li.className='problem-item';
-        const steps=p.steps.map(step=>{
-          const text=String(step);
-          const className=/=|√|λ|μ|θ|·|×|<span class="vfrac"|<sup>|<sub>|proj|plane|line|vector/.test(text)?'step-equation':'step';
-          return `<div class="${className}">${text}</div>`;
-        }).join('');
+        const steps=p.steps.map(step=>`<div class="step">${String(step)}</div>`).join('');
+        const legacy=document.createElement('div');legacy.innerHTML=p.prompt;
+        const prompt=p.plainPrompt||legacy.querySelector('.vector-prompt')?.innerHTML||p.prompt;
         li.innerHTML=`
           <div class="problem-header">
-            <div class="problem-left">
-              <div class="problem-number">${index+1}</div>
-              <div class="question-text">${p.prompt}</div>
+            <div class="problem-number">${index+1}</div>
+            <div class="vector-question">
+              <div class="vector-diagram diagram-wrap" data-kaizen-scale-note="true">${p.diagram}</div>
+              <div class="vector-copy">
+                <div class="question-text vector-prompt" tabindex="0" aria-label="Question ${index+1}">${prompt}</div>
+                <div class="problem-answer" id="quick-answer-${index}">${p.answer}</div>
+                <div class="steps-section" id="steps-${index}" tabindex="0" aria-label="Worked solution ${index+1}">
+                  <div class="review-header"><div class="answer-label">Worked solution</div><button class="review-close" onclick="closeQuestionSteps(${index})">Back to question</button></div>
+                  <div class="solution-steps">${steps}<div class="final-answer">${p.answer}</div></div>
+                </div>
+              </div>
             </div>
-            <div class="problem-answer" id="quick-answer-${index}">${p.answer}</div>
-          </div>
-          <div class="steps-section" id="steps-${index}">
-            <div class="answer-label">Worked solution:</div>
-            <div class="solution-steps">${steps}<div class="final-answer">${p.answer}</div></div>
           </div>`;
         list.appendChild(li);
       });
     }
 
-    function showAnswers(){answersVisible=!answersVisible;problems.forEach((_,i)=>document.getElementById(`quick-answer-${i}`)?.classList.toggle('visible',answersVisible))}
+    function closeQuestionSteps(index){document.getElementById(`steps-${index}`)?.classList.remove('visible');stepsVisible=problems.every((_,i)=>document.getElementById(`steps-${i}`)?.classList.contains('visible'))}
+    function showAnswers(){answersVisible=!answersVisible;stepsVisible=false;problems.forEach((_,i)=>{document.getElementById(`steps-${i}`)?.classList.remove('visible');document.getElementById(`quick-answer-${i}`)?.classList.toggle('visible',answersVisible)})}
     function showSteps(){stepsVisible=!stepsVisible;problems.forEach((_,i)=>document.getElementById(`steps-${i}`)?.classList.toggle('visible',stepsVisible))}
     function formatTime(seconds){return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`}
     function startTimer(minutes){

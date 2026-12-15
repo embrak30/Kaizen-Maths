@@ -403,7 +403,7 @@ const tools = [
     status: "Imported",
     description: "Generate Further Maths vector practice covering 3D vectors, scalar products, vector equations of lines, planes, cross products, projections, and intersections.",
     tags: ["algebra", "further maths", "vectors", "3D vectors", "scalar product", "dot product", "cross product", "planes", "vector lines", "projections"],
-    toolPath: "tools/further-vectors/index.html?v=vector-diagrams-20261215",
+    toolPath: "tools/further-vectors/index.html?v=vector-layout-20261215",
     imported: true,
     teacherNotes: [
       "Level 1 covers 3D position vectors, displacement vectors, magnitudes, unit vectors, and ratio points.",
