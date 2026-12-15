@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-practice-count="2" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -253,7 +253,7 @@
     }
     .diagram-row {
       display: grid;
-      grid-template-columns: minmax(240px, 430px) minmax(230px, 1fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
       gap: 18px;
       align-items: center;
     }
@@ -266,7 +266,7 @@
     }
     .graph-svg {
       width: 100%;
-      max-height: 440px;
+      height:auto; max-height: 500px;
       display: block;
     }
     .question-text {
@@ -318,6 +318,7 @@
       color: #111827;
       font: 1.08rem/1.45 Cambria, "Times New Roman", serif;
     }
+    .solution-steps .diagram-wrap {max-width:580px;}
     .point-table {
       width: 100%;
       border-collapse: collapse;
@@ -381,7 +382,7 @@
       .tabs { grid-template-columns: repeat(2, 1fr); }
       .controls { grid-template-columns: 1fr; }
       .timer-section, .button-row { justify-content: flex-start; }
-      .diagram-row { grid-template-columns: 1fr; }
+      .diagram-row { grid-template-columns: 1fr; min-width:0; }.type-control,.level-info{min-width:0}.question-text{min-width:0;overflow-wrap:anywhere}.math{white-space:normal!important}
       .quick-answer, .steps-section { margin-left: 0; padding-left: 16px; }
     }
     @media print {
@@ -406,7 +407,7 @@
       <p>This tool supports classroom modelling of parent graphs, transformations of functions, and curve sketching from key features.</p>
       <h3>Teaching Focus</h3>
       <ul>
-        <li>Use key points and invariant points before sketching.</li>
+        <li>Use key points and invariant points before sketching. Graph windows fit the important features; check the numerical scale on each axis.</li>
         <li>Separate horizontal changes from vertical changes.</li>
         <li>State intercepts, asymptotes, turning points, domain, and range where relevant.</li>
         <li>Compare the equation with the visible change in the graph.</li>
@@ -503,7 +504,7 @@
       4: {
         title: 'Level 4: Curve Sketching',
         description: 'Sketch curves from roots, intercepts, turning points, asymptotes, and end behaviour.',
-        types: ['quadratic_features', 'reciprocal_asymptotes', 'cubic_roots', 'exponential_transform']
+        types: ['quadratic_features', 'reciprocal_asymptotes', 'cubic_roots', 'exponential_transform', 'logarithmic_features', 'stationary_points']
       }
     };
 
@@ -521,7 +522,9 @@
       quadratic_features: 'Quadratic Curve Sketching',
       reciprocal_asymptotes: 'Reciprocal Graphs and Asymptotes',
       cubic_roots: 'Cubic Curves from Roots',
-      exponential_transform: 'Exponential Transformations'
+      logarithmic_features: 'Logarithmic Curves and Domain',
+      stationary_points: 'Cubic Stationary Points',
+      exponential_transform: 'Exponential Growth, Decay and Reflections'
     };
 
     const setInstructions = {
@@ -538,10 +541,12 @@
       quadratic_features: 'Sketch each quadratic curve from its roots and turning point.',
       reciprocal_asymptotes: 'Sketch each reciprocal graph and state the asymptotes.',
       cubic_roots: 'Sketch each cubic curve using its roots and end behaviour.',
-      exponential_transform: 'Sketch each exponential curve and state the horizontal asymptote.'
+      logarithmic_features: 'Use the domain, asymptote and intercepts to sketch logarithmic curves.',
+      stationary_points: 'Find and classify stationary points to construct a cubic sketch.',
+      exponential_transform: 'Sketch exponential curves using asymptotes, key points, domain and range.'
     };
 
-    const graphBox = { minX: -6, maxX: 6, minY: -6, maxY: 6, size: 500, pad: 34, scale: 36 };
+    const graphBox = { minX: -6, maxX: 6, minY: -6, maxY: 6, size: 500, pad: 48 };
 
     const parentModels = [
       {
@@ -582,7 +587,7 @@
         name: 'reciprocal',
         formula: '<span class="math">f(x) = <span class="frac"><span class="num">1</span><span class="den">x</span></span></span>',
         plain: 'f(x) = 1/x',
-        fn: (x) => Math.abs(x) < 0.08 ? NaN : 1 / x,
+        fn: (x) => x===0 ? NaN : 1 / x,
         points: [[-2, -0.5], [-1, -1], [1, 1], [2, 0.5]],
         features: 'It has asymptotes x = 0 and y = 0.',
         domain: 'x ≠ 0',
@@ -609,7 +614,9 @@
         features: 'It has horizontal asymptote y = 0 and y-intercept 1.',
         domain: 'all real values',
         range: 'y > 0'
-      }
+      },
+      {id:'square_root',name:'square-root',formula:'<span class="math">f(x) = √x</span>',plain:'f(x) = √x',fn:x=>x>=0?Math.sqrt(x):NaN,points:[[0,0],[1,1],[4,2]],features:'It starts at the origin and is defined only for x ≥ 0.',domain:'x ≥ 0',range:'y ≥ 0'},
+      {id:'logarithm',name:'logarithmic',formula:'<span class="math">f(x) = log<sub>2</sub>x</span>',plain:'f(x) = log₂x',fn:x=>x>0?Math.log2(x):NaN,points:[[.25,-2],[.5,-1],[1,0],[2,1],[4,2]],features:'It has vertical asymptote x = 0 and crosses the x-axis at (1, 0).',domain:'x > 0',range:'all real values'}
     ];
 
     function randInt(min, max) {
@@ -630,79 +637,74 @@
       if (value === 0) return '';
       return value > 0 ? ` + ${value}` : ` - ${Math.abs(value)}`;
     }
-    function pointText(point) {
-      return `(${formatNumber(point[0])}, ${formatNumber(point[1])})`;
+    function coordinateText(n){
+      if(!Number.isInteger(n)&&Math.abs(n*100-Math.round(n*100))>1e-9){
+        for(const d of [3,6,9,12,18,27]){const num=Math.round(n*d);if(Math.abs(n*d-num)<1e-9){let a=Math.abs(num),b=d;while(b){const r=a%b;a=b;b=r}return fracHtml(num/a,d/a)}}
+      }
+      return formatNumber(n);
     }
+    function pointText(point) {return `(${coordinateText(point[0])}, ${coordinateText(point[1])})`}
     function pointList(points) {
       return points.map(pointText).join(', ');
     }
-    function xCoord(x) {
-      return graphBox.pad + (x - graphBox.minX) * graphBox.scale;
+    function setGraphWindow(points=[]){
+      const xs=[-2,2,...points.map(p=>p[0])],ys=[-2,2,...points.map(p=>p[1])];
+      const bounds=values=>{const lo=Math.min(...values),hi=Math.max(...values),gap=Math.max(1,(hi-lo)*.12);return [Math.floor(lo-gap),Math.ceil(hi+gap)]};
+      [graphBox.minX,graphBox.maxX]=bounds(xs);[graphBox.minY,graphBox.maxY]=bounds(ys);
     }
-    function yCoord(y) {
-      return graphBox.size - graphBox.pad - (y - graphBox.minY) * graphBox.scale;
-    }
-    function validY(y) {
-      return Number.isFinite(y) && y >= graphBox.minY - 0.2 && y <= graphBox.maxY + 0.2;
-    }
-    function pathFor(fn, xMin = graphBox.minX, xMax = graphBox.maxX) {
-      const parts = [];
-      let drawing = false;
-      for (let x = xMin; x <= xMax + 1e-9; x += 0.045) {
-        const y = fn(x);
-        if (!validY(y)) {
-          drawing = false;
-          continue;
-        }
-        const px = xCoord(x).toFixed(2);
-        const py = yCoord(y).toFixed(2);
-        parts.push(`${drawing ? 'L' : 'M'} ${px} ${py}`);
-        drawing = true;
+    function xCoord(x) {return graphBox.pad+(x-graphBox.minX)*(graphBox.size-2*graphBox.pad)/(graphBox.maxX-graphBox.minX)}
+    function yCoord(y) {return graphBox.size-graphBox.pad-(y-graphBox.minY)*(graphBox.size-2*graphBox.pad)/(graphBox.maxY-graphBox.minY)}
+    function validY(y) {return Number.isFinite(y)&&y>=graphBox.minY&&y<=graphBox.maxY}
+    function pathFor(fn,xMin=graphBox.minX,xMax=graphBox.maxX){
+      const parts=[],steps=1000,breaks=fn.breaks||[];let previous=null,lastEnd=null;
+      // Clip each sampled segment to the plot, rather than dropping boundary points.
+      const clip=(a,b)=>{
+        let t0=0,t1=1;const dx=b[0]-a[0],dy=b[1]-a[1];
+        const ps=[-dx,dx,-dy,dy],qs=[a[0]-graphBox.minX,graphBox.maxX-a[0],a[1]-graphBox.minY,graphBox.maxY-a[1]];
+        for(let k=0;k<4;k++){if(ps[k]===0){if(qs[k]<0)return null}else{const r=qs[k]/ps[k];if(ps[k]<0)t0=Math.max(t0,r);else t1=Math.min(t1,r);if(t0>t1)return null}}
+        return [[a[0]+t0*dx,a[1]+t0*dy],[a[0]+t1*dx,a[1]+t1*dy]];
+      };
+      for(let i=0;i<=steps;i++){
+        const x=xMin+(xMax-xMin)*i/steps,y=fn(x),current=Number.isFinite(y)?[x,y]:null;
+        if(current&&previous&&!breaks.some(b=>b>=previous[0]&&b<=x)){
+          const segment=clip(previous,current);
+          if(segment){const [a,b]=segment,first=`${xCoord(a[0]).toFixed(2)} ${yCoord(a[1]).toFixed(2)}`,end=`${xCoord(b[0]).toFixed(2)} ${yCoord(b[1]).toFixed(2)}`;
+            if(first!==lastEnd)parts.push('M '+first);parts.push('L '+end);lastEnd=end;
+          }else lastEnd=null;
+        }else lastEnd=null;
+        previous=current;
       }
       return parts.join(' ');
     }
-    function gridSvg(inner, options = {}) {
-      const labels = options.labels !== false;
-      const grid = [];
-      for (let n = graphBox.minX; n <= graphBox.maxX; n += 1) {
-        const p = xCoord(n);
-        grid.push(`<line x1="${p}" y1="${graphBox.pad}" x2="${p}" y2="${graphBox.size - graphBox.pad}" stroke="#d8e1ea" stroke-width="1"/>`);
+    function gridSvg(inner,options={}){
+      const size=graphBox.size,pad=graphBox.pad,grid=[],labels=[];
+      const stepFor=range=>{const raw=range/7,base=10**Math.floor(Math.log10(raw));return [1,2,5,10].map(n=>n*base).find(n=>n>=raw)};
+      const tick=(min,max)=>{const step=stepFor(max-min),out=[];for(let n=Math.ceil(min/step)*step;n<=max+1e-9;n+=step)out.push(Number(n.toPrecision(10)));return out};
+      for(const n of tick(graphBox.minX,graphBox.maxX)){
+        const x=xCoord(n);grid.push(`<line x1="${x}" y1="${pad}" x2="${x}" y2="${size-pad}" stroke="#dbe5ec" stroke-width="1"/>`);
+        if(n!==0&&options.labels!==false)labels.push(`<text x="${x}" y="${yCoord(0)+21}" text-anchor="middle" fill="#526477" font-size="14" paint-order="stroke" stroke="white" stroke-width="3">${formatNumber(n)}</text>`);
       }
-      for (let n = graphBox.minY; n <= graphBox.maxY; n += 1) {
-        const p = yCoord(n);
-        grid.push(`<line x1="${graphBox.pad}" y1="${p}" x2="${graphBox.size - graphBox.pad}" y2="${p}" stroke="#d8e1ea" stroke-width="1"/>`);
+      for(const n of tick(graphBox.minY,graphBox.maxY)){
+        const y=yCoord(n);grid.push(`<line x1="${pad}" y1="${y}" x2="${size-pad}" y2="${y}" stroke="#dbe5ec" stroke-width="1"/>`);
+        if(n!==0&&options.labels!==false)labels.push(`<text x="${xCoord(0)-12}" y="${y+5}" text-anchor="end" fill="#526477" font-size="14" paint-order="stroke" stroke="white" stroke-width="3">${formatNumber(n)}</text>`);
       }
-      const tickLabels = [];
-      if (labels) {
-        [-6, -4, -2, 2, 4, 6].forEach((n) => {
-          tickLabels.push(`<text x="${xCoord(n)}" y="${yCoord(0) + 18}" text-anchor="middle" fill="#64748b" font-size="13">${n}</text>`);
-          tickLabels.push(`<text x="${xCoord(0) - 10}" y="${yCoord(n) + 5}" text-anchor="end" fill="#64748b" font-size="13">${n}</text>`);
-        });
-      }
-      return `<svg class="graph-svg" viewBox="0 0 ${graphBox.size} ${graphBox.size}" role="img" aria-label="Coordinate graph">
-        <rect x="0" y="0" width="${graphBox.size}" height="${graphBox.size}" fill="#ffffff"/>
-        ${grid.join('')}
-        <line x1="${graphBox.pad}" y1="${yCoord(0)}" x2="${graphBox.size - graphBox.pad}" y2="${yCoord(0)}" stroke="#0f172a" stroke-width="2.4"/>
-        <line x1="${xCoord(0)}" y1="${graphBox.size - graphBox.pad}" x2="${xCoord(0)}" y2="${graphBox.pad}" stroke="#0f172a" stroke-width="2.4"/>
-        <text x="${graphBox.size - graphBox.pad + 15}" y="${yCoord(0) + 4}" fill="#0f172a" font-size="18" font-style="italic" font-weight="800">x</text>
-        <text x="${xCoord(0) - 8}" y="${graphBox.pad - 11}" fill="#0f172a" font-size="18" font-style="italic" font-weight="800">y</text>
-        ${tickLabels.join('')}
-        ${inner}
-      </svg>`;
+      return `<svg xmlns="http://www.w3.org/2000/svg" class="graph-svg" viewBox="0 0 ${size} ${size}" role="img" aria-label="Coordinate graph; x from ${graphBox.minX} to ${graphBox.maxX}, y from ${graphBox.minY} to ${graphBox.maxY}"><title>Coordinate graph</title><rect width="${size}" height="${size}" fill="white"/>${grid.join('')}
+        <line x1="${pad}" y1="${yCoord(0)}" x2="${size-pad+10}" y2="${yCoord(0)}" stroke="#172d41" stroke-width="2"/><line x1="${xCoord(0)}" y1="${size-pad}" x2="${xCoord(0)}" y2="${pad-10}" stroke="#172d41" stroke-width="2"/>
+        <path d="M ${size-pad+4} ${yCoord(0)-4} l 7 4 l -7 4 M ${xCoord(0)-4} ${pad-4} l 4 -7 l 4 7" fill="none" stroke="#172d41" stroke-width="2"/>
+        ${labels.join('')}<text x="${size-pad+18}" y="${yCoord(0)+5}" font-size="18" fill="#172d41">x</text><text x="${xCoord(0)-7}" y="${pad-18}" font-size="18" fill="#172d41">y</text>
+        ${inner}</svg>`;
     }
-    function curve(fn, colour, dashed = false, width = 3.3) {
-      const d = pathFor(fn);
-      return `<path d="${d}" fill="none" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"${dashed ? ' stroke-dasharray="8 7"' : ''}/>`;
-    }
-    function asymptoteX(x) {
-      return `<line x1="${xCoord(x)}" y1="${graphBox.pad}" x2="${xCoord(x)}" y2="${graphBox.size - graphBox.pad}" stroke="#475569" stroke-width="2" stroke-dasharray="7 7"/>`;
-    }
-    function asymptoteY(y) {
-      return `<line x1="${graphBox.pad}" y1="${yCoord(y)}" x2="${graphBox.size - graphBox.pad}" y2="${yCoord(y)}" stroke="#475569" stroke-width="2" stroke-dasharray="7 7"/>`;
-    }
-    function pointMarker(point, label, colour = '#0f766e') {
-      return `<circle cx="${xCoord(point[0])}" cy="${yCoord(point[1])}" r="4.5" fill="${colour}"/>
-        <text x="${xCoord(point[0]) + 7}" y="${yCoord(point[1]) - 7}" fill="${colour}" font-size="15" font-weight="800">${label || ''}</text>`;
+    function curve(fn,colour,dashed=false,width=3.3){return `<path data-curve="true" d="${pathFor(fn)}" fill="none" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"${dashed?' stroke-dasharray="8 7"':''}/>`}
+    function asymptoteX(x){return `<line data-asymptote="x" x1="${xCoord(x)}" y1="${graphBox.pad}" x2="${xCoord(x)}" y2="${graphBox.size-graphBox.pad}" stroke="#a65a27" stroke-width="1.8" stroke-dasharray="7 7"/>`}
+    function asymptoteY(y){return `<line data-asymptote="y" x1="${graphBox.pad}" y1="${yCoord(y)}" x2="${graphBox.size-graphBox.pad}" y2="${yCoord(y)}" stroke="#a65a27" stroke-width="1.8" stroke-dasharray="7 7"/>`}
+    let markerBoxes=[];
+    function pointMarker(point,label,colour='#0f766e'){
+      if(!cleanPoints([point]).length)return '';
+      const x=xCoord(point[0]),y=yCoord(point[1]),w=Math.max(18,String(label||'').length*9+6);
+      const candidates=[[10,-10],[10,24],[-w-10,-10],[-w-10,24],[10,-30]];
+      let pos=candidates.find(([dx,dy])=>x+dx>=8&&x+dx+w<=492&&y+dy>=22&&y+dy<=478&&!markerBoxes.some(b=>x+dx<b.x+b.w&&x+dx+w>b.x&&y+dy-17<b.y+22&&y+dy>b.y))||candidates[0];
+      markerBoxes.push({x:x+pos[0],y:y+pos[1]-17,w});
+      return `<circle cx="${x}" cy="${y}" r="4.5" fill="${colour}" stroke="white" stroke-width="1.5"/><text x="${x+pos[0]}" y="${y+pos[1]}" fill="${colour}" font-size="15" font-family="Arial,sans-serif" font-weight="700" paint-order="stroke" stroke="white" stroke-width="4" stroke-linejoin="round">${escapeHtml(label||'')}</text>`;
     }
     function graphDiagram(items, options = {}) {
       return gridSvg(items.join(''), options);
@@ -723,7 +725,7 @@
     function baseForTransform() {
       return choice(parentModels.filter((model) => model.id !== 'exponential'));
     }
-    function transformationFor(kind, base) {
+    function rawTransformationFor(kind, base) {
       if (kind === 'vertical_translation') {
         const a = choice([-3, -2, 2, 3]);
         return {
@@ -745,7 +747,7 @@
         };
       }
       if (kind === 'reflection') {
-        const inXAxis = Math.random() < 0.5;
+        const inXAxis = Math.random() < 0.5 || ['quadratic','absolute'].includes(base.id);
         return inXAxis ? {
           equation: 'y = -f(x)',
           description: 'reflection in the x-axis',
@@ -770,15 +772,21 @@
         fn: (x) => factor * base.fn(x)
       } : {
         equation: `y = f(${factor}x)`,
-        description: `horizontal stretch by scale factor ${formatNumber(1 / factor)}`,
-        rule: `(x, y) → (${formatNumber(1 / factor)}x, y)`,
+        description: `horizontal stretch by scale factor ${fracHtml(1,factor)}`,
+        rule: `(x, y) → (x ÷ ${factor}, y)`,
         map: ([x, y]) => [x / factor, y],
         fn: (x) => base.fn(factor * x)
       };
     }
+    function transformationFor(kind,base){
+      const t=rawTransformationFor(kind,base);
+      if(base.id==='reciprocal')t.fn.breaks=[t.map([0,0])[0]];
+      return t;
+    }
     function singleTransformProblem(kind) {
       const base = baseForTransform();
       const t = transformationFor(kind, base);
+      setGraphWindow([...base.points,...base.points.map(t.map)]);
       const originalPoints = cleanPoints(base.points);
       const imagePoints = cleanPoints(originalPoints.map(t.map));
       const prompt = `The dashed graph is ${base.formula}. Sketch <span class="math">${escapeHtml(t.equation)}</span> and describe the transformation.`;
@@ -868,6 +876,7 @@
     }
     function genCombinedFromEquation() {
       const t = combinedTransform();
+      setGraphWindow([...t.base.points,...t.base.points.map(t.map)]);
       const originalPoints = cleanPoints(t.base.points);
       const imagePoints = cleanPoints(originalPoints.map(t.map));
       const questionDiagram = wrapDiagram(graphDiagram([curve(t.base.fn, '#64748b', true)]), legend('y = f(x)', 'image to be sketched'));
@@ -888,12 +897,13 @@
     function genDescribeTransformation() {
       const base = baseForTransform();
       const t = transformationFor(choice(['vertical_translation', 'horizontal_translation', 'reflection', 'stretch']), base);
+      setGraphWindow([...base.points,...base.points.map(t.map)]);
       const diagram = wrapDiagram(graphDiagram([
         curve(base.fn, '#64748b', true),
         curve(t.fn, '#0f766e')
       ]), legend('dashed original', 'solid image'));
       const prompt = `The dashed graph is <span class="math">y = f(x)</span> and the solid graph is the image. Describe the transformation fully.`;
-      const answer = `${t.description.charAt(0).toUpperCase()}${t.description.slice(1)}.`;
+      const answer = `One valid description: ${t.description}. Equivalent transformations that give the same graph are also valid.`;
       return makeProblem('describe_transformation', diagram, prompt, answer, [
         'Compare a clear point on the dashed graph with the corresponding point on the solid graph.',
         `The points follow the rule <span class="math">${escapeHtml(t.rule)}</span>.`,
@@ -903,6 +913,7 @@
     function genTransformKeyPoints() {
       const base = baseForTransform();
       const t = transformationFor(choice(['vertical_translation', 'horizontal_translation', 'reflection', 'stretch']), base);
+      setGraphWindow([...base.points,...base.points.map(t.map)]);
       const originalPoints = cleanPoints(base.points).slice(0, 4);
       const imagePoints = originalPoints.map(t.map);
       const diagram = wrapDiagram(graphDiagram([
@@ -918,98 +929,130 @@
       ], wrapDiagram(graphDiagram([curve(base.fn, '#64748b', true), curve(t.fn, '#0f766e')])));
     }
     function factor(root) {
+      if(root===0)return 'x';
       return root >= 0 ? `(x - ${root})` : `(x + ${Math.abs(root)})`;
     }
-    function genQuadraticFeatures() {
-      const rootPair = choice([[-3, 1], [-2, 2], [-1, 3], [-4, 0], [0, 4]]);
-      const r1 = rootPair[0];
-      const r2 = rootPair[1];
-      const a = choice([1, -1]);
-      const fn = (x) => a * (x - r1) * (x - r2);
-      const mid = (r1 + r2) / 2;
-      const turn = [mid, fn(mid)];
-      const aText = a === 1 ? '' : a === -1 ? '-' : String(a);
-      const eq = `y = ${aText}${factor(r1)}${factor(r2)}`;
-      const solutionDiagram = wrapDiagram(graphDiagram([
-        curve(fn, '#0f766e'),
-        pointMarker([r1, 0], 'root', '#ea580c'),
-        pointMarker([r2, 0], 'root', '#ea580c'),
-        validY(turn[1]) ? pointMarker(turn, 'T', '#0f766e') : ''
-      ]));
-      const prompt = `Sketch <span class="math">${escapeHtml(eq)}</span>. State the roots and the turning point.`;
-      const answer = `Roots: x = ${r1}, x = ${r2}. Turning point: ${pointText(turn)}.`;
-      return makeProblem('quadratic_features', wrapDiagram(graphDiagram([])), prompt, answer, [
-        `In factorised form, each bracket gives a root: <span class="math">x = ${r1}</span> and <span class="math">x = ${r2}</span>.`,
-        `The axis of symmetry is halfway between the roots: <span class="math">x = (${r1} + ${r2}) ÷ 2 = ${formatNumber(mid)}</span>.`,
-        `Substitute <span class="math">x = ${formatNumber(mid)}</span> into the equation to find the turning point: <span class="math">y = ${formatNumber(turn[1])}</span>.`,
-        `<div>${solutionDiagram}</div>`
-      ], solutionDiagram);
+    function genQuadraticFeatures(){
+      const variant=choice(['distinct','repeated','no_real']),a=choice([-2,-1,1,2]);
+      let h,k,roots,eq;
+      if(variant==='distinct'){
+        const r1=randInt(-4,1),r2=r1+randInt(1,5);roots=[r1,r2];h=(r1+r2)/2;k=-a*(r2-r1)**2/4;
+        eq=`y = ${a===1?'':a===-1?'−':a}${factor(r1)}${factor(r2)}`;
+      }else{
+        h=randInt(-3,3);k=variant==='repeated'?0:Math.sign(a)*randInt(1,5);roots=variant==='repeated'?[h]:[];
+        eq=`y = ${a===1?'':a===-1?'−':a}${factor(h)}<sup>2</sup>${signed(k)}`;
+      }
+      const fn=x=>a*(x-h)**2+k,turn=[h,k],intercept=[0,fn(0)],landmarks=[turn,intercept,...roots.map(r=>[r,0])];
+      setGraphWindow([...landmarks,[h-2,fn(h-2)],[h+2,fn(h+2)]]);
+      const solution=wrapDiagram(graphDiagram([curve(fn,'#0f766e'),...roots.map((r,i)=>pointMarker([r,0],`R${i+1}`,'#c25b20')),pointMarker(turn,'T'),...(intercept[0]!==turn[0]? [pointMarker(intercept,'I','#794998')]:[])]));
+      const rootAnswer=roots.length===2?roots.map(r=>`x = ${r}`).join(', '):roots.length?`x = ${h} (repeated root)`:'no real roots';
+      const answer=`Roots: ${rootAnswer}. Turning point T = ${pointText(turn)} (${a>0?'minimum':'maximum'}). y-intercept: ${pointText(intercept)}. Axis: x = ${formatNumber(h)}. Range: y ${a>0?'≥':'≤'} ${formatNumber(k)}.`;
+      return withModel(makeProblem('quadratic_features',wrapDiagram(graphDiagram([])),`Sketch <span class="math">${eq}</span>. Find the roots (if any), turning point, y-intercept, axis of symmetry and range.`,answer,[
+        variant==='distinct'?`Set each factor equal to zero: ${factor(roots[0])} = 0 or ${factor(roots[1])} = 0, giving ${rootAnswer}.`:`Set y = 0: (${factor(h)})² = ${formatNumber(-k/a)}. ${variant==='repeated'?`Hence x = ${h}, a repeated root: the curve touches the x-axis.`:'A real square cannot be negative, so there are no real roots.'}`,
+        variant==='distinct'?`The axis lies midway between the roots: x = (${roots[0]} + ${roots[1]}) ÷ 2 = ${formatNumber(h)}.`:`Read the axis from vertex form: x = ${h}.`,
+        `Substitute x = ${formatNumber(h)}: y = ${formatNumber(k)}, so T = ${pointText(turn)}.`,
+        `Set x = 0: y = ${a}(0 − (${formatNumber(h)}))² ${signed(k)} = ${formatNumber(intercept[1])}.`,
+        `The coefficient of x² is ${a}, so the curve opens ${a>0?'upwards':'downwards'}. T is a ${a>0?'minimum':'maximum'}, and y ${a>0?'≥':'≤'} ${formatNumber(k)}.`,
+        solution
+      ],solution),{family:'quadratic',variant,a,h,k,roots,features:landmarks,fn});
     }
+
     function fracHtml(num, den) {
       return `<span class="frac"><span class="num">${num}</span><span class="den">${den}</span></span>`;
     }
-    function genReciprocalAsymptotes() {
-      const a = choice([1, 2, -2, 3]);
-      const h = choice([-3, -2, 2, 3]);
-      const k = choice([-2, -1, 1, 2]);
-      const den = `x ${h > 0 ? '-' : '+'} ${Math.abs(h)}`;
-      const eq = `y = ${fracHtml(a, den)}${signed(k)}`;
-      const fn = (x) => Math.abs(x - h) < 0.08 ? NaN : a / (x - h) + k;
-      const solutionDiagram = wrapDiagram(graphDiagram([
-        asymptoteX(h),
-        asymptoteY(k),
-        curve(fn, '#0f766e')
-      ]));
-      const prompt = `Sketch <span class="math">${eq}</span>. State the vertical and horizontal asymptotes.`;
-      const answer = `Vertical asymptote: x = ${h}. Horizontal asymptote: y = ${k}.`;
-      return makeProblem('reciprocal_asymptotes', wrapDiagram(graphDiagram([asymptoteX(h), asymptoteY(k)])), prompt, answer, [
-        `The denominator is zero when <span class="math">${escapeHtml(den)} = 0</span>, so the vertical asymptote is <span class="math">x = ${h}</span>.`,
-        `The graph is translated vertically by ${k}, so the horizontal asymptote is <span class="math">y = ${k}</span>.`,
-        `The sign and size of the numerator, ${a}, decide the branch direction and steepness.`,
-        `<div>${solutionDiagram}</div>`
-      ], solutionDiagram);
+    function genReciprocalAsymptotes(){
+      const a=choice([-6,-3,-2,1,2,4]),h=choice([-4,-2,-1,1,2,4]),k=choice([-3,-1,0,1,3]);
+      const den=`x ${h>0?'−':'+'} ${Math.abs(h)}`,eq=`y = ${fracHtml(a,den)}${signed(k)}`;
+      const fn=x=>x===h?NaN:a/(x-h)+k;fn.breaks=[h];
+      const yi=[0,fn(0)],root=k===0?null:[h-a/k,0],features=[yi,...(root?[root]:[])];
+      setGraphWindow([...features,[h-2,k-2],[h+2,k+2],[h-1,fn(h-1)],[h+1,fn(h+1)]]);
+      const solution=wrapDiagram(graphDiagram([asymptoteX(h),asymptoteY(k),curve(fn,'#0f766e'),pointMarker(yi,'I','#794998'),...(root?[pointMarker(root,'R','#c25b20')]:[])]));
+      const answer=`Asymptotes: x = ${h}, y = ${k}. y-intercept I = ${pointText(yi)}. ${root?`x-intercept R = ${pointText(root)}.`:'No x-intercept.'} Domain: x ≠ ${h}. Range: y ≠ ${k}.`;
+      return withModel(makeProblem('reciprocal_asymptotes',wrapDiagram(graphDiagram([])),`Sketch <span class="math">${eq}</span>. Find both asymptotes, the intercepts, domain and range.`,answer,[
+        `The denominator is zero when ${den} = 0, so x = ${h} is excluded from the domain and is a vertical asymptote.`,
+        `As |x| increases without bound, ${fracHtml(a,den)} tends to 0. Therefore y tends to ${k}, giving the horizontal asymptote y = ${k}.`,
+        `For the y-intercept, substitute x = 0: y = ${fracHtml(a,-h)}${signed(k)} = ${coordinateText(yi[1])}.`,
+        root?`For the x-intercept, set y = 0: ${fracHtml(a,den)} = ${-k}; ${den} = ${fracHtml(-a,k)}; x = ${coordinateText(root[0])}.`:`Setting y = 0 would require ${fracHtml(a,den)} = 0. Its non-zero numerator makes this impossible.`,
+        `The fraction cannot equal 0, so the graph never reaches y = ${k}. This gives the range y ≠ ${k}.`,
+        `Since a ${a>0?'>':'<'} 0, the branch to the right of x = ${h} lies ${a>0?'above':'below'} y = ${k}; the other branch lies on the opposite side.`,solution
+      ],solution),{family:'reciprocal',a,h,k,features,fn,breaks:[h]});
     }
-    function genCubicRoots() {
-      const rootSets = [[-3, 0, 2], [-2, 0, 3], [-3, -1, 2], [-2, 1, 3], [-1, 1, 4]];
-      const roots = choice(rootSets).slice().sort((a, b) => a - b);
-      const a = choice([1, -1]);
-      const fn = (x) => a * roots.reduce((product, root) => product * (x - root), 1);
-      const eq = `y = ${a === -1 ? '-' : ''}${roots.map(factor).join('')}`;
-      const solutionDiagram = wrapDiagram(graphDiagram([
-        curve(fn, '#0f766e'),
-        ...roots.map((root) => pointMarker([root, 0], 'root', '#ea580c'))
-      ]));
-      const prompt = `Sketch the cubic curve <span class="math">${escapeHtml(eq)}</span>. State the roots and end behaviour.`;
-      const answer = `Roots: ${roots.map((root) => `x = ${root}`).join(', ')}. ${a > 0 ? 'Falls left and rises right.' : 'Rises left and falls right.'}`;
-      return makeProblem('cubic_roots', wrapDiagram(graphDiagram([])), prompt, answer, [
-        `Each factor gives a root: ${roots.map((root) => `<span class="math">x = ${root}</span>`).join(', ')}.`,
-        `The coefficient is ${a > 0 ? 'positive' : 'negative'}, so the curve ${a > 0 ? 'falls on the left and rises on the right' : 'rises on the left and falls on the right'}.`,
-        'Sketch the curve crossing the x-axis at each root.',
-        `<div>${solutionDiagram}</div>`
-      ], solutionDiagram);
+
+    function quadraticText(a,b,c){
+      const term=(n,p,first)=>n===0?'':`${n<0?(first?'−':' − '):(first?'':' + ')}${Math.abs(n)===1&&p?'':Math.abs(n)}${p}`;
+      let out='';for(const [n,p] of [[a,'x²'],[b,'x'],[c,'']])if(n!==0)out+=term(n,p,!out);return out||'0';
     }
-    function genExponentialTransform() {
-      const h = choice([-2, -1, 1, 2]);
-      const k = choice([-2, -1, 1, 2]);
-      const eq = `y = 2<sup>x ${h > 0 ? '-' : '+'} ${Math.abs(h)}</sup>${signed(k)}`;
-      const fn = (x) => Math.pow(2, x - h) + k;
-      const key = [[h, 1 + k], [h + 1, 2 + k], [h + 2, 4 + k]].filter((point) => validY(point[1]));
-      const solutionDiagram = wrapDiagram(graphDiagram([
-        asymptoteY(k),
-        curve(fn, '#0f766e'),
-        ...key.map((point, index) => pointMarker(point, `P${index + 1}`, '#0f766e'))
-      ]));
-      const prompt = `Sketch <span class="math">${eq}</span>. State the horizontal asymptote and three useful points.`;
-      const answer = `Horizontal asymptote: y = ${k}. Useful points include ${pointList(key)}.`;
-      return makeProblem('exponential_transform', wrapDiagram(graphDiagram([asymptoteY(k)])), prompt, answer, [
-        `The parent graph <span class="math">y = 2<sup>x</sup></span> has horizontal asymptote <span class="math">y = 0</span>.`,
-        `The ${signed(k).trim()} outside the power moves the asymptote to <span class="math">y = ${k}</span>.`,
-        `The expression in the power shifts the graph ${h > 0 ? 'right' : 'left'} by ${Math.abs(h)}.`,
-        `Map parent points to get useful image points: ${pointList(key)}.`,
-        `<div>${solutionDiagram}</div>`
-      ], solutionDiagram);
+    function genCubicRoots(stationary=false){
+      const repeated=Math.random()<.45;
+      const first=randInt(-3,0),second=first+randInt(1,3),third=second+randInt(1,3);
+      const roots=repeated?[first,first,third]:[first,second,third],a=choice([-1,1]);
+      const fn=x=>a*roots.reduce((p,r)=>p*(x-r),1),unique=[...new Set(roots)];
+      const sum=roots.reduce((s,r)=>s+r,0),pairs=roots[0]*roots[1]+roots[0]*roots[2]+roots[1]*roots[2];
+      const discriminant=sum*sum-3*pairs,stationaryX=[(sum-Math.sqrt(discriminant))/3,(sum+Math.sqrt(discriminant))/3];
+      const turns=stationaryX.map(x=>[x,fn(x)]),yi=[0,fn(0)],features=[...unique.map(x=>[x,0]),...turns,yi];
+      const product=unique.map(r=>factor(r)+(roots.filter(x=>x===r).length===2?'<sup>2</sup>':'')).join('');
+      const eq=`y = ${a===-1?'−':''}${product}`;
+      setGraphWindow([...features,[first-1,fn(first-1)],[third+1,fn(third+1)]]);
+      const solution=wrapDiagram(graphDiagram([curve(fn,'#0f766e'),...unique.map((r,i)=>pointMarker([r,0],`R${i+1}`,'#c25b20')),...turns.map((p,i)=>pointMarker(p,`T${i+1}`))]));
+      const rootText=unique.map(r=>`${r}${roots.filter(x=>x===r).length===2?' (touches)':' (crosses)'}`).join(', ');
+      const answer=`Roots: ${rootText}. y-intercept ${pointText(yi)}. ${a>0?'Falls left; rises right.':'Rises left; falls right.'}${stationary?` Stationary points: ${pointList(turns)} (coordinates rounded to 2 d.p.).`:''}`;
+      const steps=[`Set each factor equal to zero: x = ${unique.join(', ')}.`,
+        repeated?`The factor at x = ${first} is squared: the curve touches the axis there and keeps the same sign. It crosses at x = ${third}.`:'Every root has multiplicity 1, so the graph crosses the axis at each root.',
+        `Set x = 0: y = ${coordinateText(yi[1])}, so the y-intercept is ${pointText(yi)}.`,
+        `The leading term is ${a===1?'x³':'−x³'}, so ${a>0?'y → −∞ as x → −∞ and y → ∞ as x → ∞':'y → ∞ as x → −∞ and y → −∞ as x → ∞'}.`];
+      if(stationary)steps.push(`Differentiate the expanded form: y′ = ${quadraticText(3*a,-2*a*sum,a*pairs)}.`,
+        `Set y′ = 0 and divide by ${a}: ${quadraticText(3,-2*sum,pairs)} = 0.`,
+        `x = ${fracHtml(`${sum} ± √${discriminant}`,3)}.`,
+        `Substitute both x-values into the original function: ${pointList(turns)} (rounded to 2 d.p.).`,
+        `The left stationary point is a ${a>0?'maximum':'minimum'}; the right is a ${a>0?'minimum':'maximum'}.`);
+      steps.push(solution);
+      return withModel(makeProblem(stationary?'stationary_points':'cubic_roots',wrapDiagram(graphDiagram([])),`Sketch <span class="math">${eq}</span>. State the roots, whether the curve crosses or touches at each root, the y-intercept and end behaviour.${stationary?' Use differentiation to find and classify both stationary points.':''}`,answer,steps,solution),{family:'cubic',a,roots,features,turns,fn});
     }
+
+    function genExponentialTransform(){
+      const h=randInt(-2,2),k=choice([-3,-1,0,1,3]),a=choice([-2,-1,1,2]),rate=choice([-1,1]),base=choice([2,3]);
+      const exponent=rate===1?`x${signed(-h)}`:`−x${signed(h)}`;
+      const eq=`y = ${a===1?'':a===-1?'−':a+' × '}${base}<sup>${exponent}</sup>${signed(k)}`;
+      const fn=x=>a*base**(rate*(x-h))+k;
+      const key=[0,1,2].map(t=>[h+rate*t,a*base**t+k]),yi=[0,fn(0)],ratio=-k/a;
+      const root=ratio>0?[h+Math.log(ratio)/Math.log(base)/rate,0]:null;
+      setGraphWindow([...key,yi,[h-3,k],...(root?[root]:[])]);
+      const solution=wrapDiagram(graphDiagram([asymptoteY(k),curve(fn,'#0f766e'),...key.map((p,i)=>pointMarker(p,`P${i+1}`))]));
+      const increasing=a*rate>0;
+      const answer=`Asymptote y = ${k}. Points: ${pointList(key)}. y-intercept ${pointText(yi)}. ${increasing?'Increasing':'Decreasing'}. Domain: all real x. Range: y ${a>0?'>':'<'} ${k}.`;
+      return withModel(makeProblem('exponential_transform',wrapDiagram(graphDiagram([])),`Sketch <span class="math">${eq}</span>. Give its asymptote, three useful points, y-intercept, domain and range. State whether it increases or decreases.`,answer,[
+        `The exponential factor is always positive. Multiplying by ${a} and adding ${k} places the graph entirely ${a>0?'above':'below'} y = ${k}.`,
+        `The exponential factor tends to 0 at one end of the graph, so the horizontal asymptote is y = ${k}.`,
+        `Set the exponent equal to 0, 1 and 2. The corresponding x-values are ${key.map(p=>p[0]).join(', ')}.`,
+        `Substitute to get P₁, P₂ and P₃: ${pointList(key)}.`,
+        `At x = 0, y = ${coordinateText(yi[1])}.`,
+        `The sign of a × rate is ${a*rate>0?'positive':'negative'}, so the function is ${increasing?'increasing':'decreasing'}. The domain is all real x; y ${a>0?'>':'<'} ${k}.`,solution
+      ],solution),{family:'exponential',a,h,k,rate,base,features:[...key,yi],fn});
+    }
+
+    function genLogarithmic(){
+      const h=choice([-3,-1,1,3]),k=choice([-2,0,2]),a=choice([-1,1,2]),base=choice([2,3]);
+      const fn=x=>x>h?a*Math.log(x-h)/Math.log(base)+k:NaN;fn.breaks=[h];
+      const key=[[h+1,k],[h+base,a+k],[h+base*base,2*a+k]],root=[h+base**(-k/a),0],features=[...key,root];
+      const eq=`y = ${a===1?'':a===-1?'−':a}log<sub>${base}</sub>(x${signed(-h)})${signed(k)}`;
+      setGraphWindow([...features,[h-1,k-3],[h,k+3]]);
+      const solution=wrapDiagram(graphDiagram([asymptoteX(h),curve(fn,'#0f766e'),...key.map((p,i)=>pointMarker(p,`P${i+1}`))]));
+      const answer=`Domain x > ${h}; range all real y. Asymptote x = ${h}. x-intercept ${pointText(root)}. ${a>0?'Increasing':'Decreasing'}.`;
+      return withModel(makeProblem('logarithmic_features',wrapDiagram(graphDiagram([])),`Sketch <span class="math">${eq}</span>. State its domain, range, vertical asymptote, x-intercept and whether it increases or decreases.`,answer,[
+        `A logarithm requires a positive argument: x − (${h}) > 0, so x > ${h}.`,
+        `As x approaches ${h} from the right, the logarithm is unbounded. The vertical asymptote is x = ${h}.`,
+        `Set y = 0: log<sub>${base}</sub>(x − (${h})) = ${formatNumber(-k/a)}.`,
+        `x − (${h}) = ${base}<sup>${formatNumber(-k/a)}</sup>; x = ${coordinateText(root[0])}.`,
+        `Arguments 1, ${base}, ${base*base} give the key points ${pointList(key)}.`,
+        `The logarithm can take every real output. Since a ${a>0?'>':'<'} 0 and the base exceeds 1, the curve is ${a>0?'increasing':'decreasing'}.`,solution
+      ],solution),{family:'logarithmic',h,k,a,base,features,fn,breaks:[h]});
+    }
+
+    function withModel(problem,model){return {...problem,model,graphWindow:{...graphBox}}}
+
     function generateProblem() {
+      markerBoxes=[];setGraphWindow([[-5,-5],[5,5]]);
+      parentModels.find(m=>m.id==='reciprocal').fn.breaks=[0];
       const type = currentType === 'select' ? choice(levelConfigs[currentLevel].types) : currentType;
       if (type === 'identify_parent') return genIdentifyParent();
       if (type === 'features_parent') return genFeaturesParent();
@@ -1022,6 +1065,8 @@
       if (type === 'reciprocal_asymptotes') return genReciprocalAsymptotes();
       if (type === 'cubic_roots') return genCubicRoots();
       if (type === 'exponential_transform') return genExponentialTransform();
+      if (type === 'logarithmic_features') return genLogarithmic();
+      if (type === 'stationary_points') return genCubicRoots(true);
       return genIdentifyParent();
     }
     function switchLevel(level) {
@@ -1058,7 +1103,8 @@
       answersVisible = false;
       stepsVisible = false;
       const count = oneExampleMode ? 1 : 2;
-      problems = Array.from({ length: count }, () => generateProblem());
+      problems=[];const seen=new Set();
+      for(let attempts=0;problems.length<count&&attempts<80;attempts++){const p=generateProblem();const key=p.equation+p.answer;if(!seen.has(key)){seen.add(key);problems.push(p)}}
       renderProblems();
     }
     function renderStep(step) {
@@ -1074,6 +1120,7 @@
       header.textContent = typeDisplayNames[currentType] || 'Graph Transformations';
       header.className = 'problem-set-header visible';
       setInstructionForType();
+      problems=problems.slice(0,oneExampleMode?1:2);
       problems.forEach((problem, index) => {
         const item = document.createElement('li');
         item.className = 'problem-item';

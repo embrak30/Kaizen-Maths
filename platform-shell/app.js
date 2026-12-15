@@ -2214,7 +2214,7 @@ const tools = [
     status: "Imported",
     description: "Generate diagram-led graph transformation and curve sketching practice covering parent graphs, translations, stretches, reflections, combined transformations, intercepts, asymptotes, turning points, domain, and range.",
     tags: ["algebra", "graphs", "functions", "graph transformations", "curve sketching", "translations", "stretches", "reflections", "domain", "range", "asymptotes", "intercepts", "turning points", "GCSE", "A-Level", "IB", "CAPE"],
-    toolPath: "tools/graph-transformations-curve-sketching/index.html?v=graph-transformations-1",
+    toolPath: "tools/graph-transformations-curve-sketching/index.html?v=curve-quality-20261215",
     imported: true,
     teacherNotes: [
       "Level 1 covers parent graph recognition, matching graphs to equations, and stating domain, range, and key features.",
