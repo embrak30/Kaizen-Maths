@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-practice-count="2" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -19,11 +19,11 @@
     .controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 18px;border-bottom:1px solid #d9deef;background:#f8fafc}.level-info h3{margin-bottom:3px;color:#24356f;font-size:1.16em}.level-info p{color:#667085;font-size:.94em}.dropdown-container{margin-top:8px}.type-dropdown{min-width:390px;padding:8px 10px;border:2px solid #c7cde4;border-radius:6px;background:#fff;color:#172033;font-size:.94em}
     .timer-section,.action-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer-display{min-width:96px;padding:7px 12px;border:2px solid #c7cde4;border-radius:6px;background:#fff;color:#24356f;text-align:center;font-size:1.45em;font-weight:850}.timer-display.active{border-color:#24356f;color:#24356f}.timer-display.warning{border-color:#d92d20;color:#d92d20;animation:pulse 1s infinite}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}.btn{min-width:68px;padding:8px 14px;border:0;border-radius:6px;color:#fff;cursor:pointer;font-weight:850}.btn-primary{background:#24356f}.btn-success{background:#2f855a}.btn-warning{background:#c77700}.btn-danger{background:#d92d20}
     .problems-section{min-height:520px;padding:14px 18px 18px}.problem-set-header{display:none;margin-bottom:8px;padding:8px 14px;border-radius:6px;background:#24356f;color:#fff;text-align:center;font-size:1.08em;font-weight:850}.problem-set-header.visible{display:block}.set-instruction{display:none;margin:0 0 10px;padding:8px 14px;border:1px solid #c8d2ff;border-radius:6px;background:#f0f4ff;color:#24356f;text-align:center;font-weight:850}.set-instruction.visible{display:block}
-    .problem-list{display:grid;grid-template-columns:1fr;gap:9px;list-style:none}.problem-item{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-left:4px solid #24356f;border-radius:7px;background:#f8fafc}.problem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.problem-left{display:flex;align-items:flex-start;gap:10px;min-width:0}.problem-number{display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:50%;background:#24356f;color:#fff;font-weight:850}
+    .problem-list{display:grid;grid-template-columns:1fr;gap:9px;list-style:none}.problem-item{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-left:4px solid #24356f;border-radius:7px;background:#f8fafc}.problem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.problem-left{display:flex;align-items:flex-start;gap:10px;min-width:0;flex:1}.question-text{min-width:0;width:100%}.vector-question{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;align-items:center}.vector-diagram{background:white;border:1px solid #d5e2e9;border-radius:8px;overflow:hidden;min-width:0}.vector-diagram svg{width:100%;height:auto;display:block}.vector-prompt{font-family:"Segoe UI",sans-serif;font-size:.94em;line-height:1.55;font-weight:500;min-width:0}.problem-header{flex-wrap:wrap}.problem-answer.visible{flex-basis:100%;max-width:none}.problem-number{display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:50%;background:#24356f;color:#fff;font-weight:850}
     .question-text{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:1.2em;font-weight:700;line-height:1.42;color:#172033;overflow-wrap:anywhere}.question-text .word{font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;font-size:.88em;font-weight:750;color:#334155}.problem-answer{display:none;white-space:normal;max-width:460px;padding:7px 11px;border-radius:10px;background:#2f855a;color:#fff;font-size:.95em;font-weight:850}.problem-answer.visible{display:block}
     .steps-section{display:none;margin-top:2px;padding:10px;border-left:3px solid #24356f;border-radius:6px;background:#f1f5ff}.steps-section.visible{display:block}.answer-label{margin-bottom:6px;color:#24356f;font-weight:850}.solution-steps{font-size:.98em;line-height:1.45}.step{margin:5px 0;color:#24356f}.step-equation{margin:6px 0;padding:7px;border:1px solid #dbe3ff;border-radius:5px;background:#fff;color:#5b21b6;text-align:center;font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:800}.final-answer{margin-top:8px;padding:8px;border-radius:6px;background:#2f855a;color:#fff;text-align:center;font-weight:850}
     .vec{font-weight:850}.vfrac{display:inline-flex;align-items:center;justify-content:center;flex-direction:column;vertical-align:middle;line-height:1.05;margin:0 3px}.vfrac span:first-child{padding:0 5px 2px;border-bottom:1.7px solid currentColor}.vfrac span:last-child{padding:2px 5px 0}.cvec{display:inline-grid;grid-template-columns:auto auto auto;align-items:stretch;vertical-align:middle;margin:0 4px;font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-weight:850}.cvec .bracket{display:block;width:7px;min-height:3.2em;border-top:1.8px solid currentColor;border-bottom:1.8px solid currentColor}.cvec .bracket.left{border-left:1.8px solid currentColor}.cvec .bracket.right{border-right:1.8px solid currentColor}.cvec .entries{display:flex;flex-direction:column;justify-content:center;gap:1px;min-width:24px;padding:0 5px;text-align:center;line-height:1.05}.timer-modal{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7)}.modal-content{max-width:340px;padding:28px;border-radius:10px;background:#fff;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.28)}.modal-content h2{margin-bottom:10px;color:#d92d20}.modal-content p{margin-bottom:18px;color:#667085}.hidden{display:none}
-    @media (max-width:760px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.problem-header{flex-direction:column}.question-text{font-size:1.05em}}
+    @media (max-width:760px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.problem-header{flex-direction:column}.question-text{font-size:1.05em}.vector-question{grid-template-columns:1fr}.level-info{min-width:0;width:100%}.type-dropdown{max-width:100%}}
   </style>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
@@ -43,10 +43,12 @@
         <li><strong>Level 1:</strong> 3D position vectors, displacement vectors, magnitude, and unit vectors.</li>
         <li><strong>Level 2:</strong> Scalar product, angles, perpendicular vectors, and projections.</li>
         <li><strong>Level 3:</strong> Vector equations of lines, intersections, and shortest distance from a point to a line.</li>
-        <li><strong>Level 4:</strong> Cross product, equations of planes, distance from a point to a plane, and line-plane intersections.</li>
+        <li><strong>Level 4:</strong> Cross products, triangle areas, equations of planes, and line-plane relationships.</li>
       </ul>
       <h3>Teaching Focus</h3>
       <ul>
+        <li>Diagrams show the given vectors and geometric relationships in a projected 3D view. Lengths and angles on the screen are schematic; calculate using the coordinates.</li>
+        <li>Two diagrammed questions are shown per set. Use the worksheet builder for longer practice.</li>
         <li>Use component notation consistently in 3D.</li>
         <li>Use a · b = |a||b| cos θ for angles.</li>
         <li>For a line, use r = a + λd, where a is a point and d is a direction vector.</li>
@@ -105,7 +107,7 @@
 
     const levelConfigs={
       1:{title:'Level 1: 3D Vectors',description:'Use position vectors, displacement vectors, magnitudes, and unit vectors.',types:['position_displacement','magnitude_3d','unit_vector','ratio_section','vectors3d_mixed']},
-      2:{title:'Level 2: Scalar Product',description:'Use dot products to find angles, test perpendicularity, and calculate projections.',types:['dot_product_angle','perpendicular_parameter','projection_vector','scalar_product_mixed']},
+      2:{title:'Level 2: Scalar Product',description:'Use dot products to find angles, test perpendicularity, and calculate projections.',types:['dot_product_angle','perpendicular_parameter','projection_vector','cuboid_vectors','scalar_product_mixed']},
       3:{title:'Level 3: Vector Lines',description:'Work with vector equations of lines, intersections, and distances.',types:['line_through_points','point_on_line','line_intersection','point_to_line_distance','line_mixed']},
       4:{title:'Level 4: Planes and Cross Products',description:'Use cross products, normals, plane equations, and line-plane intersections.',types:['cross_product','plane_from_point_normal','plane_from_three_points','line_plane_intersection','planes_mixed']}
     };
@@ -115,6 +117,7 @@
       magnitude_3d:'Type 2: Magnitude of a 3D vector',
       unit_vector:'Type 3: Unit vectors',
       ratio_section:'Type 4: Ratio and section formula',
+      cuboid_vectors:'Vectors in cuboids: diagonals and angles',
       vectors3d_mixed:'Type 5: Mixed 3D vectors',
       dot_product_angle:'Type 1: Angle using scalar product',
       perpendicular_parameter:'Type 2: Perpendicular vectors with a parameter',
@@ -122,13 +125,13 @@
       scalar_product_mixed:'Type 4: Mixed scalar product',
       line_through_points:'Type 1: Vector equation of a line',
       point_on_line:'Type 2: Check whether a point lies on a line',
-      line_intersection:'Type 3: Intersection of two vector lines',
+      line_intersection:'Type 3: Intersecting, parallel and skew lines',
       point_to_line_distance:'Type 4: Distance from a point to a line',
       line_mixed:'Type 5: Mixed vector lines',
-      cross_product:'Type 1: Cross product',
+      cross_product:'Type 1: Cross products and triangle areas',
       plane_from_point_normal:'Type 2: Plane from point and normal',
       plane_from_three_points:'Type 3: Plane through three points',
-      line_plane_intersection:'Type 4: Line-plane intersection',
+      line_plane_intersection:'Type 4: Line-plane relationships and intersections',
       planes_mixed:'Type 5: Mixed planes and cross products'
     };
     window.typeDisplayNames=typeDisplayNames;
@@ -138,20 +141,21 @@
       magnitude_3d:'Find the magnitude of each 3D vector.',
       unit_vector:'Find a unit vector in the direction of each vector.',
       ratio_section:'Find the point that divides each line segment in the stated ratio.',
+      cuboid_vectors:'Use vectors to connect the cuboid, its space diagonal and its base projection.',
       vectors3d_mixed:'Answer each mixed 3D vectors question.',
-      dot_product_angle:'Use the scalar product to find each angle.',
+      dot_product_angle:'Use the scalar product to find and classify each angle.',
       perpendicular_parameter:'Use the scalar product to find each parameter.',
       projection_vector:'Find the vector projection requested.',
       scalar_product_mixed:'Answer each mixed scalar product question.',
       line_through_points:'Find the vector equation of each line.',
       point_on_line:'Determine whether each point lies on the given line.',
-      line_intersection:'Find the point of intersection of each pair of vector lines.',
+      line_intersection:'Classify the lines and find any unique point of intersection.',
       point_to_line_distance:'Find the shortest distance from each point to the given line.',
       line_mixed:'Answer each mixed vector lines question.',
       cross_product:'Find each cross product.',
       plane_from_point_normal:'Find the Cartesian equation of each plane.',
       plane_from_three_points:'Find the equation of the plane through each set of three points.',
-      line_plane_intersection:'Find the point where each line meets the plane.',
+      line_plane_intersection:'Determine how the line and plane meet; find any unique intersection.',
       planes_mixed:'Answer each mixed planes and cross products question.'
     };
 
@@ -203,8 +207,62 @@
       return `${terms || '0'} = ${c}`;
     }
     function decimal(n,places=3){return Number(n).toFixed(places)}
-    function problem(prompt,answer,steps,typeLabel=typeDisplayNames[currentType]||'Question',instruction=typeInstructions[currentType]||'Answer each question.'){
-      return {prompt,question:stripTags(prompt),answer,steps,typeLabel,instruction,instructionText:instruction};
+    function problem(prompt,answer,steps,geometry=null){
+      const diagram=geometry?vectorScene(geometry):'';
+      const richPrompt=diagram?`<div class="vector-question"><div class="vector-diagram">${diagram}</div><div class="vector-prompt">${prompt}</div></div>`:prompt;
+      const instruction=typeInstructions[currentType]||'Answer each question.';
+      return {prompt:richPrompt,question:stripTags(prompt),answer,steps,geometry,diagram,typeLabel:typeDisplayNames[currentType]||'Question',instruction,instructionText:instruction};
+    }
+
+    function vectorScene(scene){
+      const origin={x:0,y:0,z:0}, teal='#146e80', purple='#794998';
+      const az=scene.view ?? choice([-.4,-.65,-.9,-1.15]), elevation=.55;
+      const project=p=>({x:Math.cos(az)*p.x-Math.sin(az)*p.y,y:Math.sin(elevation)*(Math.sin(az)*p.x+Math.cos(az)*p.y)-Math.cos(elevation)*p.z});
+      const nodes=scene.points||[], edges=scene.edges||[], faces=scene.faces||[];
+      const objects=nodes.map(p=>p.at).concat(edges.flatMap(e=>[e.from,e.to]),faces.flat());
+      const projected=objects.map(project), xs=projected.map(p=>p.x), ys=projected.map(p=>p.y);
+      const loX=Math.min(...xs),hiX=Math.max(...xs),loY=Math.min(...ys),hiY=Math.max(...ys);
+      const factor=Math.min(350/Math.max(hiX-loX,1),205/Math.max(hiY-loY,1));
+      const screen=p=>{const q=project(p);return {x:250+(q.x-(loX+hiX)/2)*factor,y:147+(q.y-(loY+hiY)/2)*factor}};
+      const val=x=>Number(x).toFixed(2), xy=p=>`${val(p.x)},${val(p.y)}`;
+      const line=(a,b,color=teal,dashed=false,arrow=false)=>{
+        const A=screen(a),B=screen(b),dx=B.x-A.x,dy=B.y-A.y,len=Math.hypot(dx,dy);
+        let svg=`<line x1="${val(A.x)}" y1="${val(A.y)}" x2="${val(B.x)}" y2="${val(B.y)}" stroke="${color}" stroke-width="2.5" ${dashed?'stroke-dasharray="6 5"':''}/>`;
+        if(arrow && len>1){const ux=dx/len,uy=dy/len;svg+=`<polygon points="${xy(B)} ${xy({x:B.x-11*ux+4*uy,y:B.y-11*uy-4*ux})} ${xy({x:B.x-11*ux-4*uy,y:B.y-11*uy+4*ux})}" fill="${color}"/>`}
+        return svg;
+      };
+      let out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="${escapeHtml(scene.title||'Three-dimensional vector diagram')}"><title>${escapeHtml(scene.title||'Three-dimensional vector diagram')}</title><rect width="500" height="320" fill="white"/><g data-vector-scene="true">`;
+      for(const face of faces) out+=`<polygon points="${face.map(p=>xy(screen(p))).join(' ')}" fill="#e7f1f4" fill-opacity=".85" stroke="#89acb7" stroke-width="1.5"/>`;
+      for(const e of edges)out+=line(e.from,e.to,e.color||teal,e.dashed,e.arrow);
+      const boxes=[];
+      for(const node of nodes){
+        const p=screen(node.at),label=node.label||'', width=Math.max(18,label.length*8+8),height=21;
+        let box;
+        const offsets=[[12,-20],[12,15],[-width-12,-20],[-width-12,15],[8,-38],[-width-8,33]];
+        const candidates=offsets.map(([dx,dy])=>({x:p.x+dx,y:p.y+dy-15,w:width,h:height}));
+        const inside=b=>b.x>=12&&b.x+b.w<=488&&b.y>=8&&b.y+b.h<=263;
+        const overlap=(a,b)=>a.x<b.x+b.w+3&&a.x+a.w+3>b.x&&a.y<b.y+b.h+3&&a.y+a.h+3>b.y;
+        box=candidates.find(b=>inside(b)&&!boxes.some(o=>overlap(b,o)))||candidates.find(inside)||candidates[0];
+        boxes.push(box);
+        out+=`<circle cx="${val(p.x)}" cy="${val(p.y)}" r="4" fill="${node.color||'#24356f'}" stroke="white" stroke-width="1.5"/>`;
+        if(label)out+=`<text x="${val(box.x+4)}" y="${val(box.y+15)}" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#24356f" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">${escapeHtml(label)}</text>`;
+      }
+      out+='</g>';
+      // A separate orientation key avoids implying that a translated diagram starts at O.
+      const key={x:47,y:275};
+      for(const [axis,p] of [['x',{x:1,y:0,z:0}],['y',{x:0,y:1,z:0}],['z',{x:0,y:0,z:1}]]){
+        const q=project(p),X=key.x+q.x*26,Y=key.y+q.y*26;
+        out+=`<line x1="${key.x}" y1="${key.y}" x2="${X}" y2="${Y}" stroke="#66768a" stroke-width="1.3"/><text x="${X+3}" y="${Y+3}" fill="#526176" font-family="Arial,sans-serif" font-size="12">${axis}</text>`;
+      }
+      out+='<text class="scale-note" x="482" y="303" text-anchor="end" fill="#526176" font-family="Arial,sans-serif" font-size="12">3D schematic · use the given coordinates</text></svg>';
+      return out;
+    }
+    function vectorEdge(from,to,arrow=true,dashed=false,color){return {from,to,arrow,dashed,color}}
+    function vectorPoint(label,at){return {label,at}}
+    function planePatch(P,n,size=3){
+      const axis=Math.abs(n.x)<Math.abs(n.y)?{x:1,y:0,z:0}:{x:0,y:1,z:0};
+      const u0=cross(n,axis),u=scale(size/Math.sqrt(magSq(u0)),u0),w0=cross(n,u),w=scale(size/Math.sqrt(magSq(w0)),w0);
+      return [add(add(P,u),w),add(sub(P,u),w),sub(sub(P,u),w),sub(add(P,u),w)];
     }
 
     function genPositionDisplacement(){
@@ -214,9 +272,9 @@
       return problem(prompt,answer,[
         `Use AB = position vector of B − position vector of A.`,
         `AB = ${vectorText(B)} − ${vectorText(A)}`,
-        `AB = ${vectorText({x:`${B.x} − ${A.x}`,y:`${B.y} − ${A.y}`,z:`${B.z} − ${A.z}`})}`,
+        `AB = ${vectorText({x:`${B.x} − (${A.x})`,y:`${B.y} − (${A.y})`,z:`${B.z} − (${A.z})`})}`,
         answer
-      ]);
+      ], {title:'Position and displacement vectors',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',A),vectorPoint('B',B)],edges:[vectorEdge({x:0,y:0,z:0},A,true,false,'#794998'),vectorEdge({x:0,y:0,z:0},B,true,false,'#94a3b8'),vectorEdge(A,B)]});
     }
 
     function genMagnitude(){
@@ -224,24 +282,26 @@
       const answer=`|a| = ${Number.isInteger(root)?root:`√${sq}`} ${Number.isInteger(root)?'':`≈ ${decimal(root)}`}`;
       return problem(`a = ${vectorText(a)}. Find |a|.`,answer,[
         `Use |a| = √(x${sup(2)} + y${sup(2)} + z${sup(2)}).`,
-        `|a| = √(${a.x}${sup(2)} + ${a.y}${sup(2)} + ${a.z}${sup(2)})`,
+        `|a| = √((${a.x})${sup(2)} + (${a.y})${sup(2)} + (${a.z})${sup(2)})`,
         `|a| = √(${a.x*a.x} + ${a.y*a.y} + ${a.z*a.z})`,
         `|a| = √${sq}`,
         answer
-      ]);
+      ], {title:'Length of a vector in three dimensions',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',a)],edges:[vectorEdge({x:0,y:0,z:0},a),vectorEdge({x:0,y:0,z:0},{x:a.x,y:a.y,z:0},false,true),vectorEdge({x:a.x,y:a.y,z:0},a,false,true)]});
     }
 
     function genUnitVector(){
-      const base=choice([{x:3,y:4,z:0},{x:2,y:3,z:6},{x:1,y:2,z:2},{x:4,y:4,z:2},{x:6,y:2,z:3}]);
+      const seed=choice([[3,4,0],[2,3,6],[1,2,2],[4,4,2],[6,2,3]]), shift=random(0,2);
+      const values=seed.map((_,i)=>seed[(i+shift)%3]*choice([-1,1]));
+      const base={x:values[0],y:values[1],z:values[2]};
       const len=Math.sqrt(magSq(base));
       const answer=`unit vector = ${frac(1,magText(base))}${vectorText(base)}`;
       return problem(`Find a unit vector in the direction of ${vectorText(base)}.`,answer,[
         `Find the magnitude of the vector.`,
-        `|a| = √(${base.x}${sup(2)} + ${base.y}${sup(2)} + ${base.z}${sup(2)}) = ${magText(base)}`,
+        `|a| = √((${base.x})${sup(2)} + (${base.y})${sup(2)} + (${base.z})${sup(2)}) = ${magText(base)}`,
         `A unit vector is found by dividing the vector by its magnitude.`,
         `unit vector = ${frac(1,magText(base))}${vectorText(base)}`,
-        Number.isInteger(len)?`unit vector = ${vectorText({x:base.x/len,y:base.y/len,z:base.z/len})}`:answer
-      ]);
+        Number.isInteger(len)?`unit vector = ${vectorText({x:simpleFrac(base.x,len),y:simpleFrac(base.y,len),z:simpleFrac(base.z,len)})}`:answer
+      ], {title:'Vector direction and length',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',base)],edges:[vectorEdge({x:0,y:0,z:0},base)]});
     }
 
     function genRatioSection(){
@@ -249,28 +309,30 @@
       const m=choice([1,2,3]), n=choice([1,2,3]);
       const numerator=add(scale(n,A),scale(m,B));
       const den=m+n;
-      const prompt=`P divides AB internally in the ratio ${m}:${n}. A = ${pointText(A)} and B = ${pointText(B)}. Find P.`;
+      const prompt=`P divides AB internally with AP:PB = ${m}:${n}. A = ${pointText(A)} and B = ${pointText(B)}. Find P.`;
       const answer=`P = ${pointText({x:`${simpleFrac(numerator.x,den)}`,y:`${simpleFrac(numerator.y,den)}`,z:`${simpleFrac(numerator.z,den)}`})}`;
       return problem(prompt,answer,[
         `For AP:PB = ${m}:${n}, use P = ${frac(`${n}A + ${m}B`,`${m+n}`)}.`,
         `P = ${frac(`${n}${vectorText(A)} + ${m}${vectorText(B)}`,den)}`,
         `P = ${frac(vectorText(numerator),den)}`,
         answer
-      ]);
+      ], {title:'Internal division of a segment',points:[vectorPoint('A',A),vectorPoint('P',scale(1/den,numerator)),vectorPoint('B',B)],edges:[vectorEdge(A,scale(1/den,numerator),false),vectorEdge(scale(1/den,numerator),B,false,false,'#794998')]});
     }
 
     function genDotAngle(){
-      const a=choice([{x:1,y:2,z:2},{x:2,y:1,z:2},{x:3,y:0,z:4},{x:2,y:3,z:6}]);
-      const b=choice([{x:2,y:2,z:1},{x:4,y:1,z:0},{x:1,y:4,z:2},{x:3,y:2,z:1}]);
-      const dp=dot(a,b), ma=Math.sqrt(magSq(a)), mb=Math.sqrt(magSq(b)), cos=dp/(ma*mb), angle=Math.acos(Math.max(-1,Math.min(1,cos)))*180/Math.PI;
-      const answer=`θ ≈ ${decimal(angle,1)}°`;
-      return problem(`Find the angle between a = ${vectorText(a)} and b = ${vectorText(b)}.`,answer,[
-        `Use a · b = |a||b| cos θ.`,
-        `a · b = (${a.x})(${b.x}) + (${a.y})(${b.y}) + (${a.z})(${b.z}) = ${dp}`,
-        `|a| = ${magText(a)} and |b| = ${magText(b)}`,
+      const a=v();let b;
+      const kind=choice(['acute','obtuse','right']);
+      do{b=kind==='right'?cross(a,v()):v()}while(magSq(b)===0||magSq(cross(a,b))===0||(kind==='acute'&&dot(a,b)<=0)||(kind==='obtuse'&&dot(a,b)>=0));
+      const dp=dot(a,b), angle=Math.acos(Math.max(-1,Math.min(1,dp/Math.sqrt(magSq(a)*magSq(b)))))*180/Math.PI;
+      const O={x:0,y:0,z:0};
+      return problem(`OA = ${vectorText(a)} and OB = ${vectorText(b)}. Find angle AOB to 1 decimal place and explain whether it is acute, right or obtuse.`, `∠AOB = ${decimal(angle,1)}° (${kind})`,[
+        `Both vectors must start at the vertex O. Use OA · OB = |OA||OB| cos θ.`,
+        `OA · OB = (${a.x})(${b.x}) + (${a.y})(${b.y}) + (${a.z})(${b.z}) = ${dp}`,
+        `|OA| = ${magText(a)}, |OB| = ${magText(b)}`,
         `cos θ = ${frac(dp,`${magText(a)} × ${magText(b)}`)}`,
-        answer
-      ]);
+        `θ = cos<sup>−1</sup>(${frac(dp,`${magText(a)} × ${magText(b)}`)}) = ${decimal(angle,1)}°`,
+        `The scalar product is ${dp>0?'positive, so the angle is acute':dp<0?'negative, so the angle is obtuse':'zero, so the vectors are perpendicular'}.`
+      ],{title:'Angle between two vectors with a common origin',points:[vectorPoint('O',O),vectorPoint('A',a),vectorPoint('B',b)],edges:[vectorEdge(O,a),vectorEdge(O,b,true,false,'#794998')]});
     }
 
     function genPerpendicularParameter(){
@@ -287,7 +349,7 @@
         `${a.x*bFixed.x + a.y*p + a.z*bFixed.z}${signedParam(a.y,'t')} = 0`,
         `${a.y}t = ${k}`,
         answer
-      ]);
+      ], {title:'Two perpendicular vectors',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('a',a),vectorPoint('b',add(bFixed,{x:0,y:k/a.y,z:0}))],edges:[vectorEdge({x:0,y:0,z:0},a),vectorEdge({x:0,y:0,z:0},add(bFixed,{x:0,y:k/a.y,z:0}),true,false,'#794998')]});
     }
 
     function genProjection(){
@@ -301,7 +363,7 @@
         `b · b = ${bs}`,
         `proj<sub>b</sub>a = ${frac(dp,bs)}${vectorText(b)}`,
         answer
-      ]);
+      ], {title:'Projection onto a vector',points:[vectorPoint('O',{x:0,y:0,z:0}),vectorPoint('A',a),vectorPoint('B',b),vectorPoint('H',scale(dp/bs,b))],edges:[vectorEdge({x:0,y:0,z:0},a),vectorEdge({x:0,y:0,z:0},b,true,false,'#794998'),vectorEdge(a,scale(dp/bs,b),false,true),vectorEdge({x:0,y:0,z:0},scale(dp/bs,b),true,false,'#b56c1c')]});
     }
 
     function genLineThroughPoints(){
@@ -313,7 +375,7 @@
         `AB = ${vectorText(d)}`,
         `Use r = a + λd.`,
         answer
-      ]);
+      ], {title:'Line through two points',points:[vectorPoint('A',A),vectorPoint('B',B)],edges:[vectorEdge(sub(A,scale(.4,d)),add(B,scale(.4,d)),false)]});
     }
 
     function genPointOnLine(){
@@ -332,46 +394,77 @@
         `λ = ${lambdaZ}`,
         usePoint?`The x, y, and z components all give λ = ${lambdaX}.`:`The component values of λ are not all the same, so the point is not on the line.`,
         answer
-      ]);
+      ], {title:'Testing membership of a line',points:[vectorPoint('A',A),vectorPoint('P',Q)],edges:[vectorEdge(add(A,scale(Math.min(0,lambda)-1,d)),add(A,scale(Math.max(0,lambda)+1,d)),false)]});
     }
 
     function genLineIntersection(){
-      const P=v(), d=v(), e=v(), lam=choice([1,2,-1]), mu=choice([1,-2,2]);
-      const X=add(P,scale(lam,d));
-      const Q=sub(X,scale(mu,e));
-      const answer=`Intersection = ${pointText(X)}`;
-      return problem(`Find the intersection of L<sub>1</sub>: ${lineEquation(P,d,'λ')} and L<sub>2</sub>: ${lineEquation(Q,e,'μ')}.`,answer,[
-        `At the intersection, the position vectors are equal.`,
-        `${vectorText(P)} + λ${vectorText(d)} = ${vectorText(Q)} + μ${vectorText(e)}`,
-        `Equate components and solve for the two parameters.`,
-        `A solution is λ = ${lam}, μ = ${mu}.`,
-        `Substitute λ = ${lam} into L<sub>1</sub>.`,
-        `${vectorText(P)} + ${lam}${vectorText(d)} = ${vectorText(X)}`,
-        answer
-      ]);
+      const P=v(),d=v();let e;do{e=v()}while(magSq(cross(d,e))===0);
+      const lambda=choice([-2,-1,1,2]),mu=choice([-2,-1,1,2]),X=add(P,scale(lambda,d));
+      const kind=choice(['intersecting','parallel','skew','coincident']);
+      let Q=sub(X,scale(mu,e));
+      const normal=cross(d,e);
+      if(kind==='skew')Q=add(Q,normal.x!==0?{x:2,y:0,z:0}:normal.y!==0?{x:0,y:2,z:0}:{x:0,y:0,z:2});
+      if(kind==='parallel'){Q=add(P,{x:3,y:0,z:0});e=scale(choice([-2,2,3]),d)}
+      if(kind==='coincident'){Q=add(P,scale(2,d));e=scale(choice([-2,2,3]),d)}
+      const prompt=`Classify L₁: ${lineEquation(P,d,'λ')} and L₂: ${lineEquation(Q,e,'μ')} as intersecting, parallel and distinct, skew, or coincident. L₁ is solid; L₂ is dashed. P and Q are their given base points. Find any unique intersection and justify your classification using all three coordinates.`;
+      let steps,answer;
+      if(kind==='parallel'||kind==='coincident'){
+        answer=kind==='parallel'?'Parallel and distinct; no intersection.':'Coincident; infinitely many common points.';
+        steps=[`The direction vectors are scalar multiples, so the lines are parallel or coincident.`,
+          `Displacement between base points: Q − P = ${vectorText(sub(Q,P))}.`,
+          kind==='coincident'?`Q − P = 2${vectorText(d)}, so Q lies on L₁. Both equations describe the same line.`:`(Q − P) × d = ${vectorText(cross(sub(Q,P),d))} ≠ 0, so Q is not on L₁. The lines are distinct.`,answer];
+      }else{
+        const keys=['x','y','z'];let i,j;
+        outer:for(let a=0;a<3;a++)for(let b=a+1;b<3;b++)if(d[keys[a]]*e[keys[b]]-d[keys[b]]*e[keys[a]]!==0){i=keys[a];j=keys[b];break outer}
+        const r=sub(Q,P), determinant=d[i]*e[j]-d[j]*e[i];
+        const lam=(r[i]*e[j]-r[j]*e[i])/determinant, muKey=e[i]!==0?i:j;
+        const m=(d[muKey]*lam-r[muKey])/e[muKey];
+        const left=add(P,scale(lam,d)),right=add(Q,scale(m,e));
+        const third=keys.find(k=>k!==i&&k!==j);
+        answer=kind==='intersecting'?`Intersection = ${pointText(X)}`:'Skew lines; no intersection.';
+        steps=[`Direction vectors are not parallel: d × e = ${vectorText(cross(d,e))} ≠ 0.`,
+          `Equate components:`,...keys.map(k=>`${P[k]}${signedParam(d[k],'λ')} = ${Q[k]}${signedParam(e[k],'μ')}`),
+          `Use the ${i}- and ${j}-equations: ${d[i]}λ − (${e[i]})μ = ${r[i]}, ${d[j]}λ − (${e[j]})μ = ${r[j]}.`,
+          `Eliminate μ: (${d[i]} × ${e[j]} − ${d[j]} × ${e[i]})λ = ${r[i]} × ${e[j]} − ${r[j]} × ${e[i]}.`,
+          `λ = ${simpleFrac(r[i]*e[j]-r[j]*e[i],determinant)}, μ ≈ ${decimal(m)}.`,
+          `Check the remaining ${third}-coordinate: L₁ gives ${decimal(left[third])}; L₂ gives ${decimal(right[third])}.`,
+          kind==='intersecting'?`All three coordinates agree. Substitution gives ${pointText(X)}.`:`The remaining coordinates disagree. Non-parallel lines in 3D need not meet: these lines are skew.`,answer];
+      }
+      const reach=Math.max(Math.sqrt(magSq(sub(Q,P))),Math.sqrt(magSq(d)),Math.sqrt(magSq(e)));
+      const dt=reach/Math.sqrt(magSq(d)),et=reach/Math.sqrt(magSq(e));
+      const tValues=kind==='intersecting'?[Math.min(0,lambda)-dt,Math.max(0,lambda)+dt]:[-dt,dt];
+      const uValues=kind==='intersecting'?[Math.min(0,mu)-et,Math.max(0,mu)+et]:[-et,et];
+      return problem(prompt,answer,steps,{title:'Two lines in three dimensions',kind,P,Q,d,e,intersection:kind==='intersecting'?X:null,
+        points:[vectorPoint('P',P),vectorPoint('Q',Q)],edges:[vectorEdge(add(P,scale(Math.min(0,...tValues),d)),add(P,scale(Math.max(0,...tValues),d)),false),vectorEdge(add(Q,scale(Math.min(0,...uValues),e)),add(Q,scale(Math.max(0,...uValues),e)),false,true,'#794998')]});
     }
 
     function genPointToLineDistance(){
-      const A={x:0,y:0,z:0}, d=choice([{x:1,y:2,z:2},{x:2,y:1,z:2},{x:2,y:2,z:1}]), P=v();
-      const crossVec=cross(P,d), distance=Math.sqrt(magSq(crossVec)/magSq(d));
-      const answer=`distance = ${frac(`√${magSq(crossVec)}`,`√${magSq(d)}`)} ≈ ${decimal(distance)}`;
-      return problem(`Find the shortest distance from P = ${pointText(P)} to the line r = λ${vectorText(d)}.`,answer,[
-        `Use distance = ${frac('|AP × d|','|d|')}. Here A is the origin, so AP = ${vectorText(P)}.`,
-        `AP × d = ${vectorText(crossVec)}`,
-        `|AP × d| = √${magSq(crossVec)}`,
-        `|d| = √${magSq(d)}`,
-        answer
-      ]);
+      const A=v(),d=v();let P;do{P=v()}while(magSq(cross(sub(P,A),d))===0);
+      const AP=sub(P,A),dp=dot(AP,d),dd=magSq(d),H=add(A,scale(dp/dd,d));
+      const numerator=magSq(AP)*dd-dp*dp, distance=Math.sqrt(numerator/dd);
+      return problem(`Find the shortest distance from P = ${pointText(P)} to L: ${lineEquation(A,d)}. Find the foot H of the perpendicular as part of your solution. Give the distance to 3 decimal places.`,
+        `H = ${pointText({x:simpleFrac(A.x*dd+dp*d.x,dd),y:simpleFrac(A.y*dd+dp*d.y,dd),z:simpleFrac(A.z*dd+dp*d.z,dd)})}; distance ≈ ${decimal(distance)}`,[
+        `Let H = A + λd lie on L. PH is perpendicular to d, so (AP − λd) · d = 0.`,
+        `AP = P − A = ${vectorText(AP)}`,
+        `${dp} − ${dd}λ = 0, so λ = ${simpleFrac(dp,dd)}.`,
+        `H = ${vectorText(A)} + ${simpleFrac(dp,dd)}${vectorText(d)}.`,
+        `PH² = |AP|² − ${frac('(AP · d)²','|d|²')} = ${magSq(AP)} − ${frac(dp*dp,dd)} = ${simpleFrac(numerator,dd)}.`,
+        `PH = √(${simpleFrac(numerator,dd)}) ≈ ${decimal(distance)}.`,
+        `Check: (P − H) · d = 0, so this is the shortest distance, not the distance to the base point A.`
+      ],{title:'Perpendicular distance from a point to a line',A,P,d,H,points:[vectorPoint('A',A),vectorPoint('P',P),vectorPoint('H',H)],edges:[vectorEdge(add(A,scale(Math.min(0,dp/dd)-.6,d)),add(A,scale(Math.max(0,dp/dd)+.6,d)),false),vectorEdge(P,H,false,true,'#794998')]});
     }
 
     function genCrossProduct(){
-      const a=v(), b=v(), c=cross(a,b);
-      const answer=`a × b = ${vectorText(c)}`;
-      return problem(`Find a × b for a = ${vectorText(a)} and b = ${vectorText(b)}.`,answer,[
-        `Use a × b = ${vectorText({x:'a<sub>2</sub>b<sub>3</sub> − a<sub>3</sub>b<sub>2</sub>',y:'a<sub>3</sub>b<sub>1</sub> − a<sub>1</sub>b<sub>3</sub>',z:'a<sub>1</sub>b<sub>2</sub> − a<sub>2</sub>b<sub>1</sub>'})}.`,
-        `a × b = ${vectorText({x:`${a.y}(${b.z}) − ${a.z}(${b.y})`,y:`${a.z}(${b.x}) − ${a.x}(${b.z})`,z:`${a.x}(${b.y}) − ${a.y}(${b.x})`})}`,
-        answer
-      ]);
+      const a=v();let b;do{b=v()}while(magSq(cross(a,b))===0);
+      const c=cross(a,b),area=Math.sqrt(magSq(c))/2,O={x:0,y:0,z:0};
+      return problem(`Triangle OAB has OA = ${vectorText(a)} and OB = ${vectorText(b)}. (a) Find OA × OB. (b) Hence find the area of triangle OAB, giving an exact answer.`,
+        `OA × OB = ${vectorText(c)}; area = ${frac(magText(c),2)}`,[
+        `OA × OB = ${vectorText({x:`(${a.y})(${b.z}) − (${a.z})(${b.y})`,y:`(${a.z})(${b.x}) − (${a.x})(${b.z})`,z:`(${a.x})(${b.y}) − (${a.y})(${b.x})`})}`,
+        `OA × OB = ${vectorText(c)}`,
+        `The magnitude of this cross product is the area of the parallelogram spanned by OA and OB.`,
+        `|OA × OB| = √((${c.x})² + (${c.y})² + (${c.z})²) = ${magText(c)}.`,
+        `Triangle area = ½|OA × OB| = ${frac(magText(c),2)} ≈ ${decimal(area)} square units.`
+      ],{title:'Triangle area from two vectors',a,b,c,points:[vectorPoint('O',O),vectorPoint('A',a),vectorPoint('B',b)],faces:[[O,a,b]],edges:[vectorEdge(O,a),vectorEdge(O,b,true,false,'#794998'),vectorEdge(a,b,false)]});
     }
 
     function genPlanePointNormal(){
@@ -381,7 +474,7 @@
         `${vectorText(n)} · ${vectorText({x:'x',y:'y',z:'z'})} = ${vectorText(n)} · ${vectorText(P)}`,
         `n · P = ${c}`,
         answer
-      ]);
+      ], {title:'Plane and normal vector',points:[vectorPoint('P',P),vectorPoint('n',add(P,scale(3/Math.sqrt(magSq(n)),n)))],faces:[planePatch(P,n)],edges:[vectorEdge(P,add(P,scale(3/Math.sqrt(magSq(n)),n)),true,false,'#794998')]});
     }
 
     function genPlaneThreePoints(){
@@ -397,22 +490,42 @@
         `n = ${vectorText(u)} × ${vectorText(w)} = ${vectorText(n)}`,
         `Use n · r = n · A.`,
         answer
-      ]);
+      ], {title:'Plane through three non-collinear points',points:[vectorPoint('A',A),vectorPoint('B',B),vectorPoint('C',C)],faces:[[A,B,C]],edges:[vectorEdge(A,B),vectorEdge(A,C),vectorEdge(B,C,false,true)]});
     }
 
     function genLinePlaneIntersection(){
-      const n=v(), point=v(), d=v(), lambda=choice([-2,-1,1,2,3]);
-      const X=add(point,scale(lambda,d));
-      const c=dot(n,X);
-      const answer=`Intersection = ${pointText(X)}`;
-      return problem(`Find where the line r = ${vectorText(point)} + λ${vectorText(d)} meets the plane ${planeEquation(n,c)}.`,answer,[
-        `Substitute the line into the plane equation.`,
-        `r = ${vectorText(point)} + λ${vectorText(d)} = ${vectorText({x:componentParam(point.x,d.x),y:componentParam(point.y,d.y),z:componentParam(point.z,d.z)})}`,
-        `${n.x}(${componentParam(point.x,d.x)}) ${signed(n.y)}(${componentParam(point.y,d.y)}) ${signed(n.z)}(${componentParam(point.z,d.z)}) = ${c}`,
-        `Solving gives λ = ${lambda}.`,
-        `Substitute λ = ${lambda} into the line.`,
-        answer
-      ]);
+      const n=v(),point=v();let d;
+      const kind=choice(['unique','parallel','contained']);
+      if(kind==='unique'){do{d=v()}while(dot(n,d)===0)}else{do{d=cross(n,v())}while(magSq(d)===0)}
+      const lambda=choice([-2,-1,1,2,3]),X=add(point,scale(lambda,d));
+      const c=kind==='unique'?dot(n,X):dot(n,point)+(kind==='parallel'?choice([2,4,6]):0);
+      const base=dot(n,point),coefficient=dot(n,d);
+      const center=kind==='unique'?X:add(point,scale((c-base)/magSq(n),n));
+      const extent=Math.max(3,Math.sqrt(magSq(d))*.8);
+      const answer=kind==='unique'?`λ = ${lambda}; intersection = ${pointText(X)}`:kind==='parallel'?'Line is parallel to the plane; no intersection.':'Line lies in the plane; infinitely many intersections.';
+      const steps=[`Substitute x = ${componentParam(point.x,d.x)}, y = ${componentParam(point.y,d.y)}, z = ${componentParam(point.z,d.z)} into the plane.`,
+        `(${n.x})(${componentParam(point.x,d.x)}) + (${n.y})(${componentParam(point.y,d.y)}) + (${n.z})(${componentParam(point.z,d.z)}) = ${c}`,
+        `${base} + (${coefficient})λ = ${c}`];
+      if(kind==='unique')steps.push(`${coefficient}λ = ${c-base}`,`λ = ${simpleFrac(c-base,coefficient)}.`,`r = ${vectorText(point)} + (${lambda})${vectorText(d)} = ${vectorText(X)}.`,`Check in plane: n · X = ${dot(n,X)} = ${c}.`);
+      else steps.push(kind==='parallel'?`This reduces to ${base} = ${c}, which is false. No value of λ works.`:`This reduces to ${base} = ${c}, true for every λ. Every point on the line lies in the plane.`);
+      steps.push(answer);
+      return problem(`Determine whether L: ${lineEquation(point,d)} intersects, is parallel to, or lies in the plane ${planeEquation(n,c)}. Find any unique point of intersection.`,answer,steps,
+        {title:'Relationship between a line and a plane',kind,n,point,d,c,intersection:kind==='unique'?X:null,faces:[planePatch(center,n,extent)],points:[vectorPoint('A',point)],edges:[vectorEdge(add(point,scale(kind==='unique'?Math.min(0,lambda)-.5:-1,d)),add(point,scale(kind==='unique'?Math.max(0,lambda)+.5:1,d)),false,false,'#794998')]});
+    }
+
+    function genCuboid(){
+      const a=choice([3,4,5,6]),b=choice([3,4,6,8]),c=choice([2,3,4,5]);
+      const O={x:0,y:0,z:0}, A={x:a,y:0,z:0},B={x:a,y:b,z:0},C={x:0,y:b,z:0},D={x:0,y:0,z:c},E={x:a,y:0,z:c},F={x:a,y:b,z:c},G={x:0,y:b,z:c};
+      const angle=Math.acos(Math.sqrt((a*a+b*b)/(a*a+b*b+c*c)))*180/Math.PI;
+      return problem(`A cuboid has O = (0, 0, 0), A = (${a}, 0, 0), C = (0, ${b}, 0), D = (0, 0, ${c}). F is opposite O. (a) Find OF. (b) Find the length OF. (c) Find the angle between OF and the base diagonal OB to 1 decimal place.`,
+        `OF = ${vectorText(F)}; length = ${magText(F)}; angle ≈ ${decimal(angle,1)}°`,[
+        `Parallel edges of the cuboid have equal displacement vectors. Thus B = ${pointText(B)} and F = ${pointText(F)}.`,
+        `OF = ${vectorText(F)}, OB = ${vectorText(B)}.`,
+        `|OF| = √(${a}² + ${b}² + ${c}²) = ${magText(F)}.`,
+        `OF · OB = ${a}² + ${b}² + (${c})(0) = ${a*a+b*b}.`,
+        `cos θ = ${frac(a*a+b*b,`${magText(F)} × ${magText(B)}`)}.`,
+        `θ ≈ ${decimal(angle,1)}°. This is the angle with the base plane, measured using the projection OB.`
+      ],{title:'Space diagonal and projection of a cuboid',a,b,c,points:[vectorPoint('O',O),vectorPoint('A',A),vectorPoint('B',B),vectorPoint('C',C),vectorPoint('D',D),vectorPoint('F',F)],edges:[...[[O,A],[A,B],[B,C],[C,O],[D,E],[E,F],[F,G],[G,D],[O,D],[A,E],[B,F],[C,G]].map(([x,y])=>vectorEdge(x,y,false,false,'#8195a9')),vectorEdge(O,F,true,false,'#146e80'),vectorEdge(O,B,true,true,'#794998')]});
     }
 
     function generateProblem(){
@@ -421,11 +534,12 @@
         magnitude_3d:genMagnitude,
         unit_vector:genUnitVector,
         ratio_section:genRatioSection,
+        cuboid_vectors:genCuboid,
         vectors3d_mixed:()=>choice([genPositionDisplacement,genMagnitude,genUnitVector,genRatioSection])(),
         dot_product_angle:genDotAngle,
         perpendicular_parameter:genPerpendicularParameter,
         projection_vector:genProjection,
-        scalar_product_mixed:()=>choice([genDotAngle,genPerpendicularParameter,genProjection])(),
+        scalar_product_mixed:()=>choice([genDotAngle,genPerpendicularParameter,genProjection,genCuboid])(),
         line_through_points:genLineThroughPoints,
         point_on_line:genPointOnLine,
         line_intersection:genLineIntersection,
@@ -470,7 +584,7 @@
       answersVisible=false;stepsVisible=false;problems=[];
       const seen=new Set();
       let guard=0;
-      while(problems.length<5&&guard<180){
+      while(problems.length<2&&guard<180){
         const oldType=currentType;
         if(currentType==='all')currentType=choice(levelConfigs[currentLevel].types);
         const p=generateProblem();
@@ -483,6 +597,7 @@
     }
 
     function renderProblems(){
+      problems=problems.slice(0,2);
       const list=document.getElementById('problem-list');
       const header=document.getElementById('problem-set-header');
       const instruction=document.getElementById('set-instruction');
