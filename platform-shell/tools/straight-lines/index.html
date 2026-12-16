@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-practice-count="2" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -25,6 +25,42 @@
   <link rel="stylesheet" href="../_shared/math-look.css?v=math-font-1">
   <script src="../_shared/math-render.js?v=math-render-arrow-1" defer></script>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
+  <style>
+    #problem-list{display:grid;gap:12px}
+    #problem-list .problem-item{margin:0;padding:14px;transition:none}
+    #problem-list .problem-item:hover{transform:none}
+    #problem-list .problem-header{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:start;gap:12px;margin:0}
+    #problem-list .problem-number{width:30px;height:30px;margin:0;font-size:1rem}
+    #problem-list .straight-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;min-width:0}
+    #problem-list .straight-diagram{height:330px;min-width:0;overflow:hidden;background:white;border:1px solid #d5e2e9;border-radius:8px}
+    #problem-list .straight-diagram svg{width:100%;height:100%;display:block}
+    #problem-list .straight-copy{height:330px;position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;overflow:hidden}
+    #problem-list .straight-prompt{flex:1;min-height:0;padding:12px 4px;overflow:auto;font-family:var(--kaizen-ui-font)!important;font-size:1.14rem;line-height:1.7;font-weight:450;color:#193449}
+    #problem-list .problem-answer{flex:none;margin:0;padding:10px 12px;max-width:none;max-height:120px;border:1px solid #c7e5d7;border-radius:7px;background:#edf8f3;color:#145c41;white-space:normal;font-size:1rem;line-height:1.5;overflow:auto;animation:none}
+    #problem-list .steps-section{position:absolute;inset:0;margin:0;padding:12px;overflow:auto;scrollbar-gutter:stable;background:#f1f6fb;border:1px solid #d4e1ed;border-radius:8px;z-index:1;animation:none}
+    #problem-list .review-header{position:sticky;top:-12px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;background:#f1f6fb}
+    #problem-list .review-header .answer-label{margin:0;font:600 .95rem var(--kaizen-ui-font);color:#20576a}
+    #problem-list .review-close{padding:7px 10px;min-height:34px;border:1px solid #b8ccd9;border-radius:6px;background:white;color:#20576a;font:600 .84rem var(--kaizen-ui-font);box-shadow:none;cursor:pointer}
+    #problem-list .solution-steps .step{font-family:var(--kaizen-ui-font)!important;font-size:1rem;line-height:1.65;font-weight:450;margin:0 0 10px;padding:0 0 8px;border-bottom:1px solid #dce5ed}
+    #problem-list .straight-solution-diagram svg{width:100%;height:auto;display:block}
+    #problem-list .coordinate{white-space:nowrap;font-weight:400}
+    #problem-list .fraction{font-weight:400}
+    #problem-list .final-answer{font-size:1rem}
+    .problems-section{padding:16px}
+    html{scrollbar-gutter:stable}
+    @media(max-width:760px){
+      #problem-list .straight-row{grid-template-columns:minmax(0,1fr);gap:10px}
+      #problem-list .straight-diagram{height:270px}
+      #problem-list .straight-copy{height:240px}
+      #problem-list .straight-prompt{font-size:1.05rem;padding:4px}
+      #problem-list .problem-item{padding:10px}
+      #problem-list .problem-header{grid-template-columns:26px minmax(0,1fr);gap:8px}
+      #problem-list .problem-number{width:26px;height:26px}
+      .timer-section,.action-buttons{flex-wrap:wrap}
+      .level-info{min-width:0}
+    }
+    @media print{#problem-list .straight-copy,#problem-list .straight-diagram{height:auto;overflow:visible}#problem-list .straight-prompt{overflow:visible}#problem-list .steps-section.visible{position:static;overflow:visible}#problem-list .review-close{display:none}}
+  </style>
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
@@ -44,12 +80,13 @@
         <li><strong>Level 3 - Equations:</strong> Find equations from points, gradients, and intercepts.</li>
         <li><strong>Level 4 - Intersections:</strong> Find intersections and parallel or perpendicular lines.</li>
       </ul>
+      <h3>Using the diagrams</h3><p>A and B label the given points. The dashed triangle shows horizontal run and vertical rise. Worked solutions add the numerical changes. For intersections, the solution marks P; for line relationships, the new line is dashed. Read each axis scale independently.</p>
       <h3>Key Formulas</h3>
       <ul>
         <li><strong>Gradient:</strong> m = <span class="fraction"><span class="numerator">y<sub>2</sub> - y<sub>1</sub></span><span class="denominator">x<sub>2</sub> - x<sub>1</sub></span></span></li>
         <li><strong>Equation forms:</strong> y = mx + c and ax + by + c = 0.</li>
         <li><strong>Parallel lines:</strong> Same gradient.</li>
-        <li><strong>Perpendicular lines:</strong> Gradients multiply to -1.</li>
+        <li><strong>Perpendicular lines:</strong> Non-vertical gradients multiply to -1. Horizontal and vertical lines are also perpendicular.</li>
       </ul>
     </div>
   </div>
@@ -148,6 +185,63 @@
     }
     function numericValue(num,den){ return num/den; }
 
+    function lineDiagram(model,reveal=false){
+      const size=480,height=330,pad=42,spanX=size-2*pad,spanY=height-2*pad;
+      const points=(model.points||[]).map((p,i)=>({...p,label:p.label||String.fromCharCode(65+i)}));
+      const lines=model.lines||[];
+      const focus=points.map(p=>[p.x,p.y]);
+      if(model.intercepts)for(const l of lines){if(l.a!==0)focus.push([-l.c/l.a,0]);if(l.b!==0)focus.push([0,-l.c/l.b])}
+      if(model.intersection)focus.push([model.intersection.x,model.intersection.y]);
+      if(!focus.length)for(const l of lines){if(l.b!==0)focus.push([-2,(-l.c+2*l.a)/l.b],[2,(-l.c-2*l.a)/l.b]);else focus.push([-l.c/l.a,-2],[-l.c/l.a,2])}
+      const extent=values=>{const min=Math.min(-2,...values),max=Math.max(2,...values),gap=Math.max(1,(max-min)*.18);return [Math.floor(min-gap),Math.ceil(max+gap)]};
+      let [minX,maxX]=extent(focus.map(p=>p[0])),[minY,maxY]=extent(focus.map(p=>p[1]));
+      const scale=Math.min(spanX/(maxX-minX),spanY/(maxY-minY)),cx=(minX+maxX)/2,cy=(minY+maxY)/2;
+      minX=cx-spanX/(2*scale);maxX=cx+spanX/(2*scale);minY=cy-spanY/(2*scale);maxY=cy+spanY/(2*scale);
+      const X=x=>pad+(x-minX)/(maxX-minX)*spanX,Y=y=>height-pad-(y-minY)/(maxY-minY)*spanY;
+      const round=n=>Math.abs(n-Math.round(n))<1e-8?String(Math.round(n)):String(Math.round(n*100)/100);
+      const line=(x1,y1,x2,y2,colour,width=1,dash='')=>`<line x1="${X(x1)}" y1="${Y(y1)}" x2="${X(x2)}" y2="${Y(y2)}" stroke="${colour}" stroke-width="${width}" ${dash?`stroke-dasharray="${dash}"`:''}/>`;
+      const text=(x,y,label,anchor='middle',colour='#29465a')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Segoe UI,Tahoma,sans-serif" font-size="14" font-weight="500" fill="${colour}" paint-order="stroke" stroke="white" stroke-width="4" stroke-linejoin="round">${label}</text>`;
+      const tickStep=range=>{const raw=range/7,base=10**Math.floor(Math.log10(raw));return [1,2,5,10].map(n=>n*base).find(n=>n>=raw)};
+      let out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${height}" role="img" aria-label="Straight-line coordinate graph"><title>Straight-line coordinate graph</title><rect width="${size}" height="${height}" fill="white"/>`;
+      const sx=tickStep(maxX-minX),sy=tickStep(maxY-minY);
+      for(let x=Math.ceil(minX/sx)*sx;x<=maxX;x+=sx){out+=line(x,minY,x,maxY,'#e0e8ee');if(x!==0)out+=text(X(x),Y(0)+20,round(x))}
+      for(let y=Math.ceil(minY/sy)*sy;y<=maxY;y+=sy){out+=line(minX,y,maxX,y,'#e0e8ee');if(y!==0)out+=text(X(0)-10,Y(y)+5,round(y),'end')}
+      out+=line(minX,0,maxX,0,'#203b50',2)+line(0,minY,0,maxY,'#203b50',2);
+      out+=text(X(maxX)+18,Y(0)+5,'x')+text(X(0),Y(maxY)-17,'y')+text(X(0)-10,Y(0)+20,'0','end');
+      const boxes=[];
+      const marker=(p,label,colour='#146e80')=>{
+        const x=X(p.x),y=Y(p.y),w=Math.max(20,label.length*7.5),candidates=[[10,-12],[10,23],[-w-10,-12],[-w-10,23]];
+        const hit=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+20&&a.y+20>b.y;
+        const offset=candidates.find(([dx,dy])=>x+dx>=6&&x+dx+w<=474&&y+dy>=19&&y+dy<=height-10&&!boxes.some(b=>hit({x:x+dx,y:y+dy-16,w},b)))||candidates[0];
+        boxes.push({x:x+offset[0],y:y+offset[1]-16,w});
+        return `<circle cx="${x}" cy="${y}" r="4.5" fill="${colour}" stroke="white" stroke-width="1.5"/>`+text(x+offset[0],y+offset[1],label,'start',colour);
+      };
+      const visibleLines=reveal&&model.image?[...lines,model.image]:lines;
+      visibleLines.forEach((l,i)=>{
+        const hits=[],add=(x,y)=>{if(x>=minX-1e-8&&x<=maxX+1e-8&&y>=minY-1e-8&&y<=maxY+1e-8&&!hits.some(p=>Math.hypot(p.x-x,p.y-y)<1e-7))hits.push({x,y})};
+        if(l.b!==0){add(minX,(-l.c-l.a*minX)/l.b);add(maxX,(-l.c-l.a*maxX)/l.b)}
+        if(l.a!==0){add((-l.c-l.b*minY)/l.a,minY);add((-l.c-l.b*maxY)/l.a,maxY)}
+        if(hits.length>=2){const [A,B]=hits;out+=line(A.x,A.y,B.x,B.y,i?'#794998':'#146e80',3,i?'8 5':'');if(visibleLines.length>1){const p={x:A.x*.2+B.x*.8,y:A.y*.2+B.y*.8};out+=text(X(p.x)+10,Y(p.y)-12,`L${i+1}`,'start',i?'#794998':'#146e80')}}
+      });
+      if(model.triangle&&points.length>=2){
+        const [A,B]=points.slice(0,2).sort((a,b)=>a.x-b.x),dx=B.x-A.x,dy=B.y-A.y;
+        if(dx!==0&&dy!==0){out+=line(A.x,A.y,B.x,A.y,'#b76723',1.8,'5 4')+line(B.x,A.y,B.x,B.y,'#b76723',1.8,'5 4');
+          out+=text(X((A.x+B.x)/2),Y(A.y)+(dy>0?23:-12),reveal?`Δx = ${round(dx)}`:'run','middle','#97501d');
+          out+=text(X(B.x)+(X(B.x)>size-110?-12:12),Y((A.y+B.y)/2),reveal?`Δy = ${round(dy)}`:'rise',X(B.x)>size-110?'end':'start','#97501d');
+          const ox=(maxX-minX)*.025,oy=(maxY-minY)*.025*Math.sign(dy);out+=line(B.x-ox,A.y,B.x-ox,A.y+oy,'#b76723',1.5)+line(B.x-ox,A.y+oy,B.x,A.y+oy,'#b76723',1.5);
+        }
+      }
+      for(const p of points)out+=marker(p,p.label);
+      if(model.intercepts)for(const l of lines){if(l.a!==0)out+=marker({x:-l.c/l.a,y:0},'X','#b76723');if(l.b!==0&&l.c!==0)out+=marker({x:0,y:-l.c/l.b},'Y','#794998')}
+      if(reveal&&model.intersection)out+=marker(model.intersection,'P','#b76723');
+      return out+'</svg>';
+    }
+    function withLineDiagram(p,model){
+      const prompt=p.equation.replace('Find the gradient of the line passing through','Find the gradient through').replace('Find the equation of the line passing through','Find the equation through');
+      const diagram=lineDiagram(model),solutionDiagram=lineDiagram(model,true);
+      return {...p,prompt,question:prompt,diagram,solutionDiagram,model,equation:`<div class="straight-row"><div class="straight-diagram">${diagram}</div><div class="straight-prompt">${prompt}</div></div>`,steps:[...p.steps,`<div class="straight-solution-diagram">${solutionDiagram}</div>`]};
+    }
+
     function generateProblem(){
       const types = currentType === 'select' || currentType === 'all' ? levelConfigs[currentLevel].types : [currentType];
       const type = types[Math.floor(Math.random()*types.length)];
@@ -169,12 +263,15 @@
     function gradientTwoPoints(){
       let x1,y1,x2,y2;
       do{ x1=random(-8,8); y1=random(-8,8); x2=random(-8,8); y2=random(-8,8); }while(x1===x2 || (x1===x2 && y1===y2));
+      const special=random(1,6);
+      if(special===1){x2=x1;if(y2===y1)y2=y1+3;return withLineDiagram({equation:'Find the gradient through A'+coord(x1,y1)+' and B'+coord(x2,y2)+'.',answer:'The gradient is not defined: AB is vertical.',steps:['The x-coordinate is unchanged, so the horizontal run is 0.','Gradient = change in y ÷ change in x.','Division by 0 is not defined. A vertical line does not have a finite gradient.']},{points:[{x:x1,y:y1,label:'A'},{x:x2,y:y2,label:'B'}],lines:[{a:1,b:0,c:-x1}],triangle:false})}
+      if(special===2)y2=y1;
       const dy=y2-y1, dx=x2-x1, m=fracHTML(dy,dx);
-      return {
+      return withLineDiagram({
         equation: 'Find the gradient of the line passing through ' + coord(x1,y1) + ' and ' + coord(x2,y2),
         answer: 'm = ' + m,
         steps: ['Use the gradient formula: m = ' + gradientFormulaHTML(), 'Point 1: ('+x1+', '+y1+'), point 2: ('+x2+', '+y2+')', 'm = <span class="fraction"><span class="numerator">'+y2+' - ('+y1+')</span><span class="denominator">'+x2+' - ('+x1+')</span></span>', 'm = <span class="fraction"><span class="numerator">'+dy+'</span><span class="denominator">'+dx+'</span></span>', 'm = ' + m]
-      };
+      }, {points:[{x:x1,y:y1,label:'A'},{x:x2,y:y2,label:'B'}],lines:[{a:dy,b:-dx,c:y1*dx-dy*x1}],triangle:true});
     }
 
     function gradientFromEquation(){
@@ -182,30 +279,30 @@
       if(mode===1){
         let m; do{m=random(-5,5);}while(m===0);
         const c=random(-10,10);
-        return { equation: 'Find the gradient of the line: ' + lineEq(m,1,c,1), answer: 'm = ' + m, steps: ['The equation is already in the form y = mx + c.', 'Compare with y = mx + c.', 'm = ' + m + ' and c = ' + c + '.', 'Therefore, gradient = ' + m] };
+        return withLineDiagram({ equation: 'Find the gradient of the line: ' + lineEq(m,1,c,1), answer: 'm = ' + m, steps: ['The equation is already in the form y = mx + c.', 'Compare with y = mx + c.', 'm = ' + m + ' and c = ' + c + '.', 'Therefore, gradient = ' + m] }, {lines:[{a:m,b:-1,c}],triangle:false});
       }
       const a=random(2,6), b=random(2,6), c=random(-8,8);
       const equation = a + 'x + ' + b + 'y' + signedNumber(c) + ' = 0';
       const grad=fracHTML(-a,b);
-      return { equation: 'Find the gradient of the line: ' + equation, answer: 'm = ' + grad, steps: ['Rearrange to y = mx + c.', equation, b + 'y = -' + a + 'x' + signedNumber(-c), 'y = ' + coeffX(-a,b) + (c===0 ? '' : (c>0 ? ' - ' + fracHTML(c,b) : ' + ' + fracHTML(-c,b))), 'Therefore, gradient = ' + grad] };
+      return withLineDiagram({ equation: 'Find the gradient of the line: ' + equation, answer: 'm = ' + grad, steps: ['Rearrange to y = mx + c.', equation, b + 'y = -' + a + 'x' + signedNumber(-c), 'y = ' + coeffX(-a,b) + (c===0 ? '' : (c>0 ? ' - ' + fracHTML(c,b) : ' + ' + fracHTML(-c,b))), 'Therefore, gradient = ' + grad] }, {lines:[{a,b,c}],triangle:false});
     }
 
     function yIntercept(){
       let m; do{m=random(-4,4);}while(m===0);
       const c=random(-8,8), eq=lineEq(m,1,c,1);
-      return { equation:'Find the y-intercept of the line: ' + eq, answer:'y-intercept = ' + c, steps:['The y-intercept occurs when x = 0.', 'Substitute x = 0:', 'y = ' + m + '(0)' + signedNumber(c), 'y = ' + c, 'Therefore, y-intercept = ' + c] };
+      return withLineDiagram({ equation:'Find the y-intercept of the line: ' + eq, answer:'y-intercept = ' + c, steps:['The y-intercept occurs when x = 0.', 'Substitute x = 0:', 'y = ' + m + '(0)' + signedNumber(c), 'y = ' + c, 'Therefore, y-intercept = ' + c] }, {lines:[{a:m,b:-1,c}],intercepts:true});
     }
 
     function xIntercept(){
       let m,c; do{m=random(-4,4); c=random(-8,8);}while(m===0 || c===0);
       const x=fracHTML(-c,m);
-      return { equation:'Find the x-intercept of the line: ' + lineEq(m,1,c,1), answer:'x-intercept = ' + x, steps:['The x-intercept occurs when y = 0.', '0 = ' + coeffX(m,1) + signedNumber(c), coeffX(m,1) + ' = ' + (-c), 'x = ' + x, 'Therefore, x-intercept = ' + x] };
+      return withLineDiagram({ equation:'Find the x-intercept of the line: ' + lineEq(m,1,c,1), answer:'x-intercept = ' + x, steps:['The x-intercept occurs when y = 0.', '0 = ' + coeffX(m,1) + signedNumber(c), coeffX(m,1) + ' = ' + (-c), 'x = ' + x, 'Therefore, x-intercept = ' + x] }, {lines:[{a:m,b:-1,c}],intercepts:true});
     }
 
     function bothIntercepts(){
       let m,c; do{m=random(-4,4); c=random(-8,8);}while(m===0 || c===0);
       const x=fracHTML(-c,m);
-      return { equation:'Find both intercepts of the line: ' + lineEq(m,1,c,1), answer:'x-intercept = ' + x + ', y-intercept = ' + c, steps:['For the y-intercept, set x = 0: y = ' + c + '.', 'For the x-intercept, set y = 0.', '0 = ' + coeffX(m,1) + signedNumber(c), 'x = ' + x, 'So x-intercept = ' + x + ' and y-intercept = ' + c + '.'] };
+      return withLineDiagram({ equation:'Find both intercepts of the line: ' + lineEq(m,1,c,1), answer:'x-intercept = ' + x + ', y-intercept = ' + c, steps:['For the y-intercept, set x = 0: y = ' + c + '.', 'For the x-intercept, set y = 0.', '0 = ' + coeffX(m,1) + signedNumber(c), 'x = ' + x, 'So x-intercept = ' + x + ' and y-intercept = ' + c + '.'] }, {lines:[{a:m,b:-1,c}],intercepts:true});
     }
 
     function equationTwoPoints(){
@@ -213,20 +310,20 @@
       const dy=y2-y1, dx=x2-x1;
       const cNum=y1*dx-dy*x1, cDen=dx;
       const eq=lineEq(dy,dx,cNum,cDen);
-      return { equation:'Find the equation of the line passing through ' + coord(x1,y1) + ' and ' + coord(x2,y2), answer:eq, steps:['First find the gradient.', 'm = <span class="fraction"><span class="numerator">'+y2+' - '+y1+'</span><span class="denominator">'+x2+' - '+x1+'</span></span> = ' + fracHTML(dy,dx), 'Use y = mx + c with point ('+x1+', '+y1+').', y1 + ' = ' + fracHTML(dy,dx) + '(' + x1 + ') + c', 'c = ' + fracHTML(cNum,cDen), eq] };
+      return withLineDiagram({ equation:'Find the equation of the line passing through ' + coord(x1,y1) + ' and ' + coord(x2,y2), answer:eq, steps:['First find the gradient.', 'm = <span class="fraction"><span class="numerator">'+y2+' - '+y1+'</span><span class="denominator">'+x2+' - '+x1+'</span></span> = ' + fracHTML(dy,dx), 'Use y = mx + c with point ('+x1+', '+y1+').', y1 + ' = ' + fracHTML(dy,dx) + '(' + x1 + ') + c', 'c = ' + fracHTML(cNum,cDen), eq] }, {points:[{x:x1,y:y1,label:'A'},{x:x2,y:y2,label:'B'}],lines:[{a:dy,b:-dx,c:cNum}],triangle:true});
     }
 
     function equationPointGradient(){
       const x=random(-5,5), y=random(-5,5);
       let m; do{m=random(-4,4);}while(m===0);
       const c=y-m*x, eq=lineEq(m,1,c,1);
-      return { equation:'Find the equation of the line passing through ' + coord(x,y) + ' with gradient ' + m, answer:eq, steps:['Use y = mx + c.', 'Substitute m = ' + m + ' and point ('+x+', '+y+').', y + ' = ' + m + '(' + x + ') + c', 'c = ' + c, eq] };
+      return withLineDiagram({ equation:'Find the equation of the line passing through ' + coord(x,y) + ' with gradient ' + m, answer:eq, steps:['Use y = mx + c.', 'Substitute m = ' + m + ' and point ('+x+', '+y+').', y + ' = ' + m + '(' + x + ') + c', 'c = ' + c, eq] }, {points:[{x,y,label:'P'}],lines:[{a:m,b:-1,c}],triangle:false});
     }
 
     function equationPointIntercept(){
       let x,y,c; do{x=random(-5,5); y=random(-5,5); c=random(-8,8);}while(x===0 || y===c);
       const mNum=y-c, mDen=x, eq=lineEq(mNum,mDen,c,1);
-      return { equation:'Find the equation of the line passing through ' + coord(x,y) + ' with y-intercept ' + c, answer:eq, steps:['The y-intercept gives the point (0, '+c+').', 'Find the gradient between ('+x+', '+y+') and (0, '+c+').', 'm = <span class="fraction"><span class="numerator">'+y+' - '+c+'</span><span class="denominator">'+x+' - 0</span></span> = ' + fracHTML(mNum,mDen), 'Use y = mx + c with c = ' + c + '.', eq] };
+      return withLineDiagram({ equation:'Find the equation of the line passing through ' + coord(x,y) + ' with y-intercept ' + c, answer:eq, steps:['The y-intercept gives the point (0, '+c+').', 'Find the gradient between ('+x+', '+y+') and (0, '+c+').', 'm = <span class="fraction"><span class="numerator">'+y+' - '+c+'</span><span class="denominator">'+x+' - 0</span></span> = ' + fracHTML(mNum,mDen), 'Use y = mx + c with c = ' + c + '.', eq] }, {points:[{x,y,label:'P'},{x:0,y:c,label:'C'}],lines:[{a:mNum,b:-mDen,c:c*mDen}],triangle:true});
     }
 
     function intersectionPoint(){
@@ -235,7 +332,7 @@
       const yNum=m1*xNum + c1*xDen, yDen=xDen;
       const x=fracHTML(xNum,xDen), y=fracHTML(yNum,yDen);
       const eq1=lineEq(m1,1,c1,1), eq2=lineEq(m2,1,c2,1);
-      return { equation:'Find the intersection point of the lines:<br>' + eq1 + '<br>' + eq2, answer:'Intersection point: (' + x + ', ' + y + ')', steps:['Set the equations equal to each other.', coeffX(m1,1) + signedNumber(c1) + ' = ' + coeffX(m2,1) + signedNumber(c2), (m1-m2) + 'x = ' + (c2-c1), 'x = ' + x, 'Substitute back into the first equation.', 'y = ' + y, 'Intersection point: (' + x + ', ' + y + ')'] };
+      return withLineDiagram({ equation:'Find the intersection point of the lines:<br>' + eq1 + '<br>' + eq2, answer:'Intersection point: (' + x + ', ' + y + ')', steps:['Set the equations equal to each other.', coeffX(m1,1) + signedNumber(c1) + ' = ' + coeffX(m2,1) + signedNumber(c2), (m1-m2) + 'x = ' + (c2-c1), 'x = ' + x, 'Substitute back into the first equation.', 'y = ' + y, 'Intersection point: (' + x + ', ' + y + ')'] }, {lines:[{a:m1,b:-1,c:c1},{a:m2,b:-1,c:c2}],intersection:{x:xNum/xDen,y:yNum/yDen}});
     }
 
     function parallelPerpendicular(){
@@ -245,7 +342,7 @@
       const cNum=y*mDen-mNum*x, cDen=mDen;
       const eq=lineEq(mNum,mDen,cNum,cDen);
       const relationship=isParallel ? 'parallel' : 'perpendicular';
-      return { equation:'Find the equation of the line ' + relationship + ' to ' + lineEq(baseM,1,baseC,1) + ' passing through ' + coord(x,y), answer:eq, steps:['The gradient of the given line is ' + baseM + '.', isParallel ? 'Parallel lines have the same gradient.' : 'Perpendicular gradients multiply to -1, so the new gradient is ' + fracHTML(mNum,mDen) + '.', 'Use y = mx + c with point ('+x+', '+y+').', y + ' = ' + fracHTML(mNum,mDen) + '(' + x + ') + c', 'c = ' + fracHTML(cNum,cDen), eq] };
+      return withLineDiagram({ equation:'Find the equation of the line ' + relationship + ' to ' + lineEq(baseM,1,baseC,1) + ' passing through ' + coord(x,y), answer:eq, steps:['The gradient of the given line is ' + baseM + '.', isParallel ? 'Parallel lines have the same gradient.' : 'Perpendicular gradients multiply to -1, so the new gradient is ' + fracHTML(mNum,mDen) + '.', 'Use y = mx + c with point ('+x+', '+y+').', y + ' = ' + fracHTML(mNum,mDen) + '(' + x + ') + c', 'c = ' + fracHTML(cNum,cDen), eq] }, {points:[{x,y,label:'P'}],lines:[{a:baseM,b:-1,c:baseC}],image:{a:mNum,b:-mDen,c:cNum}});
     }
 
     function switchLevel(level){
@@ -271,20 +368,27 @@
       if(currentType==='select'){ showBlankPage(); return; }
       problems=[]; answersVisible=false; stepsVisible=false;
       const seen=new Set(); let guard=0;
-      while(problems.length<5 && guard<80){ guard++; const p=generateProblem(); const key=p.equation+'|'+p.answer; if(!seen.has(key)){ seen.add(key); problems.push(p); } }
-      while(problems.length<5) problems.push(generateProblem());
+      while(problems.length<2 && guard<80){ guard++; const p=generateProblem(); const key=p.equation+'|'+p.answer; if(!seen.has(key)){ seen.add(key); problems.push(p); } }
+      while(problems.length<2) problems.push(generateProblem());
       renderProblems();
     }
     function renderProblems(){
-      const container=document.getElementById('problem-list'); container.innerHTML='';
-      problems.forEach((problem,index)=>{
-        const li=document.createElement('li'); li.className='problem-item';
-        const stepsHTML=problem.steps.map(step=>step.includes('=')&&!step.includes(':') ? '<div class="step-equation">'+step+'</div>' : '<div class="step">'+step+'</div>').join('');
-        li.innerHTML='<div class="problem-header"><div class="problem-left"><div class="problem-number">'+(index+1)+'</div><div class="equation">'+problem.equation+'</div></div><div class="problem-answer" id="quick-answer-'+index+'">'+problem.answer+'</div></div><div class="steps-section" id="steps-'+index+'"><div class="answer-label">Solution Steps:</div><div class="solution-steps">'+stepsHTML+'<div class="final-answer">'+problem.answer+'</div></div></div>';
+      problems=problems.slice(0,2);
+      const container=document.getElementById('problem-list');container.innerHTML='';
+      problems.forEach((p,index)=>{
+        const li=document.createElement('li');li.className='problem-item';
+        const steps=p.steps.map(text=>`<div class="step">${text}</div>`).join('');
+        li.innerHTML=`<div class="problem-header"><div class="problem-number">${index+1}</div>
+          <div class="straight-row"><div class="straight-diagram diagram-wrap" data-kaizen-scale-note="true">${p.diagram}</div>
+          <div class="straight-copy"><div class="straight-prompt" tabindex="0">${p.prompt}</div>
+          <div class="problem-answer" id="quick-answer-${index}">${p.answer}</div>
+          <div class="steps-section" id="steps-${index}" tabindex="0"><div class="review-header"><div class="answer-label">Worked solution</div><button class="review-close" onclick="closeQuestionSteps(${index})">Back to question</button></div>
+          <div class="solution-steps">${steps}<div class="final-answer">${p.answer}</div></div></div></div></div></div>`;
         container.appendChild(li);
       });
     }
-    function showAnswers(){ answersVisible=!answersVisible; problems.forEach((_,i)=>{ const el=document.getElementById('quick-answer-'+i); if(el) el.classList.toggle('visible',answersVisible); }); }
+    function closeQuestionSteps(i){document.getElementById('steps-'+i)?.classList.remove('visible');stepsVisible=false}
+    function showAnswers(){ answersVisible=!answersVisible;stepsVisible=false;problems.forEach((_,i)=>document.getElementById('steps-'+i)?.classList.remove('visible')); problems.forEach((_,i)=>{ const el=document.getElementById('quick-answer-'+i); if(el) el.classList.toggle('visible',answersVisible); }); }
     function showSteps(){ stepsVisible=!stepsVisible; problems.forEach((_,i)=>{ const el=document.getElementById('steps-'+i); if(el) el.classList.toggle('visible',stepsVisible); }); }
     function startTimer(minutes){ if(timerActive) stopTimer(); timeRemaining=minutes*60; timerActive=true; updateTimerDisplay(); timerInterval=setInterval(()=>{ timeRemaining--; updateTimerDisplay(); if(timeRemaining<=0) timerFinished(); },1000); }
     function stopTimer(){ if(timerInterval){ clearInterval(timerInterval); timerInterval=null; } timerActive=false; const el=document.getElementById('timer-display'); el.textContent='Ready'; el.className='timer-display'; }

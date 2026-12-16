@@ -102,7 +102,7 @@ const tools = [
     status: "Imported",
     description: "Generate straight-line graph questions covering gradients, intercepts, line equations, intersections, and parallel or perpendicular lines.",
     tags: ["algebra", "coordinate geometry", "straight lines", "gradient", "intercepts", "linear graphs"],
-    toolPath: "tools/straight-lines/index.html?v=step-structure-1",
+    toolPath: "tools/straight-lines/index.html?v=gradient-diagrams-20261216",
     imported: true,
     teacherNotes: [
       "Four levels move from gradient and intercept fluency into equation finding and line relationships.",
