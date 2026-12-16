@@ -1,0 +1,43 @@
+/* Stable diagram and review panels for coordinate-geometry practice. */
+    #problem-list{display:grid;gap:12px}
+    #problem-list .problem-item{margin:0;padding:14px;transition:none}
+    #problem-list .problem-item:hover{transform:none}
+    #problem-list .problem-header{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:start;gap:12px;margin:0}
+    #problem-list .problem-number{width:30px;height:30px;margin:0;font-size:1rem}
+    #problem-list .coordinate-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;min-width:0}
+    #problem-list .coordinate-diagram{height:330px;min-width:0;overflow:hidden;background:white;border:1px solid #d5e2e9;border-radius:8px}
+    #problem-list .coordinate-diagram svg{width:100%;height:100%;display:block}
+    #problem-list .coordinate-copy{height:330px;position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;overflow:hidden}
+    #problem-list .coordinate-prompt{flex:1;min-height:0;padding:12px 4px;overflow:auto;font-family:var(--kaizen-ui-font)!important;font-size:1.14rem;line-height:1.7;font-weight:450;color:#193449}
+    #problem-list .problem-answer{flex:none;margin:0;padding:10px 12px;max-width:none;max-height:120px;border:1px solid #c7e5d7;border-radius:7px;background:#edf8f3;color:#145c41;white-space:normal;font-size:1rem;line-height:1.5;overflow:auto;animation:none}
+    #problem-list .steps-section{position:absolute;inset:0;margin:0;padding:12px;overflow:auto;scrollbar-gutter:stable;background:#f1f6fb;border:1px solid #d4e1ed;border-radius:8px;z-index:1;animation:none}
+    #problem-list .review-header{position:sticky;top:-12px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;background:#f1f6fb}
+    #problem-list .review-header .answer-label{margin:0;font:600 .95rem var(--kaizen-ui-font);color:#20576a}
+    #problem-list .review-close{padding:7px 10px;min-height:34px;border:1px solid #b8ccd9;border-radius:6px;background:white;color:#20576a;font:600 .84rem var(--kaizen-ui-font);box-shadow:none;cursor:pointer}
+    #problem-list .solution-steps .step{font-family:var(--kaizen-ui-font)!important;font-size:1rem;line-height:1.65;font-weight:450;margin:0 0 10px;padding:0 0 8px;border-bottom:1px solid #dce5ed}
+    #problem-list .coordinate-solution-diagram svg{width:100%;height:auto;display:block}
+    #problem-list .coordinate{white-space:nowrap;font-weight:400}
+    #problem-list .fraction{font-weight:400}
+    #problem-list .final-answer{font-size:1rem}
+    .problems-section{padding:16px}
+    html{scrollbar-gutter:stable}
+    @media(max-width:760px){
+      #problem-list .coordinate-row{grid-template-columns:minmax(0,1fr);gap:10px}
+      #problem-list .coordinate-diagram{height:270px}
+      #problem-list .coordinate-copy{height:240px}
+      #problem-list .coordinate-prompt{font-size:1.05rem;padding:4px}
+      #problem-list .problem-item{padding:10px}
+      #problem-list .problem-header{grid-template-columns:26px minmax(0,1fr);gap:8px}
+      #problem-list .problem-number{width:26px;height:26px}
+      .timer-section,.action-buttons{flex-wrap:wrap}
+      .level-info{min-width:0}
+    }
+    @media print{#problem-list .coordinate-copy,#problem-list .coordinate-diagram{height:auto;overflow:visible}#problem-list .coordinate-prompt{overflow:visible}#problem-list .steps-section.visible{position:static;overflow:visible}#problem-list .review-close{display:none}}
+
+#problem-list{grid-template-columns:minmax(0,1fr)}
+#problem-list .problem-answer{font-family:var(--kaizen-ui-font)!important;font-weight:450}
+#problem-list .solution-steps .step{font-family:var(--kaizen-ui-font)!important;font-weight:450;text-align:left}
+#problem-list .coordinate-prompt .coordinate{white-space:nowrap;font-weight:400}
+#problem-list .coordinate-diagram{height:340px}
+#problem-list .coordinate-copy{height:340px}
+@media(max-width:760px){#problem-list .coordinate-diagram{height:250px}#problem-list .coordinate-copy{height:290px}.controls .level-info{min-width:0}.type-dropdown{min-width:0;max-width:100%}}

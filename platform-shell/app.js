@@ -1153,7 +1153,7 @@ const tools = [
     status: "Imported",
     description: "Generate coordinate-geometry practice for circle equations, centres, radii, intersections, and tangents.",
     tags: ["geometry", "coordinate geometry", "circles", "equation of a circle", "intersections", "tangents"],
-    toolPath: "tools/equation-of-a-circle/index.html?v=equation-circle-1",
+    toolPath: "tools/equation-of-a-circle/index.html?v=coordinate-diagrams-20261216",
     imported: true,
     teacherNotes: [
       "Level 1 focuses on identifying the centre and radius from standard and expanded forms.",
@@ -1171,7 +1171,7 @@ const tools = [
     status: "Imported",
     description: "Generate coordinate-geometry practice for finding midpoints, line segment lengths, missing endpoints, missing coordinates, and circle diameter links.",
     tags: ["geometry", "coordinate geometry", "midpoint", "distance formula", "line segments", "length of a line", "missing coordinates", "circle diameter"],
-    toolPath: "tools/midpoint-length-lines/index.html?v=midpoint-length-lines-2",
+    toolPath: "tools/midpoint-length-lines/index.html?v=coordinate-diagrams-20261216",
     imported: true,
     teacherNotes: [
       "Level 1 builds midpoint fluency and finding an endpoint from a midpoint.",

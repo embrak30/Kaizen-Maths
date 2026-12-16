@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-practice-count="2" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -20,6 +20,8 @@
     @media (max-width:650px){body{padding:8px}.controls{align-items:stretch}.timer-section,.action-buttons{justify-content:center}.type-dropdown{min-width:0;width:100%}.tabs{flex-wrap:wrap}.tab{flex:1 1 50%}.sidebar{width:330px;left:-330px}.problem-header{flex-direction:column}.diagram-row{grid-template-columns:1fr}.coord-diagram{width:100%;max-width:260px;height:auto}.problem-answer{max-width:100%}.question-text{font-size:1em}}
   </style>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
+  <link rel="stylesheet" href="../_shared/coordinate-practice.css?v=coordinate-20261216">
+  <script src="../_shared/coordinate-diagrams.js?v=coordinate-20261216"></script>
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 </head>
@@ -38,6 +40,7 @@
         <li><strong>Level 3:</strong> missing coordinates using midpoint or distance information.</li>
         <li><strong>Level 4:</strong> combined midpoint and length problems, plus circle diameter links.</li>
       </ul>
+      <h3>Diagram controls</h3><p>Two large questions are shown per set. Answers and worked solutions use the fixed panel beside each diagram; longer solutions scroll within that panel. Use Back to question to return. Both axes use the same unit scale.</p>
       <h3>Teaching Focus</h3>
       <ul>
         <li>Midpoint means average the x-coordinates and average the y-coordinates separately.</li>
@@ -124,7 +127,7 @@
     function stripTags(html){return String(html).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()}
     function mathStep(html){return {html,math:true}}
     function note(html){return {html,math:false}}
-    function problem(prompt,diagram,answer,steps,typeLabel=typeDisplayNames[currentType]||'Question'){return {prompt,diagram:'',answer,steps,typeLabel,question:stripTags(prompt)}}
+    function problem(prompt,diagram,answer,steps,typeLabel=typeDisplayNames[currentType]||'Question'){return KaizenCoordinateDiagrams.decorate({prompt,answer,steps,typeLabel,question:stripTags(prompt)},diagram)}
 
     function simplifyFraction(n,d){if(d<0){n=-n;d=-d}const g=gcd(n,d);return {n:n/g,d:d/g}}
     function vfrac(n,d){
@@ -138,7 +141,7 @@
     function half(n){return vfrac(n,2)}
     function coordHtml(x,y){return `<span class="coordinate">(${x}, ${y})</span>`}
     function coordPlain(x,y){return `(${x}, ${y})`}
-    function square(n){return `${n}<sup>2</sup>`}
+    function square(n){return `${n<0?`(${n})`:n}<sup>2</sup>`}
     function sqrtAnswer(n){const r=Math.sqrt(n);return Number.isInteger(r)?String(r):`√${n}`}
     function sqrtAnswerWithDecimal(n){const r=Math.sqrt(n);return Number.isInteger(r)?String(r):`√${n} ≈ ${r.toFixed(2)}`}
     function midpointValues(a,b){return {x:a.x+b.x,y:a.y+b.y,html:coordHtml(half(a.x+b.x),half(a.y+b.y)),plain:coordPlain((a.x+b.x)/2,(a.y+b.y)/2)}}
@@ -161,25 +164,8 @@
     }
 
     function gridDiagram(points,segments=[],midpoints=[]){
-      const originX=110,originY=95,step=12,labels=[-6,-4,-2,2,4,6];
-      const px=p=>originX+p.x*step, py=p=>originY-p.y*step;
-      let grid='';
-      for(let i=-6;i<=6;i++){
-        grid+=`<line class="grid-line" x1="${px({x:i})}" y1="${py({y:-6})}" x2="${px({x:i})}" y2="${py({y:6})}"/>`;
-        grid+=`<line class="grid-line" x1="${px({x:-6})}" y1="${py({y:i})}" x2="${px({x:6})}" y2="${py({y:i})}"/>`;
-      }
-      let labelText=labels.map(v=>`<text class="axis-label" x="${px({x:v})}" y="${originY+13}" text-anchor="middle">${v}</text><text class="axis-label" x="${originX-8}" y="${py({y:v})+3}" text-anchor="end">${v}</text>`).join('');
-      const segmentText=segments.map(s=>`<line class="${s.alt?'segment-alt':'segment-line'}" x1="${px(s.from)}" y1="${py(s.from)}" x2="${px(s.to)}" y2="${py(s.to)}"/>`).join('');
-      const midText=midpoints.map(p=>`<circle class="mid-dot" cx="${px(p)}" cy="${py(p)}" r="3.5"/><text class="point-label" x="${px(p)+7}" y="${py(p)-7}">${p.label}</text>`).join('');
-      const pointText=points.map(p=>`<circle class="point-dot" cx="${px(p)}" cy="${py(p)}" r="3.2"/><text class="point-label" x="${px(p)+7}" y="${py(p)-7}">${p.label}</text>`).join('');
-      return `<div class="coord-diagram"><svg viewBox="0 0 240 190" role="img" aria-label="Coordinate diagram">
-        ${grid}
-        <line class="axis-line" x1="${px({x:-6})}" y1="${originY}" x2="${px({x:6})}" y2="${originY}"/>
-        <line class="axis-line" x1="${originX}" y1="${py({y:-6})}" x2="${originX}" y2="${py({y:6})}"/>
-        <text class="axis-label" x="${px({x:6})+10}" y="${originY+4}">x</text>
-        <text class="axis-label" x="${originX+5}" y="${py({y:6})-6}">y</text>
-        ${labelText}${segmentText}${midText}${pointText}
-      </svg></div>`;
+      return {title:'Coordinate geometry: points and line segments',points,segments,solutionPoints:midpoints,
+        triangles:['distance_two_points','compare_lengths','combined_midpoint_length'].includes(currentType)?segments:[]};
     }
 
     function genMidpointTwoPoints(){
@@ -198,6 +184,7 @@
       let a,b,m;
       do{a={x:random(-5,5),y:random(-5,5)};b={x:random(-5,5),y:random(-5,5)};m={x:(a.x+b.x)/2,y:(a.y+b.y)/2}}while((a.x===b.x&&a.y===b.y)||!Number.isInteger(m.x)||!Number.isInteger(m.y));
       const diagram=gridDiagram([{...a,label:'A'},{...m,label:'M'}],[{from:a,to:m,alt:true}],[]);
+      diagram.solutionPoints=[{...b,label:'B'}];diagram.solutionSegments=[{from:m,to:b,alt:true}];
       return problem(`M${coordHtml(m.x,m.y)} is the midpoint of AB. A is ${coordHtml(a.x,a.y)}. Find B.`,diagram,coordHtml(b.x,b.y),[
         note('If M is the midpoint, each coordinate of M is halfway between A and B.'),
         mathStep(`x_B = 2x_M - x_A = 2(${m.x}) - (${a.x}) = ${b.x}`),
@@ -265,7 +252,7 @@
           mathStep(`y = ${by}`)
         ];
       }
-      return problem(prompt,'',answer,[...steps,note(`Therefore the missing coordinate is ${answer}.`)]);
+      return problem(prompt,{title:'Missing coordinate and direction',points:[{...a,label:'A'}],solutionPoints:[{...b,label:'B'}],solutionSegments:[{from:a,to:b}],focus:[b]},answer,[...steps,note(`Therefore the missing coordinate is ${answer}.`)]);
     }
 
     function genCompareLengths(){
@@ -300,6 +287,7 @@
       const radiusSum=d.sum/4;
       const radiusText=Number.isInteger(Math.sqrt(radiusSum))?String(Math.sqrt(radiusSum)):Number.isInteger(radiusSum)?`√${radiusSum}`:`${vfrac(`√${d.sum}`,2)}`;
       const diagram=gridDiagram([{...a,label:'A'},{...b,label:'B'}],[{from:a,to:b}],validRange(mid.x)&&validRange(mid.y)?[mid]:[]);
+      diagram.circles=[{x:mid.x,y:mid.y,r:Math.sqrt(d.sum)/2}];
       return problem(`AB is the diameter of a circle. A${coordHtml(a.x,a.y)} and B${coordHtml(b.x,b.y)}. Find the centre and radius.`,diagram,`Centre ${m.html}; radius ${radiusText}`,[
         note('The centre of the circle is the midpoint of the diameter.'),
         mathStep(`Centre = (${vfrac(`${a.x} + ${b.x}`,2)}, ${vfrac(`${a.y} + ${b.y}`,2)}) = ${m.html}`),
@@ -316,6 +304,7 @@
       if(!validRange(d.x)||!validRange(d.y))return genCombinedMidpointLength();
       const mAC=midpointValues(a,c),mBD=midpointValues(b,d);
       const diagram=gridDiagram([{...a,label:'A'},{...b,label:'B'},{...c,label:'C'},{...d,label:'D'}],[{from:a,to:c},{from:b,to:d,alt:true}],[]);
+      diagram.segments.push(...[[a,b],[b,c],[c,d],[d,a]].map(([from,to])=>({from,to,color:'#8a9cab',weight:1.5})));
       return problem(`A${coordHtml(a.x,a.y)}, B${coordHtml(b.x,b.y)}, C${coordHtml(c.x,c.y)} and D${coordHtml(d.x,d.y)} form a quadrilateral. Use the midpoints of the diagonals to decide whether ABCD is a parallelogram.`,diagram,'ABCD is a parallelogram.',[
         note('A quadrilateral is a parallelogram if its diagonals bisect each other. That means the diagonals have the same midpoint.'),
         mathStep(`Midpoint of AC = (${vfrac(`${a.x} + ${c.x}`,2)}, ${vfrac(`${a.y} + ${c.y}`,2)}) = ${mAC.html}`),
@@ -372,25 +361,16 @@
 
     function typeChanged(){currentType=document.getElementById('type-dropdown').value;currentType==='select'?showBlankPage():generateNewSet()}
     function showBlankPage(){document.getElementById('problem-set-header').classList.remove('visible');document.getElementById('set-instruction').classList.remove('visible');document.getElementById('problem-list').innerHTML='<li style="grid-column:1/-1;text-align:center;padding:38px;color:#667085;font-size:1.05em">Please select a question type to begin midpoint and length practice.</li>'}
-    function generateNewSet(){if(currentType==='select'){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;const seen=new Set();let guard=0;while(problems.length<5&&guard<80){guard++;const p=generateProblem(),key=p.question+'|'+stripTags(p.answer);if(seen.has(key))continue;seen.add(key);problems.push(p)}while(problems.length<5)problems.push(generateProblem());renderProblems()}
+    function generateNewSet(){if(currentType==='select'){showBlankPage();return}problems=[];answersVisible=false;stepsVisible=false;const seen=new Set();let guard=0;while(problems.length<2&&guard<80){guard++;const p=generateProblem(),key=p.question+'|'+stripTags(p.answer);if(seen.has(key))continue;seen.add(key);problems.push(p)}while(problems.length<2)problems.push(generateProblem());renderProblems()}
 
     function renderProblems(){
-      const c=document.getElementById('problem-list'),h=document.getElementById('problem-set-header');
-      c.innerHTML='';
-      h.textContent=typeDisplayNames[currentType]||'Midpoint and Length of Line Segments';
-      h.className='problem-set-header visible';
-      setInstructionForType();
-      problems.forEach((p,i)=>{
-        const li=document.createElement('li');
-        li.className='problem-item';
-        const steps=p.steps.map(s=>`<div class="${s.math?'step-equation':'step'}">${s.html}</div>`).join('');
-        const prompt=`<div class="question-text">${p.prompt}</div>`;
-        li.innerHTML=`<div class="problem-header"><div class="problem-left"><div class="problem-number">${i+1}</div><div class="question-shell">${prompt}</div></div><div class="problem-answer" id="quick-answer-${i}">${p.answer}</div></div><div class="steps-section" id="steps-${i}"><div class="answer-label">Solution Steps:</div><div class="solution-steps">${steps}<div class="final-answer">${p.answer}</div></div></div>`;
-        c.appendChild(li);
-      });
+      problems=problems.slice(0,2);
+      const h=document.getElementById('problem-set-header');h.textContent=typeDisplayNames[currentType]||'Midpoint and Length';h.className='problem-set-header visible';setInstructionForType();
+      KaizenCoordinateDiagrams.renderCards(problems,document.getElementById('problem-list'));
     }
 
-    function showAnswers(){answersVisible=!answersVisible;problems.forEach((_,i)=>{const e=document.getElementById(`quick-answer-${i}`);if(e)e.classList.toggle('visible',answersVisible)})}
+    function closeQuestionSteps(i){document.getElementById('steps-'+i)?.classList.remove('visible');stepsVisible=false}
+    function showAnswers(){answersVisible=!answersVisible;stepsVisible=false;problems.forEach((_,i)=>document.getElementById('steps-'+i)?.classList.remove('visible'));problems.forEach((_,i)=>{const e=document.getElementById(`quick-answer-${i}`);if(e)e.classList.toggle('visible',answersVisible)})}
     function showSteps(){stepsVisible=!stepsVisible;problems.forEach((_,i)=>{const e=document.getElementById(`steps-${i}`);if(e)e.classList.toggle('visible',stepsVisible)})}
     function startTimer(m){if(timerActive)stopTimer();timeRemaining=m*60;timerActive=true;updateTimerDisplay();timerInterval=setInterval(()=>{timeRemaining--;updateTimerDisplay();if(timeRemaining<=0)timerFinished()},1000)}
     function stopTimer(){if(timerInterval){clearInterval(timerInterval);timerInterval=null}timerActive=false;const e=document.getElementById('timer-display');e.textContent='Ready';e.className='timer-display'}

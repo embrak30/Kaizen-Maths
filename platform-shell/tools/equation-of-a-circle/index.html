@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-kaizen-practice-count="2" data-kaizen-diagram-count="2">
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -24,6 +24,8 @@
   <link rel="stylesheet" href="../_shared/math-look.css?v=math-font-1">
   <script src="../_shared/math-render.js?v=math-render-arrow-1" defer></script>
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
+  <link rel="stylesheet" href="../_shared/coordinate-practice.css?v=coordinate-20261216">
+  <script src="../_shared/coordinate-diagrams.js?v=coordinate-20261216"></script>
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
 
@@ -176,8 +178,8 @@
       if(c.n !== 0) text += c.n > 0 ? ' + ' + fracHTML(c.n,c.d) : ' - ' + fracHTML(Math.abs(c.n),c.d);
       return text;
     }
-    function asProblem(equation, answer, steps){
-      return { question: equation, equation, answer, steps };
+    function asProblem(equation, answer, steps, model){
+      return KaizenCoordinateDiagrams.decorate({question:equation,equation,answer,steps},model);
     }
 
     function generateProblem(){
@@ -204,7 +206,7 @@
         'The x bracket gives a = ' + h + ' and the y bracket gives b = ' + k + '.',
         'The centre is ' + coord(h,k) + '.',
         'r<sup>2</sup> = ' + (r*r) + ', so r = ' + r + '.'
-      ]);
+      ], {title:'Circle from its standard equation',circles:[{x:h,y:k,r}],solutionPoints:[{x:h,y:k,label:'C'},{x:h+r,y:k,label:'R'}],solutionSegments:[{from:{x:h,y:k},to:{x:h+r,y:k},alt:true}]});
     }
 
     function centreRadiusExpanded(){
@@ -218,7 +220,7 @@
         'Complete the square for y: y<sup>2</sup>' + signed(-2*k) + 'y = ' + sqTerm('y',k) + ' - ' + leftY + '.',
         sqTerm('x',h) + ' + ' + sqTerm('y',k) + ' = ' + (r*r),
         'Centre ' + coord(h,k) + ', radius ' + r + '.'
-      ]);
+      ], {title:'Circle from its expanded equation',circles:[{x:h,y:k,r}],solutionPoints:[{x:h,y:k,label:'C'},{x:h+r,y:k,label:'R'}],solutionSegments:[{from:{x:h,y:k},to:{x:h+r,y:k},alt:true}]});
     }
 
     function writeFromCentreRadius(){
@@ -229,7 +231,7 @@
         'Here a = ' + h + ', b = ' + k + ', and r = ' + r + '.',
         'Substitute the centre and radius.',
         eq
-      ]);
+      ], {title:'Circle with a given centre and radius',circles:[{x:h,y:k,r}],points:[{x:h,y:k,label:'C'}],segments:[{from:{x:h,y:k},to:{x:h+r,y:k},alt:true}]});
     }
 
     function writeFromDiameter(){
@@ -245,7 +247,7 @@
         'r<sup>2</sup> = (' + x2 + ' - ' + h + ')<sup>2</sup> + (' + y2 + ' - ' + k + ')<sup>2</sup> = ' + r2 + '.',
         'Substitute into (x - a)<sup>2</sup> + (y - b)<sup>2</sup> = r<sup>2</sup>.',
         eq
-      ]);
+      ], {title:'Circle defined by a diameter',circles:[{x:h,y:k,r:Math.sqrt(r2)}],points:[{x:x1,y:y1,label:'A'},{x:x2,y:y2,label:'B'}],segments:[{from:{x:x1,y:y1},to:{x:x2,y:y2}}],solutionPoints:[{x:h,y:k,label:'C'}]});
     }
 
     function lineCircleIntersection(){
@@ -262,7 +264,7 @@
         sqTerm('x',h) + ' = ' + (r*r-d*d),
         'x = ' + xA + ' or x = ' + xB + '.',
         'The intersection points are ' + coord(xA,yLine) + ' and ' + coord(xB,yLine) + '.'
-      ]);
+      ], {title:'Intersection of a line and a circle',circles:[{x:h,y:k,r}],lines:[{a:0,b:1,c:-yLine}],solutionPoints:[{x:xA,y:yLine,label:'P₁'},{x:xB,y:yLine,label:'P₂'}]});
     }
 
     function circleCircleIntersection(){
@@ -282,12 +284,12 @@
         '(' + x + (h1 > 0 ? ' - ' + h1 : ' + ' + Math.abs(h1)) + ')<sup>2</sup> + y<sup>2</sup> = ' + (r1*r1),
         'y<sup>2</sup> = ' + (y*y) + ', so y = ' + y + ' or y = ' + (-y) + '.',
         'The intersection points are ' + answer + '.'
-      ]);
+      ], {title:'Intersection of two circles',circles:[{x:h1,y:0,r:r1},{x:h2,y:0,r:Math.sqrt(secondR2)}],solutionPoints:[{x,y,label:'P₁'},{x,y:-y,label:'P₂'}]});
     }
 
     function tangentAtPoint(){
       const h=random(-3,3), k=random(-3,3);
-      const dx=choice([3,4]), dy=choice([3,4]);
+      const dx=choice([-4,-3,3,4]), dy=choice([-4,-3,3,4]);
       const px=h+dx, py=k+dy, r2=dx*dx+dy*dy;
       const circle = circleStandard(h,k,r2);
       const mRadius = frac(dy,dx);
@@ -298,20 +300,22 @@
       return asProblem('Find the equation of the tangent to the circle at ' + coord(px,py) + ':<br>' + circle, tangent, [
         'The centre of the circle is ' + coord(h,k) + '.',
         'Find the gradient of the radius from ' + coord(h,k) + ' to ' + coord(px,py) + '.',
-        'm<sub>radius</sub> = (' + py + ' - ' + k + ') / (' + px + ' - ' + h + ') = ' + fracHTML(mRadius.n,mRadius.d) + '.',
+        'm<sub>radius</sub> = ' + fracHTML(py-k,px-h) + ' = ' + fracHTML(mRadius.n,mRadius.d) + '.',
         'The tangent is perpendicular to the radius.',
         'm<sub>tangent</sub> = ' + fracHTML(mTangent.n,mTangent.d) + '.',
         'Use y = mx + c with point ' + coord(px,py) + '.',
         'The tangent equation is ' + tangent + '.'
-      ]);
+      ], {title:'Radius and tangent at P',circles:[{x:h,y:k,r:Math.sqrt(r2)}],points:[{x:h,y:k,label:'C'},{x:px,y:py,label:'P'}],segments:[{from:{x:h,y:k},to:{x:px,y:py},alt:true}],solutionLines:[{a:dx,b:dy,c:-dx*px-dy*py}],solutionRightAngles:[{at:{x:px,y:py},u:{x:-dx,y:-dy},v:{x:-dy,y:dx}}]});
     }
 
     function tangentLength(){
       const h=random(-3,3), k=random(-3,3), r=choice([3,4,5,6]);
-      const dx=choice([8,9,10,12]), dy=0;
+      const dx=choice([-12,-10,-8,8,10,12]), dy=choice([-5,-3,0,4,6]);
       const px=h+dx, py=k+dy;
       const cp2=dx*dx+dy*dy, tangent2=cp2-r*r;
       const length = rootHTML(tangent2);
+      const side=choice([-1,1]),factor=r*Math.sqrt(tangent2)/cp2;
+      const T={x:h+r*r*dx/cp2-side*factor*dy,y:k+r*r*dy/cp2+side*factor*dx};
       const circle = circleStandard(h,k,r*r);
       return asProblem('Point P is ' + coord(px,py) + '. Find the length of a tangent from P to the circle:<br>' + circle, length, [
         'The centre of the circle is C = ' + coord(h,k) + ' and the radius is ' + r + '.',
@@ -320,7 +324,7 @@
         'CP<sup>2</sup> = (' + px + ' - ' + h + ')<sup>2</sup> + (' + py + ' - ' + k + ')<sup>2</sup> = ' + cp2 + '.',
         'PT<sup>2</sup> = CP<sup>2</sup> - r<sup>2</sup> = ' + cp2 + ' - ' + (r*r) + ' = ' + tangent2 + '.',
         'PT = ' + length + '.'
-      ]);
+      ], {title:'Tangent from an external point',circles:[{x:h,y:k,r}],points:[{x:h,y:k,label:'C'},{x:px,y:py,label:'P'},{...T,label:'T'}],segments:[{from:{x:h,y:k},to:{x:px,y:py},alt:true},{from:{x:h,y:k},to:T},{from:{x:px,y:py},to:T,color:'#794998'}],rightAngles:[{at:T,u:{x:h-T.x,y:k-T.y},v:{x:px-T.x,y:py-T.y}}]});
     }
 
     function switchLevel(level){
@@ -340,20 +344,16 @@
       if(currentType==='select'){ showBlankPage(); return; }
       problems=[]; answersVisible=false; stepsVisible=false;
       const seen=new Set(); let guard=0;
-      while(problems.length<5 && guard<90){ guard++; const p=generateProblem(); const key=p.equation+'|'+p.answer; if(!seen.has(key)){ seen.add(key); problems.push(p); } }
-      while(problems.length<5) problems.push(generateProblem());
+      while(problems.length<2 && guard<90){ guard++; const p=generateProblem(); const key=p.equation+'|'+p.answer; if(!seen.has(key)){ seen.add(key); problems.push(p); } }
+      while(problems.length<2) problems.push(generateProblem());
       renderProblems();
     }
     function renderProblems(){
-      const container=document.getElementById('problem-list'); container.innerHTML='';
-      problems.forEach((problem,index)=>{
-        const li=document.createElement('li'); li.className='problem-item';
-        const stepsHTML=problem.steps.map(step=>step.includes('=')&&!step.includes(':') ? '<div class="step-equation">'+step+'</div>' : '<div class="step">'+step+'</div>').join('');
-        li.innerHTML='<div class="problem-header"><div class="problem-left"><div class="problem-number">'+(index+1)+'</div><div class="equation">'+problem.equation+'</div></div><div class="problem-answer" id="quick-answer-'+index+'">'+problem.answer+'</div></div><div class="steps-section" id="steps-'+index+'"><div class="answer-label">Solution Steps:</div><div class="solution-steps">'+stepsHTML+'<div class="final-answer">'+problem.answer+'</div></div></div>';
-        container.appendChild(li);
-      });
+      problems=problems.slice(0,2);
+      KaizenCoordinateDiagrams.renderCards(problems,document.getElementById('problem-list'));
     }
-    function showAnswers(){ answersVisible=!answersVisible; problems.forEach((_,i)=>{ const el=document.getElementById('quick-answer-'+i); if(el) el.classList.toggle('visible',answersVisible); }); }
+    function closeQuestionSteps(i){document.getElementById('steps-'+i)?.classList.remove('visible');stepsVisible=false}
+    function showAnswers(){ answersVisible=!answersVisible;stepsVisible=false;problems.forEach((_,i)=>document.getElementById('steps-'+i)?.classList.remove('visible')); problems.forEach((_,i)=>{ const el=document.getElementById('quick-answer-'+i); if(el) el.classList.toggle('visible',answersVisible); }); }
     function showSteps(){ stepsVisible=!stepsVisible; problems.forEach((_,i)=>{ const el=document.getElementById('steps-'+i); if(el) el.classList.toggle('visible',stepsVisible); }); }
     function startTimer(minutes){ if(timerActive) stopTimer(); timeRemaining=minutes*60; timerActive=true; updateTimerDisplay(); timerInterval=setInterval(()=>{ timeRemaining--; updateTimerDisplay(); if(timeRemaining<=0) timerFinished(); },1000); }
     function stopTimer(){ if(timerInterval){ clearInterval(timerInterval); timerInterval=null; } timerActive=false; const el=document.getElementById('timer-display'); el.textContent='Ready'; el.className='timer-display'; }
