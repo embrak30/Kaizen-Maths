@@ -6,7 +6,13 @@ let count=0,vertical=0,horizontal=0,positive=0,negative=0;
 const near=(a,b)=>assert(Math.abs(a-b)<1e-7,`${a} != ${b}`);
 for(const type of run('Object.values(levelConfigs).flatMap(c=>c.types)'))for(let i=0;i<150;i++){
  const p=run(`currentType='${type}';generateProblem()`),m=p.model;
- assert(p.diagram.includes('<svg'));assert(p.equation.includes('<svg'));assert(p.solutionDiagram.includes('<svg'));assert(p.steps.at(-1).includes('<svg'));
+ const showPoints=['gradient_two_points','equation_two_points'].includes(type);
+ assert.equal(p.diagram.includes('<svg'),showPoints);
+ assert.equal(p.equation.includes('<svg'),showPoints);
+ if(showPoints){
+  assert.equal((p.diagram.match(/<circle /g)||[]).length,2);
+  assert(!/stroke-width="3"|stroke-dasharray|Δx|Δy/.test(p.diagram));
+ }assert(p.solutionDiagram.includes('<svg'));assert(p.steps.at(-1).includes('<svg'));
  assert(!/NaN|Infinity|undefined/.test(p.equation+p.solutionDiagram));assert(p.steps.length>=4);
  for(const l of m.lines)assert(l.a!==0||l.b!==0);
  if(type==='gradient_two_points'||type==='equation_two_points'||type==='equation_point_gradient'||type==='equation_point_intercept'){
