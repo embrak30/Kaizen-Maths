@@ -31749,7 +31749,7 @@ function renderWorkbooks() {
             <a href="${asset(book.teacher)}" download aria-label="${book.title}: Worked Teacher Solutions PDF">Teacher PDF <span aria-hidden="true">↓</span></a>
             <a class="workbook-zip" href="${asset(book.zip)}" download>Both PDFs (ZIP) ↓</a>
           </nav>
-          ${book.id === "angles" ? `<p class="workbook-meta"><a href="#/angles-course/preview">Try the online course pilot</a> · <a href="#/angles-course">Assign to a class</a></p>` : ""}
+          ${book.id === "angles" ? `<p class="workbook-meta"><a href="${asset("kaizen-gcse-angle-workout.pdf")}" download>GCSE Angle Workout PDF ↓</a></p><p class="workbook-meta"><a href="#/angles-course/preview">Try the online course pilot</a> · <a href="#/angles-course">Assign to a class</a></p>` : ""}
           <details class="workbook-details"><summary>Topics &amp; tools</summary><p>${book.topics}</p><p class="workbook-tools">${book.tools.map(([name,href]) => `<a href="${href}">${name}</a>`).join(" · ")}</p></details>
         </div>
       </article>`).join("")}</div>
