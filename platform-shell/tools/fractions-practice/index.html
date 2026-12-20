@@ -615,17 +615,33 @@
       ];
     }
 
-    function crossAddSubtractSteps(left, right, op) {
-      const crossLeft = left.num * right.den;
-      const crossRight = right.num * left.den;
-      const productDen = left.den * right.den;
-      const result = op === "+" ? crossLeft + crossRight : crossLeft - crossRight;
-      return [
-        "Use the cross-multiplication denominator method.",
-        `${fraction(left.num, left.den)} ${op} ${fraction(right.num, right.den)} = ${fraction(`(${left.num} × ${right.den}) ${op} (${right.num} × ${left.den})`, `${left.den} × ${right.den}`)}`,
-        `${fraction(`(${crossLeft}) ${op} (${crossRight})`, productDen)} = ${fraction(result, productDen)}`,
-        ...simplificationSteps(result, productDen)
-      ];
+    function commonDenominatorSteps(left, right, op) {
+      const denominator = lcm(left.den, right.den);
+      const leftNumerator = left.num * (denominator / left.den);
+      const rightNumerator = right.num * (denominator / right.den);
+      const result = op === "+" ? leftNumerator + rightNumerator : leftNumerator - rightNumerator;
+      const final = formatFraction(result, denominator);
+      const operand = ({num, den}) => {
+        const value = den === 1 ? String(Math.abs(num)) : fraction(Math.abs(num), den);
+        return num < 0 ? `(−${value})` : value;
+      };
+      const original = `${operand(left)} ${op} ${operand(right)}`;
+
+      if (denominator === 1) return [`${original} = ${final}`];
+
+      const steps = [];
+      if (left.den !== right.den) {
+        steps.push(
+          `Use ${denominator} as the common denominator.`,
+          `${original} = ${operand(makeFraction(leftNumerator, denominator))} ${op} ${operand(makeFraction(rightNumerator, denominator))}`
+        );
+      }
+      const signedRight = rightNumerator < 0 ? `(${rightNumerator})` : rightNumerator;
+      const combined = fraction(`${leftNumerator} ${op} ${signedRight}`, denominator);
+      const raw = fraction(result, denominator);
+      steps.push(`${operand(makeFraction(leftNumerator, denominator))} ${op} ${operand(makeFraction(rightNumerator, denominator))} = ${combined} = ${raw}`);
+      if (raw !== final) steps.push(`${raw} = ${final}`);
+      return steps;
     }
 
     function multiplyFractionSteps(left, right) {
@@ -708,8 +724,8 @@
 
     function combineOperands(left, operator, right) {
       const operations = {
-        "+": [addFractions, crossAddSubtractSteps],
-        "−": [subtractFractions, crossAddSubtractSteps],
+        "+": [addFractions, commonDenominatorSteps],
+        "−": [subtractFractions, commonDenominatorSteps],
         "×": [multiplyFractions, multiplyFractionSteps],
         "÷": [divideFractions, divideFractionSteps]
       };
@@ -788,10 +804,10 @@
           `A rectangular garden is ${measurement(length)} long and ${measurement(width)} wide. A ${measurement(gap)} gate fills part of one side. How many metres of fencing are needed?`,
           fencing,
           [
-            ...crossAddSubtractSteps(length, width, "+"),
+            ...commonDenominatorSteps(length, width, "+"),
             `Double the sum: 2 × ${fractionValue(addFractions(length, width))} = ${measurement(perimeter)}`,
             "Subtract the gate opening.",
-            ...crossAddSubtractSteps(perimeter, gap, "−")
+            ...commonDenominatorSteps(perimeter, gap, "−")
           ]
         );
       },
@@ -808,7 +824,7 @@
             `After the first cut: ${measurement(coil)} − ${measurement(fixedCut)} = ${measurement(afterCut)}`,
             `Frame perimeter: 2 × (${measurement(length)} + ${measurement(width)}) = ${measurement(loop)}`,
             `Rope for the loop and knot: ${measurement(loop)} + 2 × ${measurement(gap)} = ${measurement(used)}`,
-            ...crossAddSubtractSteps(afterCut, used, "−")
+            ...commonDenominatorSteps(afterCut, used, "−")
           ]
         );
       },
@@ -830,7 +846,7 @@
             `Short strips: ${shortCount} × ${measurement(short)} = ${measurement(shortTotal)}`,
             `Long strips: ${longCount} × ${measurement(long)} = ${measurement(longTotal)}`,
             `Total required: ${measurement(shortTotal)} + ${measurement(longTotal)} = ${measurement(required)}`,
-            ...crossAddSubtractSteps(enough ? stock : required, enough ? required : stock, "−")
+            ...commonDenominatorSteps(enough ? stock : required, enough ? required : stock, "−")
           ]
         };
       },
@@ -844,7 +860,7 @@
           [
             `Restore the entrance: ${measurement(edging)} + ${measurement(gap)} = ${measurement(perimeter)}`,
             `Length plus width: ${measurement(perimeter)} ÷ 2 = ${measurement(half)}`,
-            ...crossAddSubtractSteps(half, length, "−")
+            ...commonDenominatorSteps(half, length, "−")
           ]
         );
       },
@@ -1210,7 +1226,7 @@
             equation: `${fraction(first[0], first[1])} + ${fraction(second[0], second[1])}`,
             answer: formatFraction(result.num, result.den),
             steps: [
-              ...crossAddSubtractSteps(left, right, "+"),
+              ...commonDenominatorSteps(left, right, "+"),
               `Final answer: ${formatFraction(result.num, result.den)}`
             ]
           };
@@ -1234,7 +1250,7 @@
             equation: `${fraction(first[0], first[1])} - ${fraction(second[0], second[1])}`,
             answer: formatFraction(result.num, result.den),
             steps: [
-              ...crossAddSubtractSteps(left, right, "−"),
+              ...commonDenominatorSteps(left, right, "−"),
               `Final answer: ${formatFraction(result.num, result.den)}`
             ]
           };
@@ -1304,8 +1320,8 @@
           const firstMixed = mixedNumber(whole1, frac1[0], frac1[1]);
           const secondMixed = mixedNumber(whole2, frac2[0], frac2[1]);
           let operationSteps = [];
-          if (type === "add_mixed") operationSteps = crossAddSubtractSteps(left, right, "+");
-          else if (type === "subtract_mixed") operationSteps = crossAddSubtractSteps(left, right, "−");
+          if (type === "add_mixed") operationSteps = commonDenominatorSteps(left, right, "+");
+          else if (type === "subtract_mixed") operationSteps = commonDenominatorSteps(left, right, "−");
           else if (type === "multiply_mixed") operationSteps = multiplyFractionSteps(left, right);
           else operationSteps = divideFractionSteps(left, right);
           return {
