@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mixed-practice-by-id>
 <head>
 <script src="../_shared/math-notation.js?v=notation-1"></script>
   <meta charset="UTF-8">
@@ -263,17 +263,20 @@
       text-align: center;
       vertical-align: middle;
     }
-    .fraction .numerator {
+    .fraction > .numerator {
       display: block;
       padding: 0 3px 2px;
       border-bottom: 2px solid currentColor;
       line-height: 1;
     }
-    .fraction .denominator {
+    .fraction > .denominator {
       display: block;
       padding: 2px 3px 0;
       line-height: 1;
     }
+    .fraction .fraction { font-size: .82em; }
+    .fraction > .numerator:has(.fraction) { padding-bottom: .25em; }
+    .fraction > .denominator:has(.fraction) { padding-top: .25em; }
     .mixed-number { display: inline-flex; align-items: center; gap: 3px; margin: 0 4px; vertical-align: middle; }
     .whole-part { font-size: 1.22em; font-weight: 800; }
     .timer-modal {
@@ -334,10 +337,10 @@
       <p>This tool builds fraction confidence from equivalent fractions and simplifying into operations with like denominators, unlike denominators, and mixed numbers.</p>
       <h3>Level Guide</h3>
       <ul>
-        <li><strong>Level 1:</strong> Equivalent fractions using multiplication, division, and cross multiplication.</li>
-        <li><strong>Level 2:</strong> Simplifying fractions by finding common factors.</li>
-        <li><strong>Level 3:</strong> Adding and subtracting when denominators already match.</li>
-        <li><strong>Level 4:</strong> All four operations with proper fractions and mixed numbers.</li>
+        <li><strong>Level 1:</strong> Equivalent fractions, simplifying, and conversions in both directions.</li>
+        <li><strong>Level 2:</strong> The four operations with fractions, including like and unlike denominators for addition and subtraction.</li>
+        <li><strong>Level 3:</strong> The four operations with mixed numbers.</li>
+        <li><strong>Level 4:</strong> Stacked BIDMAS expressions and multi-step measurement problems.</li>
       </ul>
       <h3>Teaching Focus</h3>
       <ul>
@@ -369,16 +372,16 @@
     </header>
 
     <nav class="tabs">
-      <button class="tab active" onclick="switchLevel(1)">Level 1: Equivalent</button>
-      <button class="tab" onclick="switchLevel(2)">Level 2: Simplify</button>
-      <button class="tab" onclick="switchLevel(3)">Level 3: Same Denom</button>
-      <button class="tab" onclick="switchLevel(4)">Level 4: All Operations</button>
+      <button class="tab active" onclick="switchLevel(1)">Level 1: Fraction Skills</button>
+      <button class="tab" onclick="switchLevel(2)">Level 2: Four Operations</button>
+      <button class="tab" onclick="switchLevel(3)">Level 3: Mixed Numbers</button>
+      <button class="tab" onclick="switchLevel(4)">Level 4: Complex Problems</button>
     </nav>
 
     <section class="controls">
       <div class="level-info">
-        <h3 id="level-title">Level 1: Equivalent Fractions</h3>
-        <p id="level-description">Find the missing number in equivalent fractions.</p>
+        <h3 id="level-title">Level 1: Fraction Skills</h3>
+        <p id="level-description">Find equivalent fractions, simplify, and convert between improper fractions and mixed numbers.</p>
         <div class="dropdown-container visible" id="dropdown-container">
           <select class="type-dropdown" id="type-dropdown" onchange="typeChanged()"></select>
         </div>
@@ -426,56 +429,62 @@
 
     const levelConfigs = {
       1: {
-        title: "Level 1: Equivalent Fractions",
-        description: "Find the missing number in equivalent fractions.",
+        title: "Level 1: Fraction Skills",
+        description: "Find equivalent fractions, simplify, and convert between improper fractions and mixed numbers.",
         options: [
           ["select", "Select Problem Type"],
-          ["multiply_both", "Type 1: 2/3 = ?/6"],
-          ["divide_both", "Type 2: 6/8 = 3/?"],
-          ["cross_multiply", "Type 3: 2/5 = 4/?"],
-          ["mixed_equivalent", "Type 4: Mixed equivalent fractions"]
+          ["multiply_both", "Equivalent fractions: Scale up"],
+          ["divide_both", "Equivalent fractions: Scale down"],
+          ["cross_multiply", "Equivalent fractions: Find the missing denominator"],
+          ["basic_simplify", "Simplify fractions"],
+          ["medium_simplify", "Simplify fractions with larger numbers"],
+          ["to_mixed_number", "Improper fraction to mixed number"],
+          ["to_improper_fraction", "Mixed number to improper fraction"]
         ]
       },
       2: {
-        title: "Level 2: Simplify Fractions",
-        description: "Reduce fractions to lowest terms.",
-        options: [
-          ["select", "Select Problem Type"],
-          ["basic_simplify", "Type 1: Basic simplifying"],
-          ["medium_simplify", "Type 2: Medium difficulty"],
-          ["large_numbers", "Type 3: Larger numbers under 100"]
-        ]
-      },
-      3: {
-        title: "Level 3: Same Denominator Operations",
-        description: "Add and subtract fractions with like denominators.",
+        title: "Level 2: Four Operations",
+        description: "Add, subtract, multiply and divide fractions.",
         options: [
           ["select", "Select Operation"],
           ["same_denom_add", "Addition with the same denominator"],
           ["same_denom_subtract", "Subtraction with the same denominator"],
-          ["mixed_same_denom", "Mixed addition and subtraction"]
+          ["add_proper", "Addition with different denominators"],
+          ["subtract_proper", "Subtraction with different denominators"],
+          ["multiply_proper", "Multiplication"],
+          ["divide_proper", "Division"]
         ]
       },
-      4: {
-        title: "Level 4: All Operations",
-        description: "All four operations with proper fractions and mixed numbers.",
+      3: {
+        title: "Level 3: Mixed Numbers",
+        description: "Add, subtract, multiply and divide mixed numbers.",
         options: [
-          ["select", "Select Operation Type"],
-          ["add_proper", "Addition with proper fractions"],
-          ["subtract_proper", "Subtraction with proper fractions"],
-          ["multiply_proper", "Multiplication with proper fractions"],
-          ["divide_proper", "Division with proper fractions"],
+          ["select", "Select Operation"],
           ["add_mixed", "Addition with mixed numbers"],
           ["subtract_mixed", "Subtraction with mixed numbers"],
           ["multiply_mixed", "Multiplication with mixed numbers"],
-          ["divide_mixed", "Division with mixed numbers"],
-          ["complex_fraction_expression", "Complex BIDMAS fraction expressions"],
-          ["mixed_operations", "Mixed operation set"]
+          ["divide_mixed", "Division with mixed numbers"]
+        ]
+      },
+      4: {
+        title: "Level 4: Complex Problems",
+        description: "Evaluate stacked fraction expressions and solve multi-step measurement problems.",
+        options: [
+          ["select", "Select Problem Type"],
+          ["complex_fraction_expression", "Stacked fractions and BIDMAS"],
+          ["fraction_perimeter", "Multi-step perimeter"],
+          ["fraction_area", "Multi-step area"],
+          ["fraction_volume", "Multi-step volume"]
         ]
       }
     };
 
     const typeDescriptions = {
+      to_mixed_number: "Convert Improper Fractions to Mixed Numbers",
+      to_improper_fraction: "Convert Mixed Numbers to Improper Fractions",
+      fraction_perimeter: "Multi-step Perimeter with Fractions",
+      fraction_area: "Multi-step Area with Fractions",
+      fraction_volume: "Multi-step Volume with Fractions",
       multiply_both: "Equivalent Fractions: Multiplication Method",
       divide_both: "Equivalent Fractions: Division Method",
       cross_multiply: "Equivalent Fractions: Cross Multiplication",
@@ -647,48 +656,127 @@
       return `${mixed} = ${fraction(`${whole} × ${den} + ${num}`, den)} = ${fraction(improper, den)}`;
     }
 
-    function makeComplexFractionProblem() {
-      const templates = [
-        { multiplier: [3, 5], bracket: [4, 7], mixed: [1, 3, 5], divisor: [8, 9], add: [3, 5], subtract: [1, 5] },
-        { multiplier: [2, 3], bracket: [5, 8], mixed: [1, 1, 4], divisor: [3, 7], add: [1, 6], subtract: [1, 9] },
-        { multiplier: [4, 9], bracket: [3, 5], mixed: [2, 1, 3], divisor: [5, 6], add: [2, 7], subtract: [1, 14] },
-        { multiplier: [5, 6], bracket: [2, 9], mixed: [1, 2, 3], divisor: [7, 8], add: [1, 4], subtract: [1, 12] }
-      ];
-      const selected = templates[random(0, templates.length - 1)];
-      const multiplier = makeFraction(selected.multiplier[0], selected.multiplier[1]);
-      const bracketFraction = makeFraction(selected.bracket[0], selected.bracket[1]);
-      const mixed = selected.mixed;
-      const mixedImproper = makeFraction(improperFromMixed(mixed[0], mixed[1], mixed[2]), mixed[2]);
-      const divisor = makeFraction(selected.divisor[0], selected.divisor[1]);
-      const addOn = makeFraction(selected.add[0], selected.add[1]);
-      const subtractOff = makeFraction(selected.subtract[0], selected.subtract[1]);
+    function fractionValue(value) {
+      return fraction(value.num, value.den);
+    }
 
-      const bracketResult = addFractions(bracketFraction, mixedImproper);
-      const afterMultiply = multiplyFractions(multiplier, bracketResult);
-      const afterDivide = divideFractions(afterMultiply, divisor);
-      const afterAdd = addFractions(afterDivide, addOn);
-      const final = subtractFractions(afterAdd, subtractOff);
+    function makeConversionProblem(toMixed) {
+      const whole = random(1, 9);
+      const [num, den] = simplify(...randomProper(12));
+      const improper = improperFromMixed(whole, num, den);
+      if (toMixed) {
+        return {
+          equation: `Write ${fraction(improper, den)} as a mixed number.`,
+          answer: mixedNumber(whole, num, den),
+          steps: [
+            `${improper} ÷ ${den} = ${whole} remainder ${num}`,
+            `${fraction(improper, den)} = ${fraction(whole * den, den)} + ${fraction(num, den)}`,
+            `= ${whole} + ${fraction(num, den)} = ${mixedNumber(whole, num, den)}`
+          ]
+        };
+      }
+      return {
+        equation: `Write ${mixedNumber(whole, num, den)} as an improper fraction.`,
+        answer: fraction(improper, den),
+        steps: [
+          `${whole} = ${fraction(`${whole} × ${den}`, den)} = ${fraction(whole * den, den)}`,
+          mixedConversionStep(whole, num, den)
+        ]
+      };
+    }
+
+    function makeComplexFractionProblem() {
+      const a = makeFraction(...randomProper(6));
+      const b = makeFraction(...randomProper(6));
+      const mixedDen = random(3, 5);
+      const whole = random(1, 2);
+      const mixedNum = random(1, mixedDen - 1);
+      const mixed = makeFraction(improperFromMixed(whole, mixedNum, mixedDen), mixedDen);
+      const c = makeFraction(1, random(2, 5));
+      const squareSum = random(0, 1) === 1;
+      const sum = addFractions(a, b);
+      const squaredTerm = squareSum ? sum : b;
+      const square = multiplyFractions(squaredTerm, squaredTerm);
+      const numerator = squareSum ? square : addFractions(a, square);
+      const denominator = subtractFractions(mixed, c);
+      const result = divideFractions(numerator, denominator);
+      const squared = (value) => `(${fractionValue(value)})²`;
+      const numeratorText = squareSum
+        ? `(${fractionValue(a)} + ${fractionValue(b)})²`
+        : `${fractionValue(a)} + ${squared(b)}`;
+      const squareStep = `${squared(squaredTerm)} = ${fractionValue(squaredTerm)} × ${fractionValue(squaredTerm)} = ${fractionValue(square)}`;
+      const numeratorSteps = squareSum
+        ? ["Add inside the brackets first.", ...crossAddSubtractSteps(a, b, "+"), squareStep]
+        : ["Square the second fraction first.", squareStep, ...crossAddSubtractSteps(a, square, "+")];
 
       return {
-        equation: `${fraction(multiplier.num, multiplier.den)} × (${fraction(bracketFraction.num, bracketFraction.den)} + ${mixedNumber(mixed[0], mixed[1], mixed[2])}) ÷ ${fraction(divisor.num, divisor.den)} + ${fraction(addOn.num, addOn.den)} − ${fraction(subtractOff.num, subtractOff.den)}`,
-        answer: formatFraction(final.num, final.den),
+        equation: `Evaluate ${fraction(numeratorText, `${mixedNumber(whole, mixedNum, mixedDen)} − ${fractionValue(c)}`)}`,
+        answer: formatFraction(result.num, result.den),
         steps: [
-          "Work inside the brackets first.",
-          mixedConversionStep(mixed[0], mixed[1], mixed[2]),
-          ...crossAddSubtractSteps(bracketFraction, mixedImproper, "+"),
-          `The bracket is ${formatFraction(bracketResult.num, bracketResult.den)}.`,
-          "Now multiply by the fraction before the bracket.",
-          ...multiplyFractionSteps(multiplier, bracketResult),
-          `After multiplication, the expression is ${formatFraction(afterMultiply.num, afterMultiply.den)} ÷ ${fraction(divisor.num, divisor.den)} + ${fraction(addOn.num, addOn.den)} − ${fraction(subtractOff.num, subtractOff.den)}.`,
-          "Now divide by the next fraction.",
-          ...divideFractionSteps(afterMultiply, divisor),
-          `After division, the expression is ${formatFraction(afterDivide.num, afterDivide.den)} + ${fraction(addOn.num, addOn.den)} − ${fraction(subtractOff.num, subtractOff.den)}.`,
-          "Now add the next fraction.",
-          ...crossAddSubtractSteps(afterDivide, addOn, "+"),
-          `After addition, the expression is ${formatFraction(afterAdd.num, afterAdd.den)} − ${fraction(subtractOff.num, subtractOff.den)}.`,
-          "Now subtract the final fraction.",
-          ...crossAddSubtractSteps(afterAdd, subtractOff, "−"),
-          `Final answer: ${formatFraction(final.num, final.den)}`
+          "Numerator:",
+          ...numeratorSteps,
+          "Denominator:",
+          mixedConversionStep(whole, mixedNum, mixedDen),
+          ...crossAddSubtractSteps(mixed, c, "−"),
+          `${fraction(fractionValue(numerator), fractionValue(denominator))} = ${fractionValue(numerator)} ÷ ${fractionValue(denominator)}`,
+          ...divideFractionSteps(numerator, denominator)
+        ]
+      };
+    }
+
+    function makeMeasurementProblem(type) {
+      const length = makeFraction(random(4, 7) * 2 + 1, 2);
+      const width = makeFraction(random(2, 5) * 4 + 1, 4);
+      const strip = makeFraction(1, random(2, 4));
+      const oneHalf = makeFraction(1, 2);
+      const lengthText = formatFraction(length.num, length.den);
+      const widthText = formatFraction(width.num, width.den);
+      const stripText = fractionValue(strip);
+
+      if (type === "fraction_perimeter") {
+        const sum = addFractions(length, width);
+        const perimeter = multiplyFractions(sum, makeFraction(2, 1));
+        const fencing = subtractFractions(perimeter, strip);
+        return {
+          equation: `A rectangular garden is ${lengthText} m long and ${widthText} m wide. A ${stripText} m gate fills part of one side. How much fencing is needed?`,
+          answer: `${formatFraction(fencing.num, fencing.den)} m`,
+          steps: [
+            "Add the length and width.",
+            ...crossAddSubtractSteps(length, width, "+"),
+            `Double to find the perimeter: 2 × ${fractionValue(sum)} = ${fractionValue(perimeter)} m`,
+            "Subtract the width of the gate.",
+            ...crossAddSubtractSteps(perimeter, strip, "−")
+          ]
+        };
+      }
+
+      if (type === "fraction_area") {
+        const remainingWidth = subtractFractions(width, strip);
+        const area = multiplyFractions(length, remainingWidth);
+        return {
+          equation: `A rectangular mat is ${lengthText} m long and ${widthText} m wide. A strip ${stripText} m wide is cut off along the full length. Find the area of the remaining mat.`,
+          answer: `${formatFraction(area.num, area.den)} m²`,
+          steps: [
+            "Subtract the strip from the original width.",
+            ...crossAddSubtractSteps(width, strip, "−"),
+            "Multiply the length by the remaining width.",
+            ...multiplyFractionSteps(length, remainingWidth)
+          ]
+        };
+      }
+
+      const height = makeFraction(random(3, 7), 4);
+      const baseArea = multiplyFractions(length, width);
+      const filledDepth = multiplyFractions(height, oneHalf);
+      const filled = multiplyFractions(baseArea, filledDepth);
+      return {
+        equation: `A rectangular tank has a base ${lengthText} m by ${widthText} m and is ${formatFraction(height.num, height.den)} m tall. Water reaches half its height. Find the volume of water.`,
+        answer: `${formatFraction(filled.num, filled.den)} m³`,
+        steps: [
+          `Water depth: ${fractionValue(height)} × ${fractionValue(oneHalf)} = ${fractionValue(filledDepth)} m`,
+          `Base area: ${fractionValue(length)} × ${fractionValue(width)} = ${fractionValue(baseArea)} m²`,
+          `Volume = ${fractionValue(baseArea)} × ${fractionValue(filledDepth)}`,
+          ...multiplyFractionSteps(baseArea, filledDepth)
         ]
       };
     }
@@ -835,6 +923,7 @@
         case "subtract_proper": {
           let first = randomProper(9);
           let second = randomProper(9);
+          while (first[1] === second[1]) second = randomProper(9);
           let left = makeFraction(first[0], first[1]);
           let right = makeFraction(second[0], second[1]);
           if ((left.num * right.den) === (right.num * left.den)) return problemByType("subtract_proper");
@@ -937,6 +1026,14 @@
             ]
           };
         }
+        case "to_mixed_number":
+          return makeConversionProblem(true);
+        case "to_improper_fraction":
+          return makeConversionProblem(false);
+        case "fraction_perimeter":
+        case "fraction_area":
+        case "fraction_volume":
+          return makeMeasurementProblem(type);
         case "complex_fraction_expression":
           return makeComplexFractionProblem();
         default:
@@ -1088,7 +1185,7 @@
 
     switchLevel(1);
   </script>
-  <script src="../_shared/worksheet-standard.js?v=pupil-graphs-2"></script>
+  <script src="../_shared/worksheet-standard.js?v=fractions-levels-2"></script>
   <script src="../_shared/classroom-standard.js?v=classroom-standard-3"></script>
 </body>
 </html>

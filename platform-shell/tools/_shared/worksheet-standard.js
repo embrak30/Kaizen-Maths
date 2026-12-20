@@ -56,9 +56,10 @@
     if (!/[<&]/.test(text)) return normaliseAlgebraUnitCoefficients(decodeTextEntities(text));
     const template = document.createElement('template');
     template.innerHTML = text;
-    template.content.querySelectorAll('span.fraction, span.frac').forEach((fraction) => {
-      const numerator = fraction.querySelector('.numerator, .num')?.textContent?.replace(/\s+/g, ' ').trim();
-      const denominator = fraction.querySelector('.denominator, .den')?.textContent?.replace(/\s+/g, ' ').trim();
+    const fractions = Array.from(template.content.querySelectorAll('span.fraction, span.frac'));
+    fractions.reverse().forEach((fraction) => {
+      const numerator = fraction.querySelector(':scope > .numerator, :scope > .num')?.textContent?.replace(/\s+/g, ' ').trim();
+      const denominator = fraction.querySelector(':scope > .denominator, :scope > .den')?.textContent?.replace(/\s+/g, ' ').trim();
       if (!numerator || !denominator) return;
       fraction.replaceWith(document.createTextNode(`\\frac{${numerator}}{${denominator}}`));
     });
@@ -435,7 +436,8 @@
   function isMixedType(typeItem) {
     const id = String(typeItem?.id ?? typeItem ?? '').toLowerCase();
     const label = String(typeItem?.label ?? typeItem?.title ?? typeItem?.name ?? '').toLowerCase();
-    return id === MIXED_TYPE_ID || /\bmixed\b/.test(id) || /\bmixed\b/.test(label);
+    return id === MIXED_TYPE_ID || /\bmixed\b/.test(id)
+      || (!document.documentElement.hasAttribute('data-mixed-practice-by-id') && /\bmixed\b/.test(label));
   }
 
   function normalizeConfiguredTypes(config, typeDisplayNames, typeMeta) {

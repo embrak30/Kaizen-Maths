@@ -917,15 +917,15 @@ const tools = [
     type: "Practice Generator",
     access: "Free",
     status: "Imported",
-    description: "Generate fraction practice from equivalent fractions and simplifying through same-denominator operations, different-denominator operations, and mixed numbers.",
+    description: "Practise equivalent fractions, simplifying, mixed-number conversions, the four operations, and multi-step measurement problems.",
     tags: ["numbers", "fractions", "equivalent fractions", "simplifying", "mixed numbers", "operations"],
-    toolPath: "tools/fractions-practice/index.html?v=fractions-complex-1",
+    toolPath: "tools/fractions-practice/index.html?v=fractions-levels-2",
     imported: true,
     teacherNotes: [
-      "Level 1 develops equivalent fraction reasoning using multiplication, division, and cross multiplication.",
-      "Level 2 focuses on simplifying fractions by identifying common factors.",
-      "Level 3 practises adding and subtracting fractions with the same denominator.",
-      "Level 4 brings together all four operations with proper fractions, mixed numbers, and complex BIDMAS fraction expressions."
+      "Level 1 covers equivalent fractions, simplifying, and converting in both directions between improper fractions and mixed numbers.",
+      "Level 2 covers all four operations with fractions, including addition and subtraction with like and unlike denominators.",
+      "Level 3 applies all four operations to mixed numbers.",
+      "Level 4 covers stacked BIDMAS expressions and multi-step perimeter, area, and volume problems."
     ]
   },
   {
