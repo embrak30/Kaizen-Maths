@@ -2,6 +2,7 @@
   const SUPABASE_CDN = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
   const ACCESS_LEVELS = ["free", "trial", "pro", "school", "admin"];
   const FREE_SAMPLE_TOOLS = new Set([
+    "advanced-angle-challenges",
     "substitution",
     "fractions-practice",
     "pythagoras-theorem",

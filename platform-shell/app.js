@@ -1388,7 +1388,7 @@ const tools = [
     status: "Imported",
     description: "Generate multi-step angle chases connecting nested triangles, bisectors, parallel lines, rhombuses, cyclic quadrilaterals, tangents and intersecting chords. Includes algebra and spot-the-error challenges, two large diagrams, step-by-step solutions and printable questions.",
     tags: ["geometry", "angles", "advanced", "challenge", "mixed methods", "circle theorems", "tangents", "cyclic quadrilateral", "bisectors", "algebra", "spot the error"],
-    toolPath: "tools/advanced-angle-challenges/index.html?v=tool-names-20261214",
+    toolPath: "tools/advanced-angle-challenges/index.html?v=free-angles-1",
     imported: true,
     teacherNotes: ["Twelve parameterised problem families: numbers and geometry vary together, with rotated and reflected diagrams.", "Complete mixed practice selects two different families. Choose linked angle facts, circle connections, or algebra and error analysis.", "Reveal each deduction independently. Print questions two per A4 page and worked solutions one per page, or use Worksheet Builder."]
   },
@@ -3439,6 +3439,7 @@ let homeScreenshotTimer = null;
 
 const accessLevels = ["free", "trial", "pro", "school", "admin"];
 const freeSampleTools = new Set([
+  "advanced-angle-challenges",
   "substitution",
   "fractions-practice",
   "pythagoras-theorem",
@@ -12178,7 +12179,9 @@ function renderContactPage() {
   `;
 }
 
+const freeToolStarters = ["advanced-angle-challenges", "fractions-practice", "build-add-take-away"];
 const featuredFreeToolDescriptions = {
+  "advanced-angle-challenges": "Follow an angle chase through triangles, parallel lines and circles. Reveal one deduction at a time.",
   "build-add-take-away": "Move objects to model counting, addition and subtraction on the board.",
   "fractions-practice": "Generate fraction and mixed-number questions with worked solutions.",
   "bar-models": "Reveal each step of a bar model for fractions, percentages and ratio.",
@@ -12195,6 +12198,8 @@ function publicTeachingTools() {
 function freeToolCard(tool) {
   const description = featuredFreeToolDescriptions[tool.slug] || tool.description;
   return `<article class="home-card free-tool-card">
+    <img class="free-tool-illustration" src="assets/site/free-tools/${escapeHtml(tool.slug)}.webp"
+      alt="" width="720" height="360" loading="lazy">
     <span class="badge free">${publicToolAccessLabel(tool)}</span>
     <h3>${escapeHtml(tool.title)}</h3>
     <p>${escapeHtml(description)}</p>
@@ -12229,22 +12234,36 @@ function renderFreeToolAccessCheck() {
 function renderFreeTools() {
   if (!state.accessLoaded) return renderFreeToolAccessCheck();
   const available = publicTeachingTools();
+  const starters = freeToolStarters.map(slug => available.find(tool => tool.slug === slug)).filter(Boolean);
+  for (const tool of available) {
+    if (starters.length >= 3) break;
+    if (!starters.includes(tool)) starters.push(tool);
+  }
   const groups = new Map();
   for (const tool of available) {
-    const category = tool.category;
-    if (!groups.has(category)) groups.set(category, []);
-    groups.get(category).push(tool);
+    if (starters.includes(tool)) continue;
+    if (!groups.has(tool.category)) groups.set(tool.category, []);
+    groups.get(tool.category).push(tool);
   }
   app.innerHTML = `
-    ${pageHeader("Free Teaching Tools", "Open a tool and start teaching. No account needed.")}
-    ${[...groups].map(([category, entries]) => `<section class="free-tools-section">
-      <h2>${escapeHtml(category)}</h2>
-      <div class="free-tool-grid">${entries.map(freeToolCard).join("")}</div>
-    </section>`).join("")}
-    ${available.length ? "" : '<p>No free tools are available at the moment.</p>'}
-    <p><a href="#/how-to-use-this-site">How to use Kaizen Maths</a> · <a href="#/tools">Browse the full library</a></p>
-    ${freeToolsTrialInvitation()}
-    <div data-discovery-preferences></div>`;
+    <section class="free-landing" aria-labelledby="freeLandingTitle">
+      <header class="free-landing-hero">
+        <h1 id="freeLandingTitle">Free Teaching Tools</h1>
+        <p>Try a visual maths activity for your next lesson. Pick a tool and start teaching without signing in.</p>
+      </header>
+      ${starters.length ? `<div class="free-tool-grid free-starter-grid" aria-label="Three tools to try">${starters.map(freeToolCard).join("")}</div>`
+        : '<p>No free tools are available at the moment.</p>'}
+      ${groups.size ? `<details class="free-library">
+        <summary>Browse more free teaching tools <span>${available.length - starters.length} more</span></summary>
+        ${[...groups].map(([category, entries]) => `<section class="free-tools-section">
+          <h2>${escapeHtml(category)}</h2>
+          <div class="free-tool-grid">${entries.map(freeToolCard).join("")}</div>
+        </section>`).join("")}
+      </details>` : ""}
+      ${freeToolsTrialInvitation()}
+      <p class="free-landing-links"><a href="#/how-to-use-this-site">How to use Kaizen Maths</a> · <a href="#/tools">Browse the full library</a></p>
+      <div data-discovery-preferences></div>
+    </section>`;
   bindAuthActions(app);
   window.KaizenDiscovery?.mountPreferences();
 }
@@ -12252,9 +12271,9 @@ function renderFreeTools() {
 function featuredFreeToolsHtml() {
   if (!state.accessLoaded) return "";
   const available = publicTeachingTools();
-  const featured = Object.keys(featuredFreeToolDescriptions)
+  const featured = [...new Set([...freeToolStarters, ...Object.keys(featuredFreeToolDescriptions)])]
     .map(slug => available.find(tool => tool.slug === slug))
-    .filter(Boolean);
+    .filter(Boolean).slice(0, 6);
   for (const tool of available) {
     if (featured.length === 6) break;
     if (!featured.includes(tool)) featured.push(tool);

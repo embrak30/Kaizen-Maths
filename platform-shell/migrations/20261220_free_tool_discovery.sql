@@ -32,7 +32,7 @@ begin
        'substitution','fractions-practice','pythagoras-theorem','averages-range',
        'classroom-displays','dynamic-classroom-displays','concept-explainer','anchor-charts',
        'bar-models','area-models','build-add-take-away','number-web',
-       'elementary-starter-board','elementary-maths-playground'
+       'elementary-starter-board','elementary-maths-playground','advanced-angle-challenges'
      )
      or exists(select 1 from public.tool_access where tool_slug=p_tool and required_access<>'free') then
     return false;
