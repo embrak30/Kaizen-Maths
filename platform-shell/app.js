@@ -12195,17 +12195,105 @@ function publicTeachingTools() {
     && tool.toolPath && requiredAccess(tool) === "free");
 }
 
-function freeToolCard(tool) {
+const freeStarterTitles = {
+  "advanced-angle-challenges": "Angles",
+  "fractions-practice": "Fractions",
+  "build-add-take-away": "Build and Take Away"
+};
+
+function freeToolCard(tool, { liveExample = false } = {}) {
   const description = featuredFreeToolDescriptions[tool.slug] || tool.description;
-  return `<article class="home-card free-tool-card">
-    <img class="free-tool-illustration" src="assets/site/free-tools/${escapeHtml(tool.slug)}.webp"
-      alt="" width="720" height="360" loading="lazy">
+  const angles = tool.slug === "advanced-angle-challenges";
+  const artwork = angles ? "advanced-angle-sample.svg" : `${tool.slug}.webp`;
+  const title = freeStarterTitles[tool.slug] || tool.title;
+  const illustration = `<img class="free-tool-illustration${angles ? " free-angle-illustration" : ""}"
+    src="assets/site/free-tools/${escapeHtml(artwork)}" alt="" width="720" height="360" loading="lazy">`;
+  return `<article class="home-card free-tool-card"${liveExample ? " data-landing-angle-preview" : ""}>
+    ${liveExample ? `<div data-angle-art class="landing-angle-art">${illustration}</div>` : illustration}
     <span class="badge free">${publicToolAccessLabel(tool)}</span>
-    <h3>${escapeHtml(tool.title)}</h3>
+    <h3>${escapeHtml(title)}</h3>
     <p>${escapeHtml(description)}</p>
+    ${liveExample ? `<details class="landing-angle-preview">
+      <summary>Try this angle question</summary>
+      <p data-angle-question class="landing-angle-question" aria-live="polite">ABCD is cyclic. ∠BAD = 65° and ∠BDA = 33°. Find x = ∠ACD.</p>
+      <div data-angle-controls class="landing-angle-controls" hidden>
+        <button class="button" type="button" data-next-angle>New example</button>
+        <button class="button" type="button" data-reveal-angle aria-expanded="false">Show answer</button>
+      </div>
+      <p data-angle-answer class="landing-angle-answer" aria-live="polite" hidden></p>
+    </details>` : ""}
     <a class="button" href="#/classroom/${escapeHtml(tool.slug)}?from=free-tools"
       aria-label="Open ${escapeHtml(tool.title)}">Open tool</a>
   </article>`;
+}
+
+async function mountLandingAnglePreview(host) {
+  if (!host) return;
+  try {
+    await import("./tools/advanced-angle-challenges/model.js?v=landing-angle-preview-1");
+    await import("./tools/advanced-angle-challenges/diagrams.js?v=landing-angle-preview-1");
+  } catch (_) {
+    return;
+  }
+  if (!host.isConnected) return;
+  const art = host.querySelector("[data-angle-art]");
+  const prompt = host.querySelector("[data-angle-question]");
+  const answer = host.querySelector("[data-angle-answer]");
+  const reveal = host.querySelector("[data-reveal-angle]");
+  const families = ["cyclic", "parallel", "nested", "semicircle"];
+  let family = 0;
+  let question;
+  function showExample(seed) {
+    question = window.AdvancedAngles.generate(families[family], seed);
+    art.innerHTML = window.AdvancedAngleDiagrams.render(question).svg;
+    const svg = art.querySelector("svg");
+    const { x, y, width, height } = svg.getBBox();
+    svg.setAttribute("viewBox", `${x - 14} ${y - 14} ${width + 28} ${height + 28}`);
+    prompt.textContent = question.prompt;
+    answer.textContent = "";
+    answer.hidden = true;
+    reveal.textContent = "Show answer";
+    reveal.setAttribute("aria-expanded", "false");
+  }
+  let seed = 1620;
+  showExample(() => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296));
+  host.querySelector("[data-next-angle]").addEventListener("click", () => {
+    family = (family + 1) % families.length;
+    showExample();
+  });
+  reveal.addEventListener("click", () => {
+    const show = answer.hidden;
+    answer.textContent = show ? question.answer : "";
+    answer.hidden = !show;
+    reveal.textContent = show ? "Hide answer" : "Show answer";
+    reveal.setAttribute("aria-expanded", String(show));
+  });
+  host.querySelector("[data-angle-controls]").hidden = false;
+}
+
+function freeLandingWorkbookShelf() {
+  const books = [
+    { title: "Fractions to Proportion", asset: "fractions-proportion", detail: "Fraction operations, percentages, ratio and proportion." },
+    { title: "Trigonometry", asset: "trigonometry", detail: "Pythagoras, right-angled trigonometry, sine and cosine rules, and 3D problems." }
+  ];
+  return `<section class="free-workbook-shelf" aria-labelledby="freeWorkbookTitle">
+    <div class="free-landing-section-heading">
+      <div><h2 id="freeWorkbookTitle">Free workbooks to print or download</h2>
+      <p>Use the student PDF for practice and the teacher PDF to check the working.</p></div>
+      <a class="button" href="#/workbooks">Browse all workbooks</a>
+    </div>
+    <div class="free-workbook-grid">
+      ${books.map(book => `<article class="free-workbook-item">
+        <img src="assets/workbooks/${book.asset}-preview.jpg" width="595" height="842" alt="" loading="lazy">
+        <div><h3>${book.title}</h3><p>${book.detail}</p>
+          <div class="free-workbook-links">
+            <a href="assets/workbooks/${book.asset}-student.pdf" download aria-label="Download ${book.title} student PDF">Student PDF</a>
+            <a href="assets/workbooks/${book.asset}-teacher.pdf" download aria-label="Download ${book.title} teacher solutions PDF">Worked solutions</a>
+          </div>
+        </div>
+      </article>`).join("")}
+    </div>
+  </section>`;
 }
 
 function freeToolsTrialInvitation() {
@@ -12239,31 +12327,37 @@ function renderFreeTools() {
     if (starters.length >= 3) break;
     if (!starters.includes(tool)) starters.push(tool);
   }
-  const groups = new Map();
-  for (const tool of available) {
-    if (starters.includes(tool)) continue;
-    if (!groups.has(tool.category)) groups.set(tool.category, []);
-    groups.get(tool.category).push(tool);
-  }
+  const more = available.filter(tool => !starters.includes(tool));
   app.innerHTML = `
     <section class="free-landing" aria-labelledby="freeLandingTitle">
       <header class="free-landing-hero">
-        <h1 id="freeLandingTitle">Free Teaching Tools</h1>
-        <p>Try a visual maths activity for your next lesson. Pick a tool and start teaching without signing in.</p>
+        <div class="free-landing-intro">
+          <h1 id="freeLandingTitle">Free maths tools and workbooks</h1>
+          <p>Open a visual tool for your next lesson or download practice to use away from the screen. No account needed.</p>
+        </div>
+        <article class="free-workout-spotlight" aria-labelledby="freeWorkoutTitle">
+          <img src="assets/site/free-tools/angle-workout-preview.jpg" alt="Worked example page from the GCSE Angle Workout" width="368" height="520">
+          <div><h2 id="freeWorkoutTitle">GCSE Angle Workout</h2>
+            <p>101 practice questions with angle facts, self-checks and worked answers in one PDF.</p>
+            <a class="button primary" href="assets/workbooks/kaizen-gcse-angle-workout.pdf" download>Download the workbook</a>
+          </div>
+        </article>
       </header>
-      ${starters.length ? `<div class="free-tool-grid free-starter-grid" aria-label="Three tools to try">${starters.map(freeToolCard).join("")}</div>`
-        : '<p>No free tools are available at the moment.</p>'}
-      ${groups.size ? `<details class="free-library">
-        <summary>Browse more free teaching tools <span>${available.length - starters.length} more</span></summary>
-        ${[...groups].map(([category, entries]) => `<section class="free-tools-section">
-          <h2>${escapeHtml(category)}</h2>
-          <div class="free-tool-grid">${entries.map(freeToolCard).join("")}</div>
-        </section>`).join("")}
-      </details>` : ""}
+      <section class="free-starter-section" aria-labelledby="freeStarterTitle">
+        <div class="free-landing-section-heading"><h2 id="freeStarterTitle">Try a classroom tool</h2></div>
+        ${starters.length ? `<div class="free-tool-grid free-starter-grid">${starters.map(tool => freeToolCard(tool, { liveExample: tool.slug === "advanced-angle-challenges" })).join("")}</div>`
+          : '<p>No free tools are available at the moment.</p>'}
+        ${more.length ? `<details class="free-library">
+          <summary>Browse more free teaching tools <span>${more.length} more</span></summary>
+          <div class="free-tool-grid free-library-grid">${more.map(tool => freeToolCard(tool)).join("")}</div>
+        </details>` : ""}
+      </section>
+      ${freeLandingWorkbookShelf()}
       ${freeToolsTrialInvitation()}
-      <p class="free-landing-links"><a href="#/how-to-use-this-site">How to use Kaizen Maths</a> · <a href="#/tools">Browse the full library</a></p>
+      <p class="free-landing-links"><a href="#/how-to-use-this-site">How to use Kaizen Maths</a> · <a href="#/tools">Browse the full tool library</a></p>
       <div data-discovery-preferences></div>
     </section>`;
+  mountLandingAnglePreview(app.querySelector("[data-landing-angle-preview]"));
   bindAuthActions(app);
   window.KaizenDiscovery?.mountPreferences();
 }
@@ -31294,6 +31388,10 @@ function updateRouteSeo(parts) {
   }
 
   const routeSeo = {
+    "free-tools": {
+      title: routeTitle("Free Maths Tools and Workbooks"),
+      description: "Try interactive angles, fractions and number tools, or download free maths workbooks with worked solutions. No account needed."
+    },
     home: {
       title: SITE_TITLE,
       description: SITE_DESCRIPTION
