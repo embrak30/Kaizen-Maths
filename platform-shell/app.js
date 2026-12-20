@@ -919,13 +919,13 @@ const tools = [
     status: "Imported",
     description: "Practise equivalent fractions, simplifying, mixed-number conversions, the four operations, and multi-step measurement problems.",
     tags: ["numbers", "fractions", "equivalent fractions", "simplifying", "mixed numbers", "operations"],
-    toolPath: "tools/fractions-practice/index.html?v=fractions-levels-2",
+    toolPath: "tools/fractions-practice/index.html?v=fractions-measurements-4",
     imported: true,
     teacherNotes: [
       "Level 1 covers equivalent fractions, simplifying, and converting in both directions between improper fractions and mixed numbers.",
       "Level 2 covers all four operations with fractions, including addition and subtraction with like and unlike denominators.",
       "Level 3 applies all four operations to mixed numbers.",
-      "Level 4 covers stacked BIDMAS expressions and multi-step perimeter, area, and volume problems."
+      "Level 4 covers stacked BIDMAS expressions and multi-step perimeter, area, volume, and time problems."
     ]
   },
   {

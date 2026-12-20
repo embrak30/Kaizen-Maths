@@ -340,7 +340,7 @@
         <li><strong>Level 1:</strong> Equivalent fractions, simplifying, and conversions in both directions.</li>
         <li><strong>Level 2:</strong> The four operations with fractions, including like and unlike denominators for addition and subtraction.</li>
         <li><strong>Level 3:</strong> The four operations with mixed numbers.</li>
-        <li><strong>Level 4:</strong> Stacked BIDMAS expressions and multi-step measurement problems.</li>
+        <li><strong>Level 4:</strong> Stacked BIDMAS expressions and multi-step measurement and time problems.</li>
       </ul>
       <h3>Teaching Focus</h3>
       <ul>
@@ -468,13 +468,14 @@
       },
       4: {
         title: "Level 4: Complex Problems",
-        description: "Evaluate stacked fraction expressions and solve multi-step measurement problems.",
+        description: "Evaluate stacked fraction expressions and solve multi-step measurement and time problems.",
         options: [
           ["select", "Select Problem Type"],
           ["complex_fraction_expression", "Stacked fractions and BIDMAS"],
           ["fraction_perimeter", "Multi-step perimeter"],
           ["fraction_area", "Multi-step area"],
-          ["fraction_volume", "Multi-step volume"]
+          ["fraction_volume", "Multi-step volume"],
+          ["fraction_time", "Multi-step time"]
         ]
       }
     };
@@ -485,6 +486,7 @@
       fraction_perimeter: "Multi-step Perimeter with Fractions",
       fraction_area: "Multi-step Area with Fractions",
       fraction_volume: "Multi-step Volume with Fractions",
+      fraction_time: "Multi-step Time with Fractions",
       multiply_both: "Equivalent Fractions: Multiplication Method",
       divide_both: "Equivalent Fractions: Division Method",
       cross_multiply: "Equivalent Fractions: Cross Multiplication",
@@ -685,100 +687,393 @@
       };
     }
 
+    const recentComplexLayouts = [];
+    const recentPerimeterLayouts = [];
+
+    function nextLayout(layouts, recent) {
+      const choices = layouts.filter(layout => !recent.includes(layout));
+      const layout = choices[random(0, choices.length - 1)];
+      recent.push(layout);
+      if (recent.length > 4) recent.shift();
+      return layout;
+    }
+
+    function fractionOperand(value) {
+      const text = formatFraction(value.num, value.den);
+      const steps = value.num > value.den
+        ? [mixedConversionStep(Math.floor(value.num / value.den), value.num % value.den, value.den)]
+        : [];
+      return { text, value, steps };
+    }
+
+    function combineOperands(left, operator, right) {
+      const operations = {
+        "+": [addFractions, crossAddSubtractSteps],
+        "−": [subtractFractions, crossAddSubtractSteps],
+        "×": [multiplyFractions, multiplyFractionSteps],
+        "÷": [divideFractions, divideFractionSteps]
+      };
+      const [calculate, explain] = operations[operator];
+      return {
+        text: `${left.text} ${operator} ${right.text}`,
+        value: calculate(left.value, right.value),
+        steps: [...left.steps, ...right.steps, ...explain(left.value, right.value, operator)]
+      };
+    }
+
+    function groupOperand(operand) {
+      return { ...operand, text: `(${operand.text})` };
+    }
+
+    function powerOperand(base, exponent) {
+      const value = reduceFraction(makeFraction(base.value.num ** exponent, base.value.den ** exponent));
+      const power = ["⁰", "¹", "²", "³"][exponent];
+      const text = `(${base.text})${power}`;
+      const evaluatedPower = `(${fractionValue(base.value)})${power}`;
+      const expansion = exponent === 0
+        ? "1 (the base is nonzero)"
+        : `${Array(exponent).fill(fractionValue(base.value)).join(" × ")} = ${fractionValue(value)}`;
+      return { text, value, steps: [...base.steps, `${evaluatedPower} = ${expansion}`] };
+    }
+
+    const complexLayouts = [
+      (a, b, c, d, e) => [combineOperands(a, "÷", b), combineOperands(c, "×", groupOperand(combineOperands(e, "−", d)))],
+      (a, b, c, d) => [powerOperand(combineOperands(a, "+", b), 3), combineOperands(c, "+", d)],
+      (a, b, c, d, e) => [combineOperands(e, "−", combineOperands(a, "×", b)), combineOperands(c, "÷", d)],
+      (a, b, c, d, e) => [combineOperands(a, "+", powerOperand(combineOperands(e, "−", b), 0)), combineOperands(c, "×", d)],
+      (a, b, c, d) => [combineOperands(a, "×", b), powerOperand(combineOperands(c, "+", d), 2)],
+      (a, b, c, d, e) => [combineOperands(groupOperand(combineOperands(e, "−", a)), "÷", b), combineOperands(c, "−", powerOperand(d, 3))],
+      (a, b, c, d, e) => [combineOperands(a, "+", combineOperands(b, "÷", c)), combineOperands(e, "−", d)],
+      (a, b, c, d, e) => [combineOperands(a, "−", e), combineOperands(groupOperand(combineOperands(b, "+", c)), "÷", d)]
+    ];
+
     function makeComplexFractionProblem() {
-      const a = makeFraction(...randomProper(6));
-      const b = makeFraction(...randomProper(6));
-      const mixedDen = random(3, 5);
-      const whole = random(1, 2);
-      const mixedNum = random(1, mixedDen - 1);
-      const mixed = makeFraction(improperFromMixed(whole, mixedNum, mixedDen), mixedDen);
-      const c = makeFraction(1, random(2, 5));
-      const squareSum = random(0, 1) === 1;
-      const sum = addFractions(a, b);
-      const squaredTerm = squareSum ? sum : b;
-      const square = multiplyFractions(squaredTerm, squaredTerm);
-      const numerator = squareSum ? square : addFractions(a, square);
-      const denominator = subtractFractions(mixed, c);
-      const result = divideFractions(numerator, denominator);
-      const squared = (value) => `(${fractionValue(value)})²`;
-      const numeratorText = squareSum
-        ? `(${fractionValue(a)} + ${fractionValue(b)})²`
-        : `${fractionValue(a)} + ${squared(b)}`;
-      const squareStep = `${squared(squaredTerm)} = ${fractionValue(squaredTerm)} × ${fractionValue(squaredTerm)} = ${fractionValue(square)}`;
-      const numeratorSteps = squareSum
-        ? ["Add inside the brackets first.", ...crossAddSubtractSteps(a, b, "+"), squareStep]
-        : ["Square the second fraction first.", squareStep, ...crossAddSubtractSteps(a, square, "+")];
+      const layout = nextLayout(complexLayouts, recentComplexLayouts);
+      const [numerator, denominator] = layout(
+        fractionOperand(makeFraction(...randomProper(6))),
+        fractionOperand(makeFraction(...randomProper(6))),
+        fractionOperand(makeFraction(random(3, 4), 5)),
+        fractionOperand(makeFraction(1, random(2, 5))),
+        fractionOperand(makeFraction(random(4, 5), 3))
+      );
+      const result = divideFractions(numerator.value, denominator.value);
 
       return {
-        equation: `Evaluate ${fraction(numeratorText, `${mixedNumber(whole, mixedNum, mixedDen)} − ${fractionValue(c)}`)}`,
+        equation: `Evaluate ${fraction(numerator.text, denominator.text)}`,
         answer: formatFraction(result.num, result.den),
         steps: [
           "Numerator:",
-          ...numeratorSteps,
+          ...numerator.steps,
           "Denominator:",
-          mixedConversionStep(whole, mixedNum, mixedDen),
-          ...crossAddSubtractSteps(mixed, c, "−"),
-          `${fraction(fractionValue(numerator), fractionValue(denominator))} = ${fractionValue(numerator)} ÷ ${fractionValue(denominator)}`,
-          ...divideFractionSteps(numerator, denominator)
+          ...denominator.steps,
+          `${fraction(fractionValue(numerator.value), fractionValue(denominator.value))} = ${fractionValue(numerator.value)} ÷ ${fractionValue(denominator.value)}`,
+          ...divideFractionSteps(numerator.value, denominator.value)
         ]
       };
+    }
+
+    function measurement(value) {
+      return `${formatFraction(value.num, value.den)} m`;
+    }
+
+    function perimeterProblem(equation, result, steps) {
+      return { equation, answer: measurement(result), steps };
+    }
+
+    const perimeterLayouts = [
+      (length, width, gap) => {
+        const perimeter = multiplyFractions(addFractions(length, width), makeFraction(2, 1));
+        const fencing = subtractFractions(perimeter, gap);
+        return perimeterProblem(
+          `A rectangular garden is ${measurement(length)} long and ${measurement(width)} wide. A ${measurement(gap)} gate fills part of one side. How many metres of fencing are needed?`,
+          fencing,
+          [
+            ...crossAddSubtractSteps(length, width, "+"),
+            `Double the sum: 2 × ${fractionValue(addFractions(length, width))} = ${measurement(perimeter)}`,
+            "Subtract the gate opening.",
+            ...crossAddSubtractSteps(perimeter, gap, "−")
+          ]
+        );
+      },
+      (length, width, gap) => {
+        const fixedCut = makeFraction(random(2, 4), 3);
+        const loop = multiplyFractions(addFractions(length, width), makeFraction(2, 1));
+        const used = addFractions(loop, multiplyFractions(gap, makeFraction(2, 1)));
+        const coil = addFractions(addFractions(fixedCut, used), makeFraction(random(3, 9), 4));
+        const afterCut = subtractFractions(coil, fixedCut);
+        return perimeterProblem(
+          `A coil contains ${measurement(coil)} of rope. First cut ${measurement(fixedCut)} for a repair. Use the rest to make one loop around a ${measurement(length)} by ${measurement(width)} frame, allowing an extra ${measurement(gap)} at each of the two ends for a knot. How much rope is left?`,
+          subtractFractions(afterCut, used),
+          [
+            `After the first cut: ${measurement(coil)} − ${measurement(fixedCut)} = ${measurement(afterCut)}`,
+            `Frame perimeter: 2 × (${measurement(length)} + ${measurement(width)}) = ${measurement(loop)}`,
+            `Rope for the loop and knot: ${measurement(loop)} + 2 × ${measurement(gap)} = ${measurement(used)}`,
+            ...crossAddSubtractSteps(afterCut, used, "−")
+          ]
+        );
+      },
+      () => {
+        const short = makeFraction(2, 5);
+        const long = makeFraction(3, 4);
+        const shortCount = random(8, 11);
+        const longCount = random(3, 5);
+        const shortTotal = multiplyFractions(makeFraction(shortCount, 1), short);
+        const longTotal = multiplyFractions(makeFraction(longCount, 1), long);
+        const required = addFractions(shortTotal, longTotal);
+        const difference = makeFraction(random(1, 4), 4);
+        const enough = random(0, 1) === 1;
+        const stock = enough ? addFractions(required, difference) : subtractFractions(required, difference);
+        return {
+          equation: `A roll holds ${measurement(stock)} of trim. A display needs ${shortCount} strips of ${measurement(short)} and ${longCount} strips of ${measurement(long)}. Is there enough trim? How much is left over or how much more is needed?`,
+          answer: enough ? `Yes. ${measurement(difference)} left.` : `No. ${measurement(difference)} more needed.`,
+          steps: [
+            `Short strips: ${shortCount} × ${measurement(short)} = ${measurement(shortTotal)}`,
+            `Long strips: ${longCount} × ${measurement(long)} = ${measurement(longTotal)}`,
+            `Total required: ${measurement(shortTotal)} + ${measurement(longTotal)} = ${measurement(required)}`,
+            ...crossAddSubtractSteps(enough ? stock : required, enough ? required : stock, "−")
+          ]
+        };
+      },
+      (length, width, gap) => {
+        const perimeter = multiplyFractions(addFractions(length, width), makeFraction(2, 1));
+        const edging = subtractFractions(perimeter, gap);
+        const half = divideFractions(perimeter, makeFraction(2, 1));
+        return perimeterProblem(
+          `A rectangular stage has ${measurement(edging)} of edging and one unedged entrance ${measurement(gap)} wide. The stage is ${measurement(length)} long. How wide is it?`,
+          width,
+          [
+            `Restore the entrance: ${measurement(edging)} + ${measurement(gap)} = ${measurement(perimeter)}`,
+            `Length plus width: ${measurement(perimeter)} ÷ 2 = ${measurement(half)}`,
+            ...crossAddSubtractSteps(half, length, "−")
+          ]
+        );
+      },
+      (length, width, gap) => {
+        const joinedLength = addFractions(length, width);
+        const expected = multiplyFractions(addFractions(joinedLength, gap), makeFraction(2, 1));
+        return perimeterProblem(
+          `Two rectangular display panels are placed side by side, flush along their full ${measurement(gap)} edges. The panels extend ${measurement(length)} and ${measurement(width)} away from the join. How much trim is needed around the outside only?`,
+          expected,
+          [
+            `Combined length: ${measurement(length)} + ${measurement(width)} = ${measurement(joinedLength)}`,
+            `The joined edge is inside the display. The outside width is still ${measurement(gap)}.`,
+            `Outside perimeter: 2 × (${measurement(joinedLength)} + ${measurement(gap)}) = ${measurement(expected)}`
+          ]
+        );
+      },
+      (length, width, gap) => {
+        const loop = multiplyFractions(addFractions(length, width), makeFraction(2, 1));
+        const perFrame = addFractions(loop, gap);
+        const frames = random(2, 4);
+        const stock = addFractions(multiplyFractions(perFrame, makeFraction(frames, 1)), makeFraction(random(2, 7), 4));
+        const quotient = divideFractions(stock, perFrame);
+        const leftover = subtractFractions(stock, multiplyFractions(perFrame, makeFraction(frames, 1)));
+        return {
+          equation: `A club has ${measurement(stock)} of tape. Each ${measurement(length)} by ${measurement(width)} frame needs tape around all four sides, plus ${measurement(gap)} for an overlap. How many complete frames can be taped, and how much tape remains?`,
+          answer: `${frames} frames, ${measurement(leftover)} left.`,
+          steps: [
+            `One frame perimeter: 2 × (${measurement(length)} + ${measurement(width)}) = ${measurement(loop)}`,
+            `Tape per frame: ${measurement(loop)} + ${measurement(gap)} = ${measurement(perFrame)}`,
+            `${measurement(stock)} ÷ ${measurement(perFrame)} = ${formatFraction(quotient.num, quotient.den)}, so ${frames} complete frames.`,
+            `Tape left: ${measurement(stock)} − ${frames} × ${measurement(perFrame)} = ${measurement(leftover)}`
+          ]
+        };
+      }
+    ];
+
+    const recentAreaLayouts = [];
+    const recentVolumeLayouts = [];
+    const recentTimeLayouts = [];
+
+    function quantity(value, unit) {
+      return `${formatFraction(value.num, value.den)} ${unit}`;
+    }
+
+    function makeAreaProblem(length, width, strip) {
+      const base = multiplyFractions(length, width);
+      const part = makeFraction(random(2, 4), 5);
+      const half = makeFraction(1, 2);
+      const l = measurement(length);
+      const w = measurement(width);
+      const s = measurement(strip);
+      const area = value => quantity(value, "m²");
+      switch (nextLayout([1, 2, 3, 4, 5], recentAreaLayouts)) {
+        case 1: {
+          const remainingWidth = subtractFractions(width, strip);
+          const result = multiplyFractions(length, remainingWidth);
+          return {
+            equation: `A mat is ${l} long and ${w} wide. A strip ${s} wide is cut off along its full length. Find the remaining area.`,
+            answer: area(result),
+            steps: [`Remaining width: ${w} − ${s} = ${measurement(remainingWidth)}`, `Remaining area: ${l} × ${measurement(remainingWidth)} = ${area(result)}`]
+          };
+        }
+        case 2: {
+          const extension = multiplyFractions(width, strip);
+          const result = addFractions(base, extension);
+          return {
+            equation: `A rectangular patio is ${l} long and ${w} wide. A triangular extension has base ${w} and perpendicular height twice ${s}. Find the combined area.`,
+            answer: area(result),
+            steps: [`Patio area: ${l} × ${w} = ${area(base)}`, `Triangle area: ½ × ${w} × (2 × ${s}) = ${area(extension)}`, `Combined area: ${area(base)} + ${area(extension)} = ${area(result)}`]
+          };
+        }
+        case 3: {
+          const planted = multiplyFractions(base, part);
+          const result = multiplyFractions(subtractFractions(base, planted), half);
+          return {
+            equation: `A ${l} by ${w} plot has crops on ${fractionValue(part)} of its area. Half the remaining area is covered with mulch. Find the area covered with mulch.`,
+            answer: area(result),
+            steps: [`Total area: ${l} × ${w} = ${area(base)}`, `Crops: ${fractionValue(part)} × ${area(base)} = ${area(planted)}`, `Mulch: (${area(base)} − ${area(planted)}) ÷ 2 = ${area(result)}`]
+          };
+        }
+        case 4: {
+          const cutout = multiplyFractions(strip, strip);
+          const remaining = subtractFractions(base, cutout);
+          return {
+            equation: `A rectangular board is ${l} long. A square of side ${s} is cut out. The remaining board has area ${area(remaining)}. Find the original width.`,
+            answer: w,
+            steps: [`Square area: ${s} × ${s} = ${area(cutout)}`, `Original area: ${area(remaining)} + ${area(cutout)} = ${area(base)}`, `Original width: ${area(base)} ÷ ${l} = ${w}`]
+          };
+        }
+        case 5: {
+          const patch = multiplyFractions(strip, width);
+          const available = multiplyFractions(base, part);
+          const quotient = divideFractions(available, patch);
+          const count = Math.floor(quotient.num / quotient.den);
+          const remainder = subtractFractions(available, multiplyFractions(patch, makeFraction(count, 1)));
+          return {
+            equation: `A roll of turf originally covered ${l} by ${w}. Only ${fractionValue(part)} of that area is left. Each repair uses an area equal to a ${s} by ${w} strip. If the turf can be pieced together, how many whole repairs can be covered and what area is left?`,
+            answer: `${count} repairs, ${area(remainder)} left.`,
+            steps: [`Available area: ${l} × ${w} × ${fractionValue(part)} = ${area(available)}`, `Area per repair: ${s} × ${w} = ${area(patch)}`, `${area(available)} ÷ ${area(patch)} = ${formatFraction(quotient.num, quotient.den)}, giving ${count} whole repairs.`, `Left: ${area(available)} − ${count} × ${area(patch)} = ${area(remainder)}`]
+          };
+        }
+      }
+    }
+
+    function makeVolumeProblem(length, width, height) {
+      const base = multiplyFractions(length, width);
+      const capacity = multiplyFractions(base, height);
+      const share = makeFraction(random(2, 4), 5);
+      const half = makeFraction(1, 2);
+      const l = measurement(length);
+      const w = measurement(width);
+      const h = measurement(height);
+      const volume = value => quantity(value, "m³");
+      switch (nextLayout([1, 2, 3, 4, 5], recentVolumeLayouts)) {
+        case 1: {
+          const filled = multiplyFractions(capacity, share);
+          const drained = multiplyFractions(filled, half);
+          const left = subtractFractions(filled, drained);
+          return {
+            equation: `A rectangular tank is ${l} by ${w} by ${h}. It is filled to ${fractionValue(share)} of its capacity, then half the water is drained. How much water remains?`,
+            answer: volume(left),
+            steps: [`Capacity: ${l} × ${w} × ${h} = ${volume(capacity)}`, `Initial water volume: ${fractionValue(share)} × ${volume(capacity)} = ${volume(filled)}`, `Subtract the water drained: ${volume(filled)} − ${volume(drained)} = ${volume(left)}`]
+          };
+        }
+        case 2: {
+          const filled = multiplyFractions(capacity, share);
+          return {
+            equation: `A rectangular tank has a ${l} by ${w} base. It holds ${volume(filled)} when ${fractionValue(share)} full. Find the full height.`,
+            answer: h,
+            steps: [`Full capacity: ${volume(filled)} ÷ ${fractionValue(share)} = ${volume(capacity)}`, `Base area: ${l} × ${w} = ${quantity(base, "m²")}`, `Height: ${volume(capacity)} ÷ ${quantity(base, "m²")} = ${h}`]
+          };
+        }
+        case 3: {
+          const otherBase = multiplyFractions(base, half);
+          const otherVolume = multiplyFractions(otherBase, height);
+          const total = addFractions(capacity, otherVolume);
+          return {
+            equation: `Two rectangular planters are each ${l} long and ${h} deep. One is ${w} wide and the other is half as wide. How much soil fills both planters?`,
+            answer: volume(total),
+            steps: [`Wider planter: ${l} × ${w} × ${h} = ${volume(capacity)}`, `Narrower planter: ${l} × ${measurement(multiplyFractions(width, half))} × ${h} = ${volume(otherVolume)}`, `Total: ${volume(capacity)} + ${volume(otherVolume)} = ${volume(total)}`]
+          };
+        }
+        case 4: {
+          const transferred = multiplyFractions(capacity, share);
+          const receivingBase = multiplyFractions(base, half);
+          const depth = divideFractions(transferred, receivingBase);
+          return {
+            equation: `A ${l} by ${w} tank contains water ${h} deep. Pour ${fractionValue(share)} of the water into a second tank of the same length and half the width. Find the new water depth in the second tank.`,
+            answer: measurement(depth),
+            steps: [`Water transferred: ${fractionValue(share)} × ${l} × ${w} × ${h} = ${volume(transferred)}`, `Second base area: ${l} × ${measurement(multiplyFractions(width, half))} = ${quantity(receivingBase, "m²")}`, `Depth: ${volume(transferred)} ÷ ${quantity(receivingBase, "m²")} = ${measurement(depth)}`]
+          };
+        }
+        case 5: {
+          const hole = multiplyFractions(multiplyFractions(share, share), height);
+          const result = subtractFractions(capacity, hole);
+          return {
+            equation: `A concrete block is ${l} long, ${w} wide and ${h} tall. A square opening of side ${measurement(share)} runs vertically through the full block. Find the volume of concrete left.`,
+            answer: volume(result),
+            steps: [`Solid block: ${l} × ${w} × ${h} = ${volume(capacity)}`, `Opening: ${measurement(share)} × ${measurement(share)} × ${h} = ${volume(hole)}`, `Concrete left: ${volume(capacity)} − ${volume(hole)} = ${volume(result)}`]
+          };
+        }
+      }
+    }
+
+    function clockTime(minutes) {
+      const hours = Math.floor(minutes / 60) % 24;
+      return `${String(hours).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+    }
+
+    function makeTimeProblem() {
+      const first = random(2, 5) * 10;
+      const second = random(2, 4) * 12;
+      const breakTime = random(2, 4) * 5;
+      const total = first + second + breakTime;
+      const start = random(8, 16) * 60 + random(0, 3) * 15;
+      const hours = minutes => quantity(makeFraction(minutes, 60), "h");
+      const conversions = [first, second, breakTime].map(minutes => `${hours(minutes)} = ${minutes} min`);
+      switch (nextLayout([1, 2, 3, 4, 5], recentTimeLayouts)) {
+        case 1:
+          return {
+            equation: `A journey starts at ${clockTime(start)}. The first leg takes ${hours(first)}, followed by a stop of ${hours(breakTime)} and a second leg of ${hours(second)}. What time does the journey end?`,
+            answer: clockTime(start + total),
+            steps: [...conversions, `Elapsed time: ${first} + ${breakTime} + ${second} = ${total} min`, `${clockTime(start)} plus ${total} min is ${clockTime(start + total)}.`]
+          };
+        case 2:
+          return {
+            equation: `A rehearsal must finish by ${clockTime(start + total)}. Warm-up takes ${hours(first)}, practice takes ${hours(second)} and packing away takes ${hours(breakTime)}. What is the latest start time?`,
+            answer: clockTime(start),
+            steps: [...conversions, `Total time: ${first} + ${second} + ${breakTime} = ${total} min`, `${clockTime(start + total)} minus ${total} min is ${clockTime(start)}.`]
+          };
+        case 3: {
+          const share = makeFraction(3, 5);
+          const window = random(2, 4) * 60;
+          const training = window * share.num / share.den;
+          const left = window - training - breakTime;
+          return {
+            equation: `A workshop lasts ${hours(window)}. Training fills ${fractionValue(share)} of the whole workshop and the break takes ${hours(breakTime)}. Give the time left for independent work in minutes.`,
+            answer: `${left} min`,
+            steps: [`${hours(window)} = ${window} min`, `Training: ${fractionValue(share)} × ${window} = ${training} min`, `Break: ${hours(breakTime)} = ${breakTime} min`, `Independent work: ${window} − ${training} − ${breakTime} = ${left} min`]
+          };
+        }
+        case 4: {
+          const time = random(3, 4) * 60;
+          const count = Math.floor((time - first) / second);
+          const left = time - first - count * second;
+          return {
+            equation: `A studio is booked for ${hours(time)}. Setup takes ${hours(first)} and each complete recording takes ${hours(second)}. How many complete recordings fit and how many minutes remain?`,
+            answer: `${count} recordings, ${left} min left.`,
+            steps: [`Time after setup: ${time} − ${first} = ${time - first} min`, `${hours(second)} = ${second} min per recording`, `${time - first} ÷ ${second} gives ${count} complete recordings.`, `Time left: ${time - first} − ${count} × ${second} = ${left} min`]
+          };
+        }
+        case 5:
+          return {
+            equation: `A charity walk lasts from ${clockTime(start)} to ${clockTime(start + total)}. The first section takes ${hours(first)} and a rest takes ${hours(breakTime)}. What fraction of an hour does the final section take?`,
+            answer: hours(second),
+            steps: [`Clock time elapsed: ${total} min`, conversions[0], conversions[2], `Final section: ${total} − ${first} − ${breakTime} = ${second} min = ${hours(second)}`]
+          };
+      }
     }
 
     function makeMeasurementProblem(type) {
       const length = makeFraction(random(4, 7) * 2 + 1, 2);
       const width = makeFraction(random(2, 5) * 4 + 1, 4);
       const strip = makeFraction(1, random(2, 4));
-      const oneHalf = makeFraction(1, 2);
-      const lengthText = formatFraction(length.num, length.den);
-      const widthText = formatFraction(width.num, width.den);
-      const stripText = fractionValue(strip);
-
       if (type === "fraction_perimeter") {
-        const sum = addFractions(length, width);
-        const perimeter = multiplyFractions(sum, makeFraction(2, 1));
-        const fencing = subtractFractions(perimeter, strip);
-        return {
-          equation: `A rectangular garden is ${lengthText} m long and ${widthText} m wide. A ${stripText} m gate fills part of one side. How much fencing is needed?`,
-          answer: `${formatFraction(fencing.num, fencing.den)} m`,
-          steps: [
-            "Add the length and width.",
-            ...crossAddSubtractSteps(length, width, "+"),
-            `Double to find the perimeter: 2 × ${fractionValue(sum)} = ${fractionValue(perimeter)} m`,
-            "Subtract the width of the gate.",
-            ...crossAddSubtractSteps(perimeter, strip, "−")
-          ]
-        };
+        return nextLayout(perimeterLayouts, recentPerimeterLayouts)(length, width, strip);
       }
-
-      if (type === "fraction_area") {
-        const remainingWidth = subtractFractions(width, strip);
-        const area = multiplyFractions(length, remainingWidth);
-        return {
-          equation: `A rectangular mat is ${lengthText} m long and ${widthText} m wide. A strip ${stripText} m wide is cut off along the full length. Find the area of the remaining mat.`,
-          answer: `${formatFraction(area.num, area.den)} m²`,
-          steps: [
-            "Subtract the strip from the original width.",
-            ...crossAddSubtractSteps(width, strip, "−"),
-            "Multiply the length by the remaining width.",
-            ...multiplyFractionSteps(length, remainingWidth)
-          ]
-        };
-      }
-
-      const height = makeFraction(random(3, 7), 4);
-      const baseArea = multiplyFractions(length, width);
-      const filledDepth = multiplyFractions(height, oneHalf);
-      const filled = multiplyFractions(baseArea, filledDepth);
-      return {
-        equation: `A rectangular tank has a base ${lengthText} m by ${widthText} m and is ${formatFraction(height.num, height.den)} m tall. Water reaches half its height. Find the volume of water.`,
-        answer: `${formatFraction(filled.num, filled.den)} m³`,
-        steps: [
-          `Water depth: ${fractionValue(height)} × ${fractionValue(oneHalf)} = ${fractionValue(filledDepth)} m`,
-          `Base area: ${fractionValue(length)} × ${fractionValue(width)} = ${fractionValue(baseArea)} m²`,
-          `Volume = ${fractionValue(baseArea)} × ${fractionValue(filledDepth)}`,
-          ...multiplyFractionSteps(baseArea, filledDepth)
-        ]
-      };
+      if (type === "fraction_area") return makeAreaProblem(length, width, strip);
+      return makeVolumeProblem(length, width, makeFraction(random(3, 7), 4));
     }
 
     function problemByType(type) {
@@ -1030,6 +1325,8 @@
           return makeConversionProblem(true);
         case "to_improper_fraction":
           return makeConversionProblem(false);
+        case "fraction_time":
+          return makeTimeProblem();
         case "fraction_perimeter":
         case "fraction_area":
         case "fraction_volume":
