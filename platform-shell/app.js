@@ -3166,6 +3166,7 @@ const state = {
   siteTestimonials: [],
   testimonialsLoaded: false,
   accessLoaded: false,
+  accessLoadFailed: false,
   tutorLearners: [],
   tutorSessions: [],
   tutorTopics: [],
@@ -3719,12 +3720,12 @@ function isAdmin() {
 
 function toolCatalogDataShouldRerenderCurrentRoute() {
   const route = routeParts()[0] || "home";
-  return ["home", "tools", "teaching-tools", "collections", "coverage-map", "curriculum-alignments", "textbook-alignments", "textbook-assessments", "admin"].includes(route);
+  return ["home", "free-tools", "tools", "teaching-tools", "collections", "coverage-map", "curriculum-alignments", "textbook-alignments", "textbook-assessments", "admin"].includes(route);
 }
 
 function authSensitiveRouteShouldRerender() {
   const route = routeParts()[0] || "home";
-  return ["tools", "teaching-tools", "classroom", "classroom-remote", "curriculum-alignments", "worksheet-generator", "gcse-exam-style", "class-tasks", "admin", "tutor-workspace", "school-space", "upgrade", "kaizen-university", "bar-modelling-course"].includes(route);
+  return ["home", "free-tools", "tools", "teaching-tools", "classroom", "classroom-remote", "curriculum-alignments", "worksheet-generator", "gcse-exam-style", "class-tasks", "admin", "tutor-workspace", "school-space", "upgrade", "kaizen-university", "bar-modelling-course"].includes(route);
 }
 
 function currentAuthAccessKey() {
@@ -3821,6 +3822,17 @@ function requiredAccessLabel(tool) {
   return titleCaseAccess(requiredAccess(tool));
 }
 
+function publicToolAccessLabel(tool) {
+  const access = requiredAccess(tool);
+  return ({
+    free: "Free · No sign-in",
+    trial: "Included in trial or membership",
+    pro: "Teacher or school membership",
+    school: "School membership",
+    admin: "Admin access"
+  })[access] || requiredAccessLabel(tool);
+}
+
 function toolMetadata(tool) {
   return state.toolMetadata[tool.slug] || {};
 }
@@ -3871,7 +3883,7 @@ function signInCallout(title = "Sign in to continue") {
       <h2>${title}</h2>
       <p>${signedIn ? "Your current account does not include this part of the virtual textbook. Upgrade for individual teacher access, or contact us for school access." : "Free visitors can try a small sample from the virtual textbook. Sign in with Google to start a 30-day trial and access the wider topic library, worksheet tools, and classroom question sets."}</p>
       ${signedIn ? `<a class="button primary" href="#/upgrade">View Upgrade Options</a>` : `<button class="button primary" type="button" data-auth-action="signin">Sign in with Google</button>`}
-      <a class="button" href="#/tools">Back to Free Tools</a>
+      <a class="button" href="#/free-tools">Back to Free Tools</a>
     </section>
   `;
 }
@@ -6434,16 +6446,20 @@ function bindAuthActions(root = document) {
 }
 
 async function loadToolAccessSettings({ rerender = false } = {}) {
-  const client = await window.KaizenAuth?.getClient?.().catch(() => null);
-  if (!client) return;
   try {
+    const client = await window.KaizenAuth?.getClient?.();
+    if (!client) throw new Error("Tool access service unavailable");
     const { data, error } = await client.from("tool_access").select("tool_slug, required_access");
     if (error) throw error;
     state.toolAccess = Object.fromEntries((data || []).map((row) => [row.tool_slug, row.required_access]));
     state.accessLoaded = true;
-    if (rerender && toolCatalogDataShouldRerenderCurrentRoute()) renderRoute();
+    state.accessLoadFailed = false;
   } catch (error) {
+    state.accessLoadFailed = !state.accessLoaded;
     console.warn("Kaizen access settings unavailable:", error.message);
+  }
+  if (rerender && (toolCatalogDataShouldRerenderCurrentRoute() || app.querySelector("[data-free-launch-access]"))) {
+    renderRoute();
   }
 }
 
@@ -12162,6 +12178,95 @@ function renderContactPage() {
   `;
 }
 
+const featuredFreeToolDescriptions = {
+  "build-add-take-away": "Move objects to model counting, addition and subtraction on the board.",
+  "fractions-practice": "Generate fraction and mixed-number questions with worked solutions.",
+  "bar-models": "Reveal each step of a bar model for fractions, percentages and ratio.",
+  "substitution": "Generate algebra practice with step-by-step substitution.",
+  "pythagoras-theorem": "Practise finding missing lengths in right-angled triangles.",
+  "averages-range": "Create practice on mean, median, mode and range."
+};
+
+function publicTeachingTools() {
+  return tools.filter(tool => tool.slug !== "interface-guide" && isVisibleTool(tool)
+    && tool.toolPath && requiredAccess(tool) === "free");
+}
+
+function freeToolCard(tool) {
+  const description = featuredFreeToolDescriptions[tool.slug] || tool.description;
+  return `<article class="home-card free-tool-card">
+    <span class="badge free">${publicToolAccessLabel(tool)}</span>
+    <h3>${escapeHtml(tool.title)}</h3>
+    <p>${escapeHtml(description)}</p>
+    <a class="button" href="#/classroom/${escapeHtml(tool.slug)}?from=free-tools"
+      aria-label="Open ${escapeHtml(tool.title)}">Open tool</a>
+  </article>`;
+}
+
+function freeToolsTrialInvitation() {
+  return isSignedIn() ? "" : `<aside class="free-tools-trial">
+    <div><h2>Try the wider teaching workspace</h2>
+    <p>Start a 30-day trial to explore more topics, build worksheets and create classroom resources.</p></div>
+    <button class="button" type="button" data-auth-action="signin" data-discovery-trial>Start a 30-day trial</button>
+  </aside>`;
+}
+
+function renderFreeToolAccessCheck() {
+  app.innerHTML = `<section class="panel" data-free-launch-access>
+    <h1>Free Teaching Tools</h1>
+    <p role="status">${state.accessLoadFailed
+      ? "Free tool availability could not be checked. Please try again."
+      : "Checking free tool availability…"}</p>
+    ${state.accessLoadFailed ? '<button class="button" id="retryFreeToolAccess">Try again</button>' : ""}
+  </section>`;
+  app.querySelector("#retryFreeToolAccess")?.addEventListener("click", () => {
+    state.accessLoadFailed = false;
+    renderFreeToolAccessCheck();
+    loadToolAccessSettings({ rerender: true });
+  });
+}
+
+function renderFreeTools() {
+  if (!state.accessLoaded) return renderFreeToolAccessCheck();
+  const available = publicTeachingTools();
+  const groups = new Map();
+  for (const tool of available) {
+    const category = tool.category;
+    if (!groups.has(category)) groups.set(category, []);
+    groups.get(category).push(tool);
+  }
+  app.innerHTML = `
+    ${pageHeader("Free Teaching Tools", "Open a tool and start teaching. No account needed.")}
+    ${[...groups].map(([category, entries]) => `<section class="free-tools-section">
+      <h2>${escapeHtml(category)}</h2>
+      <div class="free-tool-grid">${entries.map(freeToolCard).join("")}</div>
+    </section>`).join("")}
+    ${available.length ? "" : '<p>No free tools are available at the moment.</p>'}
+    <p><a href="#/how-to-use-this-site">How to use Kaizen Maths</a> · <a href="#/tools">Browse the full library</a></p>
+    ${freeToolsTrialInvitation()}
+    <div data-discovery-preferences></div>`;
+  bindAuthActions(app);
+  window.KaizenDiscovery?.mountPreferences();
+}
+
+function featuredFreeToolsHtml() {
+  if (!state.accessLoaded) return "";
+  const available = publicTeachingTools();
+  const featured = Object.keys(featuredFreeToolDescriptions)
+    .map(slug => available.find(tool => tool.slug === slug))
+    .filter(Boolean);
+  for (const tool of available) {
+    if (featured.length === 6) break;
+    if (!featured.includes(tool)) featured.push(tool);
+  }
+  if (!featured.length) return "";
+  return `<section class="section-block free-tools-section" aria-labelledby="homeFreeToolsTitle">
+    <div class="section-heading"><h2 id="homeFreeToolsTitle">Free tools you can use now</h2></div>
+    <div class="free-tool-grid">${featured.map(freeToolCard).join("")}</div>
+    <p><a href="#/free-tools">Explore all free teaching tools →</a></p>
+  </section>`;
+}
+
 function renderHome() {
   const heroContent = homepageHeroContent();
   const programme = programmeContent();
@@ -12202,7 +12307,9 @@ function renderHome() {
   app.innerHTML = `
     <section class="home-hero mission-home-hero">
       <div class="home-hero-actions">
-        <a class="button primary" href="#/kaizen-maths">Explore Kaizen Maths</a>
+        ${isSignedIn()
+          ? '<a class="button primary" href="#/kaizen-maths">Explore Kaizen Maths</a>'
+          : '<a class="button primary" href="#/free-tools">Explore Free Tools</a>'}
         <a class="marketing-secondary-link" href="#/make-it-count">Discover Make It Count</a>
       </div>
       <div class="hero-copy">
@@ -12246,6 +12353,7 @@ function renderHome() {
     </section>
 
 
+    ${isSignedIn() ? "" : featuredFreeToolsHtml()}
     <section class="home-workflow section-block" aria-labelledby="workflowTitle">
       <div class="section-heading">
         <span class="eyebrow">Kaizen Maths Resource</span>
@@ -18197,7 +18305,7 @@ function compactToolDescription(tool) {
 }
 
 function toolIndexRow(tool) {
-  const access = requiredAccessLabel(tool);
+  const access = publicToolAccessLabel(tool);
   const locked = !canAccessTool(tool);
   return `
     <a class="tool-index-row ${locked ? "locked" : ""}" href="#/tools/${escapeHtml(tool.slug)}">
@@ -18207,7 +18315,7 @@ function toolIndexRow(tool) {
       </span>
       <span class="tool-index-meta">
         <span class="badge">${escapeHtml(tool.level)}</span>
-        <span class="badge ${normalise(access)}">${access}</span>
+        <span class="badge ${normalise(requiredAccessLabel(tool))}">${escapeHtml(access)}</span>
         ${locked ? `<span class="badge locked-badge">Sign in</span>` : ""}
       </span>
     </a>
@@ -26668,7 +26776,7 @@ function renderToolInformationPage(tool) {
             <span class="badge">${escapeHtml(tool.category)}</span>
             ${subjectGroup ? `<span class="badge subject-group">${escapeHtml(subjectGroup)}</span>` : ""}
             <span class="badge">${escapeHtml(tool.level)}</span>
-            <span class="badge ${normalise(requiredAccessLabel(tool))}">${escapeHtml(requiredAccessLabel(tool))}</span>
+            <span class="badge ${normalise(requiredAccessLabel(tool))}">${escapeHtml(publicToolAccessLabel(tool))}</span>
           </div>
           <h1>${escapeHtml(tool.title)}</h1>
           <p>${escapeHtml(tool.description)}</p>
@@ -26734,6 +26842,8 @@ function renderToolInformationPage(tool) {
 function renderToolFrame(tool, options = {}) {
   const subjectGroup = toolSubjectGroup(tool);
   const startClassroom = Boolean(options.startClassroom);
+  const guestFreeTool = startClassroom && !isSignedIn() && requiredAccess(tool) === "free"
+    && tool.slug !== "interface-guide";
   const classroomSchoolName = currentSchoolContext()?.school_name || currentSchoolName();
   const frame = tool.imported
     ? `<iframe class="legacy-frame" src="${classroomToolPath(tool.toolPath)}" title="${tool.title}" loading="eager"></iframe>`
@@ -26761,11 +26871,14 @@ function renderToolFrame(tool, options = {}) {
             ${subjectGroup ? `<span class="badge subject-group">${escapeHtml(subjectGroup)}</span>` : ""}
             <span class="badge">${tool.level}</span>
             <span class="badge">${tool.type}</span>
-            <span class="badge ${normalise(requiredAccessLabel(tool))}">${requiredAccessLabel(tool)}</span>
+            <span class="badge ${normalise(requiredAccessLabel(tool))}">${publicToolAccessLabel(tool)}</span>
           </div>`}
           <div class="legacy-toolbar-actions">
             ${startClassroom ? "" : `<span class="tool-path">${tool.toolPath}</span>`}
             ${startClassroom ? "" : `<button class="button primary" id="focusTool" type="button">Classroom View</button>`}
+            ${guestFreeTool ? `<a class="free-classroom-link" href="#/free-tools">Free tools</a>
+            <button class="button free-classroom-trial" type="button" data-auth-action="signin" data-discovery-trial>Start a 30-day trial</button>
+            <div class="free-classroom-preferences" data-discovery-preferences></div>` : ""}
             <button class="button classroom-fullscreen" id="classroomFullscreen" type="button">Full Screen</button>
             <button class="button classroom-capture" id="classroomCapture" type="button">Capture</button>
             <button class="button classroom-remote-button" id="classroomRemote" type="button">Connect</button>
@@ -26798,6 +26911,11 @@ function renderToolFrame(tool, options = {}) {
     </section>
   `;
   bindToolFrame(tool, options);
+  if (guestFreeTool) {
+    bindAuthActions(app);
+    window.KaizenDiscovery?.mountPreferences();
+    window.KaizenDiscovery?.observeTool(tool.slug, app.querySelector("iframe.legacy-frame"));
+  }
 }
 
 function renderToolDetail(slug) {
@@ -26815,15 +26933,18 @@ function renderClassroomTool(slug) {
     app.innerHTML = `${pageHeader("Tool not found", "This route does not match a registered tool.", `<a class="button" href="#/tools">Back to Library</a>`)}`;
     return;
   }
+  const fromFreeTools = new URLSearchParams(location.hash.split("?")[1]).get("from") === "free-tools";
+  if (fromFreeTools && !state.accessLoaded) return renderFreeToolAccessCheck();
   if (!canAccessTool(tool)) {
     app.innerHTML = `
       ${pageHeader(tool.title, tool.description, `<a class="button" href="#/tools/${escapeHtml(tool.slug)}">Tool Info</a>`)}
-      ${signInCallout(`${requiredAccessLabel(tool)} access required`)}
+      ${signInCallout(publicToolAccessLabel(tool))}
     `;
     bindAuthActions();
     return;
   }
-  renderToolFrame(tool, { startClassroom: true, exitRoute: `#/tools/${tool.slug}` });
+  const exitRoute = fromFreeTools && requiredAccess(tool) === "free" ? "#/free-tools" : `#/tools/${tool.slug}`;
+  renderToolFrame(tool, { startClassroom: true, exitRoute });
 }
 
 const trustPages = [
@@ -26981,6 +27102,13 @@ function renderPrivacyNotice() {
     </section>
   `;
   window.KaizenUsage?.mountPreference?.(document.getElementById("usagePrivacyChoice"));
+  const privacyChoice = document.getElementById("usagePrivacyChoice");
+  if (privacyChoice) {
+    const discoveryChoice = document.createElement("div");
+    discoveryChoice.dataset.discoveryPreferences = "";
+    privacyChoice.after(discoveryChoice);
+    window.KaizenDiscovery?.mountPreferences();
+  }
 }
 
 function renderDataProtectionPage() {
@@ -28753,7 +28881,7 @@ function renderAdmin() {
         </table>
       </div>
     </section>
-    <section class="panel admin-panel admin-tab-panel" data-admin-panel="usage"><div id="adminUsage"></div></section>
+    <section class="panel admin-panel admin-tab-panel" data-admin-panel="usage"><div id="adminUsage"></div><div id="adminDiscovery" class="free-tools-section"></div></section>
     <section class="panel admin-panel admin-tab-panel" data-admin-panel="newsletter"><div id="adminNewsletter"></div></section>
     <section class="panel admin-panel admin-tab-panel" data-admin-panel="launch">
       ${launchReadinessChecklistHtml()}
@@ -29090,7 +29218,10 @@ function bindAdmin() {
     document.querySelectorAll(".admin-tab").forEach((item) => item.classList.toggle("active", item.dataset.adminTab === target));
     document.querySelectorAll(".admin-tab-panel").forEach((panel) => panel.classList.toggle("active", panel.dataset.adminPanel === target));
     if (target === "newsletter") window.KaizenNewsletter?.mountAdmin(document.getElementById("adminNewsletter"), { tools, getClient: () => window.KaizenAuth.getClient() });
-    if (target === "usage") window.KaizenAdminUsage?.mount(document.getElementById("adminUsage"), { tools, schools: state.schools, getClient: () => window.KaizenAuth.getClient() });
+    if (target === "usage") {
+      window.KaizenAdminUsage?.mount(document.getElementById("adminUsage"), { tools, schools: state.schools, getClient: () => window.KaizenAuth.getClient() });
+      window.KaizenDiscovery?.mountReport(document.getElementById("adminDiscovery"));
+    }
   }
   document.querySelectorAll(".admin-tab").forEach((tab) => {
     tab.addEventListener("click", () => activateAdminTab(tab.dataset.adminTab));
@@ -31386,6 +31517,8 @@ function renderRoute() {
   document.body.dataset.route = parts[0] || "home";
   if (!parts[0]) {
     renderHome();
+  } else if (parts[0] === "free-tools") {
+    renderFreeTools();
   } else if (parts[0] === "teacher-reference") {
     renderTeacherReference();
   } else if (parts[0] === "pricing" || parts[0] === "vs" || parts[0] === "guides") {

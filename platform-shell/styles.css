@@ -14459,3 +14459,59 @@ sup .worksheet-fraction > span:last-child {
 .pupil-rich-question-body .worksheet-diagram-prompt{min-width:0;overflow-wrap:break-word}
 .pupil-rich-question-body .mini-vector{display:inline-grid;grid-template-columns:1fr;vertical-align:middle;border-left:1.5px solid currentColor;border-right:1.5px solid currentColor;border-radius:40%;padding:2px 7px;line-height:1.1;text-align:center;margin:0 3px;white-space:nowrap}
 .pupil-rich-question-body .mini-vector>span{display:block}
+
+/* Public tool discovery uses the existing card and button styles. */
+.free-tools-section { margin-block: 1.75rem; }
+.free-tool-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.free-tool-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .65rem;
+}
+.free-tool-card h3, .free-tool-card p { margin: 0; }
+.free-tool-card .button { margin-top: auto; }
+.free-tools-trial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.2rem;
+  margin-block: 1.5rem;
+  border: 1px solid #cfe5e1;
+  background: #f2faf8;
+  border-radius: 12px;
+}
+.free-tools-trial h2, .free-tools-trial p { margin: 0; }
+.free-tools-trial p { margin-top: .35rem; }
+.free-classroom-link { color: #0f766e; font-weight: 650; }
+.free-classroom-preferences { position: relative; }
+.discovery-preferences { margin-block: .65rem; color: #385064; font-size: .9rem; }
+.discovery-preferences summary { cursor: pointer; }
+.discovery-preferences p { max-width: 54ch; margin: .55rem 0; }
+.discovery-preferences .button { margin: 0 .35rem .35rem 0; }
+.free-classroom-preferences .discovery-preferences { margin: 0; }
+.free-classroom-preferences .discovery-preferences[open] > div {
+  position: absolute;
+  z-index: 30;
+  right: 0;
+  width: min(320px, 80vw);
+  padding: .75rem;
+  border: 1px solid #cfe5e1;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 6px 20px #17203325;
+}
+.discovery-report { padding-block: .65rem; }
+@media (max-width: 900px) {
+  .free-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .free-tool-grid { grid-template-columns: 1fr; }
+  .free-classroom-preferences .discovery-preferences[open] > div { right: auto; left: 0; }
+}

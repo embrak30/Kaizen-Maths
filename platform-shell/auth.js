@@ -289,6 +289,7 @@
       console.warn("Kaizen profile sync skipped:", error.message);
       return null;
     }
+    if (data?.role === "trial") window.KaizenDiscovery?.trialCreated();
     return hydrateProfile(data);
   }
 
