@@ -1388,9 +1388,9 @@ const tools = [
     status: "Imported",
     description: "Generate multi-step angle chases connecting nested triangles, bisectors, parallel lines, rhombuses, cyclic quadrilaterals, tangents and intersecting chords. Includes algebra and spot-the-error challenges, two large diagrams, step-by-step solutions and printable questions.",
     tags: ["geometry", "angles", "advanced", "challenge", "mixed methods", "circle theorems", "tangents", "cyclic quadrilateral", "bisectors", "algebra", "spot the error"],
-    toolPath: "tools/advanced-angle-challenges/index.html?v=angles-print-2",
+    toolPath: "tools/advanced-angle-challenges/index.html?v=angles-print-3",
     imported: true,
-    teacherNotes: ["Twelve parameterised problem families: numbers and geometry vary together, with rotated and reflected diagrams.", "Complete mixed practice selects two different families. Choose linked angle facts, circle connections, or algebra and error analysis.", "Reveal each deduction independently. Print both questions on one A4 page, with or without worked solutions, or use Worksheet Builder."]
+    teacherNotes: ["Twelve parameterised problem families: numbers and geometry vary together, with rotated and reflected diagrams.", "Complete mixed practice selects two different families. Choose linked angle facts, circle connections, or algebra and error analysis.", "Reveal each deduction independently. Print both questions with working space on one A4 page. Add a separate worked-solutions page or use Worksheet Builder."]
   },
   {
     slug: "circle-theorems",

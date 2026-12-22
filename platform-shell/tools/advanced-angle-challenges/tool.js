@@ -19,7 +19,7 @@ function renderProblems(){
  dropdown.value=currentType;document.getElementById('level').value=String(currentLevel);
  for(const p of problems){p.revealed=Number.isFinite(p.revealed)?p.revealed:0;p.answerVisible=Boolean(p.answerVisible);}
  const cfg=levelConfigs[currentLevel];document.getElementById('level-title').textContent=cfg.title;document.getElementById('level-description').textContent=cfg.description;
- document.getElementById('problem-list').innerHTML=problems.map((p,i)=>`<li class="problem-item"><div class="question-head"><span class="question-number">${i+1}</span><h3>${escapeText(p.model.title)}</h3></div><div class="shape-diagram">${p.diagram}</div><p class="question-text">${escapeText(p.question)}</p><p class="angle-key">${p.model.targets.map(t=>`${escapeText(t.label)} marks ∠${t.angle}`).join(' · ')}</p><div class="card-actions"><button data-answer="${i}" aria-pressed="${p.answerVisible}">${p.answerVisible?'Hide':'Show'} answer</button><button data-next="${i}" ${p.revealed>=p.model.steps.length?'disabled':''}>Next worked step</button><button data-solution="${i}">${p.revealed===p.model.steps.length?'Hide':'Full'} solution</button></div><div class="solution-panel" id="solution-${i}" role="region" aria-label="Question ${i+1} worked solution">${solutionHtml(p)}</div></li>`).join('');
+ document.getElementById('problem-list').innerHTML=problems.map((p,i)=>`<li class="problem-item"><div class="question-head"><span class="question-number">${i+1}</span><h3>${escapeText(p.model.title)}</h3></div><div class="shape-diagram">${p.diagram}</div><p class="question-text">${escapeText(p.question)}</p><p class="angle-key">${p.model.targets.map(t=>`${escapeText(t.label)} marks ∠${t.angle}`).join(' · ')}</p><div class="print-working" aria-hidden="true"><strong>Working</strong></div><div class="card-actions"><button data-answer="${i}" aria-pressed="${p.answerVisible}">${p.answerVisible?'Hide':'Show'} answer</button><button data-next="${i}" ${p.revealed>=p.model.steps.length?'disabled':''}>Next worked step</button><button data-solution="${i}">${p.revealed===p.model.steps.length?'Hide':'Full'} solution</button></div><div class="solution-panel" id="solution-${i}" role="region" aria-label="Question ${i+1} worked solution">${solutionHtml(p)}</div></li>`).join('');
  document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{const p=problems[Number(b.dataset.answer)];p.answerVisible=!p.answerVisible;updateCard(Number(b.dataset.answer));});
  document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{const p=problems[Number(b.dataset.next)];p.revealed=Math.min(p.model.steps.length,p.revealed+1);updateCard(Number(b.dataset.next));document.getElementById('solution-'+b.dataset.next).scrollTop=10000;});
  document.querySelectorAll('[data-solution]').forEach(b=>b.onclick=()=>{const p=problems[Number(b.dataset.solution)];p.revealed=p.revealed===p.model.steps.length?0:p.model.steps.length;updateCard(Number(b.dataset.solution));});
@@ -30,7 +30,17 @@ document.getElementById('type-dropdown').onchange=e=>{currentType=e.target.value
 document.getElementById('all-answers').onclick=()=>{answersVisible=!answersVisible;problems.forEach((p,i)=>{p.answerVisible=answersVisible;updateCard(i);});document.getElementById('all-answers').textContent=answersVisible?'Hide answers':'Show answers';};
 document.getElementById('teacher-button').onclick=()=>document.getElementById('teacher-guide').showModal();document.getElementById('close-guide').onclick=()=>document.getElementById('teacher-guide').close();
 document.getElementById('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{document.getElementById('set-status').textContent='Use the classroom view full-screen control above the tool.';}};
-function printSet(mode){document.body.dataset.print=mode;document.querySelectorAll('.solution-panel').forEach((el,i)=>{el.innerHTML=solutionHtml(problems[i],mode==='solutions');});window.print();}
-window.addEventListener('afterprint',()=>{if(!document.body.dataset.print)return;delete document.body.dataset.print;document.querySelectorAll('.solution-panel').forEach((panel,i)=>{panel.innerHTML=solutionHtml(problems[i]);});});
+function printSet(mode){
+ const sheet=document.getElementById('print-solution-sheet');
+ document.body.dataset.print=mode;
+ if(mode==='solutions'){
+  sheet.innerHTML=`<h2>Worked solutions</h2><div class="print-solution-columns">${problems.map((p,i)=>`<article><h3>${i+1}. ${escapeText(p.model.title)}</h3>${solutionHtml(p,true)}</article>`).join('')}</div>`;
+ }
+ window.print();
+}
+window.addEventListener('afterprint',()=>{
+ delete document.body.dataset.print;
+ document.getElementById('print-solution-sheet').replaceChildren();
+});
 document.getElementById('print-questions').onclick=()=>printSet('questions');document.getElementById('print-solutions').onclick=()=>printSet('solutions');
 updateTypes();
