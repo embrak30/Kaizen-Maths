@@ -31,6 +31,6 @@ document.getElementById('all-answers').onclick=()=>{answersVisible=!answersVisib
 document.getElementById('teacher-button').onclick=()=>document.getElementById('teacher-guide').showModal();document.getElementById('close-guide').onclick=()=>document.getElementById('teacher-guide').close();
 document.getElementById('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{document.getElementById('set-status').textContent='Use the classroom view full-screen control above the tool.';}};
 function printSet(mode){document.body.dataset.print=mode;document.querySelectorAll('.solution-panel').forEach((el,i)=>{el.innerHTML=solutionHtml(problems[i],mode==='solutions');});window.print();}
-window.addEventListener('afterprint',()=>{delete document.body.dataset.print;problems.forEach((p,i)=>updateCard(i));});
+window.addEventListener('afterprint',()=>{if(!document.body.dataset.print)return;delete document.body.dataset.print;document.querySelectorAll('.solution-panel').forEach((panel,i)=>{panel.innerHTML=solutionHtml(problems[i]);});});
 document.getElementById('print-questions').onclick=()=>printSet('questions');document.getElementById('print-solutions').onclick=()=>printSet('solutions');
 updateTypes();

@@ -43,8 +43,7 @@ pupil tasks. This tool owns its mixed-pair generation rather than using the shar
 mixed-set wrapper, while still using shared export, board persistence, capture,
 and teacher-example features.
 
-Print questions: two per A4 page. Print solutions: one per page, showing every
-worked step. These use vector SVG diagrams and the browser's Print / Save as PDF.
+Both print modes fit two questions on one A4 page. The worked-solutions mode includes every step. These use vector SVG diagrams and the browser's Print / Save as PDF.
 Browser headers/footers can be disabled for a clean page. Printing does not alter
 the on-screen reveal state after the print dialog closes.
 
