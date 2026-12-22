@@ -56,13 +56,24 @@
     if (!/[<&]/.test(text)) return normaliseAlgebraUnitCoefficients(decodeTextEntities(text));
     const template = document.createElement('template');
     template.innerHTML = text;
-    const fractions = Array.from(template.content.querySelectorAll('span.fraction, span.frac'));
-    fractions.reverse().forEach((fraction) => {
-      const numerator = fraction.querySelector(':scope > .numerator, :scope > .num')?.textContent?.replace(/\s+/g, ' ').trim();
-      const denominator = fraction.querySelector(':scope > .denominator, :scope > .den')?.textContent?.replace(/\s+/g, ' ').trim();
-      if (!numerator || !denominator) return;
-      fraction.replaceWith(document.createTextNode(`\\frac{${numerator}}{${denominator}}`));
-    });
+    template.content.querySelectorAll('.mixed-number > .whole-part').forEach((whole) => whole.after(' '));
+    const visitFractions = window.KaizenMathNotation?.visitFractions;
+    if (visitFractions) {
+      visitFractions(template.content, (bar, top, bottom) => {
+        const numerator = top.textContent.replace(/\s+/g, ' ').trim();
+        const denominator = bottom.textContent.replace(/\s+/g, ' ').trim();
+        if (numerator && denominator) bar.replaceWith(document.createTextNode(`\\frac{${numerator}}{${denominator}}`));
+      });
+    } else {
+      // Older standalone tools can run the worksheet adapter without the notation script.
+      Array.from(template.content.querySelectorAll('span.fraction, span.frac')).reverse().forEach((bar) => {
+        const top = bar.querySelector(':scope > .numerator, :scope > .num');
+        const bottom = bar.querySelector(':scope > .denominator, :scope > .den');
+        if (top?.textContent.trim() && bottom?.textContent.trim()) {
+          bar.replaceWith(document.createTextNode(`\\frac{${top.textContent.trim()}}{${bottom.textContent.trim()}}`));
+        }
+      });
+    }
     template.content.querySelectorAll('.matrix-wrap').forEach((matrix) => {
       const rows = Array.from(matrix.children)
         .filter((child) => child.classList?.contains('matrix-row'))

@@ -11520,6 +11520,17 @@ button.certification-course-card {
   line-height: 1.05;
 }
 
+.worksheet-fraction .worksheet-fraction {
+  font-size: 0.85em;
+}
+
+.mixed-number:has(> .worksheet-fraction) {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
 .worksheet-fraction > span:first-child {
   border-bottom: 1px solid currentColor;
   padding: 0 0.18em 0.08em;

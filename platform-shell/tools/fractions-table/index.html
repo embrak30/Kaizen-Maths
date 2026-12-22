@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="../_shared/math-notation.js?v=notation-1"></script>
+<script src="../_shared/math-notation.js?v=shared-fraction-format-1"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maths Starter Tables: Reveal and Complete | Kaizen Maths</title>
-  <link rel="stylesheet" href="../_shared/math-look.css?v=math-font-1">
+  <link rel="stylesheet" href="../_shared/math-look.css?v=shared-fraction-format-1">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -404,30 +404,6 @@
       font-size: 1.08em;
     }
 
-    .fraction {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      vertical-align: middle;
-      font-family: var(--math-font);
-      font-size: 1.08em;
-      line-height: 1.15;
-    }
-
-    .fraction-numerator,
-    .fraction-denominator {
-      padding: 1px 4px;
-      font-weight: 750;
-    }
-
-    .fraction-line {
-      width: 100%;
-      min-width: 26px;
-      height: 2px;
-      background-color: currentColor;
-    }
-
     .timer-modal {
       position: fixed;
       inset: 0;
@@ -702,7 +678,7 @@
 
     function fraction(num, den) {
       if (den === 1) return String(num);
-      return `<span class="fraction"><span class="fraction-numerator">${num}</span><span class="fraction-line"></span><span class="fraction-denominator">${den}</span></span>`;
+      return `<span class="fraction"><span class="numerator">${num}</span><span class="denominator">${den}</span></span>`;
     }
 
     function fmt(value, places = 2) {

@@ -919,7 +919,7 @@ const tools = [
     status: "Imported",
     description: "Practise equivalent fractions, simplifying, mixed-number conversions, the four operations, and multi-step measurement problems.",
     tags: ["numbers", "fractions", "equivalent fractions", "simplifying", "mixed numbers", "operations"],
-    toolPath: "tools/fractions-practice/index.html?v=fractions-common-denominator-5",
+    toolPath: "tools/fractions-practice/index.html?v=shared-fraction-format-1",
     imported: true,
     teacherNotes: [
       "Level 1 covers equivalent fractions, simplifying, and converting in both directions between improper fractions and mixed numbers.",
@@ -2836,7 +2836,7 @@ const tools = [
     status: "Imported",
     description: "A flexible classroom starter table with revealable cells for fractions, area, volume, surface area, algebra, sequences, ratio, standard form, probability, and right-triangle practice.",
     tags: ["classroom", "starter", "tables", "fractions", "area", "volume", "surface area", "algebra", "sequences", "ratio", "probability", "standard form", "pythagoras", "trigonometry"],
-    toolPath: "tools/fractions-table/index.html?v=tool-names-20261214",
+    toolPath: "tools/fractions-table/index.html?v=shared-fraction-format-1",
     imported: true,
     teacherNotes: [
       "Use the table type dropdown to switch between starter tables for different topics.",
@@ -5417,29 +5417,15 @@ function worksheetContentHtml(value) {
     power.replaceWith(sup);
   });
 
-  template.content.querySelectorAll("span.fraction, span.frac").forEach((fraction) => {
-    const numerator = fraction.querySelector(".numerator, .num");
-    const denominator = fraction.querySelector(".denominator, .den");
-    if (!numerator || !denominator) return;
-
+  window.KaizenMathNotation?.visitFractions?.(template.content, (fraction, numerator, denominator) => {
     const worksheetFraction = document.createElement("span");
     worksheetFraction.className = "worksheet-fraction";
-
-    const worksheetNumerator = document.createElement("span");
-    if (numerator.querySelector("sub, sup")) {
-      worksheetNumerator.innerHTML = numerator.innerHTML;
-    } else {
-      worksheetNumerator.appendChild(worksheetMathFragment(numerator.textContent || numerator.innerHTML));
-    }
-
-    const worksheetDenominator = document.createElement("span");
-    if (denominator.querySelector("sub, sup")) {
-      worksheetDenominator.innerHTML = denominator.innerHTML;
-    } else {
-      worksheetDenominator.appendChild(worksheetMathFragment(denominator.textContent || denominator.innerHTML));
-    }
-
-    worksheetFraction.append(worksheetNumerator, worksheetDenominator);
+    const rows = [numerator, denominator].map((sourceRow) => {
+      const row = document.createElement("span");
+      row.append(...sourceRow.childNodes);
+      return row;
+    });
+    worksheetFraction.append(...rows);
     fraction.replaceWith(worksheetFraction);
   });
 

@@ -14,6 +14,17 @@
   // Under-stack the approach value even inside an inline sentence.
   return tex(value).replace(/(?:\\displaystyle\s*)?\\lim(?![A-Za-z])(?:\s*\\limits(?![A-Za-z]))?/g,String.raw`\displaystyle\lim\limits`);
  }
+ // Visit inner bars first so each caller can preserve the expression inside an outer bar.
+ function visitFractions(scope, visit){
+  const fractions = Array.from(scope.querySelectorAll('span.fraction, span.frac, span.vfrac, span.worksheet-fraction'));
+  for(const fraction of fractions.reverse()){
+   const rows = Array.from(fraction.children);
+   const numerator = rows.find(row => row.matches('.numerator, .num, .fraction-numerator'));
+   const denominator = rows.find(row => row.matches('.denominator, .den, .fraction-denominator'));
+   if(numerator && denominator) visit(fraction, numerator, denominator);
+   else if(fraction.matches('.vfrac, .worksheet-fraction') && rows.length === 2) visit(fraction, ...rows);
+  }
+ }
  function install(win){
   const doc=win.document;
   function hook(){const k=win.katex;if(!k||k.__kaizenNotation)return;for(const key of ['render','renderToString'])if(typeof k[key]==='function'){const original=k[key];k[key]=function(value,...args){return original.call(this,tex(value),...args);};}k.__kaizenNotation=true;}
@@ -28,5 +39,5 @@
   if(doc.documentElement){new win.MutationObserver(changes=>{for(const change of changes)for(const node of change.addedNodes)if(node.nodeType===1)scan(node);}).observe(doc.documentElement,{childList:true,subtree:true});}
   doc.addEventListener('DOMContentLoaded',()=>scan(doc));scan(doc);
  }
- return {tex,printTex,coefficientProducts,install};
+ return {tex,printTex,coefficientProducts,visitFractions,install};
 });

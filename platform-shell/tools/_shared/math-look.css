@@ -109,21 +109,34 @@ textarea,
   display: inline-grid;
   grid-template-rows: auto auto;
   align-items: center;
-  justify-items: center;
+  text-align: center;
   vertical-align: middle;
   line-height: 1.05;
   margin: 0 0.12em;
 }
 
-.fraction .numerator,
-.frac .numerator {
+.fraction > .numerator,
+.frac > .numerator {
   border-bottom: 1px solid currentColor;
   padding: 0 0.25em 0.08em;
 }
 
-.fraction .denominator,
-.frac .denominator {
+.fraction > .denominator,
+.frac > .denominator {
   padding: 0.08em 0.25em 0;
+}
+
+.fraction .fraction,
+.frac .frac {
+  font-size: 0.85em;
+}
+
+.mixed-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.12em;
+  white-space: nowrap;
+  vertical-align: middle;
 }
 
 .prob-table {
