@@ -2260,6 +2260,25 @@ const tools = [
     ]
   },
   {
+    slug: "simultaneous-equations-lesson",
+    title: "Simultaneous Equations: Ready-to-Teach Lesson 1",
+    category: "Algebra",
+    level: "Grade 10 / GCSE Higher",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "A ready-to-teach lesson on shared solutions and elimination, with prerequisite checks, animated vertical working, a graph, paper practice and independent answer reveals.",
+    tags: ["algebra", "simultaneous equations", "ready-to-teach", "lesson", "elimination", "prerequisites", "worked examples"],
+    toolPath: "tools/simultaneous-equations-lesson/index.html?v=lesson-pilot-1",
+    imported: true,
+    teacherNotes: [
+      "A 45–60 minute pilot lesson with 16 stages. Use Next to reveal a step before moving to the next stage.",
+      "Includes pair testing, graph intersection, adding or subtracting equations, back-substitution, checking and fractional solutions.",
+      "Use Lesson map to revisit a stage. Teacher notes are available separately from the student presentation.",
+      "Progress is stored on this browser. The question generator is available for further practice."
+    ]
+  },
+  {
     slug: "simultaneous-equations",
     title: "Simultaneous Equations",
     category: "Algebra",
@@ -31789,6 +31808,8 @@ function renderRoute() {
     renderWorkbooks();
   } else if (parts[0] === "reusable-practice-cards") {
     renderReusablePracticeCards(parts[1] || "");
+  } else if (parts[0] === "ready-to-teach") {
+    renderReadyToTeachLessons();
   } else if (parts[0] === "ready-made-resources") {
     renderReadyMadeResources();
   } else if (parts[0] === "tools") {
@@ -31937,9 +31958,17 @@ function renderExploreOverview() {
     ])}<p class="resource-overview-help"><a href="#/how-to-use-this-site">New here? Take a quick tour ↗</a><span>Courses and professional development are in <a href="#/teacher-reference">Teacher reference & workspace guide</a>.</span></p></section>`;
 }
 
+function renderReadyToTeachLessons() {
+  app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
+    `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
+      ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · 45–60 minutes.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>']
+    ])}</section>`;
+}
+
 function renderReadyMadeResources() {
   app.innerHTML = pageHeader("Ready-Made Resources", "Choose a collection: workbooks, topic worksheets, starters, exit tickets or reusable practice cards, with separate teacher solutions.") +
     `<section class="resource-overview resource-collections" aria-label="Ready-made resource collections">${resourceChoiceCards([
+      ['▶','Ready-to-Teach Lessons','Click through examples, animated explanations and practice with your class. Start with simultaneous equations.','#/ready-to-teach','violet','<a class="resource-choice-action" href="#/ready-to-teach">Browse lessons →</a>'],
       ['▥','Workbooks','Structured practice from core facts to connected reasoning, with matching worked teacher solutions.','#/workbooks','teal','<a class="resource-choice-action" href="#/workbooks">Browse workbooks →</a>'],
       ['▧','Reusable Practice Cards','Print, cut, laminate and reuse. Start with 30 angle problems, two per A4 sheet, with separate worked teacher solutions.','#/reusable-practice-cards','violet','<a class="resource-choice-action" href="#/reusable-practice-cards">Browse reusable practice cards →</a>'],
       ['▣','Primary Practice Packs','Grades 4–6 across five strands: ten questions per topic, with answers, worked solutions and suggested marks.','#/primary-topic-packs','teal','<a class="resource-choice-action" href="#/primary-topic-packs">Browse primary practice packs →</a>'],
@@ -32069,7 +32098,7 @@ function renderTeacherReference() {
   setPageSeo(titleWithSite("Teacher reference & workspace guide"),"Curriculum maps, training, pupil tasks and school access, together in one place.");
   const groups=[
     ['Plan your teaching',[["Workbooks","#/workbooks"],["Reusable practice cards","#/reusable-practice-cards"],['Primary practice packs','#/primary-topic-packs'],['U.S. Geometry','#/us-geometry'],['U.S. Precalculus','#/precalculus'],['CSEC Mathematics worksheets','#/csec-maths'],['IB Mathematics worksheets','#/ib-maths'],['GCSE worksheets','#/gcse-maths'],['AP Calculus worksheets','#/ap-calculus'],['Edexcel A level worksheets','#/alevel-maths'],['Further Mathematics Core Pure','#/further-maths'],['Curriculum alignment','#/curriculum-alignments'],['Coverage map','#/coverage-map'],['Textbook alignment','#/textbook-alignments'],['Research-informed design','#/research-informed'],['School licence notes','#/schools']]],
-    ['Use the workspace',[['How to use Kaizen Maths','#/how-to-use-this-site'],['Make a worksheet: screenshot guide','/guides/make-a-worksheet'],['Classroom tools','#/collections/classroom-tools'],['Visual Manipulatives and Proofs','#/collections/visual-proofs'],['Kaizen University','#/kaizen-university']]],
+    ['Use the workspace',[['How to use Kaizen Maths','#/how-to-use-this-site'],['Make a worksheet: screenshot guide','/guides/make-a-worksheet'],['Classroom tools','#/collections/classroom-tools'],['Ready-to-Teach Lessons','#/ready-to-teach'],['Visual Manipulatives and Proofs','#/collections/visual-proofs'],['Kaizen University','#/kaizen-university']]],
     ['Work with learners',[['Pupil tasks','#/class-tasks'],['Tutor Workspace','#/tutor-workspace'],['School space','#/school-space'],['Book a demo','#/book-demo'],['Contact / enquire','#/contact'],['Partners','#/partners']]]
   ];
   app.innerHTML=pageHeader('Teacher reference & workspace guide','Curriculum maps, training, pupil tasks and school access, together in one place.')+
