@@ -30,5 +30,6 @@ function render(q){
  out+=annotation(q.lines-1,q.sectors[1],q.algebra?root.ParallelAngleModel.expression(q):'x','unknown-angle');
  return `<svg xmlns="http://www.w3.org/2000/svg" data-diagram-kind="parallel-angles" viewBox="${bounds[0]} ${bounds[1]} ${bounds[2]-bounds[0]} ${bounds[3]-bounds[1]}" role="img" aria-label="${q.lines} marked parallel lines crossed by a transversal; ${q.given} degrees and ${q.algebra?'an algebraic angle':'x'}" data-kind="${q.kind}" data-theta="${q.theta}">${out}</svg>`;
 }
-root.ParallelAngleDiagram={render};
+function withOrientation(index,draw){const previous=serial;serial=index;try{return draw();}finally{serial=previous;}}
+root.ParallelAngleDiagram={withOrientation,render};
 })(window);

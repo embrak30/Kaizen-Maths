@@ -1366,6 +1366,76 @@ const tools = [
     ]
   },
   {
+    slug: "angle-facts-lesson",
+    title: "Angle Facts: Ready-to-Teach Lesson 1",
+    category: "Geometry",
+    level: "KS2 / KS3 / GCSE",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Explore angle turns, protractor scales, straight lines, full turns and opposite angles, then practise numerical and algebraic angle facts.",
+    tags: ["angles", "geometry", "ready-to-teach", "lesson", "angle facts", "turns", "protractor", "straight line", "angles at a point", "vertically opposite"],
+    toolPath: "tools/angle-facts-lesson/index.html?v=angle-lessons-1",
+    imported: true,
+    teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
+  },
+  {
+    slug: "triangle-angles-lesson",
+    title: "Triangle and Quadrilateral Angles: Lesson 2",
+    category: "Geometry",
+    level: "KS3 / GCSE",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Rearrange triangle corners onto a straight line, then use equal sides, exterior angles, quadrilateral totals, algebra and connected triangles.",
+    tags: ["angles", "geometry", "ready-to-teach", "lesson", "triangles", "quadrilaterals", "isosceles", "equilateral", "exterior angles", "bisectors", "algebra"],
+    toolPath: "tools/triangle-angles-lesson/index.html?v=angle-lessons-1",
+    imported: true,
+    teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
+  },
+  {
+    slug: "parallel-angles-lesson",
+    title: "Parallel-Line Angles: Ready-to-Teach Lesson 3",
+    category: "Geometry",
+    level: "KS3 / GCSE",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Test the parallel condition, recognise corresponding, alternate and co-interior pairs, then solve rotated diagrams, three-line questions and algebra.",
+    tags: ["angles", "geometry", "ready-to-teach", "lesson", "parallel lines", "transversal", "corresponding", "alternate", "co-interior", "co-exterior", "algebra"],
+    toolPath: "tools/parallel-angles-lesson/index.html?v=angle-lessons-1",
+    imported: true,
+    teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
+  },
+  {
+    slug: "polygon-angles-lesson",
+    title: "Polygon Angles: Ready-to-Teach Lesson 4",
+    category: "Geometry",
+    level: "KS3 / GCSE",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Build triangle fans and exterior turns, then find regular angles, side counts, irregular-polygon angles and algebraic parameters.",
+    tags: ["angles", "geometry", "ready-to-teach", "lesson", "polygons", "interior angles", "exterior angles", "regular polygons", "irregular polygons", "algebra"],
+    toolPath: "tools/polygon-angles-lesson/index.html?v=angle-lessons-1",
+    imported: true,
+    teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
+  },
+  {
+    slug: "circle-angles-lesson",
+    title: "Circle Theorems and Mixed Angle Reasoning: Lesson 5",
+    category: "Geometry",
+    level: "GCSE / GCSE Higher",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Explore angles on the same arc, learn the core circle theorems and progress to reflex central angles, algebra and original mixed exam-style problems.",
+    tags: ["angles", "geometry", "ready-to-teach", "lesson", "circle theorems", "tangent", "cyclic", "same segment", "alternate segment", "reflex", "angle chase", "exam practice"],
+    toolPath: "tools/circle-angles-lesson/index.html?v=angle-lessons-1",
+    imported: true,
+    teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
+  },
+  {
     slug: "missing-angles",
     title: "Missing Angles in Lines and Shapes",
     category: "Geometry",
@@ -3100,7 +3170,12 @@ const subjectToolGroups = {
     "parallel-lines-angles": "Angles and Shape Geometry",
     "polygons-angles": "Angles and Shape Geometry",
     "advanced-angle-challenges": "Angles and Shape Geometry",
-    "circle-theorems": "Angles and Shape Geometry"
+    "circle-theorems": "Angles and Shape Geometry",
+    "angle-facts-lesson": "Angles and Shape Geometry",
+    "triangle-angles-lesson": "Angles and Shape Geometry",
+    "parallel-angles-lesson": "Angles and Shape Geometry",
+    "polygon-angles-lesson": "Angles and Shape Geometry",
+    "circle-angles-lesson": "Angles and Shape Geometry"
   },
   Statistics: {
     "averages-range": "Data Summary and Representation",
@@ -32058,7 +32133,8 @@ function renderReadyToTeachLessons() {
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
-      ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>']
+      ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
+      ['∠','Angles · Five Lessons','Move from turns and core facts through triangles, parallel lines and polygons to circle theorems and mixed GCSE-style angle reasoning. Includes visual manipulatives, fresh practice and worked solutions.','#/classroom/angle-facts-lesson','teal','<a class="resource-choice-action" href="#/classroom/angle-facts-lesson">Lesson 1: Angle facts →</a><a class="resource-choice-secondary" href="#/classroom/triangle-angles-lesson">Lesson 2: Triangles and quadrilaterals →</a><a class="resource-choice-secondary" href="#/classroom/parallel-angles-lesson">Lesson 3: Parallel lines →</a><a class="resource-choice-secondary" href="#/classroom/polygon-angles-lesson">Lesson 4: Polygons →</a><a class="resource-choice-secondary" href="#/classroom/circle-angles-lesson">Lesson 5: Circle theorems and exam practice →</a>']
     ])}</section>`;
 }
 

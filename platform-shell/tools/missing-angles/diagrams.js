@@ -68,5 +68,6 @@ function sectors(angles,labels,point=false){
  out+='<circle cx="160" cy="110" r="2.5" fill="#244763"/>';
  return svg(out,point?'Angles at a point':'Angles on a straight line',angles);
 }
-root.MissingAngleDiagrams={triangleSets,quadSets,polygon,sectors,triangle,quadrilateral,pick};
+function withOrientation(index,draw){const previous=orientation;orientation=index;try{return draw();}finally{orientation=previous;}}
+root.MissingAngleDiagrams={withOrientation,triangleSets,quadSets,polygon,sectors,triangle,quadrilateral,pick};
 })(window);
