@@ -48,14 +48,6 @@
     .shape-row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:10px;align-items:center}
     .shape-diagram{width:180px;height:126px;background:#fff;border:1px solid #d7e3f0;border-radius:6px;padding:4px}
     .shape-diagram svg{width:100%;height:100%;display:block}
-    .triangle-fill{fill:var(--shape-fill,#e6fffa);stroke:var(--shape-stroke,#3182ce);stroke-width:3;stroke-linejoin:round}
-    .right-mark{fill:none;stroke:var(--shape-accent,#805ad5);stroke-width:3;stroke-linecap:square;stroke-linejoin:miter}
-    .shape-label{font-family:var(--math-font,"Latin Modern Math","STIX Two Math","Cambria Math","Times New Roman",serif);font-size:13px;fill:#1a365d;font-weight:750;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
-    .unknown-label{font-size:16px;fill:var(--shape-accent,#805ad5);font-style:italic;font-weight:900}
-    .diagram-variant-0{--shape-fill:#e6fffa;--shape-stroke:#3182ce;--shape-accent:#805ad5}
-    .diagram-variant-1{--shape-fill:#f5edff;--shape-stroke:#6f4cc3;--shape-accent:#17b8b3}
-    .diagram-variant-2{--shape-fill:#fff7db;--shape-stroke:#d69e2e;--shape-accent:#3182ce}
-    .diagram-variant-3{--shape-fill:#e8f5ff;--shape-stroke:#0d7f82;--shape-accent:#6f4cc3}
     .problem-answer{background:#38a169;color:#fff;padding:7px 11px;border-radius:999px;font-weight:800;display:none;white-space:nowrap;font-size:.94em}
     .problem-answer.visible{display:block}
     .steps-section{display:none;margin-top:auto;padding:10px;background:#ebf8ff;border-left:3px solid #3182ce;border-radius:6px}
@@ -71,6 +63,7 @@
     @media (max-width:650px){.controls{align-items:stretch}.problem-list{grid-template-columns:1fr}.shape-row{grid-template-columns:160px minmax(0,1fr)}.shape-diagram{width:160px;height:112px}.type-dropdown{min-width:260px}.sidebar{width:330px;left:-330px}}
     @media (min-width:1200px){.problem-item{min-height:176px}.shape-diagram{width:190px;height:134px}.shape-row{grid-template-columns:190px minmax(0,1fr)}}
   </style>
+  <link rel="stylesheet" href="../_shared/pythagoras-diagrams.css?v=pythagoras-source-1">
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
@@ -150,6 +143,7 @@
     </div>
   </div>
 
+  <script src="../_shared/pythagoras-model.js?v=pythagoras-source-1"></script>
   <script>
     let currentLevel = 1;
     let currentType = 'select';
@@ -161,7 +155,6 @@
     let stepsVisible = false;
     let orientationQueue = [];
 
-    const triples = [[3,4,5],[5,12,13],[6,8,10],[7,24,25],[8,15,17],[9,12,15],[10,24,26],[12,16,20]];
     const levelConfigs = {
       1: {
         title: 'Level 1: Missing Sides',
@@ -199,264 +192,15 @@
       document.getElementById('sidebar').classList.remove('open');
       document.querySelector('.sidebar-overlay').classList.remove('active');
     }
-    function random(min,max){ return Math.floor(Math.random()*(max-min+1))+min; }
-    function choice(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
-    function square(n){ return n*n; }
-    function unit(){ return choice(['cm','m','mm']); }
-    function fmt(value, suffix){ return value + ' ' + suffix; }
-    function decimal(value){ return (Math.round((value + Number.EPSILON)*100)/100).toFixed(2); }
-    function isSquare(n){ return Number.isInteger(Math.sqrt(n)); }
-    function simplifySqrt(n){
-      if(isSquare(n)) return { coef: Math.sqrt(n), rad: 1, text: String(Math.sqrt(n)) };
-      let coef = 1;
-      let rad = n;
-      for(let i=Math.floor(Math.sqrt(n)); i>=2; i--){
-        if(n % (i*i) === 0){ coef = i; rad = n/(i*i); break; }
-      }
-      return { coef, rad, text: coef === 1 ? '√' + rad : coef + '√' + rad };
-    }
-    function randomOrientation(){
-      if(!orientationQueue.length) return random(0,3);
-      return orientationQueue.shift();
-    }
     function resetOrientationQueue(){
       orientationQueue = [0,1,2,3].sort(()=>Math.random()-0.5);
     }
-    function missingLetter(){ return choice(['x','y','a','b','h']); }
-    function showSide(value, missing, letter){ return missing ? letter : value; }
-
-    function triangleSvg(aLabel,bLabel,cLabel,orientation){
-      const data = [
-        { p:'45 120 160 120 45 35', a:[103,142], b:[24,80], c:[132,56], m:'M45 120 H63 V102 H45' },
-        { p:'175 120 60 120 175 35', a:[118,142], b:[196,80], c:[88,56], m:'M175 120 H157 V102 H175' },
-        { p:'45 30 160 30 45 115', a:[103,22], b:[24,76], c:[132,98], m:'M45 30 H63 V48 H45' },
-        { p:'175 30 60 30 175 115', a:[118,22], b:[196,76], c:[88,98], m:'M175 30 H157 V48 H175' }
-      ][orientation % 4];
-      function labelClass(label){ return /^[A-Za-z]$/.test(label) ? 'shape-label unknown-label' : 'shape-label'; }
-      return '<svg viewBox="0 0 220 150" role="img" aria-label="Right triangle diagram">' +
-        '<polygon class="triangle-fill" points="' + data.p + '"></polygon>' +
-        '<path class="right-mark" d="' + data.m + '"></path>' +
-        '<text class="' + labelClass(aLabel) + '" x="' + data.a[0] + '" y="' + data.a[1] + '" text-anchor="middle">' + aLabel + '</text>' +
-        '<text class="' + labelClass(bLabel) + '" x="' + data.b[0] + '" y="' + data.b[1] + '" text-anchor="middle">' + bLabel + '</text>' +
-        '<text class="' + labelClass(cLabel) + '" x="' + data.c[0] + '" y="' + data.c[1] + '" text-anchor="middle">' + cLabel + '</text>' +
-        '</svg>';
-    }
-
-    function problemShell(prompt, diagram, answer, steps, question){
-      return { equation: '<div class="shape-row"><div class="shape-diagram">' + diagram + '</div><div>' + prompt + '</div></div>', question: question || prompt.replace(/<[^>]+>/g,''), answer, steps };
-    }
-
-    function genHypotenuseBasic(){
-      const [a,b,c] = choice(triples);
-      const u = unit();
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + '.',
-        triangleSvg(fmt(a,u), fmt(b,u), letter, randomOrientation()),
-        letter + ' = ' + fmt(c,u),
-        [
-          'Use a^2 + b^2 = c^2.',
-          letter + '^2 = ' + a + '^2 + ' + b + '^2',
-          letter + '^2 = ' + square(a) + ' + ' + square(b) + ' = ' + square(c),
-          letter + ' = √' + square(c) + ' = ' + c,
-          letter + ' = ' + fmt(c,u) + '.'
-        ],
-        'In the right triangle, the labelled side ' + letter + ' is opposite the right angle. The other two labelled sides are ' + fmt(a,u) + ' and ' + fmt(b,u) + '. Find ' + letter + '.'
-      );
-    }
-
-    function genShortSideBasic(){
-      const [a,b,c] = choice(triples);
-      const missingA = Math.random() < 0.5;
-      const known = missingA ? b : a;
-      const missing = missingA ? a : b;
-      const u = unit();
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + '.',
-        triangleSvg(showSide(fmt(a,u), missingA, letter), showSide(fmt(b,u), !missingA, letter), fmt(c,u), randomOrientation()),
-        letter + ' = ' + fmt(missing,u),
-        [
-          'Use a^2 + b^2 = c^2.',
-          letter + '^2 = hypotenuse^2 - known side^2',
-          letter + '^2 = ' + c + '^2 - ' + known + '^2',
-          letter + '^2 = ' + square(c) + ' - ' + square(known) + ' = ' + square(missing),
-          letter + ' = √' + square(missing) + ' = ' + missing,
-          letter + ' = ' + fmt(missing,u) + '.'
-        ],
-        'In the right triangle, the side opposite the right angle is ' + fmt(c,u) + ', one other side is ' + fmt(known,u) + ', and the remaining side is labelled ' + letter + '. Find ' + letter + '.'
-      );
-    }
-
-    function genMixedBasic(){
-      return Math.random() < 0.5 ? genHypotenuseBasic() : genShortSideBasic();
-    }
-
-    function nonSquareLegs(){
-      const pairs = [[5,6],[4,7],[7,9],[8,11],[9,10],[6,13],[10,15],[12,14]];
-      return choice(pairs);
-    }
-
-    function genExactSurdHypotenuse(){
-      const [a,b] = nonSquareLegs();
-      const c2 = square(a)+square(b);
-      const exact = simplifySqrt(c2);
-      const u = unit();
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + '. Leave your answer in exact form.',
-        triangleSvg(fmt(a,u), fmt(b,u), letter, randomOrientation()),
-        letter + ' = ' + exact.text + ' ' + u,
-        [
-          'Use a^2 + b^2 = c^2.',
-          letter + '^2 = ' + a + '^2 + ' + b + '^2',
-          letter + '^2 = ' + square(a) + ' + ' + square(b) + ' = ' + c2,
-          letter + ' = √' + c2,
-          'In simplified surd form, ' + letter + ' = ' + exact.text + '.'
-        ],
-        'In the right triangle, the labelled side ' + letter + ' is opposite the right angle. The other two labelled sides are ' + fmt(a,u) + ' and ' + fmt(b,u) + '. Find ' + letter + ' in exact surd form.'
-      );
-    }
-
-    function genExactSurdShortSide(){
-      const hyp = choice([10,11,13,14,15,17,20]);
-      let known = random(3,hyp-2);
-      let m2 = square(hyp)-square(known);
-      let guard = 0;
-      while(isSquare(m2) && guard < 30){ known = random(3,hyp-2); m2 = square(hyp)-square(known); guard++; }
-      const exact = simplifySqrt(m2);
-      const u = unit();
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + '. Leave your answer in exact form.',
-        triangleSvg(fmt(known,u), letter, fmt(hyp,u), randomOrientation()),
-        letter + ' = ' + exact.text + ' ' + u,
-        [
-          letter + '^2 = hypotenuse^2 - known side^2.',
-          letter + '^2 = ' + hyp + '^2 - ' + known + '^2',
-          letter + '^2 = ' + square(hyp) + ' - ' + square(known) + ' = ' + m2,
-          letter + ' = √' + m2,
-          'In simplified surd form, ' + letter + ' = ' + exact.text + ' ' + u + '.'
-        ],
-        'In the right triangle, the side opposite the right angle is ' + fmt(hyp,u) + ', one other side is ' + fmt(known,u) + ', and the remaining side is labelled ' + letter + '. Find ' + letter + ' in exact surd form.'
-      );
-    }
-
-    function genDecimalUnits(){
-      const findHyp = Math.random() < 0.55;
-      if(findHyp){
-        const a = random(4,13), b = random(5,16);
-        const c = Math.sqrt(square(a)+square(b));
-        const u = unit();
-        const letter = missingLetter();
-        return problemShell(
-          'Find ' + letter + ' to 2 d.p.',
-          triangleSvg(fmt(a,u), fmt(b,u), letter, randomOrientation()),
-          letter + ' = ' + decimal(c) + ' ' + u,
-          [
-            letter + '^2 = ' + a + '^2 + ' + b + '^2 = ' + (square(a)+square(b)),
-            letter + ' = √' + (square(a)+square(b)),
-            letter + ' = ' + decimal(c) + ' to 2 d.p.',
-            letter + ' = ' + decimal(c) + ' ' + u + '.'
-          ],
-          'In the right triangle, the labelled side ' + letter + ' is opposite the right angle. The other two labelled sides are ' + fmt(a,u) + ' and ' + fmt(b,u) + '. Find ' + letter + ' to 2 d.p.'
-        );
-      }
-      const hyp = random(11,22);
-      const known = random(4,hyp-3);
-      const missing = Math.sqrt(square(hyp)-square(known));
-      const u = unit();
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + ' to 2 d.p.',
-        triangleSvg(fmt(known,u), letter, fmt(hyp,u), randomOrientation()),
-        letter + ' = ' + decimal(missing) + ' ' + u,
-        [
-          letter + '^2 = ' + hyp + '^2 - ' + known + '^2',
-          letter + '^2 = ' + square(hyp) + ' - ' + square(known) + ' = ' + (square(hyp)-square(known)),
-          letter + ' = √' + (square(hyp)-square(known)),
-          letter + ' = ' + decimal(missing) + ' to 2 d.p.'
-        ],
-        'In the right triangle, the side opposite the right angle is ' + fmt(hyp,u) + ', one other side is ' + fmt(known,u) + ', and the remaining side is labelled ' + letter + '. Find ' + letter + ' to 2 d.p.'
-      );
-    }
-
-    function genPerimeterWithPythagoras(){
-      const [a,b,c] = choice(triples);
-      const missingHyp = Math.random() < 0.55;
-      const u = unit();
-      if(missingHyp){
-        const perimeter = a+b+c;
-        const letter = missingLetter();
-        return problemShell(
-          'Find ' + letter + ', then find the perimeter.',
-          triangleSvg(fmt(a,u), fmt(b,u), letter, randomOrientation()),
-          perimeter + ' ' + u,
-          [
-            'First find ' + letter + '.',
-            letter + '^2 = ' + a + '^2 + ' + b + '^2 = ' + square(c),
-            letter + ' = ' + c,
-            'Perimeter = ' + a + ' + ' + b + ' + ' + letter,
-            'Perimeter = ' + a + ' + ' + b + ' + ' + c,
-            'Perimeter = ' + perimeter + ' ' + u + '.'
-          ],
-          'In the right triangle, the labelled side ' + letter + ' is opposite the right angle. The other two labelled sides are ' + fmt(a,u) + ' and ' + fmt(b,u) + '. Find ' + letter + ', then find the perimeter.'
-        );
-      }
-      const perimeter = a+b+c;
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + ', then find the perimeter.',
-        triangleSvg(fmt(a,u), letter, fmt(c,u), randomOrientation()),
-        perimeter + ' ' + u,
-        [
-          'First find ' + letter + '.',
-          letter + '^2 = ' + c + '^2 - ' + a + '^2',
-          letter + '^2 = ' + square(c) + ' - ' + square(a) + ' = ' + square(b),
-          letter + ' = ' + b,
-          'Perimeter = ' + a + ' + ' + b + ' + ' + c + ' = ' + perimeter + ' ' + u + '.'
-        ],
-        'In the right triangle, the side opposite the right angle is ' + fmt(c,u) + ', one other side is ' + fmt(a,u) + ', and the remaining side is labelled ' + letter + '. Find ' + letter + ', then find the perimeter.'
-      );
-    }
-
-    function genAreaWithPythagoras(){
-      const [a,b,c] = choice(triples);
-      const u = unit();
-      const area = a*b/2;
-      const letter = missingLetter();
-      return problemShell(
-        'Find ' + letter + ', then find the area.',
-        triangleSvg(fmt(a,u), letter, fmt(c,u), randomOrientation()),
-        area + ' ' + u + '^2',
-        [
-          'First find ' + letter + '.',
-          letter + '^2 = ' + c + '^2 - ' + a + '^2',
-          letter + '^2 = ' + square(c) + ' - ' + square(a) + ' = ' + square(b),
-          letter + ' = ' + b,
-          'Area = 1/2 × base × height',
-          'Area = 1/2 × ' + a + ' × ' + b + ' = ' + area + ' ' + u + '^2.'
-        ],
-        'In the right triangle, the side opposite the right angle is ' + fmt(c,u) + ', one perpendicular side is ' + fmt(a,u) + ', and the other perpendicular side is labelled ' + letter + '. Find ' + letter + ', then find the area.'
-      );
-    }
-
-    function genMixedApplications(){
-      return Math.random() < 0.5 ? genPerimeterWithPythagoras() : genAreaWithPythagoras();
-    }
-
     function generateProblem(){
-      const type = currentType === 'select' ? choice(levelConfigs[currentLevel].types) : currentType;
-      if(type === 'hypotenuse_basic') return genHypotenuseBasic();
-      if(type === 'short_side_basic') return genShortSideBasic();
-      if(type === 'mixed_basic') return genMixedBasic();
-      if(type === 'exact_surd_hypotenuse') return genExactSurdHypotenuse();
-      if(type === 'exact_surd_short_side') return genExactSurdShortSide();
-      if(type === 'decimal_units') return genDecimalUnits();
-      if(type === 'perimeter_with_pythagoras') return genPerimeterWithPythagoras();
-      if(type === 'area_with_pythagoras') return genAreaWithPythagoras();
-      if(type === 'mixed_applications') return genMixedApplications();
-      return genHypotenuseBasic();
+      const type = currentType === 'select'
+        ? levelConfigs[currentLevel].types[Math.floor(Math.random()*levelConfigs[currentLevel].types.length)]
+        : currentType;
+      const orientation = orientationQueue.length ? orientationQueue.shift() : Math.floor(Math.random()*4);
+      return window.KaizenPythagoras.generate(window.KaizenPythagoras.types.includes(type) ? type : 'hypotenuse_basic', {orientation});
     }
 
     function switchLevel(level){

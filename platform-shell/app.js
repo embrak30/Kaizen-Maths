@@ -993,13 +993,13 @@ const tools = [
     type: "Interactive Explainer",
     access: "Trial",
     status: "Imported",
-    description: "A ready-to-teach sequence connecting square areas to missing lengths, with animated tiles, prediction questions, worked examples, independent practice and exam-style marking.",
+    description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-lesson-1",
+    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-source-1",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
-      "Develop hypotenuse and shorter-side calculations through modelled examples, completion tasks and independent practice.",
+      "Develop hypotenuse and shorter-side calculations using the shared tool generator. Practice stages offer fresh questions and a return to the selected set.",
       "Includes exact answers, conditions, the converse, applications and an illustrative exam mark scheme.",
       "The tile animation verifies the 3–4–5 example. The linked proof tool explores the general rearrangement proof."
     ]
@@ -1028,7 +1028,7 @@ const tools = [
     status: "Imported",
     description: "Generate right-triangle practice for finding hypotenuses, shorter sides, exact surd answers, decimal answers, and area or perimeter applications.",
     tags: ["geometry", "pythagoras", "right triangles", "hypotenuse", "surd form", "area", "perimeter"],
-    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-6",
+    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-source-1",
     imported: true,
     teacherNotes: [
       "Level 1 builds from hypotenuse questions to shorter-side questions using integer triples.",

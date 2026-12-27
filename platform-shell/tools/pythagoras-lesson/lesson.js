@@ -1,13 +1,18 @@
 'use strict';
-const storageKey='kaizen:pythagoras-lesson:v1';
+const storageKey='kaizen:pythagoras-lesson:v2';
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
-  const parts=expression.match(/\d+(?:\.\d+)?|[a-zA-Z]|[^\s]/g)||[];
+  const parts=expression.replace(/\^2/g,'²').match(/hypotenuse|known side|Perimeter|Area|cm|mm|\d+\/\d+|\d+(?:\.\d+)?|[a-zA-Z]|[^\s]/g)||[];
   let position=0;
   function atom(){
     const token=parts[position++];
     let markup;
-    if(token==='√'){
+    if(/^\d+\/\d+$/.test(token)){
+      const [num,den]=token.split('/');
+      markup='<mfrac><mn>'+num+'</mn><mn>'+den+'</mn></mfrac>';
+    }else if(token.length>1 && /[a-z]/i.test(token)){
+      markup='<mtext>'+escapeHtml(token)+'</mtext>';
+    }else if(token==='√'){
       markup='<msqrt>'+atom()+'</msqrt>';
     }else if(token==='('){
       let group='';
@@ -41,8 +46,9 @@ const reveal = (step,html) => '<div class="reveal" data-step="'+step+'">'+html+'
 const panel = (title,html,colour='blue') => '<section class="panel '+colour+'"><h2>'+title+'</h2>'+html+'</section>';
 const callout = html => '<div class="callout">'+html+'</div>';
 function triangle({a='3 cm',b='4 cm',c='5 cm',rotate=false,right=true}={}) {
+  if(right) return '<div class="source-diagram">'+window.KaizenPythagoras.diagram(b,a,c,rotate?3:0)+'</div>';
   // Rotate the entire representation so the right-angle mark and side labels stay attached.
-  return '<svg class="triangle" viewBox="0 -25 420 360" role="img" aria-label="'+escapeHtml((right?'Right-angled triangle':'Triangle without a specified right angle')+', sides '+a+', '+b+', '+c)+'"><g transform="'+(rotate?'rotate(90 190 150)':'')+'"><path d="M70 230H310L70 70Z" fill="#f5f7ff" stroke="#164be9" stroke-width="4"/>'+
+  return '<svg class="triangle" viewBox="0 -25 420 360" role="img" aria-label="'+escapeHtml((right?'Right-angled triangle':'Triangle without a specified right angle')+', sides '+a+', '+b+', '+c)+'"><g transform="'+(rotate?'rotate(90 190 150)':'')+'"><path d="M70 230H310L140 70Z" fill="#f5f7ff" stroke="#164be9" stroke-width="4"/>'+
     (right?'<path d="M70 210H90V230" stroke="#eb530d" fill="none" stroke-width="3"/>':'')+
     '<text x="43" y="150" text-anchor="end" transform="'+(rotate?'rotate(-90 43 150)':'')+'">'+escapeHtml(a)+'</text><text x="185" y="262" text-anchor="middle" transform="'+(rotate?'rotate(-90 185 262)':'')+'">'+escapeHtml(b)+'</text><text x="200" y="132" text-anchor="middle" transform="'+(rotate?'rotate(-90 200 132)':'')+'">'+escapeHtml(c)+'</text></g></svg>';
 }
@@ -61,18 +67,77 @@ function squareModel(){
     '<path d="M0 0H160L0 -120Z" fill="white" stroke="#112341" stroke-width="3"/><path d="M0 -16H16V0" fill="none" stroke="#eb530d" stroke-width="2"/>'+
     '<text x="15" y="-50">3</text><text x="72" y="-9">4</text><text x="80" y="-52">5</text><text x="-92" y="-140">9 cm²</text><text x="45" y="192">16 cm²</text><text x="122" y="-245">25 cm²</text></svg>';
 }
-function worked({name,title,lead,diagram,lines,questions,reasons,note}) {
-  return {name,title,lead,steps:lines.length,note,content:()=>'<div class="grid">'+panel('Identify the sides',diagram)+panel('Write the calculation vertically',
-    '<div class="worked-lines">'+lines.map((line,i)=>reveal(i+1,maths(line,true))).join('')+'</div>'+
-    questions.map((question,i)=>'<div class="method-pointer" data-question="'+i+'"><p class="steps-label">BEFORE THE NEXT REVEAL</p><p>'+escapeHtml(question)+'</p></div>').join('')+
-    reasons.map((reason,i)=>'<div class="method-pointer" data-reason="'+(i+1)+'">'+callout(reason)+'</div>').join(''),'purple')+'</div>'};
+function sourceStep(step) {
+  const text=String(step).replace(/\^2/g,'²').replace(/ - /g,' − ');
+  if(text.startsWith('Use ')) return '<p class="source-instruction">Use the relationship:</p>'+maths(text.slice(4).replace(/\.$/,''),true);
+  if(text.startsWith('In simplified surd form, ')) return '<p class="source-instruction">In simplified surd form:</p>'+maths(text.slice(25).replace(/\.$/,''),true);
+  if(text.includes('=') && !text.startsWith('First ')){
+    return maths(text.replace(/ to 2 d\.p\.?/,'').replace(/\.$/,''),true)+(text.includes('to 2 d.p.')?'<p class="source-instruction">to 2 decimal places</p>':'');
+  }
+  return '<p class="source-instruction">'+escapeHtml(text)+'</p>';
 }
-function practice(name,items){
-  return {name,title:'Solve independently and show your working',lead:'Identify the hypotenuse before choosing addition or subtraction. Give units with every final length.',steps:0,
-    note:'Allow time for a complete written solution before showing answers. The worked solution opens separately. Ask students to explain the operation and check whether the answer is a sensible length.',
-    content:()=>'<div class="practice-grid">'+items.map(([diagram,answer,lines],i)=>'<section class="question-card"><h2>Question '+(i+1)+'</h2>'+triangle(diagram)+
-    '<button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+escapeHtml(answer)+'</div>'+
-    '<button class="working-toggle">Show working</button><template>'+lines.map(line=>maths(line,true)).join('')+'</template></section>').join('')+'</div>'};
+function questionPrompt(step) {
+  if(step.startsWith('Use ')) return 'Which relationship applies to this right-angled triangle? Identify the hypotenuse before writing it.';
+  if(step.startsWith('First find ')) return 'Which missing length must be found before answering the area or perimeter question?';
+  if(step.startsWith('In simplified')) return 'Can you simplify the square root without rounding the answer?';
+  if(step.includes('hypotenuse^2')) return 'How can you isolate the square of the unknown shorter side?';
+  if(step.includes('Perimeter')) return 'Which three lengths belong in the triangle’s perimeter, and what must be calculated?';
+  if(step.includes('Area')) return 'Which sides are perpendicular, and how should their lengths be combined for the area?';
+  if(step.includes('√')) return 'What positive square root gives the missing length?';
+  if(step.includes('^2')) return 'What should be substituted or evaluated in the next line? Explain whether to add or subtract.';
+  return 'What is the complete answer, including its units and any required rounding?';
+}
+function worked({name,title,lead,problem,note}) {
+  return {name,title,lead,problem,steps:problem.steps.length,note,
+    content:()=>'<div class="grid">'+panel('Selected teaching example','<div class="source-diagram">'+problem.diagram+'</div>')+
+      panel('Worked solution','<div class="source-worked-lines">'+problem.steps.map((step,i)=>reveal(i+1,'<div data-source-step="'+i+'">'+sourceStep(step)+'</div>')).join('')+'</div>'+
+      problem.steps.map((step,i)=>'<div class="method-pointer" data-question="'+i+'"><p class="steps-label">PREDICT BEFORE REVEALING</p><p>'+escapeHtml(questionPrompt(step))+'</p></div>').join('')+
+      reveal(problem.steps.length,'<div class="source-final">'+escapeHtml(problem.answer.replace(/\^2/g,'²'))+'</div>'),'purple')+'</div>'};
+}
+const selected = {
+  diagonal: window.KaizenPythagoras.generate('hypotenuse_basic',{triple:[4,3,5],unit:'m',letter:'d',orientation:0}),
+  together: window.KaizenPythagoras.generate('hypotenuse_basic',{triple:[8,6,10],unit:'cm',letter:'x',orientation:1}),
+  shorter: window.KaizenPythagoras.generate('short_side_basic',{triple:[12,5,13],missingA:true,unit:'cm',letter:'x',orientation:0}),
+  completeShorter: window.KaizenPythagoras.generate('short_side_basic',{triple:[8,6,10],missingA:false,unit:'m',letter:'x',orientation:3}),
+  exact: window.KaizenPythagoras.generate('exact_surd_hypotenuse',{legs:[5,4],unit:'cm',letter:'x',orientation:0}),
+  rounded: window.KaizenPythagoras.generate('decimal_units',{seed:31,unit:'cm',letter:'x',orientation:2})
+};
+const practiceSelections = {
+  'Independent practice: hypotenuse': [
+    ['hypotenuse_basic',{triple:[5,12,13],unit:'cm',letter:'x',orientation:0}],
+    ['hypotenuse_basic',{triple:[8,15,17],unit:'m',letter:'y',orientation:3}]
+  ],
+  'Independent practice: mixed side types': [
+    ['short_side_basic',{triple:[9,12,15],missingA:false,unit:'cm',letter:'x',orientation:1}],
+    ['hypotenuse_basic',{triple:[9,12,15],unit:'m',letter:'a',orientation:2}]
+  ],
+  'Further practice: applications': [
+    ['perimeter_with_pythagoras',{seed:41,unit:'cm',letter:'x',orientation:1}],
+    ['area_with_pythagoras',{seed:73,unit:'cm',letter:'h',orientation:2}]
+  ]
+};
+let practiceSeeds={};
+try{
+  const saved=JSON.parse(localStorage.getItem(storageKey+':practice'));
+  if(saved && typeof saved==='object' && !Array.isArray(saved))practiceSeeds=saved;
+}catch{}
+function practiceProblems(name){
+  const selections=practiceSelections[name];
+  const seed=practiceSeeds[name];
+  if(!Number.isInteger(seed)) return selections.map(([type,options])=>window.KaizenPythagoras.generate(type,options));
+  const types=name==='Independent practice: hypotenuse'?['hypotenuse_basic','hypotenuse_basic']:
+    name==='Further practice: applications'?['perimeter_with_pythagoras','area_with_pythagoras']:['short_side_basic','hypotenuse_basic'];
+  return types.map((type,i)=>window.KaizenPythagoras.generate(type,{seed:(seed+i*13007)>>>0,orientation:(seed+i*2)%4}));
+}
+function practice(name){
+  return {name,title:'Solve independently and show your working',
+    lead:'Identify the hypotenuse before choosing your calculation. Check the units in each diagram.',
+    steps:0,note:'The initial teaching set is selected from the Pythagoras tool. Fresh questions use the same generator, diagrams and worked steps. A new set replaces only this practice stage and hides its answers. Returning to this stage keeps the selected set.',
+    getProblems:()=>practiceProblems(name),
+    content:()=>'<div class="practice-toolbar"><p>Work on paper before revealing an answer.</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice">Return to selected set</button></div>'+
+      '<div class="practice-grid source-practice">'+practiceProblems(name).map((problem,i)=>'<section class="question-card" data-source-question="'+i+'"><h2>Question '+(i+1)+'</h2><div class="source-question">'+problem.equation+'</div>'+
+      '<button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+escapeHtml(problem.answer.replace(/\^2/g,'²'))+'</div>'+
+      '<button class="working-toggle">Show working</button><template>'+problem.steps.map(sourceStep).join('')+'</template></section>').join('')+'</div>'};
 }
 const slides=[
  {name:'Learning objectives',title:'Pythagoras’ theorem: from areas to lengths',lead:'We will use a relationship between the areas of squares to find missing lengths in right-angled triangles.',steps:0,note:'Suggested sequence: 60–90 minutes, or pause at a practice stage. The core route covers identification, missing hypotenuse and missing shorter side; exact answers and the converse offer further challenge.',
@@ -87,44 +152,21 @@ const slides=[
  content:()=>'<div class="grid">'+panel('Count the unit squares',squareModel())+panel('Predict, then compare','<p class="lead">How many tiles are in the 3 cm square and the 4 cm square? How many spaces are in the 5 cm square?</p>'+reveal(1,maths('9 + 16 = 25'))+reveal(2,callout('Move the same 25 tiles into the large square. No tile has changed its area.'))+reveal(3,callout('The two smaller square areas add to the larger square area in this example.'))+'<p><a href="../../#/classroom/pythagoras-proof" target="_top">Explore the animated proof ↗</a></p>','purple')+'</div>'},
  {name:'State the theorem',title:'Pythagoras’ theorem',lead:'For every right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.',steps:2,note:'The letter c is a convention; the crucial decision is identifying the hypotenuse. All three measurements must use the same units. The area animation was an example, while the theorem applies generally.',
  content:()=>'<div class="grid">'+panel('Name the sides',triangle({a:'a',b:'b',c:'c'}))+panel('Write the relationship',reveal(1,maths('a² + b² = c²'))+reveal(2,callout('c is the hypotenuse. This relationship is about squared lengths, not a + b = c.'))+'<p class="key-pointer">Use this theorem only when a right angle is established.</p>','purple')+'</div>'},
- worked({name:'Model: find the hypotenuse',title:'Find the length of the diagonal',lead:'Return to the 3 m by 4 m garden. Identify the hypotenuse before writing the relationship.',diagram:triangle({a:'3 m',b:'4 m',c:'d'}),
- lines:['d² = 3² + 4²','d² = 9 + 16','d² = 25','d = √25','d = 5'],
- questions:['Which side is opposite the right angle, and where must its square appear?','What is each squared length?','What is the total area?','What operation changes the squared length into a length?','Which square root represents the positive path length?'],
- reasons:['The unknown diagonal is the hypotenuse, so its square is the sum of the other squares.','Square each known length. Do not double the numbers.','The square on the diagonal has area 25 m².','Take the positive square root to find the length.','The path is 5 m long. It is longer than 4 m and shorter than the 7 m edge route.'],
- note:'Model the full sequence and ask students to predict before every reveal. The displayed final numerical result is 5; make the final answer 5 m when writing it.'}),
+ worked({name:'Model: find the hypotenuse',title:'Find the length of the diagonal',lead:'Return to the 3 m by 4 m garden. Predict each step before revealing the working.',problem:selected.diagonal,note:'Model the full sequence and ask students to explain each next step. This example uses the tool’s diagram and worked solution.'}),
  {name:'Choose the calculation',title:'Which calculation finds the missing hypotenuse?',lead:'A right-angled triangle has shorter sides 6 cm and 8 cm. Select a calculation and explain your choice.',steps:0,note:'Choices expose adding lengths, subtracting squares for a hypotenuse, and correct use of Pythagoras. Students can revise a choice after discussion.',
  content:()=>'<div class="grid">'+panel('Identify the unknown',triangle({a:'6 cm',b:'8 cm',c:'x'}))+panel('Commit to a reason','<div class="choice-set"><button data-choice="0">A · 6 + 8</button><button data-choice="1">B · √(6² + 8²)</button><button data-choice="2">C · √(8² − 6²)</button><button id="check-choice" class="primary">Discuss this choice</button><p id="choice-feedback" aria-live="polite"></p></div>','purple')+'</div>'},
- worked({name:'Together: complete the working',title:'Complete the solution before each reveal',lead:'The relationship is supplied. You now calculate the missing steps on paper.',diagram:triangle({a:'6 cm',b:'8 cm',c:'x'}),
- lines:['x² = 6² + 8²','x² = 36 + 64','x² = 100','x = 10'],
- questions:['Why are we adding the squares here?','What should replace 6² and 8²?','What equation remains after adding?','What is the positive square root of 100?'],
- reasons:['The missing side is the hypotenuse.','The squares are 36 and 64.','The squared length is 100 cm².','The missing length is 10 cm. Check that it is the longest side.'],
- note:'Give students more time to supply the arithmetic than in the first model. The teacher should reveal to check, not to initiate each calculation.'}),
- practice('Independent practice: hypotenuse',[
- [{a:'5 cm',b:'12 cm',c:'x'},'13 cm',['x² = 5² + 12²','x² = 25 + 144','x² = 169','x = 13']],
- [{a:'8 m',b:'15 m',c:'x',rotate:true},'17 m',['x² = 8² + 15²','x² = 64 + 225','x² = 289','x = 17']],
- [{a:'7 cm',b:'24 cm',c:'x'},'25 cm',['x² = 7² + 24²','x² = 49 + 576','x² = 625','x = 25']]
- ]),
+ worked({name:'Together: complete the working',title:'Complete the solution before each reveal',lead:'Calculate on paper, then compare each line with the worked solution.',problem:selected.together,note:'Reduce the support: let students supply the next calculation before advancing.'}),
+ practice('Independent practice: hypotenuse'),
  {name:'When the missing side changes',title:'Do we still add the known squares?',lead:'The hypotenuse is 13 cm and one shorter side is 5 cm. Predict whether the unknown side is longer or shorter than 13 cm.',steps:2,note:'Ask students to write the equation before choosing subtraction. The largest square is known. The unknown must be shorter than the hypotenuse.',
  content:()=>'<div class="grid">'+panel('Identify the known hypotenuse',triangle({a:'5 cm',b:'x',c:'13 cm'}))+panel('Decide before calculating','<p class="lead">Explain what would be wrong with finding √(13² + 5²) for x.</p>'+reveal(1,maths('5² + x² = 13²'))+reveal(2,callout('Subtract 5² from the known hypotenuse square. Adding would produce a side longer than the hypotenuse.')),'purple')+'</div>'},
- worked({name:'Model: find a shorter side',title:'Rearrange to find the missing shorter side',lead:'Begin with the theorem in its original form so you can justify the subtraction.',diagram:triangle({a:'5 cm',b:'x',c:'13 cm'}),
- lines:['5² + x² = 13²','25 + x² = 169','x² = 169 − 25','x² = 144','x = 12'],
- questions:['Where should the known hypotenuse appear?','What are the two squares?','What must be subtracted from both sides?','What is the squared length of the missing side?','How do we obtain the positive length?'],
- reasons:['The hypotenuse square is 13².','Calculate the squares before subtracting.','Subtract 25 from both sides to isolate x².','The missing square area is 144 cm².','The length is 12 cm. Check: 25 + 144 = 169.'],
- note:'Keep subtraction as a justified rearrangement rather than a memorised rule about the letter x.'}),
- worked({name:'You complete the shorter-side example',title:'Supply the missing steps with less support',lead:'Write the first equation independently. Then compare your steps with the reveals.',diagram:triangle({a:'x',b:'8 m',c:'10 m',rotate:true}),
- lines:['x² + 8² = 10²','x² = 100 − 64','x² = 36','x = 6'],
- questions:['Which known side is the hypotenuse?','How will you isolate x²?','What is 100 − 64?','What length gives this square?'],
- reasons:['Rotation does not change the side opposite the right angle.','Subtract the square of the known shorter side.','The squared length is 36 m².','The missing side is 6 m. Check: 36 + 64 = 100.'],
- note:'Do not provide the starting equation until students have attempted it. Ask them to annotate the hypotenuse first.'}),
- practice('Independent practice: mixed side types',[
- [{a:'9 cm',b:'x',c:'15 cm'},'12 cm',['9² + x² = 15²','x² = 225 − 81','x² = 144','x = 12']],
- [{a:'12 m',b:'x',c:'13 m',rotate:true},'5 m',['12² + x² = 13²','x² = 169 − 144','x² = 25','x = 5']],
- [{a:'9 cm',b:'12 cm',c:'x'},'15 cm',['x² = 9² + 12²','x² = 81 + 144','x² = 225','x = 15']]
- ]),
+ worked({name:'Model: find a shorter side',title:'Rearrange to find the missing shorter side',lead:'Identify the known hypotenuse, then justify the subtraction before revealing it.',problem:selected.shorter,note:'The tool’s solution isolates the missing squared length. Ask students to derive that rearrangement from the theorem.'}),
+ worked({name:'You complete the shorter-side example',title:'Supply the missing steps with less support',lead:'Write your starting equation independently, then use the reveals to check your method.',problem:selected.completeShorter,note:'Do not reveal the first equation until students have written a starting relationship themselves.'}),
+ practice('Independent practice: mixed side types'),
  {name:'Bad, Better, Best',title:'Judge the responses before revealing the feedback',lead:'The shorter sides are 6 cm and 8 cm. Find the hypotenuse, x. Improve each response that is incorrect or incomplete.',steps:3,note:'These headings describe responses, not learners. Ask which part is wrong and which part deserves credit before revealing the commentary.',
  content:()=>'<div class="practice-grid comparison">'+panel('Bad: the wrong relationship',maths('x = 6 + 8')+maths('x = 14')+reveal(1,callout('Adding lengths gives the route along two sides, not the hypotenuse. The squares must be added.')),'orange')+panel('Better: correct but incomplete',maths('x² = 36 + 64')+maths('x² = 100')+reveal(2,callout('The squared length is correct, but the requested length has not been found. Take the positive square root.')),'purple')+panel('Best: a complete solution',maths('x² = 6² + 8²')+maths('x = √100')+maths('x = 10')+reveal(3,callout('The calculation finds the length. State 10 cm and check that it exceeds both shorter sides.')))+'</div>'},
- {name:'Exact answers and rounding',title:'What if the answer is not a whole number?',lead:'A right-angled triangle has shorter sides 4 cm and 5 cm. Find the hypotenuse exactly and then to 3 significant figures.',steps:3,note:'Use the square-root key. Keep √41 until the final rounding. 6.40 has three significant figures. If pupils have not studied surds, focus on retaining the square-root expression before using a calculator.',
- content:()=>'<div class="grid">'+panel('Use the same relationship',triangle({a:'4 cm',b:'5 cm',c:'x'})+reveal(1,maths('x² = 16 + 25')))+panel('Keep the exact value',reveal(2,maths('x = √41'))+reveal(3,maths('x ≈ 6.40'))+reveal(3,callout('The exact length is √41 cm. To 3 significant figures it is 6.40 cm. Round only at the end.')),'purple')+'</div>'},
+ worked({name:'Exact answers',title:'Keep the missing length in exact form',lead:'Explain the next calculation before comparing your work with the tool’s solution.',problem:selected.exact,note:'Use the exact-form question type from the source tool. Do not replace the surd by an approximation.'}),
+ worked({name:'Rounded answers',title:'Round only after finding the missing length',lead:'Find the labelled side to 2 decimal places. Keep the full calculator value until the final step.',problem:selected.rounded,note:'This selected decimal-units example uses the source tool’s rounding instructions and worked steps.'}),
+ practice('Further practice: applications'),
  {name:'Check the conditions',title:'Can we use Pythagoras without a right angle?',lead:'A triangle has two sides 6 cm and 8 cm, but no right angle is given. Is its third side necessarily 10 cm?',steps:2,note:'The drawing is schematic and deliberately has no right-angle mark. Its apparent shape is not evidence of a right angle. The statement is underdetermined without another condition.',
  content:()=>'<div class="grid">'+panel('What is established?',triangle({a:'6 cm',b:'8 cm',c:'x',right:false}))+panel('Explain your judgement','<p class="lead">What extra information would justify using the theorem?</p>'+reveal(1,callout('The side lengths alone do not establish a right angle. We cannot assume x = 10 cm.'))+reveal(2,callout('We need to know that the 6 cm and 8 cm sides meet at a right angle, or establish it from other information.')),'orange')+'</div>'},
  {name:'A test for a right angle',title:'Use the converse to classify a triangle',lead:'A triangle has side lengths 7 cm, 24 cm and 25 cm. Decide whether it is right-angled.',steps:3,note:'Explain the converse explicitly: if the square of the longest side equals the sum of the other two squares, the triangle is right-angled. The longest side must be tested.',
@@ -183,9 +225,25 @@ function render(){
     button.setAttribute('aria-expanded',String(open));button.textContent=open?'Hide answer':'Show answer';button.nextElementSibling.classList.toggle('shown',open);
   });
   stage.querySelectorAll('.working-toggle').forEach(button=>button.onclick=()=>{
-    document.getElementById('practice-solution-body').innerHTML=button.closest('.question-card').querySelector('svg').outerHTML+button.nextElementSibling.innerHTML;
+    document.getElementById('practice-solution-body').innerHTML=button.closest('.question-card').querySelector('.source-question').innerHTML+button.nextElementSibling.innerHTML;
     document.getElementById('practice-solution').showModal();
   });
+  const fresh=document.getElementById('fresh-practice');
+  if(fresh)fresh.onclick=()=>{
+    const name=slides[state.slide].name;
+    const previous=JSON.stringify(practiceProblems(name));
+    let seed=Math.floor(Math.random()*4294967296);
+    do{practiceSeeds[name]=seed>>>0;seed++;}while(JSON.stringify(practiceProblems(name))===previous);
+    try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}
+    state.reveal=0;
+    render();
+  };
+  const selectedSet=document.getElementById('selected-practice');
+  if(selectedSet)selectedSet.onclick=()=>{
+    delete practiceSeeds[slides[state.slide].name];
+    try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}
+    render();
+  };
   let choice=null;
   stage.querySelectorAll('[data-choice]').forEach(button=>button.onclick=()=>{
     choice=Number(button.dataset.choice);

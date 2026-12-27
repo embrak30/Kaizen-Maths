@@ -32,3 +32,39 @@
  .method-pointer[data-question] p{font-size:17px;margin:5px 0;line-height:1.3}
  .method-pointer[data-reason] .callout{font-size:16px;line-height:1.3;padding:8px 12px;margin:6px 0;min-height:0}
 }
+.source-diagram svg{display:block;width:100%;height:250px}
+.source-worked-lines{border-bottom:1px solid #cbd6ea;padding-bottom:5px}
+.source-worked-lines math{font-size:27px;margin:5px 0}
+.source-instruction{font-size:16px;line-height:1.3;margin:4px 0}
+.source-final{font:24px var(--math);color:var(--green);text-align:center;padding:8px 0}
+.source-worked-lines .reveal{min-height:29px}
+.source-practice{grid-template-columns:repeat(2,minmax(0,1fr))}
+.source-practice .shape-row{display:block}
+.source-practice .shape-diagram{width:100%;height:185px}
+.source-practice .shape-diagram svg{display:block;width:100%;height:100%}
+.source-practice .source-question{font-size:19px;line-height:1.35}
+.source-practice .answer{font-size:23px;min-height:35px}
+.practice-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.practice-toolbar p{margin:0 auto 0 0;font-size:18px}
+#practice-solution-body .shape-diagram{height:170px}
+#practice-solution-body .shape-diagram svg{width:100%;height:100%}
+#practice-solution-body .shape-row{display:block}
+#practice-solution-body math{font-size:27px;margin:14px 0}
+@media(min-width:801px) and (max-height:850px){
+ .source-diagram svg{height:230px}
+ .source-worked-lines math{font-size:24px;margin:3px 0}
+ .source-worked-lines .source-instruction{font-size:15px}
+ .source-worked-lines .reveal{min-height:24px}
+}
+@media(max-width:800px){
+ .source-practice{grid-template-columns:1fr}
+ .practice-toolbar{flex-wrap:wrap}
+ .practice-toolbar p{width:100%}
+}
+.source-practice .question-card{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;padding:12px 16px}
+.source-practice .question-card h2,.source-practice .source-question{grid-column:1 / -1}
+.source-practice .answer-toggle{grid-column:1;grid-row:3;margin-top:8px}
+.source-practice .working-toggle{grid-column:2;grid-row:3;margin-top:8px}
+.source-practice .answer{grid-column:1 / -1;grid-row:4;min-height:32px;padding-top:6px}
+.source-practice .shape-diagram{height:170px}
+.practice-toolbar{margin-bottom:8px}
