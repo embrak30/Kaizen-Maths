@@ -2307,7 +2307,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach lesson on shared solutions and elimination, with prerequisite checks, animated vertical working, a graph, paper practice and independent answer reveals.",
     tags: ["algebra", "simultaneous equations", "ready-to-teach", "lesson", "elimination", "prerequisites", "worked examples"],
-    toolPath: "tools/simultaneous-equations-lesson/index.html?v=lesson-reflection-1",
+    toolPath: "tools/simultaneous-equations-lesson/index.html?v=simultaneous-structure-1",
     imported: true,
     teacherNotes: [
       "A complete elimination pilot with contextual modelling, scaling and exam-style marking. Use Next to reveal a step before moving to the next stage.",

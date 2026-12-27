@@ -1,8 +1,16 @@
 'use strict';
 const storageKey = 'kaizen:simultaneous-lesson-1:v4';
+const practiceModel=window.KaizenSimultaneousLessonPractice;
+let practiceSeeds={};
+try{const saved=JSON.parse(localStorage.getItem(storageKey+':practice'));if(saved&&typeof saved==='object'&&!Array.isArray(saved))practiceSeeds=saved;}catch{}
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
-  return (expression.match(/\d+\/\d+|\d+(?:\.\d+)?|[a-z]|[^\s]/g) || []).map(token => {
+  return (expression.match(/(?:\d+\/\d+|\d+(?:\.\d+)?)?[xy]|\d+\/\d+|\d+(?:\.\d+)?|[a-z]|[^\s]/g) || []).map(token => {
+    if(/[xy]$/.test(token)){
+      const variable=token.slice(-1),coefficient=token.slice(0,-1);
+      const coefficientMarkup=coefficient.includes('/')?'<mfrac><mn>'+coefficient.split('/')[0]+'</mn><mn>'+coefficient.split('/')[1]+'</mn></mfrac>':coefficient?'<mn>'+coefficient+'</mn>':'';
+      return '<mrow class="term-'+variable+'">'+coefficientMarkup+'<mi>'+variable+'</mi></mrow>';
+    }
     if(token.includes('/')){
       const [num,den]=token.split('/');
       return '<mfrac><mn>'+num+'</mn><mn>'+den+'</mn></mfrac>';
@@ -36,7 +44,7 @@ function graph() {
     '<path d="M55 80L300 325" stroke="#164be9" stroke-width="4"/>'+
     '<g class="reveal" data-step="1"><path d="M90 325L335 80" stroke="#682de6" stroke-width="4"/></g>'+
     '<text x="180" y="58" class="graph-label">x + y = 7</text><text x="285" y="140" class="graph-label">x − y = 1</text>'+
-    '<g class="point"><circle cx="195" cy="220" r="8" fill="#eb530d" stroke="white" stroke-width="3"/><text x="205" y="211" class="graph-label">(4, 3)</text><path d="M195 220V325 M195 220H55" stroke="#eb530d" stroke-dasharray="5 5"/></g><text x="358" y="330">x</text><text x="52" y="28">y</text></svg>';
+    '<g class="point"><circle cx="195" cy="220" r="8" fill="#00734e" stroke="white" stroke-width="3"/><text x="205" y="211" class="graph-label">(4, 3)</text><path d="M195 220V325 M195 220H55" stroke="#00734e" stroke-dasharray="5 5"/></g><text x="358" y="330">x</text><text x="52" y="28">y</text></svg>';
 }
 function labelledEquations(rows) {
   return '<div class="labelled-equations">'+rows.map((row,i)=>'<div class="labelled-row">'+maths(row)+'<span class="equation-label">('+(i+1)+')</span></div>').join('')+'</div>';
@@ -69,7 +77,7 @@ function methodStage({name,title,lead,original,rows,pointers,note}) {
 }
 function stationeryItem(kind) {
   const pencil=kind==='pencil';
-  return '<svg class="stationery" viewBox="0 0 52 100" role="img" aria-label="'+kind+'">'+
+  return '<svg class="stationery '+kind+'" viewBox="0 0 52 100" role="img" aria-label="'+kind+'">'+
     (pencil?'<path d="M15 20H37V75L26 96 15 75Z" fill="#ffe135" stroke="#112341" stroke-width="2"/><path d="M15 20V8H37V20Z" fill="#eb530d"/><path d="M26 20V75M15 75H37" stroke="#112341"/><path d="M22 89L26 96 30 89Z" fill="#112341"/>':
     '<path d="M17 10H35V78L26 96 17 78Z" fill="#682de6" stroke="#112341" stroke-width="2"/><path d="M17 10H35V43H17Z" fill="#164be9"/><path d="M35 17H41V47M22 85H30" stroke="#112341" stroke-width="3" fill="none"/>')+'</svg>';
 }
@@ -83,17 +91,22 @@ function decisionStage({name,title,lead,original,question,choices,correct,reason
     panel(question,'<div class="decision" data-correct="'+correct+'">'+choices.map((choice,i)=>'<button class="decision-choice" data-choice="'+i+'" aria-pressed="false">'+escapeHtml(choice)+'</button>').join('')+
     '<button class="decision-check primary">Check this reasoning</button><div class="decision-feedback" aria-live="polite"></div><div class="decision-reasons" hidden>'+reasons.map((reason,i)=>'<p data-reason="'+i+'">'+escapeHtml(reason)+'</p>').join('')+'</div><button class="hint-toggle" aria-expanded="false">Explore this with support</button><p class="hint" hidden>'+escapeHtml(support)+'</p></div>','purple')+'</div>'};
 }
-function practiceStage(name,lead,items) {
-  return {name,title:'Independent practice: elimination',lead,steps:0,note:'Allow students to write a full solution before revealing. Ask for the operation, both values and checks in both original equations. Use the worked solution to review the procedure.',
-    content:()=>'<div class="practice-grid">'+items.map(([rows,answer,working],i)=>'<section class="question-card"><h2>Question '+(i+1)+'</h2>'+labelledEquations(rows)+
-    '<button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+equations(answer)+'</div>'+
-    '<button class="working-toggle" aria-expanded="false">Show working</button><div class="mini reveal">'+equations(working)+'</div></section>').join('')+'</div>'};
+function practiceQuestion(problem){
+  return (problem.prompt?'<p>'+escapeHtml(problem.prompt)+'</p>':'')+(problem.original?labelledEquations(problem.original):problem.math?maths(problem.math):'');
+}
+function practiceStage(name,lead,items,kind='matching',title='Independent practice: elimination') {
+  const selected=items.map(item=>Array.isArray(item)?practiceModel.fromRows(item[0]):item);
+  function problems(){return Number.isInteger(practiceSeeds[name])?(kind==='starter'?practiceModel.starter(practiceSeeds[name]):practiceModel.generate(kind,practiceSeeds[name],selected.length)):selected;}
+  return {name,title,lead,steps:0,getProblems:problems,note:'Students write on paper before opening answers. Use fresh questions for another attempt, or return to the selected set. Worked solutions show elimination, back-substitution and checks in both original equations.',
+    content:()=>'<div class="practice-toolbar"><p>Work on paper. Explain each operation.</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice"'+(Number.isInteger(practiceSeeds[name])?'':' disabled')+'>Return to selected set</button></div><div class="practice-grid lesson-practice '+(kind==='starter'?'starter-set':'')+'">'+problems().map((problem,i)=>'<section class="question-card" data-question="'+i+'"><h2>Question '+(i+1)+'</h2><div class="practice-question">'+practiceQuestion(problem)+'</div><button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+equations(problem.answer)+'</div><button class="working-toggle">Show working</button></section>').join('')+'</div>'};
+}
+function workingHtml(problem){
+  return practiceQuestion(problem)+problem.steps.map(step=>'<section class="practice-step'+(step.checked?' checked':'')+'"><p>'+escapeHtml(step.text)+'</p>'+maths(step.math,true)+'</section>').join('');
 }
 const slides = [
  {name:'Learning objectives',title:'Solving simultaneous equations by elimination',lead:'We will use two pieces of information to find two unknown values.',steps:0,note:'This is a complete elimination sequence. Plan 60–90 minutes or divide at the independent practice stages. Substitution as a separate solution method, linear–quadratic systems and further modelling can form later lessons.',
  content:()=>'<div class="grid">'+panel('What you will learn','<p class="lead">Understand what a simultaneous solution represents.</p><p class="lead">Choose addition or subtraction to eliminate a variable.</p>')+panel('A complete written solution','<p class="lead">Label the equations, show the elimination and find both unknowns.</p><p class="lead">Substitute to check both original equations.</p>','purple')+'</div>'},
- {name:'Prerequisite questions',title:'Check the skills we will use',lead:'Answer these on paper before discussing the methods.',steps:3,note:'Check signed arithmetic, substitution and solving a linear equation. Revisit any insecure skill before elimination.',
- content:()=>'<div class="practice-grid">'+panel('1. Calculate',maths('8 − (−2)')+reveal(1,maths('8 + 2 = 10')))+panel('2. Substitute','<p>Find 2x − y when x = 4 and y = 3.</p>'+reveal(2,maths('2 × 4 − 3 = 5')),'purple')+panel('3. Solve',maths('2x = 10')+reveal(3,maths('x = 5')),'orange')+'</div>'},
+ practiceStage('Starter: prerequisite check','Check signed arithmetic, substitution, solving and multiplying a complete equation.',practiceModel.starter(2026),'starter','Starter: skills for elimination'),
  {name:'A stationery shop',title:'What can the two purchases tell us?',lead:'The items have the same prices in both purchases. Find the price of one pencil and one pen.',steps:3,note:'Before the first reveal, ask students what is identical in both purchases. Remove one matching pencil and one matching pen from each purchase. Subtract the whole purchase totals, not an assumed price for either item. If students propose sharing the totals equally, ask whether the items must have equal prices.',
  content:()=>'<div class="grid">'+panel('Compare the purchases',shoppingPicture())+panel('Discuss before each reveal',
  '<div class="shop-question" data-shop-question="0"><p class="lead">Which identical items could be removed from both purchases? What would remain?</p></div>'+
@@ -123,7 +136,7 @@ const slides = [
  pointers:['Replace x by 6 in equation (1). The value of x has already been established.','Subtract 6 from both sides to leave y on its own.','State both values: x = 6 and y = 3. A value for x alone is an incomplete solution.'],
  note:'Explain that back-substitution completes elimination. It is not the separate substitution method for solving the original pair.'}),
  {name:'Addition: check both',title:'Check the solution in equations (1) and (2)',lead:'Substitute x = 6 and y = 3 into both original equations.',steps:2,note:'Use the original equations rather than only a derived equation. Ask students to identify which line each check refers to.',
- content:()=>'<div class="grid">'+panel('Equation (1)',maths('x + y = 9')+reveal(1,maths('6 + 3 = 9')))+panel('Equation (2)',maths('x − y = 3')+reveal(2,maths('6 − 3 = 3')),'purple')+'</div>'+reveal(2,callout('Both equations are satisfied. The simultaneous solution is x = 6, y = 3.'))},
+ content:()=>'<div class="grid">'+panel('Equation (1)',maths('x + y = 9')+reveal(1,'<div class="checked">'+maths('6 + 3 = 9')+'</div>'))+panel('Equation (2)',maths('x − y = 3')+reveal(2,'<div class="checked">'+maths('6 − 3 = 3')+'</div>'),'purple')+'</div>'+reveal(2,callout('Both equations are satisfied. The simultaneous solution is x = 6, y = 3.'))},
  decisionStage({name:'Choose before calculating',title:'Which operation will eliminate y?',lead:'Decide what the operation will do before performing it.',original:['2x + y = 13','x + y = 8'],question:'Choose and justify your operation.',
  choices:['Add (1) and (2).','Subtract (2) from (1).','Remove y from just one equation.'],correct:1,
  reasons:['Adding gives 3x + 2y = 21. Neither variable is eliminated.','Subtracting gives y − y = 0, so only x remains. Apply the subtraction to both complete sides.','Removing a term from just one side changes the equation. It does not preserve the original solutions.'],
@@ -171,7 +184,7 @@ const slides = [
  [['2x + y = 13','3x + 2y = 22'],['x = 4','y = 5'],['4x + 2y = 26','x = 4','8 + y = 13','y = 5']],
  [['4x + 3y = 29','3x + 2y = 21'],['x = 5','y = 3'],['8x + 6y = 58','9x + 6y = 63','x = 5','20 + 3y = 29','y = 3']],
  [['2x − 3y = −11','3x + 2y = 3'],['x = −1','y = 3'],['4x − 6y = −22','9x + 6y = 9','13x = −13','x = −1','−2 − 3y = −11','y = 3']]
- ]),
+ ],'scaling'),
  methodStage({name:'Fractional solutions',title:'The method also works with fractional answers',lead:'Add the equations because the y-terms have equal magnitudes and opposite signs.',original:['x + y = 5','x − y = 2'],
  rows:[{step:1,cells:['2x','','=','7']},{step:2,cells:['x','','=','7/2']},{step:3,cells:['7/2','+ y','=','5']},{step:4,cells:['','y','=','3/2']}],
  pointers:['Add (1) and (2): 2x = 7.','Divide both sides by 2. A fractional answer is valid.','Substitute x = 7/2 into equation (1).','Subtract 7/2 from both sides: y = 3/2. Check: 3.5 + 1.5 = 5 and 3.5 − 1.5 = 2.'],
@@ -191,12 +204,20 @@ const slides = [
  reveal(1,callout('The first equation counts tickets. The second represents the total money collected.'))+
  reveal(2,callout('Multiply equation (1) by 5. Then subtract this new equation from (2).'))+
  reveal(3,maths('x = 22'))+reveal(4,callout('There were 22 adult tickets and 18 child tickets. Check: 22 + 18 = 40 and 176 + 90 = 266.')),'purple')+'</div>'},
- {name:'Exit check',title:'Explain the method as well as giving the answer',lead:'Solve the pair independently. Explain why you add or subtract.',steps:3,note:'Use this response to decide whether students need more matching-coefficient work or are ready for mixed applications. The answer is x = 5, y = 4.',
- content:()=>'<div class="grid">'+panel('Final question',labelledEquations(['2x + y = 14','x + y = 9'])+reveal(1,maths('x = 5'))+reveal(2,equations(['5 + y = 9','y = 4'])))+panel('Review your solution',reveal(1,callout('Subtract (2) from (1) because both y-terms are +y.'))+reveal(2,callout('Substitute x = 5 into (2) and subtract 5.'))+reveal(3,callout('Check: 10 + 4 = 14 and 5 + 4 = 9. Both original equations hold.')),'purple')+'</div>'},
+ practiceStage('Exit check','Solve independently. Explain your choice of operation and check both original equations.',[[['2x + y = 14','x + y = 9']],[['2x − y = 5','x + y = 4']]],'matching','Final check: a complete solution'),
  {name:'Review and next steps',title:'Review the elimination procedure',lead:'Choose a question you can now solve independently and explain each step.',steps:0,note:'Later lessons can develop substitution as a separate method, linear–quadratic equations and further modelling. Those lessons are not part of this pilot.',
  content:()=>'<div class="grid">'+panel('A complete procedure','<ol class="procedure"><li>Label the equations and line up corresponding terms.</li><li>Make the coefficients of y equal in magnitude if necessary.</li><li>Add or subtract both complete equations to eliminate y.</li><li>Solve for x, substitute to find y, then check both originals.</li></ol>')+panel('Use your work to decide','<p class="lead">I can choose the operation and explain why y cancels.</p><p class="lead">I can show enough working for method marks.</p><p class="lead">I can find both unknowns and check my result.</p><a target="_top" href="../../#/classroom/simultaneous-equations">Further practice in the question generator ↗</a>','purple')+'</div>'}
 ];
 slides.push(window.KaizenLessonSupport.reflectionSlide());
+const lessonSections=[
+ {start:0,end:3,label:'1 · Start with what you know'},
+ {start:3,end:8,label:'2 · Establish the concept'},
+ {start:8,end:15,label:'3 · Model the method'},
+ {start:15,end:29,label:'4 · Work towards independence'},
+ {start:29,end:slides.length,label:'5 · Check and reflect'}
+];
+function sectionFor(index){return lessonSections.find(section=>index>=section.start&&index<section.end);}
+
 let state = {slide:0,reveal:0};
 try {
   const stored = JSON.parse(localStorage.getItem(storageKey));
@@ -229,17 +250,18 @@ function updateReveals(){
 }
 function render(){
   const slide=slides[state.slide];
-  stage.innerHTML='<p class="eyebrow">SIMULTANEOUS EQUATIONS · ELIMINATION METHOD</p><h1 id="slide-title" tabindex="-1">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
+  stage.innerHTML='<p class="eyebrow">'+sectionFor(state.slide).label+'<span class="term-legend"><span class="term-x">x · first unknown</span><span class="term-y">y · second unknown</span></span></p><h1 id="slide-title" tabindex="-1">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
   stage.scrollTop=0;
   window.KaizenLessonSupport.bind(stage);
   document.getElementById('note-title').textContent=slide.name;
   document.getElementById('note-body').textContent=slide.note;
-  document.getElementById('outline-links').innerHTML=slides.map((s,i)=>'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');
+  document.getElementById('outline-links').innerHTML=slides.map((s,i)=>(lessonSections.some(section=>section.start===i)?'<h3 class="outline-section">'+sectionFor(i).label+'</h3>':'')+'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');
   document.querySelectorAll('[data-slide]').forEach(b=>b.onclick=()=>{state={slide:Number(b.dataset.slide),reveal:0};render();document.getElementById('lesson-outline').close();});
   stage.querySelectorAll('.answer-toggle,.working-toggle').forEach(button=>button.onclick=()=>{
     if(button.classList.contains('working-toggle')){
       const solution=document.getElementById('practice-solution');
-      document.getElementById('practice-solution-body').innerHTML=button.closest('.question-card').querySelector('.labelled-equations').outerHTML+button.nextElementSibling.innerHTML;
+      const problem=slide.getProblems()[Number(button.closest('.question-card').dataset.question)];
+      document.getElementById('practice-solution-body').innerHTML=workingHtml(problem);
       solution.showModal();
       return;
     }
@@ -248,6 +270,14 @@ function render(){
     button.nextElementSibling.classList.toggle('shown',visible);
     button.textContent=(visible?'Hide ':'Show ')+(button.classList.contains('answer-toggle')?'answer':'working');
   });
+  const fresh=document.getElementById('fresh-practice'),selectedSet=document.getElementById('selected-practice');
+  if(fresh)fresh.onclick=()=>{
+    const before=JSON.stringify(slide.getProblems());let seed=Math.floor(Math.random()*4294967296);
+    do{practiceSeeds[slide.name]=seed>>>0;seed++;}while(JSON.stringify(slide.getProblems())===before);
+    try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}
+    state.reveal=0;render();
+  };
+  if(selectedSet)selectedSet.onclick=()=>{delete practiceSeeds[slide.name];try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}state.reveal=0;render();};
   stage.querySelectorAll('.hint-toggle').forEach(button=>button.onclick=()=>{
     const open=button.getAttribute('aria-expanded')!=='true';
     button.setAttribute('aria-expanded',String(open));
