@@ -995,13 +995,32 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-source-1",
+    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-unit-2",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
       "Develop hypotenuse and shorter-side calculations using the shared tool generator. Practice stages offer fresh questions and a return to the selected set.",
       "Includes exact answers, conditions, the converse, applications and an illustrative exam mark scheme.",
       "The tile animation verifies the 3–4–5 example. The linked proof tool explores the general rearrangement proof."
+    ]
+  },
+  {
+    slug: "pythagoras-applications-lesson",
+    title: "Pythagoras’ Theorem: Connected Problems Lesson",
+    category: "Geometry",
+    level: "GCSE Higher",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Lesson 2 of the Pythagoras unit: connected triangles, two-stage space diagonals and three-stage cable problems, with generated starters, practice and an exit ticket.",
+    tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "3D", "connected triangles", "exit ticket"],
+    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-unit-2",
+    imported: true,
+    teacherNotes: [
+      "Use Lesson 1 first if pupils need support with missing sides, squaring or square roots.",
+      "Students plan the order of two or three Pythagoras calculations and keep intermediate squared values exact.",
+      "Starter, practice and exit-ticket stages offer fresh questions and a return to the selected set.",
+      "The illustrative exam-marking discussion is a teaching guide, not an official exam-board scheme."
     ]
   },
   {
@@ -1028,7 +1047,7 @@ const tools = [
     status: "Imported",
     description: "Generate right-triangle practice for finding hypotenuses, shorter sides, exact surd answers, decimal answers, and area or perimeter applications.",
     tags: ["geometry", "pythagoras", "right triangles", "hypotenuse", "surd form", "area", "perimeter"],
-    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-source-1",
+    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-unit-2",
     imported: true,
     teacherNotes: [
       "Level 1 builds from hypotenuse questions to shorter-side questions using integer triples.",
@@ -31981,7 +32000,7 @@ function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
-      ['△','Pythagoras’ Theorem','Explore square areas, identify the hypotenuse and develop independent solutions, with animated tiles and exam-style questions. KS3 / GCSE.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>']
+      ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include fresh starters, practice and exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>']
     ])}</section>`;
 }
 

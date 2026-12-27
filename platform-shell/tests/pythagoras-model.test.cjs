@@ -17,6 +17,21 @@ test('all question families give mathematically consistent answers and labelled 
   for (const type of model.types) {
     for (let seed = 1; seed <= 40; seed++) {
       const problem = model.generate(type, {seed});
+      if (problem.geometry) {
+        const g = problem.geometry;
+        const expected = type === 'linked_triangles'
+          ? Math.hypot(g.shared, g.extension)
+          : Math.hypot(g.length, g.width, g.height);
+        assert.ok(Math.abs(Number(problem.answer.match(/x = ([0-9.]+)/)[1]) - expected) < 0.0051);
+        if (type === 'linked_triangles') assert.equal(g.shared ** 2, g.a ** 2 + g.b ** 2);
+        else {
+          assert.equal(g.floorSquared, g.length ** 2 + g.width ** 2);
+          assert.equal(g.targetSquared, g.floorSquared + g.height ** 2);
+          if (g.face) assert.equal(g.face ** 2, g.width ** 2 + g.height ** 2);
+        }
+        assert.equal(problem.stages, type === 'cuboid_hidden_width' ? 3 : 2);
+        continue;
+      }
       const labels = Array.from(problem.diagram.matchAll(/<text[^>]*>([^<]+)<\/text>/g), match => match[1]);
       assert.equal(labels.length, 3);
       const sides = labels.map(label => /^\d/.test(label) ? Number(label.split(' ')[0]) : null);
@@ -60,4 +75,17 @@ test('invalid selected geometry is rejected and diagram labels are escaped', () 
   assert.throws(() => model.generate('hypotenuse_basic', {unit: 'invalid'}));
   assert.throws(() => model.generate('unknown'));
   assert.ok(model.diagram('<script>', 'b', 'c').includes('&lt;script&gt;'));
+});
+
+test('starters preserve the four prerequisite skills across fresh sets', () => {
+  for (const kind of ['square', 'root', 'difference', 'positive']) {
+    for (let seed = 1; seed <= 40; seed++) {
+      const problem = model.starter({seed, starterKind: kind});
+      const numbers = problem.question.match(/\d+/g).map(Number);
+      if (kind === 'square') assert.equal(Number(problem.answer), numbers[0] ** 2);
+      if (kind === 'root') assert.equal(Number(problem.answer) ** 2, numbers[0]);
+      if (kind === 'difference') assert.equal(Number(problem.answer), numbers[0] ** 2 - numbers[2] ** 2);
+      if (kind === 'positive') assert.equal(Number(problem.answer.split(' = ')[1]) ** 2 + numbers[1] ** 2, numbers[3]);
+    }
+  }
 });

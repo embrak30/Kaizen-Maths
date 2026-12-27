@@ -63,7 +63,7 @@
     @media (max-width:650px){.controls{align-items:stretch}.problem-list{grid-template-columns:1fr}.shape-row{grid-template-columns:160px minmax(0,1fr)}.shape-diagram{width:160px;height:112px}.type-dropdown{min-width:260px}.sidebar{width:330px;left:-330px}}
     @media (min-width:1200px){.problem-item{min-height:176px}.shape-diagram{width:190px;height:134px}.shape-row{grid-template-columns:190px minmax(0,1fr)}}
   </style>
-  <link rel="stylesheet" href="../_shared/pythagoras-diagrams.css?v=pythagoras-source-1">
+  <link rel="stylesheet" href="../_shared/pythagoras-diagrams.css?v=pythagoras-unit-2">
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
@@ -82,6 +82,7 @@
         <li><strong>Level 1:</strong> Find the hypotenuse, find a shorter side, and mix basic integer triples.</li>
         <li><strong>Level 2:</strong> Work with exact surd form, decimal approximations, and varied units.</li>
         <li><strong>Level 3:</strong> Find perimeters and areas where Pythagoras is needed first.</li>
+        <li><strong>Level 4:</strong> Plan two or three calculations in connected triangles or cuboids. Keep intermediate squared lengths exact.</li>
       </ul>
       <h3>Key Ideas</h3>
       <ul>
@@ -106,6 +107,7 @@
       <button class="tab active" onclick="switchLevel(1)">Level 1: Missing Sides</button>
       <button class="tab" onclick="switchLevel(2)">Level 2: Exact & Rounded</button>
       <button class="tab" onclick="switchLevel(3)">Level 3: Area & Perimeter</button>
+    <button class="tab" onclick="switchLevel(4)">Level 4: Connected Problems</button>
     </nav>
     <section class="controls">
       <div class="level-info">
@@ -143,7 +145,7 @@
     </div>
   </div>
 
-  <script src="../_shared/pythagoras-model.js?v=pythagoras-source-1"></script>
+  <script src="../_shared/pythagoras-model.js?v=pythagoras-unit-2"></script>
   <script>
     let currentLevel = 1;
     let currentType = 'select';
@@ -172,6 +174,11 @@
         types: ['perimeter_with_pythagoras','area_with_pythagoras','mixed_applications']
       }
     };
+    levelConfigs[4] = {
+      title: 'Level 4: Connected Triangles and 3D Applications',
+      description: 'Plan two or three uses of Pythagoras, carrying exact squared values between stages.',
+      types: ['linked_triangles','cuboid_diagonal','cuboid_hidden_width']
+    };
     const typeDisplayNames = {
       hypotenuse_basic: 'Type 1: Find the labelled side',
       short_side_basic: 'Type 2: Find the labelled side',
@@ -181,7 +188,10 @@
       decimal_units: 'Type 3: Decimal answers with units',
       perimeter_with_pythagoras: 'Type 1: Find the perimeter',
       area_with_pythagoras: 'Type 2: Find the area',
-      mixed_applications: 'Type 3: Mixed area and perimeter'
+      mixed_applications: 'Type 3: Mixed area and perimeter',
+      linked_triangles: 'Two connected right-angled triangles',
+      cuboid_diagonal: 'Cuboid space diagonal: two stages',
+      cuboid_hidden_width: 'Hidden width and space diagonal: three stages'
     };
 
     function toggleSidebar(){

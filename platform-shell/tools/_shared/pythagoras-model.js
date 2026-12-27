@@ -1,10 +1,10 @@
 /* Shared Pythagoras questions, vector diagrams and worked steps for tools and lessons. */
 (function(root) {
   'use strict';
-  const types = ['hypotenuse_basic','short_side_basic','mixed_basic','exact_surd_hypotenuse','exact_surd_short_side','decimal_units','perimeter_with_pythagoras','area_with_pythagoras','mixed_applications'];
+  const types = ['hypotenuse_basic','short_side_basic','mixed_basic','exact_surd_hypotenuse','exact_surd_short_side','decimal_units','perimeter_with_pythagoras','area_with_pythagoras','mixed_applications','linked_triangles','cuboid_diagonal','cuboid_hidden_width'];
   const escapeLabel = value => String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   function build(type, supplied = {}) {
-    if (type !== 'diagram' && !types.includes(type)) throw new Error('Unknown Pythagoras question type.');
+    if (type !== 'diagram' && type !== 'prerequisite_starter' && !types.includes(type)) throw new Error('Unknown Pythagoras question type.');
     const options = {...supplied};
     if (options.unit !== undefined && !['cm','m','mm'].includes(options.unit)) throw new Error('Unsupported length unit.');
     if (options.letter !== undefined && !/^[a-z]$/i.test(options.letter)) throw new Error('Use one letter for the missing length.');
@@ -261,7 +261,125 @@
       return rng() < 0.5 ? genPerimeterWithPythagoras() : genAreaWithPythagoras();
     }
 
+    function svgText(x,y,value,extra=''){
+      return '<text class="shape-label '+extra+'" x="'+x+'" y="'+y+'" text-anchor="middle">'+escapeLabel(value)+'</text>';
+    }
+    function joinedDiagram(a,b,d,u){
+      return '<svg class="connected-diagram" viewBox="0 0 300 275" role="img" aria-label="Two connected triangles ABC and ACD. Right angles are at B and C. Find the shared side AC, then AD.">'+
+        '<path class="triangle-fill" d="M70 230H200V150Z"/><path class="triangle-fill" d="M70 230L200 150 136 46Z"/>'+
+        '<path d="M70 230L200 150" fill="none" stroke="#682de6" stroke-dasharray="6 4" stroke-width="2"/>'+
+        '<path class="right-mark" d="M188 230V218H200 M189.8 156.3L183.5 146.1 193.7 139.8"/>'+
+        svgText(54,246,'A')+svgText(214,246,'B')+svgText(217,145,'C')+svgText(135,30,'D')+
+        svgText(135,252,fmt(a,u))+svgText(244,194,fmt(b,u))+svgText(184,92,fmt(d,u))+
+        svgText(150,185,'p','unknown-label')+svgText(78,128,'x','unknown-label')+'</svg>';
+    }
+    function cuboidDiagram(l,w,h,u,face){
+      return '<svg class="connected-diagram" viewBox="0 0 390 275" role="img" aria-label="Cuboid with floor diagonal f and space diagonal x. Length '+escapeLabel(fmt(l,u))+', height '+escapeLabel(fmt(h,u))+', width '+escapeLabel(face?'w':fmt(w,u))+(face?', side-face diagonal '+escapeLabel(fmt(face,u)):'')+'.">'+
+        '<path class="triangle-fill" d="M60 200L240 220 330 160V50L150 30 60 90Z"/>'+
+        '<path d="M60 90L240 110 330 50 M240 110V220 M60 200L150 140 330 160 M150 140V30" stroke="#3182ce" stroke-width="2" fill="none"/>'+
+        '<path d="M60 200L330 160" stroke="#eb530d" stroke-width="2" stroke-dasharray="6 4"/>'+
+        '<path d="M60 200L330 50" stroke="#682de6" stroke-width="3" stroke-dasharray="6 4"/>'+
+        (face?'<path d="M60 200L150 30" stroke="#087e83" stroke-width="2" stroke-dasharray="4 4"/>'+svgText(101,96,fmt(face,u)):'')+
+        svgText(150,253,fmt(l,u))+svgText(312,207,face?'w':fmt(w,u),face?'unknown-label':'')+svgText(33,150,fmt(h,u))+
+        svgText(208,190,'f','unknown-label')+svgText(220,120,'x','unknown-label')+'</svg>';
+    }
+    function orientDiagram(svg,width){
+      if(randomOrientation()%2===0) return svg;
+      return svg.replace(/(<svg[^>]*>)([\s\S]*)(<\/svg>)/,(_,open,content,close)=>{
+        const uprightLabels=content.replace(/(<text[^>]* x="(-?[\d.]+)"[^>]*)(>)/g,
+          (_,tag,x,end)=>tag+' transform="translate('+(2*Number(x))+' 0) scale(-1 1)"'+end);
+        return open+'<g transform="translate('+width+' 0) scale(-1 1)">'+uprightLabels+'</g>'+close;
+      });
+    }
+    function genLinkedTriangles(){
+      const [a,b,p]=options.triple || choice(triples.slice(0,6));
+      const d=choice([6,8,12,15]);
+      const target=Math.hypot(p,d);
+      return {
+        ...problemShell(
+          'Find x. Give your answer to 2 d.p.',
+          orientDiagram(joinedDiagram(a,b,d,'m'),300),
+          'x = '+decimal(target)+' m',
+          [
+            'First find the shared side p = AC using triangle ABC.',
+            'p^2 = '+a+'^2 + '+b+'^2 = '+square(p),
+            'p = '+p,
+            'Now use the right angle at C in triangle ACD.',
+            'x^2 = '+p+'^2 + '+d+'^2 = '+(square(p)+square(d)),
+            'x = √'+(square(p)+square(d)),
+            'x = '+decimal(target)+' m to 2 d.p.'
+          ],
+          'A frame contains triangles ABC and ACD, with right angles at B and C. AB = '+a+' m, BC = '+b+' m and CD = '+d+' m. Find the straight strut AD, labelled x, to 2 decimal places.'
+        ),
+        geometry:{a,b,shared:p,extension:d,target},
+        stages:2
+      };
+    }
+    function genCuboid(hiddenWidth){
+      let l,w,h,face;
+      if(hiddenWidth){
+        const triple=choice(triples.slice(0,6));
+        w=triple[0]; h=triple[1]; face=triple[2];
+        l=choice([4,6,9,12]);
+      }else{
+        const triple=choice(triples.slice(0,6));
+        l=triple[0]; w=triple[1]; h=choice([4,6,8,12]);
+      }
+      const floorSquared=square(l)+square(w);
+      const targetSquared=floorSquared+square(h);
+      const steps=hiddenWidth?[
+        'First find the unknown width w from the side-face diagonal.',
+        'w^2 = '+face+'^2 - '+h+'^2 = '+square(w),
+        'w = '+w
+      ]:[];
+      steps.push(
+        'Find the floor diagonal f before using the height.',
+        'f^2 = '+l+'^2 + '+w+'^2 = '+floorSquared,
+        'Keep f^2 = '+floorSquared+' without rounding.',
+        'The height is perpendicular to the floor, so use another right-angled triangle.',
+        'x^2 = f^2 + '+h+'^2 = '+floorSquared+' + '+square(h)+' = '+targetSquared,
+        'x = √'+targetSquared,
+        'x = '+decimal(Math.sqrt(targetSquared))+' m to 2 d.p.'
+      );
+      const prompt=hiddenWidth
+        ? 'A rectangular storage bay is '+l+' m long and '+h+' m high. The diagonal across its width-height face is '+face+' m. Find the shortest straight cable from one floor corner to the opposite top corner, labelled x, to 2 decimal places.'
+        : 'A rectangular room is '+l+' m long, '+w+' m wide and '+h+' m high. Find the shortest straight cable from one floor corner to the opposite top corner, labelled x, to 2 decimal places.';
+      return {
+        ...problemShell('Find the space diagonal x to 2 d.p.',orientDiagram(cuboidDiagram(l,w,h,'m',hiddenWidth?face:null),390),'x = '+decimal(Math.sqrt(targetSquared))+' m',steps,prompt),
+        geometry:{length:l,width:w,height:h,face:face||null,floorSquared,targetSquared},
+        stages:hiddenWidth?3:2
+      };
+    }
+    function genStarter(){
+      const kind=options.starterKind || 'square';
+      const n=random(3,12), m=random(2,n-1);
+      let question,answer,steps;
+      if(kind==='square'){
+        question='Calculate '+n+'^2.';
+        answer=String(square(n));
+        steps=[n+'^2 = '+n+' × '+n+' = '+square(n)];
+      }else if(kind==='root'){
+        question='Calculate √'+square(n)+'.';
+        answer=String(n);
+        steps=['√'+square(n)+' = '+n];
+      }else if(kind==='difference'){
+        question='Calculate '+n+'^2 - '+m+'^2.';
+        answer=String(square(n)-square(m));
+        steps=[n+'^2 - '+m+'^2 = '+square(n)+' - '+square(m)+' = '+answer];
+      }else{
+        const total=square(n)+square(m);
+        question='Find the positive length x when x^2 + '+m+'^2 = '+total+'.';
+        answer='x = '+n;
+        steps=['x^2 = '+total+' - '+square(m),'x^2 = '+square(n),'x = '+n];
+      }
+      return {question,equation:question,diagram:'',answer,steps,kind};
+    }
+
     function generateProblem(){
+      if(type === 'linked_triangles') return genLinkedTriangles();
+      if(type === 'cuboid_diagonal') return genCuboid(false);
+      if(type === 'cuboid_hidden_width') return genCuboid(true);
+      if(type === 'prerequisite_starter') return genStarter();
       if(type === 'hypotenuse_basic') return genHypotenuseBasic();
       if(type === 'short_side_basic') return genShortSideBasic();
       if(type === 'mixed_basic') return genMixedBasic();
@@ -285,6 +403,7 @@
       if (!types.includes(type)) throw new Error('Unknown Pythagoras question type.');
       return build(type, options);
     },
+    starter: options => build('prerequisite_starter', options),
     diagram: (a, b, c, orientation = 0) => {
       if (!Number.isInteger(orientation) || orientation < 0 || orientation > 3) throw new Error('Invalid orientation.');
       return diagramRenderer(a, b, c, orientation);

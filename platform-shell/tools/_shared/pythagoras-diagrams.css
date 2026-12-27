@@ -7,3 +7,5 @@
     .diagram-variant-1{--shape-fill:#f5edff;--shape-stroke:#6f4cc3;--shape-accent:#17b8b3}
     .diagram-variant-2{--shape-fill:#fff7db;--shape-stroke:#d69e2e;--shape-accent:#3182ce}
     .diagram-variant-3{--shape-fill:#e8f5ff;--shape-stroke:#0d7f82;--shape-accent:#6f4cc3}
+.connected-diagram .shape-label{font-size:17px}
+.connected-diagram .unknown-label{font-size:20px}
