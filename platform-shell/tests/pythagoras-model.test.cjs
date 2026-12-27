@@ -17,6 +17,16 @@ test('all question families give mathematically consistent answers and labelled 
   for (const type of model.types) {
     for (let seed = 1; seed <= 40; seed++) {
       const problem = model.generate(type, {seed});
+      if (problem.context) {
+        const g=problem.geometry;
+        const expected=problem.context==='ladder'?Math.sqrt(g.c*g.c-g.b*g.b):
+          problem.context==='shadow'?Math.hypot(g.a,g.b):
+          problem.context==='ramp'?Math.hypot(g.a,g.b)+2*g.allowance:g.a*Math.sqrt(g.c*g.c-g.a*g.a);
+        const answer=Number(problem.answer.match(/= ([0-9.]+)/)[1]);
+        assert.ok(Math.abs(answer-expected)<0.0051,problem.context);
+        assert.ok([g.a,g.b,g.c].some(value=>!Number.isInteger(value)));
+        continue;
+      }
       if (problem.geometry) {
         const g = problem.geometry;
         const expected = type === 'linked_triangles'
@@ -86,6 +96,20 @@ test('starters preserve the four prerequisite skills across fresh sets', () => {
       if (kind === 'root') assert.equal(Number(problem.answer) ** 2, numbers[0]);
       if (kind === 'difference') assert.equal(Number(problem.answer), numbers[0] ** 2 - numbers[2] ** 2);
       if (kind === 'positive') assert.equal(Number(problem.answer.split(' = ')[1]) ** 2 + numbers[1] ** 2, numbers[3]);
+    }
+  }
+});
+
+test('decimal situations retain valid geometry and multi-step answers', () => {
+  for (const contextName of ['ladder','shadow','ramp','panel']) {
+    for(let seed=1;seed<=30;seed++){
+      const p=model.generate('decimal_context',{seed,context:contextName});
+      const g=p.geometry;
+      assert.ok(Math.abs(g.a*g.a+g.b*g.b-g.c*g.c)<1e-8);
+      assert.equal(p.context,contextName);
+      assert.ok(p.steps.length>=5);
+      assert.ok(p.diagram.includes('<svg'));
+      assert.ok(p.question.includes('horizontal')||p.question.includes('rectangular'));
     }
   }
 });

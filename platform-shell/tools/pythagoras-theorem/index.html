@@ -63,7 +63,7 @@
     @media (max-width:650px){.controls{align-items:stretch}.problem-list{grid-template-columns:1fr}.shape-row{grid-template-columns:160px minmax(0,1fr)}.shape-diagram{width:160px;height:112px}.type-dropdown{min-width:260px}.sidebar{width:330px;left:-330px}}
     @media (min-width:1200px){.problem-item{min-height:176px}.shape-diagram{width:190px;height:134px}.shape-row{grid-template-columns:190px minmax(0,1fr)}}
   </style>
-  <link rel="stylesheet" href="../_shared/pythagoras-diagrams.css?v=pythagoras-unit-2">
+  <link rel="stylesheet" href="../_shared/pythagoras-diagrams.css?v=pythagoras-reflection-3">
   <link rel="stylesheet" href="../_shared/classroom-standard.css?v=classroom-standard-3">
   <script src="../../auth-config.js?v=tool-access-guard-3"></script>
   <script src="../_shared/tool-access-guard.js?v=tool-access-guard-3"></script>
@@ -145,7 +145,7 @@
     </div>
   </div>
 
-  <script src="../_shared/pythagoras-model.js?v=pythagoras-unit-2"></script>
+  <script src="../_shared/pythagoras-model.js?v=pythagoras-reflection-3"></script>
   <script>
     let currentLevel = 1;
     let currentType = 'select';
@@ -166,7 +166,7 @@
       2: {
         title: 'Level 2: Exact & Rounded Answers',
         description: 'Use Pythagoras with exact surd form, decimal approximations, and units.',
-        types: ['exact_surd_hypotenuse','exact_surd_short_side','decimal_units']
+        types: ['exact_surd_hypotenuse','exact_surd_short_side','decimal_units','decimal_context']
       },
       3: {
         title: 'Level 3: Area & Perimeter Applications',
@@ -186,6 +186,7 @@
       exact_surd_hypotenuse: 'Type 1: Exact surd form',
       exact_surd_short_side: 'Type 2: Exact surd form',
       decimal_units: 'Type 3: Decimal answers with units',
+      decimal_context: 'Decimal real-world problems',
       perimeter_with_pythagoras: 'Type 1: Find the perimeter',
       area_with_pythagoras: 'Type 2: Find the area',
       mixed_applications: 'Type 3: Mixed area and perimeter',

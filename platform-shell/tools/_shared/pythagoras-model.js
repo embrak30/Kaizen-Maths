@@ -1,7 +1,7 @@
 /* Shared Pythagoras questions, vector diagrams and worked steps for tools and lessons. */
 (function(root) {
   'use strict';
-  const types = ['hypotenuse_basic','short_side_basic','mixed_basic','exact_surd_hypotenuse','exact_surd_short_side','decimal_units','perimeter_with_pythagoras','area_with_pythagoras','mixed_applications','linked_triangles','cuboid_diagonal','cuboid_hidden_width'];
+  const types = ['hypotenuse_basic','short_side_basic','mixed_basic','exact_surd_hypotenuse','exact_surd_short_side','decimal_units','perimeter_with_pythagoras','area_with_pythagoras','mixed_applications','linked_triangles','cuboid_diagonal','cuboid_hidden_width','decimal_context'];
   const escapeLabel = value => String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   function build(type, supplied = {}) {
     if (type !== 'diagram' && type !== 'prerequisite_starter' && !types.includes(type)) throw new Error('Unknown Pythagoras question type.');
@@ -11,6 +11,8 @@
     if (options.orientation !== undefined && (!Number.isInteger(options.orientation) || options.orientation < 0 || options.orientation > 3)) throw new Error('Invalid orientation.');
     if (options.triple !== undefined && (!Array.isArray(options.triple) || options.triple.length !== 3 || !options.triple.every(n => Number.isFinite(n) && n > 0) || Math.abs(options.triple[0] ** 2 + options.triple[1] ** 2 - options.triple[2] ** 2) > 1e-8)) throw new Error('The selected lengths must form a right-angled triangle.');
     if (options.legs !== undefined && (!Array.isArray(options.legs) || options.legs.length !== 2 || !options.legs.every(n => Number.isInteger(n) && n > 0))) throw new Error('Invalid shorter sides.');
+    if (options.context !== undefined && !['ladder','shadow','ramp','panel'].includes(options.context)) throw new Error('Unknown decimal context.');
+    if (options.scale !== undefined && (!Number.isFinite(options.scale) || options.scale <= 0)) throw new Error('Invalid scale.');
     let seed = Number.isInteger(options.seed) ? options.seed >>> 0 : null;
     function rng() {
       if (seed === null) return Math.random();
@@ -350,6 +352,69 @@
         stages:hiddenWidth?3:2
       };
     }
+    function genDecimalContext(){
+      const context=options.context || choice(['ladder','shadow','ramp','panel']);
+      const scale=options.scale || choice([0.1,0.2,0.25]);
+      const triple=options.triple || choice(triples.slice(0,6));
+      const tidy=n=>Number(n.toFixed(4));
+      const a=tidy(triple[0]*scale),b=tidy(triple[1]*scale),c=tidy(triple[2]*scale);
+      const a2=tidy(square(a)),b2=tidy(square(b)),c2=tidy(square(c));
+      let prompt,diagram,answer,steps,target,allowance=0;
+      if(context==='ladder'){
+        target=a;
+        prompt='A '+c+' m ladder reaches '+b+' m up a vertical wall on horizontal ground. Find the distance x from its foot to the wall, to 2 d.p.';
+        diagram=triangleSvg('x',fmt(b,'m'),fmt(c,'m'),randomOrientation());
+        steps=[
+          'Use a^2 + b^2 = c^2.',
+          'x^2 = '+c+'^2 - '+b+'^2',
+          'x^2 = '+c2+' - '+b2+' = '+a2,
+          'x = √'+a2+' = '+a,
+          'x = '+decimal(target)+' m.'
+        ];
+        answer='x = '+decimal(target)+' m';
+      }else if(context==='shadow'){
+        target=c;
+        prompt='A vertical pole is '+b+' m high and casts a '+a+' m shadow on horizontal ground. Find the straight-line distance x from the pole top to the shadow tip, to 2 d.p.';
+        diagram=triangleSvg(fmt(a,'m'),fmt(b,'m'),'x',randomOrientation());
+        steps=[
+          'The vertical pole and horizontal ground form a right angle.',
+          'x^2 = '+a+'^2 + '+b+'^2',
+          'x^2 = '+a2+' + '+b2+' = '+c2,
+          'x = √'+c2+' = '+c,
+          'x = '+decimal(target)+' m.'
+        ];
+        answer='x = '+decimal(target)+' m';
+      }else if(context==='ramp'){
+        allowance=choice([0.15,0.25]);
+        target=tidy(c+2*allowance);
+        prompt='A ramp rises '+a+' m over a horizontal run of '+b+' m. Tape follows one sloping edge, with '+allowance+' m extra at each end. Find the tape length t, to 2 d.p.';
+        diagram=triangleSvg(fmt(b,'m'),fmt(a,'m'),'x',randomOrientation());
+        steps=[
+          'First find the sloping length x of the ramp.',
+          'x^2 = '+b+'^2 + '+a+'^2 = '+c2,
+          'x = √'+c2+' = '+c,
+          'Allow extra tape at both ends.',
+          't = '+c+' + 2 × '+allowance+' = '+target,
+          't = '+decimal(target)+' m.'
+        ];
+        answer='t = '+decimal(target)+' m';
+      }else{
+        target=tidy(a*b);
+        prompt='A rectangular panel is '+a+' m long and has a '+c+' m diagonal. Find its area, to 2 d.p. The diagram shows half the panel.';
+        diagram=triangleSvg(fmt(a,'m'),'x',fmt(c,'m'),randomOrientation());
+        steps=[
+          'First find the unknown width x.',
+          'x^2 = '+c+'^2 - '+a+'^2 = '+b2,
+          'x = √'+b2+' = '+b,
+          'Area = length × width',
+          'Area = '+a+' × '+b+' = '+target,
+          'Area = '+decimal(target)+' m^2.'
+        ];
+        answer='Area = '+decimal(target)+' m^2';
+      }
+      return {...problemShell(prompt,diagram,answer,steps,prompt),context,geometry:{a,b,c,allowance,target}};
+    }
+
     function genStarter(){
       const kind=options.starterKind || 'square';
       const n=random(3,12), m=random(2,n-1);
@@ -376,6 +441,7 @@
     }
 
     function generateProblem(){
+      if(type === 'decimal_context') return genDecimalContext();
       if(type === 'linked_triangles') return genLinkedTriangles();
       if(type === 'cuboid_diagonal') return genCuboid(false);
       if(type === 'cuboid_hidden_width') return genCuboid(true);

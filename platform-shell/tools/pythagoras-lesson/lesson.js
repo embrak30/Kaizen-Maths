@@ -1,9 +1,9 @@
 'use strict';
 const lessonMode=document.body.dataset.lesson==='applications'?'applications':'core';
-const storageKey='kaizen:pythagoras-lesson:'+lessonMode+':v3';
+const storageKey='kaizen:pythagoras-lesson:'+lessonMode+':v4';
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
-  const parts=expression.replace(/\^2/g,'²').match(/hypotenuse|known side|Perimeter|Area|cm|mm|\d+\/\d+|\d+(?:\.\d+)?|[a-zA-Z]|[^\s]/g)||[];
+  const parts=expression.replace(/\^2/g,'²').match(/hypotenuse|known side|Perimeter|Area|length|width|height|base|cm|mm|\d+\/\d+|\d+(?:\.\d+)?|[a-zA-Z]|[^\s]/g)||[];
   let position=0;
   function atom(){
     const token=parts[position++];
@@ -80,6 +80,8 @@ function sourceStep(step) {
 }
 function questionPrompt(step) {
   if(step.startsWith('Use ')) return 'Which relationship applies to this right-angled triangle? Identify the hypotenuse before writing it.';
+  if(step.startsWith('The vertical pole')) return 'Which two directions establish a right angle in this situation?';
+  if(step.startsWith('Allow extra')) return 'What extra lengths must be added after finding the sloping edge?';
   if(step.startsWith('First find ')) return 'Which intermediate length is needed before you can answer the original question?';
   if(step.startsWith('Find the floor diagonal')) return 'Which two perpendicular floor edges can be used to calculate the squared diagonal f²?';
   if(step.startsWith('Now use ')) return 'Locate the right angle in the second triangle. Which side is its hypotenuse?';
@@ -135,7 +137,7 @@ Object.assign(practiceSelections,{
     ['starter',{seed:8423,starterKind:'difference'}],
     ['starter',{seed:1731,starterKind:'positive'}]
   ],
-  'Exit ticket: Find and explain': [
+  'Final check: Find and explain': [
     ['hypotenuse_basic',{triple:[8,15,17],unit:'cm',letter:'x',orientation:1}],
     ['short_side_basic',{triple:[8,15,17],unit:'cm',letter:'y',missingA:true,orientation:2}]
   ],
@@ -151,11 +153,19 @@ Object.assign(practiceSelections,{
     ['cuboid_hidden_width',{seed:257}],
     ['cuboid_hidden_width',{seed:831}]
   ],
-  'Exit ticket: Connected Pythagoras': [
+  'Final check: Connected Pythagoras': [
     ['linked_triangles',{seed:413}],
     ['cuboid_hidden_width',{seed:923}]
   ]
 });
+practiceSelections['Practice: Decimal situations']=[
+  ['decimal_context',{seed:193,context:'ladder'}],
+  ['decimal_context',{seed:537,context:'shadow'}]
+];
+practiceSelections['Practice: Decimal challenges']=[
+  ['decimal_context',{seed:427,context:'ramp'}],
+  ['decimal_context',{seed:819,context:'panel'}]
+];
 let practiceSeeds={};
 try{
   const saved=JSON.parse(localStorage.getItem(storageKey+':practice'));
@@ -170,7 +180,7 @@ function practiceProblems(name){
   if(!Number.isInteger(seed)) return selections.map(([type,options])=>makePracticeProblem(type,options));
   return selections.map(([type,options],i)=>makePracticeProblem(type,{
     seed:(seed+i*13007)>>>0,
-    ...(type==='starter'?{starterKind:options.starterKind}:{orientation:(seed+i*2)%4})
+    ...(type==='starter'?{starterKind:options.starterKind}:{orientation:(seed+i*2)%4,...(options.context?{context:options.context}:{})})
   }));
 }
 function practiceQuestion(problem){
@@ -183,15 +193,15 @@ function practiceQuestion(problem){
   return problem.equation;
 }
 function practice(name){
-  const starter=name.startsWith('Starter:'),exit=name.startsWith('Exit ticket:');
+  const starter=name.startsWith('Starter:'),exit=name.startsWith('Final check:');
   const explanation=lessonMode==='applications'
     ? 'Name the first triangle and the intermediate result you used. Explain why the next triangle is right-angled, and keep intermediate squared values exact.'
     : 'For a missing hypotenuse, add the smaller squares. For a missing shorter side, subtract the known shorter-side square from the hypotenuse square.';
-  return {name,title:starter?'Starter: prepare for the lesson':exit?'Exit ticket: show your understanding':'Solve independently and show your working',
+  return {name,title:starter?'Starter: prepare for the lesson':exit?'Final mathematics check':'Solve independently and show your working',
     lead:starter?'Calculate independently. Show your working before checking an answer.':exit?'Complete both questions independently and explain how you chose your method.':'Identify the right-angled triangles and show how each calculation leads to the next.',
     steps:exit?1:0,note:starter?'Use this prerequisite check to decide which skill needs revisiting. Fresh questions preserve the same four skills.':exit?'Collect independent work before revealing answers. Ask for the calculation and a written explanation. Use the result to choose secure, more practice, or revisit together. The complete working is available separately.':'The selected teaching set and fresh questions use the same generator, diagrams and worked steps. A new set replaces only this stage and hides its answers.',
     getProblems:()=>practiceProblems(name),
-    content:()=>'<div class="practice-toolbar"><p>'+ (starter?'Starter · 4 questions':exit?'Exit ticket · 2 questions':'Work on paper before revealing an answer.')+'</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice">Return to selected set</button></div>'+
+    content:()=>'<div class="practice-toolbar"><p>'+ (starter?'Starter · 4 questions':exit?'Final check · 2 questions':'Work on paper before revealing an answer.')+'</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice">Return to selected set</button></div>'+
       '<div class="practice-grid source-practice'+(starter?' starter-set':'')+'">'+practiceProblems(name).map((problem,i)=>'<section class="question-card" data-source-question="'+i+'"><h2>Question '+(i+1)+'</h2><div class="source-question">'+practiceQuestion(problem)+'</div>'+
       '<button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+escapeHtml(problem.answer.replace(/\^2/g,'²'))+'</div>'+
       '<button class="working-toggle">Show working</button><template>'+problem.steps.map(sourceStep).join('')+'</template></section>').join('')+'</div>'+
@@ -220,8 +230,8 @@ let slides=[
  worked({name:'Model: find a shorter side',title:'Rearrange to find the missing shorter side',lead:'Identify the known hypotenuse, then justify the subtraction before revealing it.',problem:selected.shorter,note:'The tool’s solution isolates the missing squared length. Ask students to derive that rearrangement from the theorem.'}),
  worked({name:'You complete the shorter-side example',title:'Supply the missing steps with less support',lead:'Write your starting equation independently, then use the reveals to check your method.',problem:selected.completeShorter,note:'Do not reveal the first equation until students have written a starting relationship themselves.'}),
  practice('Independent practice: mixed side types'),
- {name:'Bad, Better, Best',title:'Judge the responses before revealing the feedback',lead:'The shorter sides are 6 cm and 8 cm. Find the hypotenuse, x. Improve each response that is incorrect or incomplete.',steps:3,note:'These headings describe responses, not learners. Ask which part is wrong and which part deserves credit before revealing the commentary.',
- content:()=>'<div class="practice-grid comparison">'+panel('Bad: the wrong relationship',maths('x = 6 + 8')+maths('x = 14')+reveal(1,callout('Adding lengths gives the route along two sides, not the hypotenuse. The squares must be added.')),'orange')+panel('Better: correct but incomplete',maths('x² = 36 + 64')+maths('x² = 100')+reveal(2,callout('The squared length is correct, but the requested length has not been found. Take the positive square root.')),'purple')+panel('Best: a complete solution',maths('x² = 6² + 8²')+maths('x = √100')+maths('x = 10')+reveal(3,callout('The calculation finds the length. State 10 cm and check that it exceeds both shorter sides.')))+'</div>'},
+ {name:'Good, Better, Best',title:'How can each response be developed?',lead:'The shorter sides are 6 cm and 8 cm. Find the hypotenuse x. Explain what each response has achieved and what is needed next.',steps:3,note:'All three responses show valid progress. Good establishes the relationship, Better calculates the squared length, and Best completes the length with units and a reasonableness check.',
+ content:()=>'<div class="practice-grid comparison">'+panel('Good: a valid starting point',maths('x² = 6² + 8²')+reveal(1,callout('The relationship is correct. The next step is to evaluate the squares and add them.')),'orange')+panel('Better: the squared length found',equations(['x² = 36 + 64','x² = 100'])+reveal(2,callout('The squared length is correct. Take the positive square root to obtain the length.')),'purple')+panel('Best: a complete solution',equations(['x² = 6² + 8²','x² = 100','x = 10'])+reveal(3,callout('State x = 10 cm. It exceeds both shorter sides, as a hypotenuse should.')))+'</div>'},
  worked({name:'Exact answers',title:'Keep the missing length in exact form',lead:'Explain the next calculation before comparing your work with the tool’s solution.',problem:selected.exact,note:'Use the exact-form question type from the source tool. Do not replace the surd by an approximation.'}),
  worked({name:'Rounded answers',title:'Round only after finding the missing length',lead:'Find the labelled side to 2 decimal places. Keep the full calculator value until the final step.',problem:selected.rounded,note:'This selected decimal-units example uses the source tool’s rounding instructions and worked steps.'}),
  practice('Further practice: applications'),
@@ -229,8 +239,9 @@ let slides=[
  content:()=>'<div class="grid">'+panel('What is established?',triangle({a:'6 cm',b:'8 cm',c:'x',right:false}))+panel('Explain your judgement','<p class="lead">What extra information would justify using the theorem?</p>'+reveal(1,callout('The side lengths alone do not establish a right angle. We cannot assume x = 10 cm.'))+reveal(2,callout('We need to know that the 6 cm and 8 cm sides meet at a right angle, or establish it from other information.')),'orange')+'</div>'},
  {name:'A test for a right angle',title:'Use the converse to classify a triangle',lead:'A triangle has side lengths 7 cm, 24 cm and 25 cm. Decide whether it is right-angled.',steps:3,note:'Explain the converse explicitly: if the square of the longest side equals the sum of the other two squares, the triangle is right-angled. The longest side must be tested.',
  content:()=>'<div class="grid">'+panel('Compare the squared lengths',reveal(1,maths('7² + 24² = 625'))+reveal(2,maths('25² = 625')))+panel('Interpret the equality','<p class="lead">Why should 25 be the side tested on its own?</p>'+reveal(3,callout('The longest side satisfies the required equality. By the converse of Pythagoras’ theorem, the triangle is right-angled.')),'purple')+'</div>'},
- {name:'Transfer: ladder problem',title:'Model the situation before calculating',lead:'A 6.5 m ladder reaches a point 6 m up a vertical wall. The ground is horizontal. Find the distance of the foot of the ladder from the wall.',steps:4,note:'Students should sketch and annotate before revealing. Identify the ladder as the hypotenuse. The physical assumptions establish perpendicular wall and ground. This is a mathematical model, not ladder-use guidance.',
- content:()=>'<div class="grid">'+panel('Choose the right-angled triangle',triangle({a:'6 m',b:'d',c:'6.5 m'})+reveal(1,maths('d² + 6² = 6.5²')))+panel('Explain your model','<p class="lead">Which length is the hypotenuse, and how do you know?</p>'+reveal(2,maths('d² = 42.25 − 36'))+reveal(3,maths('d = √6.25'))+reveal(4,callout('The foot of the ladder is 2.5 m from the wall. Check: 6.25 + 36 = 42.25.')),'purple')+'</div>'},
+ worked({name:'Transfer: ladder problem',title:'Use the right-angled triangle in the ladder problem',lead:'A 6.5 m ladder reaches 6 m up a vertical wall on horizontal ground. Find the distance of its foot from the wall.',problem:window.KaizenPythagoras.generate('decimal_context',{context:'ladder',triple:[5,12,13],scale:0.5,orientation:0}),note:'The ladder is the hypotenuse. The ground and wall establish the right angle. This context is a mathematical model rather than guidance for positioning a ladder.'}),
+ worked({name:'Transfer: pole and shadow',title:'Find the distance from the pole top to the shadow tip',lead:'A vertical pole and its shadow on horizontal ground form two perpendicular sides. Identify the distance being asked for before choosing a calculation.',problem:window.KaizenPythagoras.generate('decimal_context',{context:'shadow',triple:[5,12,13],scale:0.25,orientation:1}),note:'The pole is 3 m tall and its shadow is 1.25 m long. The unknown is the straight line from the top to the tip, not the height of the pole. Shadow length alone would not determine pole height.'}),
+ practice('Practice: Decimal situations'),
  {name:'Independent transfer',title:'Does the cable reach?',lead:'A rectangular stage is 6 m by 8 m. A cable must cross the diagonal and allow 0.5 m extra at each end. Is a 10.8 m cable long enough?',steps:3,note:'Allow independent attempts before revealing. This combines the diagonal calculation with two allowances. A correct diagonal alone is incomplete.',
  content:()=>'<div class="grid">'+panel('Plan the calculation',triangle({a:'6 m',b:'8 m',c:'diagonal'})+'<p>First sketch the stage and identify the diagonal. Then account for both extra lengths.</p>')+panel('Compare your reasoning',reveal(1,maths('d² = 6² + 8²'))+reveal(2,maths('d = 10'))+reveal(3,callout('Required: 10 + 0.5 + 0.5 = 11 m. The cable is 0.2 m too short.')),'purple')+'</div>'},
  {name:'Exam-style question',title:'Attempt the question before seeing the mark scheme',lead:'A rectangle has length 12 cm and diagonal 13 cm. Find its perimeter. Show your working. [5 marks]',steps:0,note:'Original exam-style problem with a suggested five-mark allocation on the next stage. Students must find the width before the perimeter. Give 5–6 minutes.',
@@ -245,7 +256,7 @@ let slides=[
  ].map((line,i)=>reveal(i+1,callout(line))).join('')+'</div>','purple')+'</div>'},
  {name:'Mark an incomplete answer',title:'What does this response show?',lead:'For the rectangle question, a learner correctly finds w = 5 cm, then stops. Discuss the credit and the missing work.',steps:2,note:'Under the illustrative scheme this receives three of five marks if the valid Pythagoras setup and rearrangement are shown. Do not award three marks for an unsupported 5 alone.',
  content:()=>'<div class="grid">'+panel('The learner’s working',equations(['w² + 12² = 13²','w² = 25','w = 5']))+panel('Assess and improve',reveal(1,callout('Under the suggested scheme, the shown setup, valid rearrangement and correct width earn 3 marks.'))+reveal(2,callout('The question asks for perimeter. Add P = 2(12 + 5) = 34 cm to finish the response.')),'purple')+'</div>'},
- practice('Exit ticket: Find and explain'),
+ practice('Final check: Find and explain'),
  {name:'Review and next steps',title:'Explain the procedure in your own words',lead:'Choose one question you can now solve independently. Explain what made you add or subtract.',steps:0,note:'Use the exit response to decide whether to revisit the visual relationship, practise side identification or continue to more involved applications.',
  content:()=>'<div class="grid">'+panel('A complete procedure','<ol class="procedure"><li>Establish a right angle and identify the hypotenuse.</li><li>Write the relationship using the correct sides.</li><li>Substitute and rearrange if needed.</li><li>Take the positive square root, give units and check the size.</li></ol>')+panel('Continue learning','<p><a href="../../#/classroom/pythagoras-applications-lesson" target="_top">Continue to Lesson 2: Connected problems ↗</a></p><p><a href="../../#/classroom/pythagoras-proof" target="_top">Explore the animated proof ↗</a></p><p><a href="../../#/classroom/pythagoras-theorem" target="_top">Generate fresh practice questions ↗</a></p><p><a href="../../#/workbooks" target="_top">Find the trigonometry workbook ↗</a></p><p class="lead">Record whether you are secure, need more practice, or want to revisit an example together.</p>','purple')+'</div>'}
 ];
@@ -283,23 +294,26 @@ if(lessonMode==='applications'){
     {name:'Plan three stages',title:'What is missing before the floor triangle can be solved?',lead:hidden.question,steps:2,note:'Three Pythagoras calculations are required. The side-face diagonal and height reveal w. Then find f² from the length and width, and x² from f² and the height.',
       content:()=>'<div class="grid">'+panel('Follow the side-face diagonal','<div class="source-diagram">'+hidden.diagram+'</div>')+panel('Write an ordered plan','<p class="lead">List the three unknowns in the order you can find them. Explain which right angle supports each calculation.</p>'+reveal(1,callout('First use the side-face diagonal and the height to find the width w.'))+reveal(2,callout('Next use w to find the floor diagonal squared, f². Finally use f² and the height to find x.')),'purple')+'</div>'},
     ...phases('Three-stage cable problem',['Find the hidden width','Find the floor diagonal squared','Calculate the required cable length'],hidden,[3,6,10],['','The side-face calculation gives w = '+hidden.geometry.width+' m. Use it with the given length.','From the floor calculation, f² = '+hidden.geometry.floorSquared+'. Use it with the perpendicular height.']),
-    {name:'Bad, Better, Best: connected problems',title:'Which response completes the cable problem?',lead:'Identify the missing reasoning in each response before revealing the comments.',steps:3,note:'These labels describe responses, not learners. The incorrect approach ignores one floor dimension. The incomplete approach finds a valid intermediate width but does not answer the cable question.',
-      content:()=>'<div class="practice-grid comparison">'+panel('Bad: one dimension ignored',maths('x² = '+hidden.geometry.length+'² + '+hidden.geometry.height+'²')+
-        reveal(1,callout('This uses a face diagonal, not the space diagonal. The width must also be included.')),'orange')+
-        panel('Better: an intermediate result',maths('w = '+hidden.geometry.width)+
-        reveal(2,callout('The width is correct, but the question asks for the cable length. Continue through the floor and space diagonals.')),'purple')+
+    {name:'Good, Better, Best: connected problems',title:'Develop a complete response to the cable problem',lead:'Each response makes valid progress. Explain the next step that would improve it.',steps:3,note:'Good identifies a valid first relationship; Better finds the width; Best carries the intermediate result through to the requested cable length.',
+      content:()=>'<div class="practice-grid comparison">'+panel('Good: a valid first relationship',maths('w² = '+hidden.geometry.face+'² − '+hidden.geometry.height+'²')+
+        reveal(1,callout('The side-face relationship is correct. Calculate w before using the floor triangle.')),'orange')+
+        panel('Better: a useful intermediate result',maths('w = '+hidden.geometry.width)+
+        reveal(2,callout('The width is correct. Use it to find the floor diagonal squared, then the space diagonal.')),'purple')+
         panel('Best: the full calculation',equations(['w = '+hidden.geometry.width,'f² = '+hidden.geometry.floorSquared,'x² = '+hidden.geometry.targetSquared])+
-        reveal(3,callout('The final cable length is '+escapeHtml(hidden.answer)+', to 2 decimal places. Every stage uses a justified right-angled triangle.')))+'</div>'},
+        reveal(3,callout('The complete response gives '+escapeHtml(hidden.answer)+', to 2 decimal places.')))+'</div>'},
     practice('Practice: Three-stage applications'),
     {name:'Exam-style multi-stage question',title:'Solve and explain the full method',lead:hidden.question+' [6 marks]',steps:0,note:'Original question using the shared generator. Suggested six-mark teaching allocation: M1 width relationship, A1 correct width, M1 floor relationship, A1 correct f², M1 space-diagonal relationship, A1 final length and requested rounding. Accept equivalent valid methods.',
       content:()=>'<div class="grid">'+panel('Attempt independently','<div class="source-diagram">'+hidden.diagram+'</div>')+panel('Check your response before submitting','<p class="lead">Have you shown the width calculation, the floor calculation and the space-diagonal calculation?</p><p class="lead">Have you answered in metres to 2 decimal places?</p>','purple')+'</div>'},
     {name:'Suggested six-mark allocation',title:'Where the method and accuracy marks come from',lead:'Use this illustrative teaching scheme to review your work. It is not an official exam-board mark scheme.',steps:3,note:'Each stage can earn a method mark and an accuracy mark under this illustrative scheme. Students should identify the exact line in their own work that demonstrates each step.',
       content:()=>'<div class="grid">'+panel('Three connected calculations',reveal(1,equations(['w² = '+hidden.geometry.width+'²','w = '+hidden.geometry.width]))+reveal(2,maths('f² = '+hidden.geometry.floorSquared))+reveal(3,maths('x² = '+hidden.geometry.targetSquared)))+panel('Suggested marking',reveal(1,callout('M1: use the face diagonal and height to find w². A1: obtain w = '+hidden.geometry.width+' m.'))+reveal(2,callout('M1: use length and width to find f². A1: obtain f² = '+hidden.geometry.floorSquared+'.'))+reveal(3,callout('M1: use f² and height to find x². A1: give '+escapeHtml(hidden.answer)+' with correct rounding.')),'purple')+'</div>'},
-    practice('Exit ticket: Connected Pythagoras'),
+    practice('Practice: Decimal challenges'),
+    practice('Final check: Connected Pythagoras'),
     {name:'Review the unit',title:'Explain how you can plan a Pythagoras problem',lead:'Use your exit-ticket work to identify the next step in your learning.',steps:0,note:'Record whether pupils can identify the first triangle, carry the intermediate value accurately, and distinguish intermediate results from the required answer. Revisit the named stage that addresses the difficulty.',
       content:()=>'<div class="grid">'+panel('What you should now be able to explain','<ol class="procedure"><li>Why each triangle is right-angled.</li><li>Which side is the hypotenuse at each stage.</li><li>Which intermediate value is needed next.</li><li>Why the final result is sensible and correctly rounded.</li></ol>')+panel('Choose a next step','<p class="lead">Secure / more practice / revisit together.</p><p>Choose one corrected question and solve it again with the answer covered.</p><a href="../../#/classroom/pythagoras-theorem" target="_top">More questions in the Pythagoras tool ↗</a>','purple')+'</div>'}
   ];
 }
+
+slides.push(window.KaizenLessonSupport.reflectionSlide());
 
 let state={slide:0,reveal:0};
 try{
@@ -325,6 +339,7 @@ function render(){
   const slide=slides[state.slide];
   stage.innerHTML='<p class="eyebrow">PYTHAGORAS’ THEOREM · RIGHT-ANGLED TRIANGLES</p><h1 id="slide-title">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
   stage.scrollTop=0;
+  window.KaizenLessonSupport.bind(stage);
   document.getElementById('note-title').textContent=slide.name;
   document.getElementById('note-body').textContent=slide.note;
   document.getElementById('outline-links').innerHTML=slides.map((item,i)=>'<button data-slide="'+i+'"'+(state.slide===i?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+item.name+'</button>').join('');
@@ -392,3 +407,27 @@ document.addEventListener('keydown',event=>{
   if(event.key==='ArrowLeft'){event.preventDefault();previous();}
 });
 render();
+
+
+window.KaizenLessonSupport.install({
+  restart:()=>{state={slide:0,reveal:0};render();},
+  keyIdeas:()=>{
+    const name=slides[state.slide].name;
+    if(lessonMode==='applications')return {
+      title:'Plan the order of the triangles',
+      html:'<p>Identify the right angle and hypotenuse in each triangle. An intermediate side may be the hypotenuse in one triangle and a shorter side in the next.</p><p>Keep exact squared values between stages and round only the final answer.</p>'+maths('x² = f² + h²',true)
+    };
+    if(/shorter|mixed side|ladder/i.test(name))return {
+      title:'When the hypotenuse is known',
+      html:'<p>Write the theorem first. Subtract the square of the known shorter side from the hypotenuse square, then take the positive square root.</p>'+maths('a² = c² − b²',true)
+    };
+    if(/Exact|Rounded|Decimal/i.test(name))return {
+      title:'Keep accuracy until the last step',
+      html:'<p>Square the measured lengths before adding or subtracting. Keep the calculator value or exact square root until the final rounding.</p><p>Give lengths in ordinary units and areas in square units.</p>'
+    };
+    return {
+      title:'Pythagoras’ theorem',
+      html:'<p>In a right-angled triangle, c is the hypotenuse opposite the right angle.</p>'+maths('a² + b² = c²',true)+'<p>Find a length by taking the positive square root. Check the answer against the other sides and give units.</p>'
+    };
+  }
+});

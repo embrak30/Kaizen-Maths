@@ -1,5 +1,5 @@
 'use strict';
-const storageKey = 'kaizen:simultaneous-lesson-1:v3';
+const storageKey = 'kaizen:simultaneous-lesson-1:v4';
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
   return (expression.match(/\d+\/\d+|\d+(?:\.\d+)?|[a-z]|[^\s]/g) || []).map(token => {
@@ -143,12 +143,8 @@ const slides = [
  [['3x + y = 19','x + y = 9'],['x = 5','y = 4'],['2x = 10','x = 5','5 + y = 9','y = 4']],
  [['2x + y = 5','x + y = 1'],['x = 4','y = −3'],['x = 4','4 + y = 1','y = −3']]
  ]),
- {name:'Bad, Better, Best',title:'Compare the quality of these responses',lead:'For (1): 2x + y = 13 and (2): x + y = 8, identify the error or missing step in each response. Improve the incomplete one before revealing the commentary.',steps:3,note:'These labels describe the responses, never the learners. Invite students to judge before revealing the commentary. All three responses stay alongside one another.',
- content:()=>'<div class="practice-grid comparison">'+panel('Bad: an incorrect second value',equations(['2x − x = 5','y = 8'])+reveal(1,callout('The x-value is correct, but the learner has copied the total 8 as y. They needed to substitute x = 5 into an original equation. The pair (5, 8) fails both checks.')),'orange')+panel('Better: correct but incomplete',equations(['2x − x = 13 − 8','x = 5'])+reveal(2,callout('The elimination is correct, but y has not been found. Substitute x = 5 into an original equation to finish.')),'purple')+panel('Best: a complete solution',equations(['2x − x = 13 − 8','x = 5','5 + y = 8','y = 3'])+reveal(3,callout('The solution includes both values and checks: 2 × 5 + 3 = 13 and 5 + 3 = 8.')))+'</div>'},
- decisionStage({name:'When the rule needs adapting',title:'Will the y-terms cancel yet?',lead:'You have learnt when to add or subtract. Decide whether either operation is enough here.',original:['2x + y = 11','3x + 2y = 18'],question:'What needs to happen first?',
- choices:['Subtract immediately; y and 2y cancel.','Make the y-coefficients equal by multiplying (1) by 2.','Multiply only the y-term in (1) by 2.'],correct:1,
- reasons:['Subtracting leaves −y. The magnitudes of the y-coefficients must match to eliminate by subtraction.','Doubling the whole first equation gives 4x + 2y = 22. Now subtraction can eliminate y.','Multiplying just one term changes the condition. Every term on both sides must be multiplied.'],
- support:'Compare 1 − 2 with 2 − 2. Which is zero? How could the whole first equation be rewritten with 2y while keeping the same solutions?'}),
+ {name:'Good, Better, Best',title:'Develop a complete simultaneous-equations response',lead:'For (1): 2x + y = 13 and (2): x + y = 8, explain what each response has achieved and how it can be developed.',steps:3,note:'All three responses show valid progress. Compare a correct elimination setup, the first value found, and a complete checked pair.',
+ content:()=>'<div class="practice-grid comparison">'+panel('Good: a valid elimination setup',maths('2x − x = 13 − 8')+reveal(1,callout('The subtraction is set up correctly. Simplify both sides to find x.')),'orange')+panel('Better: the first value found',equations(['2x − x = 13 − 8','x = 5'])+reveal(2,callout('The value of x is correct. Substitute it into an original equation to find y.')),'purple')+panel('Best: a complete solution',equations(['x = 5','5 + y = 8','y = 3'])+reveal(3,callout('Both values have been found. Checks: 2 × 5 + 3 = 13 and 5 + 3 = 8.')))+'</div>'},
  {name:'When coefficients differ',title:'Create matching coefficients before eliminating',lead:'Multiplying every term of an equation by the same nonzero number preserves its solutions.',steps:2,note:'This extends the matching-coefficient examples to GCSE-style elimination. Emphasise both sides of the equation.',
  content:()=>'<div class="grid">'+panel('An equation with the same solutions',maths('2x + y = 11')+reveal(1,maths('4x + 2y = 22')))+panel('Key pointer',reveal(1,callout('Multiply every term of the equation by 2, including 11 on the right.'))+reveal(2,callout('Writing 4x + 2y = 11 changes the equation and loses the original solutions.')),'purple')+'</div>'},
  methodStage({name:'Scale one equation',title:'Multiply equation (1) by 2',lead:'The y-coefficients are 1 and 2. A common coefficient is 2.',original:['2x + y = 11','3x + 2y = 18'],
@@ -200,6 +196,7 @@ const slides = [
  {name:'Review and next steps',title:'Review the elimination procedure',lead:'Choose a question you can now solve independently and explain each step.',steps:0,note:'Later lessons can develop substitution as a separate method, linear–quadratic equations and further modelling. Those lessons are not part of this pilot.',
  content:()=>'<div class="grid">'+panel('A complete procedure','<ol class="procedure"><li>Label the equations and line up corresponding terms.</li><li>Make the coefficients of y equal in magnitude if necessary.</li><li>Add or subtract both complete equations to eliminate y.</li><li>Solve for x, substitute to find y, then check both originals.</li></ol>')+panel('Use your work to decide','<p class="lead">I can choose the operation and explain why y cancels.</p><p class="lead">I can show enough working for method marks.</p><p class="lead">I can find both unknowns and check my result.</p><a target="_top" href="../../#/classroom/simultaneous-equations">Further practice in the question generator ↗</a>','purple')+'</div>'}
 ];
+slides.push(window.KaizenLessonSupport.reflectionSlide());
 let state = {slide:0,reveal:0};
 try {
   const stored = JSON.parse(localStorage.getItem(storageKey));
@@ -234,6 +231,7 @@ function render(){
   const slide=slides[state.slide];
   stage.innerHTML='<p class="eyebrow">SIMULTANEOUS EQUATIONS · ELIMINATION METHOD</p><h1 id="slide-title" tabindex="-1">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
   stage.scrollTop=0;
+  window.KaizenLessonSupport.bind(stage);
   document.getElementById('note-title').textContent=slide.name;
   document.getElementById('note-body').textContent=slide.note;
   document.getElementById('outline-links').innerHTML=slides.map((s,i)=>'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');
@@ -294,3 +292,12 @@ document.addEventListener('keydown',event=>{
   if(event.key==='ArrowLeft'){event.preventDefault();previous();}
 });
 render();
+
+
+window.KaizenLessonSupport.install({
+  restart:()=>{state={slide:0,reveal:0};render();},
+  keyIdeas:()=>({
+    title:'A complete elimination solution',
+    html:'<p>A simultaneous solution must satisfy both original equations.</p><p>Make one pair of coefficients equal in magnitude, then add or subtract the complete equations so that one variable cancels.</p><p>Find the first value, substitute to find the second, and check both equations.</p>'
+  })
+});

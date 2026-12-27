@@ -995,7 +995,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-unit-2",
+    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-reflection-3",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
@@ -1014,12 +1014,12 @@ const tools = [
     status: "Imported",
     description: "Lesson 2 of the Pythagoras unit: connected triangles, two-stage space diagonals and three-stage cable problems, with generated starters, practice and an exit ticket.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "3D", "connected triangles", "exit ticket"],
-    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-unit-2",
+    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-reflection-3",
     imported: true,
     teacherNotes: [
       "Use Lesson 1 first if pupils need support with missing sides, squaring or square roots.",
       "Students plan the order of two or three Pythagoras calculations and keep intermediate squared values exact.",
-      "Starter, practice and exit-ticket stages offer fresh questions and a return to the selected set.",
+      "Starter and practice stages offer fresh sets. The lesson finishes with the shared reflective Exit Ticket Choice Board.",
       "The illustrative exam-marking discussion is a teaching guide, not an official exam-board scheme."
     ]
   },
@@ -1047,7 +1047,7 @@ const tools = [
     status: "Imported",
     description: "Generate right-triangle practice for finding hypotenuses, shorter sides, exact surd answers, decimal answers, and area or perimeter applications.",
     tags: ["geometry", "pythagoras", "right triangles", "hypotenuse", "surd form", "area", "perimeter"],
-    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-unit-2",
+    toolPath: "tools/pythagoras-theorem/index.html?v=pythagoras-reflection-3",
     imported: true,
     teacherNotes: [
       "Level 1 builds from hypotenuse questions to shorter-side questions using integer triples.",
@@ -2307,7 +2307,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach lesson on shared solutions and elimination, with prerequisite checks, animated vertical working, a graph, paper practice and independent answer reveals.",
     tags: ["algebra", "simultaneous equations", "ready-to-teach", "lesson", "elimination", "prerequisites", "worked examples"],
-    toolPath: "tools/simultaneous-equations-lesson/index.html?v=thinking-3",
+    toolPath: "tools/simultaneous-equations-lesson/index.html?v=lesson-reflection-1",
     imported: true,
     teacherNotes: [
       "A complete elimination pilot with contextual modelling, scaling and exam-style marking. Use Next to reveal a step before moving to the next stage.",
@@ -2836,7 +2836,7 @@ const tools = [
     status: "Imported",
     description: "A colour-choice exit ticket board with reflective mathematics prompts and a five-minute classroom timer.",
     tags: ["classroom", "exit ticket", "reflection", "assessment", "plenary", "routine"],
-    toolPath: "tools/exit-ticket-game/index.html?v=exit-ticket-choice-board-1",
+    toolPath: "tools/exit-ticket-game/index.html?v=lesson-reflection-1",
     imported: true,
     teacherNotes: [
       "Designed for end-of-lesson reflection, quick confidence checks, and formative assessment.",
@@ -32000,7 +32000,7 @@ function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
-      ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include fresh starters, practice and exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>']
+      ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>']
     ])}</section>`;
 }
 
