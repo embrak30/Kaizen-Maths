@@ -2134,6 +2134,60 @@ const tools = [
     ]
   },
   {
+    slug: "binomial-expansion-lesson",
+    title: "Pascal’s Triangle and Binomial Expansion: Lesson 1",
+    category: "Algebra",
+    level: "GCSE extension / AS / A-Level",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Use repeated choices and an interactive Pascal triangle to build full expansions, including scaled terms and negative signs.",
+    tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
+    toolPath: "tools/binomial-expansion-lesson/index.html?v=binomial-lessons-1",
+    imported: true,
+    teacherNotes: [
+      "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
+      "Use fresh questions inside the lesson or return to its selected set. Students work on paper; individual answers and full worked solutions are optional.",
+      "The final lesson contains original Edexcel-style questions. Mark allocations are illustrative Kaizen schemes, not official board schemes."
+    ]
+  },
+  {
+    slug: "binomial-combinations-lesson",
+    title: "Binomial Combinations and General Terms: Lesson 2",
+    category: "Algebra",
+    level: "GCSE extension / AS / A-Level",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Use combinations and general terms to find coefficients, numbered terms, constant terms and unknown parameters.",
+    tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
+    toolPath: "tools/binomial-combinations-lesson/index.html?v=binomial-lessons-1",
+    imported: true,
+    teacherNotes: [
+      "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
+      "Use fresh questions inside the lesson or return to its selected set. Students work on paper; individual answers and full worked solutions are optional.",
+      "The final lesson contains original Edexcel-style questions. Mark allocations are illustrative Kaizen schemes, not official board schemes."
+    ]
+  },
+  {
+    slug: "binomial-exam-lesson",
+    title: "Binomial Series and Exam Practice: Lesson 3",
+    category: "Algebra",
+    level: "GCSE extension / AS / A-Level",
+    type: "Interactive Explainer",
+    access: "Trial",
+    status: "Imported",
+    description: "Explore rational indices, validity and approximation, then attempt original Edexcel-style product, parameter and rational-function questions with illustrative marking.",
+    tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
+    toolPath: "tools/binomial-exam-lesson/index.html?v=binomial-lessons-1",
+    imported: true,
+    teacherNotes: [
+      "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
+      "Use fresh questions inside the lesson or return to its selected set. Students work on paper; individual answers and full worked solutions are optional.",
+      "The final lesson contains original Edexcel-style questions. Mark allocations are illustrative Kaizen schemes, not official board schemes."
+    ]
+  },
+  {
     slug: "binomial-expansion",
     title: "Binomial Expansion",
     category: "Algebra",
@@ -2143,7 +2197,7 @@ const tools = [
     status: "Imported",
     description: "Generate binomial expansion questions covering Pascal coefficients, specific coefficients, terms, constant terms, and approximations.",
     tags: ["algebra", "binomial theorem", "binomial expansion", "combinations", "Pascal triangle", "coefficients", "KaTeX"],
-    toolPath: "tools/binomial-expansion/index.html?v=batch3-steps-1",
+    toolPath: "tools/binomial-expansion/index.html?v=binomial-lessons-1",
     imported: true,
     teacherNotes: [
       "Moves from full expansions into coefficient and term-finding questions.",
@@ -2941,6 +2995,9 @@ const algebraToolGroups = {
   "quadratic-factorisation": "Quadratics and Factorisation",
   "advanced-factorisation": "Quadratics and Factorisation",
   "binomial-expansion": "Quadratics and Factorisation",
+  "binomial-expansion-lesson": "Quadratics and Factorisation",
+  "binomial-combinations-lesson": "Quadratics and Factorisation",
+  "binomial-exam-lesson": "Quadratics and Factorisation",
   "functions": "Functions, Graphs and Coordinate Geometry",
   "graph-transformations-curve-sketching": "Functions, Graphs and Coordinate Geometry",
   "straight-lines": "Functions, Graphs and Coordinate Geometry",
@@ -32000,7 +32057,8 @@ function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
-      ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>']
+      ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
+      ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>']
     ])}</section>`;
 }
 
