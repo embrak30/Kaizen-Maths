@@ -40,3 +40,23 @@
 .question-card .mini.reveal{display:none}
 .marking-notes .callout{font-size:17px;line-height:1.3;padding:10px 14px;margin:8px 0;min-height:0}
 #practice-solution-body math{font-size:29px}
+.prediction,.shop-question{display:none}.prediction.current,.shop-question.current{display:block}
+.prediction{margin:15px 0;padding:14px 16px;border:2px solid var(--blue);border-radius:12px}
+.prediction p{font-size:20px;margin:7px 0}.prediction .hint{font-size:16px}
+.hint{font-size:17px;border-left:4px solid var(--orange);padding-left:12px}
+.purchases{display:grid;gap:20px}.purchase{display:grid;grid-template-columns:95px 1fr 65px;align-items:center;gap:12px;border-bottom:1px solid #cbd6ea;padding:12px 0}
+.purchase-name{font-size:15px;font-weight:700}.items{display:flex;gap:10px;align-items:center;min-height:112px}
+.stationery{height:94px;width:49px;flex:none}.price{font:32px var(--math)}
+.common-item{display:inline-flex;transition:opacity .6s ease,transform .6s ease}
+.items-removed .common-item{opacity:.12;transform:translateY(20px)}
+.decision{display:grid;gap:10px}.decision-choice{text-align:left;font-size:18px}
+.decision-choice[aria-pressed="true"]{border:2px solid var(--blue);background:var(--yellow)}
+.decision-check{min-width:0}.decision-feedback{font-size:18px;line-height:1.4}
+@media(max-width:800px){.purchase{grid-template-columns:70px 1fr 50px;gap:6px}.items{gap:0}.stationery{width:35px;height:78px}.price{font-size:26px}}
+@media(min-width:801px) and (max-height:850px){
+  .method-pointer .callout{font-size:18px;line-height:1.35;padding:10px 14px;margin:8px 0;min-height:0}
+  .prediction{margin:10px 0;padding:10px 13px}
+  .prediction p{font-size:18px;line-height:1.35;margin:5px 0}
+  .prediction .steps-label{font-size:12px}
+  .prediction button{font-size:15px;min-height:40px;padding:8px 12px}
+}

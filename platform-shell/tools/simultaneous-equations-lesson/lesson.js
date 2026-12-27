@@ -1,5 +1,5 @@
 'use strict';
-const storageKey = 'kaizen:simultaneous-lesson-1:v2';
+const storageKey = 'kaizen:simultaneous-lesson-1:v3';
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
   return (expression.match(/\d+\/\d+|\d+(?:\.\d+)?|[a-z]|[^\s]/g) || []).map(token => {
@@ -48,10 +48,40 @@ function verticalRows(rows) {
     return '<mtr'+(row.step?' class="reveal" data-step="'+row.step+'"':'')+'><mtd><mo>'+escapeHtml(row.operator||'')+'</mo></mtd>'+parts.map((part,index)=>'<mtd><mrow'+(cancelAt && (row.step||0)<cancelAt && index===1 && part.includes('y')?' class="cancel-term"':'')+'>'+tokens(part)+'</mrow></mtd>').join('')+'<mtd><mtext>'+escapeHtml(row.label||'')+'</mtext></mtd></mtr>';
   }).join('')+'</mtable></math>';
 }
+const methodQuestions = {
+ 'Opposite signs: addition': ['What will happen to each column if we add the equations?', 'Which terms cancel, and what equation remains?', 'What operation will leave x on its own?'],
+ 'Addition: find y': ['Where could you substitute x = 6?', 'What operation will isolate y?', 'What is the complete simultaneous solution?'],
+ 'Same signs: subtraction': ['Will addition or subtraction eliminate y? Explain why.', 'What remains in each column after subtracting equation (2)?'],
+ 'Subtraction: find y': ['How does equation (2) change when x = 5?', 'What should be subtracted from both sides?', 'How can you check the pair in both original equations?'],
+ 'Scale one equation': ['Which multiplier will turn the first y-coefficient into 2?', 'Which complete equation should be subtracted now?', 'What does the resulting equation tell you?'],
+ 'Scaling: back-substitute': ['Which original equation is convenient for finding y?', 'What equation remains after subtracting 8?', 'How do you complete and check the solution?'],
+ 'Scale both equations': ['What multiplier turns 2y into 6y?', 'What multiplier turns 3y into 6y, and which equations will you subtract?', 'What remains when the matching terms are eliminated?', 'What should you do to find x?'],
+ 'Both scaled: complete solution': ['What is 3x when x = 3?', 'Which operation isolates 2y?', 'What is y, and do both original equations hold?'],
+ 'Fractional solutions': ['What equation results when the originals are added?', 'What is the exact value of x?', 'Where can you substitute that exact value?', 'How can you find y and check the pair?']
+};
 function methodStage({name,title,lead,original,rows,pointers,note}) {
+  const questions=methodQuestions[name];
   return {name,title,lead,steps:pointers.length, note, content:()=>'<div class="grid">'+
     panel('Equations (1) and (2)',labelledEquations(original)+verticalRows(rows))+
-    panel('Method and key pointers',pointers.map((pointer,i)=>'<div class="method-pointer" data-pointer="'+(i+1)+'"><p class="steps-label">STEP '+(i+1)+'</p>'+callout(pointer)+'</div>').join('')+'<p class="key-pointer">Keep the x-terms, y-terms and equals signs in their columns. Apply the operation to both sides.</p>','purple')+'</div>'};
+    panel('Explain the next step',pointers.map((pointer,i)=>'<div class="method-pointer" data-pointer="'+(i+1)+'"><p class="steps-label">REASONING FOR STEP '+(i+1)+'</p>'+callout(pointer)+'</div>').join('')+
+    questions.map((question,i)=>'<div class="prediction" data-prediction="'+i+'"><p class="steps-label">BEFORE REVEALING STEP '+(i+1)+'</p><p>'+escapeHtml(question)+'</p><button class="hint-toggle" aria-expanded="false">Need a hint?</button><p class="hint" hidden>Look at the corresponding columns and the last equation you have established. Explain an operation that keeps the two sides equal.</p></div>').join('')+
+    '<p class="key-pointer">Write or discuss your next step before checking it against the reveal.</p>','purple')+'</div>'};
+}
+function stationeryItem(kind) {
+  const pencil=kind==='pencil';
+  return '<svg class="stationery" viewBox="0 0 52 100" role="img" aria-label="'+kind+'">'+
+    (pencil?'<path d="M15 20H37V75L26 96 15 75Z" fill="#ffe135" stroke="#112341" stroke-width="2"/><path d="M15 20V8H37V20Z" fill="#eb530d"/><path d="M26 20V75M15 75H37" stroke="#112341"/><path d="M22 89L26 96 30 89Z" fill="#112341"/>':
+    '<path d="M17 10H35V78L26 96 17 78Z" fill="#682de6" stroke="#112341" stroke-width="2"/><path d="M17 10H35V43H17Z" fill="#164be9"/><path d="M35 17H41V47M22 85H30" stroke="#112341" stroke-width="3" fill="none"/>')+'</svg>';
+}
+function shoppingPicture() {
+  const pencil=stationeryItem('pencil'),pen=stationeryItem('pen');
+  return '<div class="purchases"><div class="purchase"><span class="purchase-name">Purchase A</span><div class="items">'+pencil+'<span class="common-item">'+pencil+'</span><span class="common-item">'+pen+'</span></div><span class="price">$13</span></div><div class="purchase"><span class="purchase-name">Purchase B</span><div class="items"><span class="common-item">'+pencil+'</span><span class="common-item">'+pen+'</span></div><span class="price">$8</span></div></div>';
+}
+function decisionStage({name,title,lead,original,question,choices,correct,reasons,support}) {
+  return {name,title,lead,steps:0,note:'Ask students to select an answer or vote before opening the explanation. If the class is uncertain, use the support explanation, revisit the coefficients, and allow another attempt.',
+    content:()=>'<div class="grid">'+panel('Consider the equations',labelledEquations(original))+
+    panel(question,'<div class="decision" data-correct="'+correct+'">'+choices.map((choice,i)=>'<button class="decision-choice" data-choice="'+i+'" aria-pressed="false">'+escapeHtml(choice)+'</button>').join('')+
+    '<button class="decision-check primary">Check this reasoning</button><div class="decision-feedback" aria-live="polite"></div><div class="decision-reasons" hidden>'+reasons.map((reason,i)=>'<p data-reason="'+i+'">'+escapeHtml(reason)+'</p>').join('')+'</div><button class="hint-toggle" aria-expanded="false">Explore this with support</button><p class="hint" hidden>'+escapeHtml(support)+'</p></div>','purple')+'</div>'};
 }
 function practiceStage(name,lead,items) {
   return {name,title:'Independent practice: elimination',lead,steps:0,note:'Allow students to write a full solution before revealing. Ask for the operation, both values and checks in both original equations. Use the worked solution to review the procedure.',
@@ -64,8 +94,18 @@ const slides = [
  content:()=>'<div class="grid">'+panel('What you will learn','<p class="lead">Understand what a simultaneous solution represents.</p><p class="lead">Choose addition or subtraction to eliminate a variable.</p>')+panel('A complete written solution','<p class="lead">Label the equations, show the elimination and find both unknowns.</p><p class="lead">Substitute to check both original equations.</p>','purple')+'</div>'},
  {name:'Prerequisite questions',title:'Check the skills we will use',lead:'Answer these on paper before discussing the methods.',steps:3,note:'Check signed arithmetic, substitution and solving a linear equation. Revisit any insecure skill before elimination.',
  content:()=>'<div class="practice-grid">'+panel('1. Calculate',maths('8 − (−2)')+reveal(1,maths('8 + 2 = 10')))+panel('2. Substitute','<p>Find 2x − y when x = 4 and y = 3.</p>'+reveal(2,maths('2 × 4 − 3 = 5')),'purple')+panel('3. Solve',maths('2x = 10')+reveal(3,maths('x = 5')),'orange')+'</div>'},
- {name:'A stationery shop',title:'Can we find the price of each item?',lead:'Two pencils and one pen cost $13. One pencil and one pen cost $8.',steps:3,note:'Use identical items with constant prices. Invite a verbal solution before introducing algebra. The difference between the purchases is one pencil.',
- content:()=>'<div class="grid">'+panel('Represent the purchases','<p>Let x be the price of one pencil and y the price of one pen, in dollars.</p>'+labelledEquations(['2x + y = 13','x + y = 8']))+panel('Compare the purchases',reveal(1,callout('The first purchase contains one extra pencil. The pen is the same in both purchases.'))+reveal(2,maths('13 − 8 = 5'))+reveal(3,callout('One pencil costs $5. One pen costs $3 because $5 + $3 = $8.')),'orange')+'</div>'},
+ {name:'A stationery shop',title:'What can the two purchases tell us?',lead:'The items have the same prices in both purchases. Find the price of one pencil and one pen.',steps:3,note:'Before the first reveal, ask students what is identical in both purchases. Remove one matching pencil and one matching pen from each purchase. Subtract the whole purchase totals, not an assumed price for either item. If students propose sharing the totals equally, ask whether the items must have equal prices.',
+ content:()=>'<div class="grid">'+panel('Compare the purchases',shoppingPicture())+panel('Discuss before each reveal',
+ '<div class="shop-question" data-shop-question="0"><p class="lead">Which identical items could be removed from both purchases? What would remain?</p></div>'+
+ '<div class="shop-question" data-shop-question="1"><p class="lead">The common items are removed. What difference in the two totals must belong to the remaining pencil?</p></div>'+
+ '<div class="shop-question" data-shop-question="2"><p class="lead">If a pencil costs $5, how could you use a purchase to find the pen price?</p></div>'+
+ reveal(1,callout('Remove one pencil and one pen from each purchase. Purchase A has one extra pencil.'))+
+ reveal(2,maths('13 − 8 = 5'))+reveal(3,maths('8 − 5 = 3')),'orange')+'</div>'},
+ {name:'From purchases to equations',title:'The picture explains why subtraction works',lead:'Let x be the pencil price and y the pen price, in dollars.',steps:3,note:'Keep the same prices and quantities from the visual opening. Ask students to connect each term to an item. This introduces elimination before students follow an abstract algorithm.',
+ content:()=>'<div class="grid">'+panel('Represent both purchases',labelledEquations(['2x + y = 13','x + y = 8']))+panel('Connect the representations',
+ '<p class="lead">Which terms represent the matching items you removed?</p>'+reveal(1,maths('(2x + y) − (x + y) = 13 − 8',true))+
+ reveal(2,callout('Removing the same pencil and pen corresponds to subtracting x + y. We must also subtract the second total.'))+
+ reveal(3,maths('x = 5')),'purple')+'</div>'},
  {name:'What simultaneous means',title:'What are simultaneous equations?',lead:'Simultaneous equations contain the same unknowns, whose values must satisfy every equation at the same time.',steps:2,note:'Contrast a single equation in one unknown with one equation in two unknowns. The uniqueness claim applies to these examples; some systems have no solution or infinitely many.',
  content:()=>'<div class="grid">'+panel('One unknown',maths('x + 3 = 8')+reveal(1,callout('There is one unknown here, and x = 5 makes the equation true.')))+panel('Two unknowns',maths('x + y = 8')+reveal(1,callout('Many pairs work: (1, 7), (3, 5) and (5, 3).'))+reveal(2,callout('The second equation, 2x + y = 13, tells us which pair works for both.')),'purple')+'</div>'},
  {name:'Test a possible solution',title:'A solution must satisfy both equations',lead:'Test a pair in each equation. A successful check in just one equation is insufficient.',steps:0,note:'This interactive example uses x + y = 7 and x − y = 1. Start with (1, 6), then invite alternatives.',
@@ -84,6 +124,10 @@ const slides = [
  note:'Explain that back-substitution completes elimination. It is not the separate substitution method for solving the original pair.'}),
  {name:'Addition: check both',title:'Check the solution in equations (1) and (2)',lead:'Substitute x = 6 and y = 3 into both original equations.',steps:2,note:'Use the original equations rather than only a derived equation. Ask students to identify which line each check refers to.',
  content:()=>'<div class="grid">'+panel('Equation (1)',maths('x + y = 9')+reveal(1,maths('6 + 3 = 9')))+panel('Equation (2)',maths('x − y = 3')+reveal(2,maths('6 − 3 = 3')),'purple')+'</div>'+reveal(2,callout('Both equations are satisfied. The simultaneous solution is x = 6, y = 3.'))},
+ decisionStage({name:'Choose before calculating',title:'Which operation will eliminate y?',lead:'Decide what the operation will do before performing it.',original:['2x + y = 13','x + y = 8'],question:'Choose and justify your operation.',
+ choices:['Add (1) and (2).','Subtract (2) from (1).','Remove y from just one equation.'],correct:1,
+ reasons:['Adding gives 3x + 2y = 21. Neither variable is eliminated.','Subtracting gives y − y = 0, so only x remains. Apply the subtraction to both complete sides.','Removing a term from just one side changes the equation. It does not preserve the original solutions.'],
+ support:'Write the y-column by itself: y + y or y − y. Which expression equals zero? Then apply that same operation to every column.'}),
  methodStage({name:'Same signs: subtraction',title:'Subtract equation (2) from equation (1)',lead:'Both y-terms are +y, so subtract the whole second equation.',original:['2x + y = 13','x + y = 8'],
  rows:[{cells:['2x','+ y','=','13']},{operator:'−',cells:['x','+ y','=','8']},{step:1,cells:['2x − x','+ y − y','=','13 − 8']},{step:2,cells:['x','','=','5']}],
  pointers:['This operation is (1) − (2). Subtract each term of equation (2), including its positive y-term, from equation (1).','The y-terms cancel and 2x − x = x. On the right, 13 − 8 = 5.'],
@@ -92,13 +136,19 @@ const slides = [
  rows:[{step:1,cells:['5','+ y','=','8']},{step:2,cells:['','y','=','8 − 5']},{step:3,cells:['','y','=','3']}],
  pointers:['Use the value x = 5 in equation (2).','Subtract 5 from both sides.','The solution is x = 5 and y = 3. Check equation (1): 2 × 5 + 3 = 13, and equation (2): 5 + 3 = 8.'],
  note:'Ask a student to use equation (1) instead, and compare the amount of arithmetic.'}),
+ {name:'Complete a partially worked solution',title:'Complete the missing steps',lead:'The first decision has been made. Complete the working on paper before revealing each line.',steps:3,note:'This is the handover from a fully modelled solution. Students supply the reduced equation, the first value and the back-substitution themselves. If they can only copy the revealed line, return to the decision stage.',
+ content:()=>'<div class="grid">'+panel('Subtract (2) from (1)',labelledEquations(['3x + y = 17','x + y = 7'])+'<div class="completion-question">'+maths('3x − x = 17 − 7')+'<p>What equation remains, and what is x?</p></div>'+reveal(1,maths('2x = 10'))+reveal(2,maths('x = 5')))+panel('Finish without a model','<p class="lead">Choose an original equation to find y. Then check your pair in both equations.</p>'+reveal(3,equations(['5 + y = 7','y = 2']))+reveal(3,callout('Check: 15 + 2 = 17 and 5 + 2 = 7.')),'purple')+'</div>'},
  practiceStage('Practice: matching coefficients','Solve each pair, showing the elimination and both values.',[
- [['x + y = 11','x − y = 3'],['x = 7','y = 4'],['2x = 14','x = 7','7 + y = 11','y = 4']],
- [['3x + y = 17','x + y = 7'],['x = 5','y = 2'],['2x = 10','x = 5','5 + y = 7','y = 2']],
- [['2x + y = 4','x + y = 1'],['x = 3','y = −2'],['x = 3','3 + y = 1','y = −2']]
+ [['x + y = 12','x − y = 4'],['x = 8','y = 4'],['2x = 16','x = 8','8 + y = 12','y = 4']],
+ [['3x + y = 19','x + y = 9'],['x = 5','y = 4'],['2x = 10','x = 5','5 + y = 9','y = 4']],
+ [['2x + y = 5','x + y = 1'],['x = 4','y = −3'],['x = 4','4 + y = 1','y = −3']]
  ]),
- {name:'Bad, Better, Best',title:'Compare the quality of these responses',lead:'For equations (1): 2x + y = 13 and (2): x + y = 8, identify what each response demonstrates.',steps:3,note:'These labels describe the responses, never the learners. Invite students to judge before revealing the commentary. All three responses stay alongside one another.',
+ {name:'Bad, Better, Best',title:'Compare the quality of these responses',lead:'For (1): 2x + y = 13 and (2): x + y = 8, identify the error or missing step in each response. Improve the incomplete one before revealing the commentary.',steps:3,note:'These labels describe the responses, never the learners. Invite students to judge before revealing the commentary. All three responses stay alongside one another.',
  content:()=>'<div class="practice-grid comparison">'+panel('Bad: an incorrect second value',equations(['2x − x = 5','y = 8'])+reveal(1,callout('The x-value is correct, but the learner has copied the total 8 as y. They needed to substitute x = 5 into an original equation. The pair (5, 8) fails both checks.')),'orange')+panel('Better: correct but incomplete',equations(['2x − x = 13 − 8','x = 5'])+reveal(2,callout('The elimination is correct, but y has not been found. Substitute x = 5 into an original equation to finish.')),'purple')+panel('Best: a complete solution',equations(['2x − x = 13 − 8','x = 5','5 + y = 8','y = 3'])+reveal(3,callout('The solution includes both values and checks: 2 × 5 + 3 = 13 and 5 + 3 = 8.')))+'</div>'},
+ decisionStage({name:'When the rule needs adapting',title:'Will the y-terms cancel yet?',lead:'You have learnt when to add or subtract. Decide whether either operation is enough here.',original:['2x + y = 11','3x + 2y = 18'],question:'What needs to happen first?',
+ choices:['Subtract immediately; y and 2y cancel.','Make the y-coefficients equal by multiplying (1) by 2.','Multiply only the y-term in (1) by 2.'],correct:1,
+ reasons:['Subtracting leaves −y. The magnitudes of the y-coefficients must match to eliminate by subtraction.','Doubling the whole first equation gives 4x + 2y = 22. Now subtraction can eliminate y.','Multiplying just one term changes the condition. Every term on both sides must be multiplied.'],
+ support:'Compare 1 − 2 with 2 − 2. Which is zero? How could the whole first equation be rewritten with 2y while keeping the same solutions?'}),
  {name:'When coefficients differ',title:'Create matching coefficients before eliminating',lead:'Multiplying every term of an equation by the same nonzero number preserves its solutions.',steps:2,note:'This extends the matching-coefficient examples to GCSE-style elimination. Emphasise both sides of the equation.',
  content:()=>'<div class="grid">'+panel('An equation with the same solutions',maths('2x + y = 11')+reveal(1,maths('4x + 2y = 22')))+panel('Key pointer',reveal(1,callout('Multiply every term of the equation by 2, including 11 on the right.'))+reveal(2,callout('Writing 4x + 2y = 11 changes the equation and loses the original solutions.')),'purple')+'</div>'},
  methodStage({name:'Scale one equation',title:'Multiply equation (1) by 2',lead:'The y-coefficients are 1 and 2. A common coefficient is 2.',original:['2x + y = 11','3x + 2y = 18'],
@@ -117,10 +167,14 @@ const slides = [
  rows:[{step:1,cells:['9','+ 2y','=','17']},{step:2,cells:['','2y','=','8']},{step:3,cells:['','y','=','4']}],
  pointers:['Since 3 × 3 = 9, equation (1) becomes 9 + 2y = 17.','Subtract 9 from both sides.','Divide by 2. Check: 9 + 8 = 17 and 6 + 12 = 18, so x = 3 and y = 4.'],
  note:'This stage makes the back-substitution explicit rather than leaving it in a summary sentence.'}),
+ {name:'Plan the method independently',title:'Write a plan before calculating',lead:'Decide which equations to multiply and which operation to use. Explain why your plan will eliminate y.',steps:2,note:'This stage removes the scaffold of preselected multipliers. Ask for a written plan before any calculation. Reveal one possible plan, then allow students to solve before checking the answer.',
+ content:()=>'<div class="grid">'+panel('Plan your solution',labelledEquations(['4x + 3y = 26','3x + 2y = 19']))+panel('Compare after writing your plan',
+ reveal(1,callout('A common y-coefficient is 6. Multiply (1) by 2 and (2) by 3, then subtract the new first equation from the new second.'))+
+ reveal(2,equations(['x = 5','y = 2']))+reveal(2,callout('Check: 20 + 6 = 26 and 15 + 4 = 19. Other valid methods are welcome.')),'purple')+'</div>'},
  practiceStage('Practice: scaling','Choose appropriate multipliers, then give complete solutions.',[
- [['2x + y = 11','3x + 2y = 18'],['x = 4','y = 3'],['4x + 2y = 22','x = 4','8 + y = 11','y = 3']],
- [['4x + 3y = 26','3x + 2y = 19'],['x = 5','y = 2'],['8x + 6y = 52','9x + 6y = 57','x = 5','20 + 3y = 26','y = 2']],
- [['2x − 3y = −5','3x + 2y = 12'],['x = 2','y = 3'],['4x − 6y = −10','9x + 6y = 36','13x = 26','x = 2','4 − 3y = −5','y = 3']]
+ [['2x + y = 13','3x + 2y = 22'],['x = 4','y = 5'],['4x + 2y = 26','x = 4','8 + y = 13','y = 5']],
+ [['4x + 3y = 29','3x + 2y = 21'],['x = 5','y = 3'],['8x + 6y = 58','9x + 6y = 63','x = 5','20 + 3y = 29','y = 3']],
+ [['2x − 3y = −11','3x + 2y = 3'],['x = −1','y = 3'],['4x − 6y = −22','9x + 6y = 9','13x = −13','x = −1','−2 − 3y = −11','y = 3']]
  ]),
  methodStage({name:'Fractional solutions',title:'The method also works with fractional answers',lead:'Add the equations because the y-terms have equal magnitudes and opposite signs.',original:['x + y = 5','x − y = 2'],
  rows:[{step:1,cells:['2x','','=','7']},{step:2,cells:['x','','=','7/2']},{step:3,cells:['7/2','+ y','=','5']},{step:4,cells:['','y','=','3/2']}],
@@ -134,8 +188,13 @@ const slides = [
  panel('Suggested mark annotations','<div class="marking-notes">'+reveal(1,callout('<strong>M1 · Method</strong><br>Add (1) + (2) to eliminate y.'))+reveal(2,callout('<strong>A1 · Accuracy</strong><br>Obtain x = 4.'))+reveal(3,callout('<strong>M1 · Method</strong><br>Substitute x = 4 into an original equation.'))+reveal(5,callout('<strong>A1 · Accuracy</strong><br>Obtain y = 2. Check: 12 + 4 = 16 and 4 − 4 = 0.'))+'</div>','purple')+'</div>'},
  {name:'Mark an incomplete response',title:'How much has this learner demonstrated?',lead:'Use the suggested four-mark scheme from the previous stage.',steps:2,note:'This is a teaching discussion about the illustrative scheme, not a guarantee of a particular examination-board award.',
  content:()=>'<div class="grid">'+panel('The response',equations(['4x = 16','x = 4'])+'<p>The learner stops here.</p>')+panel('Discuss the credit',reveal(1,callout('M1 + A1 = 2 marks: the elimination and x-value are correct.'))+reveal(2,callout('The second method mark requires valid back-substitution, and the last accuracy mark requires y = 2.')),'purple')+'</div>'},
- {name:'Real-life application',title:'Use equations to solve the stationery problem',lead:'Three pencils and two pens cost $19. Two pencils and two pens cost $14. Find the price of each item.',steps:4,note:'Students first define x and y. This is one modelling application in the elimination lesson; further word-problem lessons can develop more involved contexts.',
- content:()=>'<div class="grid">'+panel('Form the equations','<p>Let x be the pencil price and y the pen price, in dollars.</p>'+reveal(1,labelledEquations(['3x + 2y = 19','2x + 2y = 14']))+reveal(2,maths('x = 5'))+reveal(3,equations(['10 + 2y = 14','2y = 4','y = 2'])))+panel('Interpret the result',reveal(1,callout('Use the totals to form one equation for each purchase.'))+reveal(2,callout('Subtract equation (2) from equation (1) to eliminate y.'))+reveal(3,callout('Substitute x = 5 into equation (2).'))+reveal(4,callout('A pencil costs $5 and a pen costs $2. Check: 15 + 4 = 19 and 10 + 4 = 14.')),'purple')+'</div>'},
+ {name:'Independent transfer problem',title:'Apply the method to ticket sales',lead:'A venue sold 40 tickets. Adults paid $8 and children paid $5. Takings were $266. How many of each ticket were sold?',steps:4,note:'Students must decide what the unknowns represent and form the equations before seeing them. Ask why x and y are counts rather than prices. Support: separate the ticket-count information from the money information. Check that counts are whole numbers and add to 40.',
+ content:()=>'<div class="grid">'+panel('Write a model before revealing','<p>Define your unknowns and write two equations. Then solve and interpret your answer.</p>'+
+ reveal(1,'<p>Let x be the number of adult tickets and y the number of child tickets.</p>'+labelledEquations(['x + y = 40','8x + 5y = 266']))+
+ reveal(2,maths('5x + 5y = 200'))+reveal(3,maths('3x = 66')))+panel('Explain the decisions',
+ reveal(1,callout('The first equation counts tickets. The second represents the total money collected.'))+
+ reveal(2,callout('Multiply equation (1) by 5. Then subtract this new equation from (2).'))+
+ reveal(3,maths('x = 22'))+reveal(4,callout('There were 22 adult tickets and 18 child tickets. Check: 22 + 18 = 40 and 176 + 90 = 266.')),'purple')+'</div>'},
  {name:'Exit check',title:'Explain the method as well as giving the answer',lead:'Solve the pair independently. Explain why you add or subtract.',steps:3,note:'Use this response to decide whether students need more matching-coefficient work or are ready for mixed applications. The answer is x = 5, y = 4.',
  content:()=>'<div class="grid">'+panel('Final question',labelledEquations(['2x + y = 14','x + y = 9'])+reveal(1,maths('x = 5'))+reveal(2,equations(['5 + y = 9','y = 4'])))+panel('Review your solution',reveal(1,callout('Subtract (2) from (1) because both y-terms are +y.'))+reveal(2,callout('Substitute x = 5 into (2) and subtract 5.'))+reveal(3,callout('Check: 10 + 4 = 14 and 5 + 4 = 9. Both original equations hold.')),'purple')+'</div>'},
  {name:'Review and next steps',title:'Review the elimination procedure',lead:'Choose a question you can now solve independently and explain each step.',steps:0,note:'Later lessons can develop substitution as a separate method, linear–quadratic equations and further modelling. Those lessons are not part of this pilot.',
@@ -158,7 +217,10 @@ function updateReveals(){
     firstY?.classList.add('cancel-term');
   }
   stage.querySelectorAll('[data-cancel-at]').forEach(el=>el.classList.toggle('cancelled',Number(el.dataset.cancelAt)>0 && state.reveal>=Number(el.dataset.cancelAt)));
-  stage.querySelectorAll('[data-pointer]').forEach(el=>el.classList.toggle('current',Number(el.dataset.pointer)===Math.max(1,state.reveal)));
+  stage.querySelectorAll('[data-pointer]').forEach(el=>el.classList.toggle('current',Number(el.dataset.pointer)===state.reveal));
+  stage.querySelectorAll('[data-prediction]').forEach(el=>el.classList.toggle('current',Number(el.dataset.prediction)===state.reveal));
+  stage.querySelector('.purchases')?.classList.toggle('items-removed',state.reveal>=1);
+  stage.querySelectorAll('[data-shop-question]').forEach(el=>el.classList.toggle('current',Number(el.dataset.shopQuestion)===state.reveal));
   const slide=slides[state.slide];
   document.getElementById('previous').disabled=state.slide===0&&state.reveal===0;
   document.getElementById('next').textContent=state.reveal<slide.steps?'Reveal next step →':state.slide===slides.length-1?'Lesson complete ✓':'Next →';
@@ -187,6 +249,23 @@ function render(){
     button.setAttribute('aria-expanded',String(visible));
     button.nextElementSibling.classList.toggle('shown',visible);
     button.textContent=(visible?'Hide ':'Show ')+(button.classList.contains('answer-toggle')?'answer':'working');
+  });
+  stage.querySelectorAll('.hint-toggle').forEach(button=>button.onclick=()=>{
+    const open=button.getAttribute('aria-expanded')!=='true';
+    button.setAttribute('aria-expanded',String(open));
+    button.nextElementSibling.hidden=!open;
+  });
+  stage.querySelectorAll('.decision').forEach(decision=>{
+    let selected=null;
+    decision.querySelectorAll('.decision-choice').forEach(button=>button.onclick=()=>{
+      selected=Number(button.dataset.choice);
+      decision.querySelectorAll('.decision-choice').forEach(option=>option.setAttribute('aria-pressed',String(option===button)));
+      decision.querySelector('.decision-feedback').replaceChildren();
+    });
+    decision.querySelector('.decision-check').onclick=()=>{
+      const feedback=decision.querySelector('.decision-feedback');
+      feedback.textContent=selected===null?'Choose an operation and explain your reason first.':decision.querySelector('[data-reason="'+selected+'"]').textContent;
+    };
   });
   const test=document.getElementById('test-pair');
   if(test) test.onclick=()=>{
