@@ -7,7 +7,7 @@ const fmt=n=>Number.isInteger(n)?String(n):String(Number(n.toFixed(5))),f=n=>Num
 function rng(seed){let state=seed>>>0;return()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296;};}
 function pickers(seed){const random=rng(seed);return {random,int:(a,b)=>a+Math.floor(random()*(b-a+1)),pick:a=>a[Math.floor(random()*a.length)]};}
 const frac=(a,b)=>'\\frac{'+a+'}{'+b+'}',ratioName=r=>'\\'+r,degree=n=>given(n)+'^\\circ';
-function diagram(a,b,C,labels,seed,extras={}){return root.KaizenQuestionDiagrams.triangle({a,b,C,labels,key:['trig-lesson',seed,a,b,C],view:seed%6,angleColours:extras.rightAngle?{A:colors.h,B:colors.h,C:'#172b49'}:{A:triple.a,B:triple.b,C:triple.c},...extras});}
+function diagram(a,b,C,labels,seed,extras={}){return root.KaizenQuestionDiagrams.triangle({a,b,C,labels,clearSideLabels:true,key:['trig-lesson',seed,a,b,C],view:seed%6,angleColours:extras.rightAngle?{A:colors.h,B:colors.h,C:'#172b49'}:{A:triple.a,B:triple.b,C:triple.c},...extras});}
 const legends={right:['Opposite','Adjacent','Hypotenuse'],triangle:['a ↔ A','b ↔ B','c ↔ C'],spatial:['Vertical / opposite','Projection / adjacent','Sight line / hypotenuse']};
 function right({ratio='sin',mode='numerator',theta=38,length=12,reference='A',seed=1,unit='cm',O:givenO,A:givenA,H:givenH}={}){
  if(!['sin','cos','tan'].includes(ratio)||!['numerator','denominator','angle'].includes(mode))throw new Error('Invalid right-triangle task');

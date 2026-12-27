@@ -24,7 +24,7 @@
   for(const [side,start,end] of [['a','B','C'],['b','A','C'],['c','A','B']]){
    if(spec.sideColours?.[side])out+=`<line data-trig-side="${side}" x1="${fmt(p[start][0])}" y1="${fmt(p[start][1])}" x2="${fmt(p[end][0])}" y2="${fmt(p[end][1])}" stroke="${esc(spec.sideColours[side])}" stroke-width="3.5"/>`;
    const label=labels.sides?.[side];if(!label)continue;const a=p[start],b=p[end],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],length=Math.hypot(b[0]-a[0],b[1]-a[1]);let n=[-(b[1]-a[1])/length,(b[0]-a[0])/length];if(n[0]*(mid[0]-center[0])+n[1]*(mid[1]-center[1])<0)n=n.map(x=>-x);
-   const anchor=Math.abs(n[0])>.6?(n[0]<0?'end':'start'):'middle',offset=anchor==='middle'?30:18,x=mid[0]+n[0]*offset,y=mid[1]+n[1]*offset;putLabel(x,y,label,`data-side="${side}" data-edge="${start}${end}"${spec.sideColours?.[side]?' style="fill:'+esc(spec.sideColours[side])+'"':String(label).includes('?')?' style="fill:#6751bc"':''}`,anchor,true);
+   const anchor=Math.abs(n[0])>.6?(n[0]<0?'end':'start'):'middle',offset=spec.clearSideLabels?14+Math.abs(n[1])*12+(anchor==='middle'?Math.abs(n[0])*(String(label).length*11+8)/2:0):(anchor==='middle'?30:18),x=mid[0]+n[0]*offset,y=mid[1]+n[1]*offset;putLabel(x,y,label,`data-side="${side}" data-edge="${start}${end}"${spec.sideColours?.[side]?' style="fill:'+esc(spec.sideColours[side])+'"':String(label).includes('?')?' style="fill:#6751bc"':''}`,anchor,true);
   }
   for(let i=0;i<3;i++){
    const name=vertices[i],v=p[name],a=p[vertices[(i+1)%3]],b=p[vertices[(i+2)%3]],outward=[v[0]-center[0],v[1]-center[1]],distance=Math.hypot(...outward)||1;
