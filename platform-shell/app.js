@@ -2269,10 +2269,10 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach lesson on shared solutions and elimination, with prerequisite checks, animated vertical working, a graph, paper practice and independent answer reveals.",
     tags: ["algebra", "simultaneous equations", "ready-to-teach", "lesson", "elimination", "prerequisites", "worked examples"],
-    toolPath: "tools/simultaneous-equations-lesson/index.html?v=lesson-pilot-1",
+    toolPath: "tools/simultaneous-equations-lesson/index.html?v=classroom-2",
     imported: true,
     teacherNotes: [
-      "A 45–60 minute pilot lesson with 16 stages. Use Next to reveal a step before moving to the next stage.",
+      "A complete elimination pilot with contextual modelling, scaling and exam-style marking. Use Next to reveal a step before moving to the next stage.",
       "Includes pair testing, graph intersection, adding or subtracting equations, back-substitution, checking and fractional solutions.",
       "Use Lesson map to revisit a stage. Teacher notes are available separately from the student presentation.",
       "Progress is stored on this browser. The question generator is available for further practice."
@@ -31961,7 +31961,7 @@ function renderExploreOverview() {
 function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
-      ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · 45–60 minutes.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>']
+      ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>']
     ])}</section>`;
 }
 
