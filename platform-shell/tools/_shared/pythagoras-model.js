@@ -42,6 +42,9 @@
     function missingLetter(){ return options.letter || choice(['x','y','a','b','h']); }
     function showSide(value, missing, letter){ return missing ? letter : value; }
 
+    function semanticLine(key,x1,y1,x2,y2){
+      return '<line class="pythagoras-side" data-side-key="'+key+'" stroke="none" x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'"/>';
+    }
     function triangleSvg(aLabel,bLabel,cLabel,orientation){
       [aLabel,bLabel,cLabel]=[aLabel,bLabel,cLabel].map(escapeLabel);
       const data = [
@@ -51,12 +54,16 @@
         { p:'175 30 60 30 175 115', a:[118,22], b:[196,76], c:[88,98], m:'M175 30 H157 V48 H175' }
       ][orientation % 4];
       function labelClass(label){ return /^[A-Za-z]$/.test(label) ? 'shape-label unknown-label' : 'shape-label'; }
-      return '<svg viewBox="0 0 220 150" role="img" aria-label="Right triangle diagram">' +
+      const points=data.p.split(' ').map(Number);
+      return '<svg data-pythagoras-diagram="triangle" viewBox="0 0 220 150" role="img" aria-label="Right triangle diagram">' +
         '<polygon class="triangle-fill" points="' + data.p + '"></polygon>' +
         '<path class="right-mark" d="' + data.m + '"></path>' +
-        '<text class="' + labelClass(aLabel) + '" x="' + data.a[0] + '" y="' + data.a[1] + '" text-anchor="middle">' + aLabel + '</text>' +
-        '<text class="' + labelClass(bLabel) + '" x="' + data.b[0] + '" y="' + data.b[1] + '" text-anchor="middle">' + bLabel + '</text>' +
-        '<text class="' + labelClass(cLabel) + '" x="' + data.c[0] + '" y="' + data.c[1] + '" text-anchor="middle">' + cLabel + '</text>' +
+        semanticLine('leg-a',points[0],points[1],points[2],points[3]) +
+        semanticLine('leg-b',points[0],points[1],points[4],points[5]) +
+        semanticLine('hypotenuse',points[2],points[3],points[4],points[5]) +
+        '<text data-side-key="leg-a" class="' + labelClass(aLabel) + '" x="' + data.a[0] + '" y="' + data.a[1] + '" text-anchor="middle">' + aLabel + '</text>' +
+        '<text data-side-key="leg-b" class="' + labelClass(bLabel) + '" x="' + data.b[0] + '" y="' + data.b[1] + '" text-anchor="middle">' + bLabel + '</text>' +
+        '<text data-side-key="hypotenuse" class="' + labelClass(cLabel) + '" x="' + data.c[0] + '" y="' + data.c[1] + '" text-anchor="middle">' + cLabel + '</text>' +
         '</svg>';
     }
 
@@ -263,27 +270,33 @@
       return rng() < 0.5 ? genPerimeterWithPythagoras() : genAreaWithPythagoras();
     }
 
-    function svgText(x,y,value,extra=''){
-      return '<text class="shape-label '+extra+'" x="'+x+'" y="'+y+'" text-anchor="middle">'+escapeLabel(value)+'</text>';
+    function svgText(x,y,value,extra='',key=''){
+      return '<text'+(key?' data-side-key="'+key+'"':'')+' class="shape-label '+extra+'" x="'+x+'" y="'+y+'" text-anchor="middle">'+escapeLabel(value)+'</text>';
     }
     function joinedDiagram(a,b,d,u){
-      return '<svg class="connected-diagram" viewBox="0 0 300 275" role="img" aria-label="Two connected triangles ABC and ACD. Right angles are at B and C. Find the shared side AC, then AD.">'+
+      return '<svg class="connected-diagram" data-pythagoras-diagram="linked" viewBox="0 0 300 275" role="img" aria-label="Two connected triangles ABC and ACD. Right angles are at B and C. Find the shared side AC, then AD.">'+
         '<path class="triangle-fill" d="M70 230H200V150Z"/><path class="triangle-fill" d="M70 230L200 150 136 46Z"/>'+
         '<path d="M70 230L200 150" fill="none" stroke="#682de6" stroke-dasharray="6 4" stroke-width="2"/>'+
         '<path class="right-mark" d="M188 230V218H200 M189.8 156.3L183.5 146.1 193.7 139.8"/>'+
         svgText(54,246,'A')+svgText(214,246,'B')+svgText(217,145,'C')+svgText(135,30,'D')+
-        svgText(135,252,fmt(a,u))+svgText(244,194,fmt(b,u))+svgText(184,92,fmt(d,u))+
-        svgText(150,185,'p','unknown-label')+svgText(78,128,'x','unknown-label')+'</svg>';
+        semanticLine('a',70,230,200,230)+semanticLine('b',200,230,200,150)+
+        semanticLine('p',70,230,200,150)+semanticLine('d',200,150,136,46)+semanticLine('x',70,230,136,46)+
+        svgText(135,252,fmt(a,u),'','a')+svgText(244,194,fmt(b,u),'','b')+svgText(184,92,fmt(d,u),'','d')+
+        svgText(150,185,'p','unknown-label','p')+svgText(78,128,'x','unknown-label','x')+'</svg>';
     }
     function cuboidDiagram(l,w,h,u,face){
-      return '<svg class="connected-diagram" viewBox="0 0 390 275" role="img" aria-label="Cuboid with floor diagonal f and space diagonal x. Length '+escapeLabel(fmt(l,u))+', height '+escapeLabel(fmt(h,u))+', width '+escapeLabel(face?'w':fmt(w,u))+(face?', side-face diagonal '+escapeLabel(fmt(face,u)):'')+'.">'+
+      return '<svg class="connected-diagram" data-pythagoras-diagram="cuboid" viewBox="0 0 390 275" role="img" aria-label="Cuboid with floor diagonal f and space diagonal x. Length '+escapeLabel(fmt(l,u))+', height '+escapeLabel(fmt(h,u))+', width '+escapeLabel(face?'w':fmt(w,u))+(face?', side-face diagonal '+escapeLabel(fmt(face,u)):'')+'.">'+
         '<path class="triangle-fill" d="M60 200L240 220 330 160V50L150 30 60 90Z"/>'+
         '<path d="M60 90L240 110 330 50 M240 110V220 M60 200L150 140 330 160 M150 140V30" stroke="#3182ce" stroke-width="2" fill="none"/>'+
         '<path d="M60 200L330 160" stroke="#eb530d" stroke-width="2" stroke-dasharray="6 4"/>'+
         '<path d="M60 200L330 50" stroke="#682de6" stroke-width="3" stroke-dasharray="6 4"/>'+
-        (face?'<path d="M60 200L150 30" stroke="#087e83" stroke-width="2" stroke-dasharray="4 4"/>'+svgText(101,96,fmt(face,u)):'')+
-        svgText(150,253,fmt(l,u))+svgText(312,207,face?'w':fmt(w,u),face?'unknown-label':'')+svgText(33,150,fmt(h,u))+
-        svgText(208,190,'f','unknown-label')+svgText(220,120,'x','unknown-label')+'</svg>';
+        (face?'<path d="M60 200L150 30" stroke="#087e83" stroke-width="2" stroke-dasharray="4 4"/>'+svgText(101,96,fmt(face,u),'','face'):'')+
+        semanticLine('l',60,200,240,220)+semanticLine('w',60,200,150,140)+semanticLine('w',240,220,330,160)+
+        semanticLine('h',150,140,150,30)+semanticLine('h',330,160,330,50)+semanticLine('h',60,200,60,90)+
+        (face?semanticLine('face',60,200,150,30):'')+
+        semanticLine('f',60,200,330,160)+semanticLine('x',60,200,330,50)+
+        svgText(150,253,fmt(l,u),'','l')+svgText(312,207,face?'w':fmt(w,u),face?'unknown-label':'','w')+svgText(33,150,fmt(h,u),'','h')+
+        svgText(208,190,'f','unknown-label','f')+svgText(220,120,'x','unknown-label','x')+'</svg>';
     }
     function orientDiagram(svg,width){
       if(randomOrientation()%2===0) return svg;

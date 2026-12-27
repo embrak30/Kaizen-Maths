@@ -90,3 +90,33 @@
 @media(min-height:950px) and (min-width:1000px){.source-diagram svg{height:320px}.source-practice:not(.starter-set) .shape-diagram{height:215px}}
 .intro-diagram .source-diagram svg{height:210px}
 .starter-set{row-gap:10px}
+
+/* A quiet frame around bright mathematical relationships. Scoped to these lessons. */
+:root{--side-a:#174ddb;--side-b:#bd4200;--side-c:#6b2acb;--green:#00734e}
+body{background:#edf1f7;color:#172b49}
+.topbar{background:#172b49;border-radius:12px;padding-left:14px;padding-right:10px}
+#stage{border:1px solid #d5deeb;border-top:5px solid #3263d9;box-shadow:0 6px 24px #172b4914}
+.controls{color:#172b49}
+.track{background:#d6deeb}
+#progress-bar{background:#3263d9}
+[data-side-role="leg-a"]{color:var(--side-a);fill:var(--side-a)}
+[data-side-role="leg-b"]{color:var(--side-b);fill:var(--side-b)}
+[data-side-role="hypotenuse"]{color:var(--side-c);fill:var(--side-c)}
+svg .pythagoras-side{fill:none;stroke-width:3.5;stroke-linecap:round}
+svg .pythagoras-side[data-side-role="leg-a"]{stroke:var(--side-a)}
+svg .pythagoras-side[data-side-role="leg-b"]{stroke:var(--side-b)}
+svg .pythagoras-side[data-side-role="hypotenuse"]{stroke:var(--side-c)}
+.side-colours .connected-diagram>path:not(.right-mark){stroke:#95a4bb}
+.side-colours .right-mark{stroke:#172b49}
+.source-final,.source-practice .answer{color:var(--green)}
+/* Explicit labels remain alongside colour, so colour is never the only cue. */
+.side-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;line-height:1.3;margin:0 0 8px}
+.side-legend span{font-weight:700}
+.side-legend span::before{content:"";display:inline-block;width:14px;height:4px;background:currentColor;vertical-align:middle;margin-right:5px}
+.side-colours svg [data-side-role="leg-a"]{fill:var(--side-a)}
+.side-colours svg [data-side-role="leg-b"]{fill:var(--side-b)}
+.side-colours svg [data-side-role="hypotenuse"]{fill:var(--side-c)}
+.side-colours svg .pythagoras-side{fill:none}
+.eyebrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eyebrow .side-legend{margin:0;letter-spacing:0;text-transform:none;font-size:12px}
+.solution-phase+.solution-phase{border-top:1px solid #d5deeb;margin-top:24px;padding-top:12px}

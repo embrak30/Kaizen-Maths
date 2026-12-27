@@ -995,7 +995,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-reflection-3",
+    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-colours-1",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
@@ -1014,7 +1014,7 @@ const tools = [
     status: "Imported",
     description: "Lesson 2 of the Pythagoras unit: connected triangles, two-stage space diagonals and three-stage cable problems, with generated starters, practice and an exit ticket.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "3D", "connected triangles", "exit ticket"],
-    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-reflection-3",
+    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-colours-1",
     imported: true,
     teacherNotes: [
       "Use Lesson 1 first if pupils need support with missing sides, squaring or square roots.",

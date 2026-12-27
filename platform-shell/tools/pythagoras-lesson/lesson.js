@@ -35,19 +35,19 @@ function tokens(expression) {
   return result;
 }
 function maths(expression, small = false) {
-  return '<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"'+(small?' class="small"':'')+'><mrow>'+tokens(expression)+'</mrow></math>';
+  return '<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" data-expression="'+escapeHtml(expression)+'"'+(small?' class="small"':'')+'><mrow>'+tokens(expression)+'</mrow></math>';
 }
 function equations(rows) {
   return '<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="right center left" columnspacing=".25em" rowspacing=".2em">'+rows.map(expression=>{
     const [left,right] = expression.split('=');
-    return '<mtr><mtd><mrow>'+tokens(left)+'</mrow></mtd><mtd><mo>=</mo></mtd><mtd><mrow>'+tokens(right)+'</mrow></mtd></mtr>';
+    return '<mtr data-expression="'+escapeHtml(expression)+'"><mtd><mrow>'+tokens(left)+'</mrow></mtd><mtd><mo>=</mo></mtd><mtd><mrow>'+tokens(right)+'</mrow></mtd></mtr>';
   }).join('')+'</mtable></math>';
 }
 const reveal = (step,html) => '<div class="reveal" data-step="'+step+'">'+html+'</div>';
 const panel = (title,html,colour='blue') => '<section class="panel '+colour+'"><h2>'+title+'</h2>'+html+'</section>';
 const callout = html => '<div class="callout">'+html+'</div>';
 function triangle({a='3 cm',b='4 cm',c='5 cm',rotate=false,right=true}={}) {
-  if(right) return '<div class="source-diagram">'+window.KaizenPythagoras.diagram(b,a,c,rotate?3:0)+'</div>';
+  if(right) return '<div class="source-diagram">'+window.KaizenPythagoras.diagram(a==='a'&&b==='b'?a:b,a==='a'&&b==='b'?b:a,c,rotate?3:0)+'</div>';
   // Rotate the entire representation so the right-angle mark and side labels stay attached.
   return '<svg class="triangle" viewBox="0 -25 420 360" role="img" aria-label="'+escapeHtml((right?'Right-angled triangle':'Triangle without a specified right angle')+', sides '+a+', '+b+', '+c)+'"><g transform="'+(rotate?'rotate(90 190 150)':'')+'"><path d="M70 230H310L140 70Z" fill="#f5f7ff" stroke="#164be9" stroke-width="4"/>'+
     (right?'<path d="M70 210H90V230" stroke="#eb530d" fill="none" stroke-width="3"/>':'')+
@@ -64,9 +64,9 @@ function squareModel(){
   }
   let target='';
   for(let i=0;i<=5;i++)target+='<path d="M'+i*40+' 0V200 M0 '+i*40+'H200" stroke="#aab9d5" stroke-width="1"/>';
-  return '<svg class="square-model" viewBox="-155 -315 480 540" role="img" aria-label="Squares on a 3, 4, 5 right-angled triangle. Nine and sixteen unit tiles can be moved into the twenty-five-cell hypotenuse square."><g transform="translate(160 0) rotate(-143.130102)"><rect width="200" height="200" fill="none" stroke="#682de6" stroke-width="3"/>'+target+'</g><path d="M0 0H160V160H0Z M0 0H-120V-120H0Z" fill="#f6f8ff" stroke="#aab9d5" stroke-width="2"/>'+tiles+
+  return '<svg data-pythagoras-diagram="triangle" class="square-model" viewBox="-155 -315 480 540" role="img" aria-label="Squares on a 3, 4, 5 right-angled triangle. Nine and sixteen unit tiles can be moved into the twenty-five-cell hypotenuse square."><g transform="translate(160 0) rotate(-143.130102)"><rect width="200" height="200" fill="none" stroke="#682de6" stroke-width="3"/>'+target+'</g><path d="M0 0H160V160H0Z M0 0H-120V-120H0Z" fill="#f6f8ff" stroke="#aab9d5" stroke-width="2"/>'+tiles+
     '<path d="M0 0H160L0 -120Z" fill="white" stroke="#112341" stroke-width="3"/><path d="M0 -16H16V0" fill="none" stroke="#eb530d" stroke-width="2"/>'+
-    '<text x="15" y="-50">3</text><text x="72" y="-9">4</text><text x="80" y="-52">5</text><text x="-92" y="-140">9 cm²</text><text x="45" y="192">16 cm²</text><text x="122" y="-245">25 cm²</text></svg>';
+    '<path data-side-key="leg-a" class="pythagoras-side" d="M0 0H160"/><path data-side-key="leg-b" class="pythagoras-side" d="M0 0V-120"/><path data-side-key="hypotenuse" class="pythagoras-side" d="M160 0L0 -120"/><text data-side-key="leg-b" x="15" y="-50">3</text><text data-side-key="leg-a" x="72" y="-9">4</text><text data-side-key="hypotenuse" x="80" y="-52">5</text><text data-side-key="leg-b" x="-92" y="-140">9 cm²</text><text data-side-key="leg-a" x="45" y="192">16 cm²</text><text data-side-key="hypotenuse" x="122" y="-245">25 cm²</text></svg>';
 }
 function sourceStep(step) {
   const text=String(step).replace(/\^2/g,'²').replace(/ - /g,' − ');
@@ -213,7 +213,7 @@ let slides=[
  content:()=>'<div class="grid">'+panel('By the end of the lesson','<p class="lead">Identify the hypotenuse in any orientation.</p><p class="lead">Choose and explain the correct calculation.</p><p class="lead">Find missing lengths and interpret answers in context.</p>')+panel('A complete solution','<div class="intro-diagram">'+triangle({a:'a',b:'b',c:'c'})+'</div>'+'<p>Show the relationship, substitute lengths, calculate and take the positive square root.</p>','purple')+'</div>'},
  practice('Starter: Squares and roots'),
  {name:'A diagonal shortcut',title:'Which information would help you find the shortcut?',lead:'A rectangular garden is 3 m wide and 4 m long. A path runs straight between opposite corners.',steps:2,note:'Ask students to sketch the garden, compare the diagonal with the route along two edges and identify a right angle. Do not give the diagonal length yet.',
- content:()=>'<div class="grid">'+panel('Sketch the situation','<svg class="triangle" viewBox="0 0 420 280" role="img" aria-label="A rectangular 4 metre by 3 metre garden, with a diagonal path of unknown length."><rect x="70" y="45" width="250" height="170" fill="#eff5ff" stroke="#164be9" stroke-width="4"/><path d="M70 215L320 45" stroke="#eb530d" stroke-width="4" stroke-dasharray="8 5"/><path d="M70 195H90V215" stroke="#112341" fill="none"/><text x="195" y="250">4 m</text><text x="17" y="140">3 m</text><text x="188" y="118">d</text></svg>')+panel('Discuss before revealing','<p class="lead">Why is adding 3 and 4 not the length of the straight path?</p>'+reveal(1,callout('3 + 4 = 7 m is the route along the edges. The diagonal cuts across the garden.'))+reveal(2,callout('The diagonal and two edges form a right-angled triangle. We need a relationship between its three sides.')),'purple')+'</div>'},
+ content:()=>'<div class="grid">'+panel('Sketch the situation','<svg data-pythagoras-diagram="triangle" class="triangle" viewBox="0 0 420 280" role="img" aria-label="A rectangular 4 metre by 3 metre garden, with a diagonal path of unknown length."><rect x="70" y="45" width="250" height="170" fill="#eff5ff" stroke="#164be9" stroke-width="4"/><path data-side-key="hypotenuse" class="pythagoras-side" d="M70 215L320 45" stroke="#eb530d" stroke-width="4" stroke-dasharray="8 5"/><path d="M70 195H90V215" stroke="#112341" fill="none"/><path data-side-key="leg-a" class="pythagoras-side" d="M70 215H320"/><path data-side-key="leg-b" class="pythagoras-side" d="M70 215V45"/><text data-side-key="leg-a" x="195" y="250">4 m</text><text data-side-key="leg-b" x="17" y="140">3 m</text><text data-side-key="hypotenuse" x="188" y="118">d</text></svg>')+panel('Discuss before revealing','<p class="lead">Why is adding 3 and 4 not the length of the straight path?</p>'+reveal(1,callout('3 + 4 = 7 m is the route along the edges. The diagonal cuts across the garden.'))+reveal(2,callout('The diagonal and two edges form a right-angled triangle. We need a relationship between its three sides.')),'purple')+'</div>'},
  {name:'Find the hypotenuse',title:'Which side is the hypotenuse?',lead:'The hypotenuse is opposite the right angle. Use the right-angle mark to identify it.',steps:1,note:'Point to the right-angle mark and trace to the opposite side. The longest side is the hypotenuse, but orientation or which side appears sloped is not a reliable definition.',
  content:()=>'<div class="grid">'+panel('Locate the right angle',triangle({a:'a',b:'b',c:'c',rotate:true}))+panel('Explain your choice','<p class="lead">Is the hypotenuse always the side that slopes upwards? Explain using this diagram.</p>'+reveal(1,callout('Side c is opposite the right angle. Turning the triangle does not change which side is the hypotenuse.')),'purple')+'</div>'},
  {name:'Visual area relationship',title:'What happens to the areas of the squares?',lead:'Each small tile represents 1 cm². Predict whether the two smaller squares can fill the square on the hypotenuse.',steps:3,note:'This rearrangement verifies the relationship for a 3–4–5 example; it is not a proof for every right-angled triangle. Use the linked Pythagoras proof tool to explore the general rearrangement proof.',
@@ -270,7 +270,7 @@ if(lessonMode==='applications'){
       name:name+' · '+(i+1),
       title:titles[i],
       lead:i===0?'Write a plan before revealing the calculations.':contexts[i],
-      problem:{...problem,steps:problem.steps.slice(start,end)},
+      problem:{...problem,colourPhase:start,steps:problem.steps.slice(start,end)},
       showFinal:end===problem.steps.length,
       note:'One connected question spans these stages. Retain the intermediate result on paper. Use exact squared values wherever possible and round only the final answer.'
     });
@@ -338,6 +338,9 @@ function update(){
 function render(){
   const slide=slides[state.slide];
   stage.innerHTML='<p class="eyebrow">PYTHAGORAS’ THEOREM · RIGHT-ANGLED TRIANGLES</p><h1 id="slide-title">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
+  window.KaizenPythagorasColours.apply(stage,slide.problem);
+  stage.querySelectorAll('[data-source-question]').forEach(card=>window.KaizenPythagorasColours.apply(card,slide.getProblems?.()[Number(card.dataset.sourceQuestion)]));
+  if(stage.querySelector('[data-side-role]'))stage.querySelector('.eyebrow').insertAdjacentHTML('beforeend','<span class="side-legend"><span data-side-role="leg-a">Shorter side</span><span data-side-role="leg-b">Shorter side</span><span data-side-role="hypotenuse">Hypotenuse</span></span>');
   stage.scrollTop=0;
   window.KaizenLessonSupport.bind(stage);
   document.getElementById('note-title').textContent=slide.name;
@@ -350,6 +353,13 @@ function render(){
   });
   stage.querySelectorAll('.working-toggle').forEach(button=>button.onclick=()=>{
     document.getElementById('practice-solution-body').innerHTML=button.closest('.question-card').querySelector('.source-question').innerHTML+button.nextElementSibling.innerHTML;
+    const solutionBody=document.getElementById('practice-solution-body');
+    const problem=slide.getProblems?.()[Number(button.closest('.question-card').dataset.sourceQuestion)];
+    if(problem?.geometry&&/data-pythagoras-diagram="(?:linked|cuboid)"/.test(problem.diagram)){
+      const starts=problem.geometry.face?[0,3,6]:[0,3];
+      solutionBody.innerHTML=starts.map((start,i)=>'<section class="solution-phase" data-colour-phase="'+start+'"><h3>Triangle '+(i+1)+'</h3><div class="source-diagram">'+problem.diagram+'</div>'+problem.steps.slice(start,starts[i+1]).map(sourceStep).join('')+'</section>').join('');
+      solutionBody.querySelectorAll('.solution-phase').forEach(section=>window.KaizenPythagorasColours.apply(section,{...problem,colourPhase:Number(section.dataset.colourPhase)}));
+    }else window.KaizenPythagorasColours.apply(solutionBody,problem);
     document.getElementById('practice-solution').showModal();
   });
   const fresh=document.getElementById('fresh-practice');
