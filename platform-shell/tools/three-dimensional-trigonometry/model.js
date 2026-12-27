@@ -29,7 +29,8 @@
   }
   const frac=(a,b)=>`<span class="fraction"><span class="numerator">${a}</span><span class="denominator">${b}</span></span>`;
   function problem(prompt,diagram,answer,steps,data){return {question:`<div class="spatial-question">${diagram}<div class="spatial-prompt">${prompt}</div></div>`,answer,steps,data};}
-  function generate(type){
+  function generate(type,rng=Math.random){
+    const int=(a,b)=>a+Math.floor(rng()*(b-a+1)),pick=a=>a[int(0,a.length-1)];
     if(['elevation_height','elevation_distance','depression_angle','depression_distance','eye_height'].includes(type)){
       const d=int(12,85),theta=int(22,58),givenHeight=int(12,70),eye=type==='eye_height'?pick([1.5,1.6,1.7]):0;
       let h=d*Math.tan(rad(theta)),q,answer,steps,diagram;

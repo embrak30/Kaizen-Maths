@@ -1275,6 +1275,46 @@ const tools = [
     ]
   },
   {
+    slug: "sohcahtoa-lesson", title: "SOHCAHTOA and Exact Ratios: Lesson 1", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
+    type: "Interactive Explainer", access: "Trial", status: "Imported",
+    description: "Use similar right triangles to understand ratios, then find numerator/denominator unknowns, inverse-function angles and exact values.",
+    tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "SOHCAHTOA", "right triangles", "sine", "cosine", "tangent", "inverse trigonometry", "exact values"],
+    toolPath: "tools/sohcahtoa-lesson/index.html?v=trig-lessons-1", imported: true,
+    teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
+  },
+  {
+    slug: "sine-rule-lesson", title: "Sine Rule and Triangle Area: Lesson 2", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
+    type: "Interactive Explainer", access: "Trial", status: "Imported",
+    description: "Match side–angle pairs, find missing sides, calculate triangle area and check zero, one or two possible sine-rule triangles.",
+    tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "sine rule", "triangle area", "ambiguous case", "SSA", "opposite pairs"],
+    toolPath: "tools/sine-rule-lesson/index.html?v=trig-lessons-1", imported: true,
+    teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
+  },
+  {
+    slug: "cosine-rule-lesson", title: "Cosine Rule and Choosing a Method: Lesson 3", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
+    type: "Interactive Explainer", access: "Trial", status: "Imported",
+    description: "Find sides from SAS and angles from SSS, connect Pythagoras to the cosine rule, and solve multi-stage area and perimeter questions.",
+    tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "cosine rule", "SAS", "SSS", "triangle area", "perimeter", "mixed methods"],
+    toolPath: "tools/cosine-rule-lesson/index.html?v=trig-lessons-1", imported: true,
+    teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
+  },
+  {
+    slug: "elevation-depression-lesson", title: "Elevation and Depression: Lesson 4", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
+    type: "Interactive Explainer", access: "Trial", status: "Imported",
+    description: "Use horizontal reference lines, observer-height offsets and connected observation triangles, including a two-station height problem.",
+    tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "elevation", "depression", "eye height", "horizontal distance", "observations", "two stations"],
+    toolPath: "tools/elevation-depression-lesson/index.html?v=trig-lessons-1", imported: true,
+    teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
+  },
+  {
+    slug: "spatial-trigonometry-lesson", title: "3D Trigonometry and Mixed Exam Practice: Lesson 5", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
+    type: "Interactive Explainer", access: "Trial", status: "Imported",
+    description: "Rotate and unfold the relevant cuboid triangle, use exact base diagonals, and attempt original mixed exam-style questions with worked solutions.",
+    tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "3D trigonometry", "cuboid", "projection", "angle with a plane", "space diagonal", "exam practice"],
+    toolPath: "tools/spatial-trigonometry-lesson/index.html?v=trig-lessons-1", imported: true,
+    teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
+  },
+  {
     slug: "trigonometric-ratios",
     title: "Right-Angled Trigonometry",
     category: "Geometry",
@@ -3155,6 +3195,11 @@ const subjectToolGroups = {
     "pythagoras-theorem": "Trigonometry and Bearings",
     "pythagoras-proof": "Trigonometry and Bearings",
     "trigonometric-ratios": "Trigonometry and Bearings",
+    "sohcahtoa-lesson": "Trigonometry and Bearings",
+    "sine-rule-lesson": "Trigonometry and Bearings",
+    "cosine-rule-lesson": "Trigonometry and Bearings",
+    "elevation-depression-lesson": "Trigonometry and Bearings",
+    "spatial-trigonometry-lesson": "Trigonometry and Bearings",
     "three-dimensional-trigonometry": "Trigonometry and Bearings",
     "sine-cosine-rule": "Trigonometry and Bearings",
     "bearings": "Trigonometry and Bearings",
@@ -32134,7 +32179,8 @@ function renderReadyToTeachLessons() {
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
-      ['∠','Angles · Five Lessons','Move from turns and core facts through triangles, parallel lines and polygons to circle theorems and mixed GCSE-style angle reasoning. Includes visual manipulatives, fresh practice and worked solutions.','#/classroom/angle-facts-lesson','teal','<a class="resource-choice-action" href="#/classroom/angle-facts-lesson">Lesson 1: Angle facts →</a><a class="resource-choice-secondary" href="#/classroom/triangle-angles-lesson">Lesson 2: Triangles and quadrilaterals →</a><a class="resource-choice-secondary" href="#/classroom/parallel-angles-lesson">Lesson 3: Parallel lines →</a><a class="resource-choice-secondary" href="#/classroom/polygon-angles-lesson">Lesson 4: Polygons →</a><a class="resource-choice-secondary" href="#/classroom/circle-angles-lesson">Lesson 5: Circle theorems and exam practice →</a>']
+      ['∠','Angles · Five Lessons','Move from turns and core facts through triangles, parallel lines and polygons to circle theorems and mixed GCSE-style angle reasoning. Includes visual manipulatives, fresh practice and worked solutions.','#/classroom/angle-facts-lesson','teal','<a class="resource-choice-action" href="#/classroom/angle-facts-lesson">Lesson 1: Angle facts →</a><a class="resource-choice-secondary" href="#/classroom/triangle-angles-lesson">Lesson 2: Triangles and quadrilaterals →</a><a class="resource-choice-secondary" href="#/classroom/parallel-angles-lesson">Lesson 3: Parallel lines →</a><a class="resource-choice-secondary" href="#/classroom/polygon-angles-lesson">Lesson 4: Polygons →</a><a class="resource-choice-secondary" href="#/classroom/circle-angles-lesson">Lesson 5: Circle theorems and exam practice →</a>'],
+      ['sin θ','Trigonometry · Five Lessons','Build from SOHCAHTOA and exact ratios to sine/cosine rules, observation problems and 3D triangle selection. Includes manipulatives, fresh practice and original exam-style questions.','#/classroom/sohcahtoa-lesson','violet','<a class="resource-choice-action" href="#/classroom/sohcahtoa-lesson">Lesson 1: SOHCAHTOA →</a><a class="resource-choice-secondary" href="#/classroom/sine-rule-lesson">Lesson 2: Sine rule and area →</a><a class="resource-choice-secondary" href="#/classroom/cosine-rule-lesson">Lesson 3: Cosine rule and method choice →</a><a class="resource-choice-secondary" href="#/classroom/elevation-depression-lesson">Lesson 4: Elevation and depression →</a><a class="resource-choice-secondary" href="#/classroom/spatial-trigonometry-lesson">Lesson 5: 3D and mixed exam practice →</a>']
     ])}</section>`;
 }
 

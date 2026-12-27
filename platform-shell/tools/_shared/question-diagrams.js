@@ -22,17 +22,19 @@
   const labels=spec.labels||{},vertices=['A','B','C'];
   out+=`<polygon points="${vertices.map(k=>point(p[k])).join(' ')}" fill="#e8f7f7" stroke="#187d84" stroke-width="2.5" stroke-linejoin="round"/>`;
   for(const [side,start,end] of [['a','B','C'],['b','A','C'],['c','A','B']]){
+   if(spec.sideColours?.[side])out+=`<line data-trig-side="${side}" x1="${fmt(p[start][0])}" y1="${fmt(p[start][1])}" x2="${fmt(p[end][0])}" y2="${fmt(p[end][1])}" stroke="${esc(spec.sideColours[side])}" stroke-width="3.5"/>`;
    const label=labels.sides?.[side];if(!label)continue;const a=p[start],b=p[end],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],length=Math.hypot(b[0]-a[0],b[1]-a[1]);let n=[-(b[1]-a[1])/length,(b[0]-a[0])/length];if(n[0]*(mid[0]-center[0])+n[1]*(mid[1]-center[1])<0)n=n.map(x=>-x);
-   const anchor=Math.abs(n[0])>.6?(n[0]<0?'end':'start'):'middle',offset=anchor==='middle'?30:18,x=mid[0]+n[0]*offset,y=mid[1]+n[1]*offset;putLabel(x,y,label,`data-side="${side}" data-edge="${start}${end}"${String(label).includes('?')?' style="fill:#6751bc"':''}`,anchor,true);
+   const anchor=Math.abs(n[0])>.6?(n[0]<0?'end':'start'):'middle',offset=anchor==='middle'?30:18,x=mid[0]+n[0]*offset,y=mid[1]+n[1]*offset;putLabel(x,y,label,`data-side="${side}" data-edge="${start}${end}"${spec.sideColours?.[side]?' style="fill:'+esc(spec.sideColours[side])+'"':String(label).includes('?')?' style="fill:#6751bc"':''}`,anchor,true);
   }
   for(let i=0;i<3;i++){
    const name=vertices[i],v=p[name],a=p[vertices[(i+1)%3]],b=p[vertices[(i+2)%3]],outward=[v[0]-center[0],v[1]-center[1]],distance=Math.hypot(...outward)||1;
    putLabel(v[0]+outward[0]/distance*23,v[1]+outward[1]/distance*23,name,`data-vertex="${name}" style="font-size:18px;font-weight:700"`);
    const label=labels.angles?.[name];if(!label)continue;
    const ua=[a[0]-v[0],a[1]-v[1]],ub=[b[0]-v[0],b[1]-v[1]],la=Math.hypot(...ua),lb=Math.hypot(...ub),r=Math.min(20,Math.min(la,lb)*.18);ua[0]/=la;ua[1]/=la;ub[0]/=lb;ub[1]/=lb;
+   if(spec.rightAngle===name){out+=`<path data-right-angle="${name}" d="M${fmt(v[0]+ua[0]*r)} ${fmt(v[1]+ua[1]*r)}L${fmt(v[0]+(ua[0]+ub[0])*r)} ${fmt(v[1]+(ua[1]+ub[1])*r)}L${fmt(v[0]+ub[0]*r)} ${fmt(v[1]+ub[1]*r)}" fill="none" stroke="#172b49" stroke-width="1.7"/>`;continue;}
    const from=[v[0]+ua[0]*r,v[1]+ua[1]*r],to=[v[0]+ub[0]*r,v[1]+ub[1]*r],sweep=ua[0]*ub[1]-ua[1]*ub[0]>0?1:0;
-   out+=`<path d="M${point(from)} A${fmt(r)},${fmt(r)} 0 0 ${sweep} ${point(to)}" fill="none" stroke="#6751bc" stroke-width="1.7"/>`;
-   const bis=[ua[0]+ub[0],ua[1]+ub[1]],bl=Math.hypot(...bis)||1;putLabel(v[0]+bis[0]/bl*(r+19),v[1]+bis[1]/bl*(r+19),label,`data-angle="${name}" style="font-size:18px;fill:#6751bc"`);
+   out+=`<path d="M${point(from)} A${fmt(r)},${fmt(r)} 0 0 ${sweep} ${point(to)}" fill="none" stroke="${esc(spec.angleColours?.[name]||'#6751bc')}" stroke-width="1.7"/>`;
+   const bis=[ua[0]+ub[0],ua[1]+ub[1]],bl=Math.hypot(...bis)||1;putLabel(v[0]+bis[0]/bl*(r+19),v[1]+bis[1]/bl*(r+19),label,`data-angle="${name}" style="font-size:18px;fill:${esc(spec.angleColours?.[name]||'#6751bc')}"`);
   }
   if(bounds.some(([l,t,r,b])=>l<10||r>470||t<10||b>290)&&fit>.5)return triangle({...spec,_fit:fit*.86});
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Labelled triangle ABC" data-diagram-kind="triangle" data-view="${view}">${out}</svg>`;
