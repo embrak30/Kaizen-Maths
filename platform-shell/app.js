@@ -1275,6 +1275,14 @@ const tools = [
     ]
   },
   {
+    slug: "fraction-whole-lesson", title: "Equal Parts and the Whole: Fractions Lesson 1", category: "Numbers", level: "Early primary / ages 5–9",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "A student-facing fractions lesson with animated whole bars, movable cuts, equal-piece overlays, halves, thirds and quarters, reasoning questions and fresh practice.",
+    tags: ["fractions", "equal parts", "whole", "halves", "thirds", "quarters", "primary", "KS1", "KS2", "ready-to-teach", "lesson", "visual manipulative"],
+    toolPath: "tools/fraction-whole-lesson/index.html?v=fractions-lesson-1",
+    teacherNotes: ["Project the student-facing questions; pacing, misconceptions and suggested prompts are in the separate Teacher notes.", "Move a cut and overlay the pieces without stretching them, then split whole bars, shade parts and reveal the fraction.", "Fresh questions, original sets and individual answer reveals stay inside the lesson. Pupils explain, draw or work on paper."]
+  },
+  {
     slug: "sohcahtoa-lesson", title: "SOHCAHTOA and Exact Ratios: Lesson 1", category: "Geometry", level: "KS3 / GCSE Higher / AS triangle problem solving",
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Use similar right triangles to understand ratios, then find numerator/denominator unknowns, inverse-function angles and exact values.",
@@ -3170,6 +3178,7 @@ const subjectToolGroups = {
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",
+    "fraction-whole-lesson": "Fractions, Decimals and Percentages",
     "fractions-practice": "Fractions, Decimals and Percentages",
     "simple-percentage-tasks": "Fractions, Decimals and Percentages",
     "percentages-real-world": "Financial and Real-Life Maths",
@@ -32176,6 +32185,7 @@ function renderExploreOverview() {
 function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
+      ['½','Fractions · Equal Parts and the Whole','Explore fair shares, test whether parts match, and build halves, thirds and quarters. Animated bars, reasoning questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
