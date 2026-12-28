@@ -1,18 +1,18 @@
 # Trigonometry: five ready-to-teach sequences
 
-Location: **Ready-to-Teach Lessons → Trigonometry**. Follows the existing ready-to-teach lesson standard. There are 121 stages across five linked sequences. Teachers select an appropriate entry point and divide the sequences across teaching periods; this is not a promise to cover the full range in five ordinary periods.
+Location: **Ready-to-Teach Lessons → Trigonometry**. Follows the existing ready-to-teach lesson standard. There are 126 stages across five linked sequences. Teachers select an appropriate entry point and divide the sequences across teaching periods; this is not a promise to cover the full range in five ordinary periods.
 
 | Sequence | Route | Stages | Coverage |
 | --- | --- | --- | --- |
-| SOHCAHTOA | `#/classroom/sohcahtoa-lesson` | 24 | Similar triangles, reference-angle side names, all three ratios, missing sides in either position, inverse ratios, exact values and an acute cosine-to-sine problem |
-| Sine rule and area | `#/classroom/sine-rule-lesson` | 25 | Opposite side-angle pairs, missing sides, half ab sin C, obtuse angles and the SSA ambiguous case |
-| Cosine rule | `#/classroom/cosine-rule-lesson` | 21 | SAS sides, SSS angles, method selection, perimeter and dependent area calculations |
-| Elevation and depression | `#/classroom/elevation-depression-lesson` | 27 | Horizontal references, heights, distances, depression angles, observer eye heights and two observation stations |
-| 3D and mixed exams | `#/classroom/spatial-trigonometry-lesson` | 24 | Base and space diagonals, line-plane angles, angles with vertical edges, unknown heights and mixed triangle exam problems |
+| SOHCAHTOA | `#/classroom/sohcahtoa-lesson` | 25 | Similar triangles, reference-angle side names, all three ratios, missing sides in either position, inverse ratios, exact values and an acute cosine-to-sine problem |
+| Sine rule and area | `#/classroom/sine-rule-lesson` | 26 | Opposite side-angle pairs, missing sides, half ab sin C, obtuse angles and the SSA ambiguous case |
+| Cosine rule | `#/classroom/cosine-rule-lesson` | 22 | SAS sides, SSS angles, method selection, perimeter and dependent area calculations |
+| Elevation and depression | `#/classroom/elevation-depression-lesson` | 28 | Horizontal references, heights, distances, depression angles, observer eye heights and two observation stations |
+| 3D and mixed exams | `#/classroom/spatial-trigonometry-lesson` | 25 | Base and space diagonals, line-plane angles, angles with vertical edges, unknown heights and mixed triangle exam problems |
 
 ## Teaching experience
 
-Each sequence follows the five-part progression: prerequisite knowledge; developing the idea; explicit worked examples; increasing independence; checking and reflecting. Includes four-question starters, questions before reveals, vertical worked solutions, misconception discussions, Good/Better/Best responses, selected examples and reproducible fresh practice. Notebook key ideas, teacher notes, lesson map, Start, full screen and diagram enlargement remain available. Students work on paper. The existing 42-prompt Exit Ticket Choice Board provides reflective writing and a timer.
+Each sequence starts with a prerequisite starter and a concrete opening problem. Concepts and examples are interleaved with partially completed solutions and independent practice, preserving the mathematical learning order rather than grouping all worked examples together. The sine-rule area formula is established before area practice. Each sequence follows the five-part progression: prerequisite knowledge; developing the idea; explicit worked examples; increasing independence; checking and reflecting. Includes four-question starters, questions before reveals, vertical worked solutions, misconception discussions, Good/Better/Best responses, selected examples and reproducible fresh practice. The projected workspace contains student-facing mathematics, questions and worked solutions. Learning goals for planning, pacing advice, reveal guidance and follow-up resource links stay in Teacher notes. Notebook key ideas, teacher notes, lesson map, Start, full screen and diagram enlargement remain available. Students work on paper. The existing 42-prompt Exit Ticket Choice Board provides reflective writing and a timer.
 
 Diagrams and matching formula terms use blue for opposite/vertical, orange for adjacent/projection and purple for hypotenuse/sight line, where those roles apply. Non-right triangles use matching side labels and colours. The outer frame retains the shared calm classroom theme. Mathematical expressions use bundled KaTeX, including vertical fractions and inverse functions.
 

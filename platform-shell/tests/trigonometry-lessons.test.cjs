@@ -50,3 +50,27 @@ test('all generated worked formulae render with the bundled mathematical typeset
  for(const p of selected)for(const tex of [p.answer,...p.steps.map(s=>s.tex)].filter(Boolean))assert.doesNotThrow(()=>katex.renderToString(tex,{throwOnError:true,strict:'error'}),tex);
  assert.equal(m.mark(m.right()).marks,3);assert.equal(m.mark(m.cosineAngle({withArea:true})).marks,5);
 });
+
+test('lesson sequences open with a starter and problem, then fade support before independent practice',()=>{
+ vm.runInContext(fs.readFileSync('tools/sohcahtoa-lesson/lesson-data.js','utf8'),w);
+ const katex=require('../assets/vendor/katex/katex.min.js');
+ const U={
+  slide:(name,title,phase,lead,steps,content,note='')=>({name,title,phase,lead,steps,content,note}),
+  panel:(title,html)=>'<section><h2>'+title+'</h2>'+html+'</section>',
+  reveal:(n,html)=>'<div data-step="'+n+'">'+html+'</div>',
+  math:tex=>{assert.equal(typeof tex,'string');assert.ok(tex.length);return katex.renderToString(tex,{throwOnError:true,strict:'error'});},
+  prompt:html=>'<p>'+html+'</p>',
+  worked:p=>[{name:'Worked example',problem:p,content:()=>p.prompt}],
+  activity:(name,phase,lead,selected,mode)=>({name,phase,lead,mode,getProblems:()=>selected,content:()=>''}),
+  decision:(name,title)=>({name,title,content:()=>''})
+ };
+ for(let level=1;level<=5;level++){
+  const slides=w.KaizenTrigLessonData.build(level,U);
+  assert.equal(slides[0].mode,'starter');assert.equal(slides[1].name,'Opening problem');
+  assert.ok(slides[1].note.includes('Learning goals:'));assert.ok(!slides[1].content().includes('Learning goals:'));
+  const guided=slides.findIndex(s=>s.name==='Your turn: complete the solution');
+  const practice=slides.findIndex(s=>s.getProblems&&s.mode!=='starter');assert.ok(guided>1&&guided<practice);
+  for(const s of slides){const visible=s.content();assert.doesNotMatch(visible,/THINK BEFORE REVEALING|before opening each reveal|classroom\/.*generator/);}
+  if(level===2){assert.ok(slides.findIndex(s=>s.name==='Why the area formula works')<slides.findIndex(s=>s.name==='Practice: sine rule and area'));}
+ }
+});
