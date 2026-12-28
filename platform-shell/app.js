@@ -1275,6 +1275,22 @@ const tools = [
     ]
   },
   {
+    slug: "fraction-product-lesson", title: "Multiplying Fractions: Models and Animated Procedure", category: "Numbers", level: "Upper primary / early secondary / ages 8–12",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Explain repeated unit fractions and a fraction of a fraction, then animate numerator products, denominator products and simplification. Includes fresh practice and a replayable procedure explorer.",
+    tags: ["fractions", "multiplying fractions", "fraction of a fraction", "area model", "animated procedure", "ready-to-teach", "lesson"],
+    toolPath: "tools/fraction-product-lesson/index.html?v=fractions-product-1",
+    teacherNotes: ["A linked two-lesson extension after the five introductory fractions lessons. Teacher guidance remains separate from student-facing work.", "The written problem comes first; conceptual models precede animated numerical procedures. Back and Replay revisit each numerical move.", "Includes original and fresh questions. Pupils explain and work on paper; no online grading or submission is added."]
+  },
+  {
+    slug: "fraction-division-lesson", title: "Dividing Fractions: Models and Animated Procedure", category: "Numbers", level: "Upper primary / early secondary / ages 8–12",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Explain sharing and divisor-sized groups, then animate only the divisor turning over, multiplication of both products and simplification. Includes fresh practice and numerical replay.",
+    tags: ["fractions", "dividing fractions", "reciprocal", "grouping", "sharing", "animated procedure", "ready-to-teach", "lesson"],
+    toolPath: "tools/fraction-division-lesson/index.html?v=fractions-product-1",
+    teacherNotes: ["A linked two-lesson extension after the five introductory fractions lessons. Teacher guidance remains separate from student-facing work.", "The written problem comes first; conceptual models precede animated numerical procedures. Back and Replay revisit each numerical move.", "Includes original and fresh questions. Pupils explain and work on paper; no online grading or submission is added."]
+  },
+  {
     slug: "fraction-operations-lesson", title: "Adding and Subtracting Fractions: Lesson 5", category: "Numbers", level: "Primary / ages 6–10",
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Join and remove matching pieces, rename unlike fractions and extend beyond one whole. Uses Fraction Snap’s common-unit and finite-card model, with animated pieces, thinking questions and fresh practice.",
@@ -3210,6 +3226,8 @@ const subjectToolGroups = {
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",
+    "fraction-product-lesson": "Fractions, Decimals and Percentages",
+    "fraction-division-lesson": "Fractions, Decimals and Percentages",
     "fraction-operations-lesson": "Fractions, Decimals and Percentages",
     "fraction-comparison-lesson": "Fractions, Decimals and Percentages",
     "fraction-equivalence-lesson": "Fractions, Decimals and Percentages",
@@ -32222,6 +32240,7 @@ function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['½','Fractions · Five Lessons','Explore equal parts, naming, equivalence and ordering, then join and remove matching pieces to add and subtract fractions. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-equivalence-lesson">Lesson 3: Equivalent fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-comparison-lesson">Lesson 4: Comparing and ordering →</a><a class="resource-choice-secondary" href="#/classroom/fraction-operations-lesson">Lesson 5: Adding and subtracting →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
+      ['× ÷','Fractions · Multiplication and Division','Explain the models, then animate the numerical procedures one move at a time. Includes grouping, area models, reciprocal motion, fresh practice and replay.','#/classroom/fraction-product-lesson','violet','<a class="resource-choice-action" href="#/classroom/fraction-product-lesson">Multiply fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-division-lesson">Divide fractions →</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],

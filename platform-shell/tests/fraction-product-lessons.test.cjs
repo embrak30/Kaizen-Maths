@@ -1,0 +1,17 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const w={};w.window=w;vm.createContext(w);for(const file of ['fraction-whole-lesson/model.js','fraction-snap/model.js','fraction-product-lesson/model.js','fraction-product-lesson/procedure.js'])vm.runInContext(fs.readFileSync('tools/'+file,'utf8'),w);const M=w.KaizenFractionProduct,katex=require('../assets/vendor/katex/katex.min.js');
+test('products, quotients and simplified results retain exact rational values',()=>{
+ for(const op of ['*','/'])for(const kind of ['starter','whole','core','estimate'])for(let seed=0;seed<100;seed++)for(const p of M.practice(kind,seed,op)){const q=p.q;assert.equal(JSON.stringify(M.practice(kind,seed,op)),JSON.stringify(M.practice(kind,seed,op)));assert.equal(q.N,op==='*'||p.starter?q.a*q.c:q.a*q.d);assert.equal(q.D,op==='*'||p.starter?q.b*q.d:q.b*q.c);assert.equal(q.rn*q.D,q.rd*q.N);assert.equal(M.units.gcd(q.rn,q.rd),1);for(const tex of [q.sourceTex,q.answerTex,q.mixedTex,p.tex,p.questionTex].filter(Boolean))assert.doesNotThrow(()=>katex.renderToString(tex,{throwOnError:true}));}
+ assert.throws(()=>M.question('/',1,2,0,3));assert.throws(()=>M.question('*',1,0,2,3));assert.equal(M.question('*',0,2,1,3).answerTex,'0');
+});
+test('numerical procedures preserve the first fraction and move the correct second-fraction values',()=>{
+ for(const op of ['*','/'])for(const q of [M.question(op,2,3,4,5),M.question(op,3,4,2,1)]){const phases=M.phases(q);assert.equal(phases[0],'question');assert.equal(phases.at(-1),'answer');assert.equal(phases.includes('reciprocal'),op==='/');for(const phase of phases){const svg=w.KaizenFractionProcedure.diagram(q,phase);assert.ok(!/undefined|NaN/.test(svg));assert.ok(svg.includes('>2<')||q.a!==2);if(phase==='reciprocal'){assert.ok(svg.includes('flip-numerator'));assert.ok(svg.includes('flip-denominator'));}}}
+ assert.ok(M.phases(M.question('*',3,1,1,4)).includes('whole'));assert.ok(M.phases(M.question('*',3,4,2,3)).includes('reduce'));
+});
+test('area and grouping models use correct fractional amounts and divisor units',()=>{
+ const q=M.question('*',3,4,2,3),svg=M.area(q,4);assert.ok(svg.includes('data-selected-cells="6"'));assert.ok(svg.includes('width="270" height="140"'));assert.equal((svg.match(/class="partition/g)||[]).length,5);
+ const d=M.question('/',3,4,1,2),groups=M.grouping(d,3);assert.ok(groups.includes('1 group'));assert.ok(groups.includes('data-group-fraction="1/2"'));assert.ok(!groups.includes('data-group-fraction="1/4"'));assert.equal(d.answerTex,'\\frac{3}{2}');
+});
+test('both lesson sequences render their manual question-first and animated method stages',()=>{
+ for(const level of [6,7]){const v={...w,document:{body:{dataset:{lesson:String(level)}}}};v.window=v;vm.createContext(v);vm.runInContext(fs.readFileSync('tools/fraction-product-lesson/lesson.js','utf8'),v);let reveal=0;const slides=v.KaizenFractionLesson.build({math:t=>katex.renderToString(t,{throwOnError:true}),P:(t,b)=>t+b,G:(a,b)=>a+b,Q:s=>s,R:(n,s)=>s,S:(name,title,lead,steps,content,note)=>({name,title,lead,steps,content,note}),activity:(name,kind)=>({name,kind,steps:0,content:()=>''}),revealCount:()=>reveal});for(const s of slides){assert.ok(s.note||s.kind);for(reveal=0;reveal<=s.steps;reveal++)assert.doesNotThrow(()=>s.content());}assert.ok(slides.some(s=>s.name==='Practise the procedure'));}
+});
