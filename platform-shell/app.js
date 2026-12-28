@@ -1275,6 +1275,22 @@ const tools = [
     ]
   },
   {
+    slug: "fraction-comparison-lesson", title: "Comparing and Ordering Fractions: Lesson 4", category: "Numbers", level: "Primary / ages 6–10",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Align same-sized wholes, compare equal parts, use one half and common subdivisions, and order fractions. Includes animated bars, thinking questions and fresh practice.",
+    tags: ["fractions", "comparing fractions", "ordering fractions", "unit fractions", "benchmarks", "half", "common denominators", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
+    toolPath: "tools/fraction-comparison-lesson/index.html?v=fractions-comparison-1",
+    teacherNotes: ["Fourth fractions lesson: compare equal denominators, unit fractions, benchmarks, unlike denominators and ordered sets.", "The live explorer aligns complete bars without resizing the wholes; optional halfway and common-part guides preserve the shaded amounts.", "Teacher guidance is separate. Fresh practice, original sets and hidden answers stay in the lesson; pupils explain or draw on paper."]
+  },
+  {
+    slug: "fraction-equivalence-lesson", title: "Equivalent Fractions: Lesson 3", category: "Numbers", level: "Primary / ages 6–10",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Keep the shaded amount fixed while splitting and regrouping equal parts. Animated bars, thinking questions and fresh naming, missing-number and equivalence practice.",
+    tags: ["fractions", "equivalent fractions", "equal amounts", "same whole", "renaming", "numerator", "denominator", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
+    toolPath: "tools/fraction-equivalence-lesson/index.html?v=fractions-equivalence-1",
+    teacherNotes: ["Third fractions lesson, following equal parts and naming/building. Delivery guidance stays separate from student-facing questions.", "The shaded region does not resize during subdivision or regrouping; both displayed wholes use the same scale.", "Includes fresh comparison, missing-number and grouping questions, visual counterexamples and a written/oral reflection. No online submission is required."]
+  },
+  {
     slug: "fraction-building-lesson", title: "Naming and Building Fractions: Lesson 2", category: "Numbers", level: "Early primary / ages 5–9",
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Build fractions from equal unit pieces, connect numerator and denominator to the bar, complete a whole and explain common naming mistakes. Animated builder and fresh practice stay in the lesson.",
@@ -3186,6 +3202,8 @@ const subjectToolGroups = {
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",
+    "fraction-comparison-lesson": "Fractions, Decimals and Percentages",
+    "fraction-equivalence-lesson": "Fractions, Decimals and Percentages",
     "fraction-building-lesson": "Fractions, Decimals and Percentages",
     "fraction-whole-lesson": "Fractions, Decimals and Percentages",
     "fractions-practice": "Fractions, Decimals and Percentages",
@@ -32194,7 +32212,7 @@ function renderExploreOverview() {
 function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
-      ['½','Fractions · Two Lessons','Explore equal parts and the whole, then build and name fractions using equal unit pieces. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
+      ['½','Fractions · Four Lessons','Explore equal parts and the whole, build and name fractions, find equivalent names, then compare and order fractions. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-equivalence-lesson">Lesson 3: Equivalent fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-comparison-lesson">Lesson 4: Comparing and ordering →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
