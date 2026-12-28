@@ -1279,7 +1279,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Quantities"],
-    toolPath: "tools/fraction-quantity-lesson/index.html?v=quantity-bars-2",
+    toolPath: "tools/fraction-quantity-lesson/index.html?v=quantity-bars-3",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1287,7 +1287,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Changes"],
-    toolPath: "tools/fraction-change-lesson/index.html?v=quantity-bars-2",
+    toolPath: "tools/fraction-change-lesson/index.html?v=quantity-bars-3",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1295,7 +1295,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Groups"],
-    toolPath: "tools/fraction-groups-lesson/index.html?v=quantity-bars-2",
+    toolPath: "tools/fraction-groups-lesson/index.html?v=quantity-bars-3",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1303,7 +1303,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Multi-step"],
-    toolPath: "tools/fraction-problems-lesson/index.html?v=quantity-bars-2",
+    toolPath: "tools/fraction-problems-lesson/index.html?v=quantity-bars-3",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {

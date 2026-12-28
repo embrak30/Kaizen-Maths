@@ -15,16 +15,18 @@ These complement the five introductory fractions lessons and the multiplication/
 
 ## Problem first, bar throughout, formal logic at the end
 
-Single-stage problems have six controlled model reveals after their written opening:
+Quantity, missing-whole, sharing and change examples use eight controlled reveals. Multi-step examples use 14–16 reveals, repeating the slow sequence on a separate second bar:
 
-1. Draw the whole bar and label what it represents.
-2. Divide it into appropriate equal parts.
-3. Mark known and wanted parts, retaining question marks where values are unknown.
-4. Use the known amount to establish a unit value or preceding quantity.
-5. Rebuild the wanted amount, new total, original whole, group count or final remainder.
-6. Summarise the reasoning with a formal calculation and contextual interpretation.
+1. Draw the full bar.
+2. Divide it into equal parts, without selecting a fraction.
+3. Highlight the reference fraction.
+4. Show how that span fits into the whole, with sequential unit outlines.
+5. Add question marks for unknown part values.
+6. Calculate and reveal one part only.
+7. Extend that unit to build the required quantity.
+8. Connect the reasoning in a final calculation.
 
-Multi-step problems use eight reveals. The first calculation is completed before a dedicated reveal draws a separate bar for the intermediate quantity. Only the following reveal divides this new bar, before the next calculation. The first bar stays visible as a reference. Remainder problems use the remainder as the new whole; sharing problems use the selected amount; reverse problems draw a separate original whole after reconstructing the later quantity.
+For multi-step examples, the first calculation finishes before the separate second bar appears. That bar is then divided, its reference identified, its fit shown, its unknowns marked, and its unit value calculated on separate clicks. Only then is the required amount built. The first bar stays visible throughout. Grouping and fractional-length cutting retain their existing six-stage sequence.
 
 The context remains visible while the bar is developed. The working panel retains the current and preceding mathematical lines, with Back available for earlier steps. Teacher guidance is in separate notes. Students explain, sketch and work on paper; no online answer collection is added.
 
