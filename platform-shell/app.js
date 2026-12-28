@@ -1275,6 +1275,38 @@ const tools = [
     ]
   },
   {
+    slug: "fraction-quantity-lesson", title: "Quantities and the Whole: Bar Model Lesson", category: "Numbers", level: "Upper primary / early secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
+    tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Quantities"],
+    toolPath: "tools/fraction-quantity-lesson/index.html?v=quantity-bars-1",
+    teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
+  },
+  {
+    slug: "fraction-change-lesson", title: "Fractional Increases and Decreases: Bar Model Lesson", category: "Numbers", level: "Upper primary / early secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
+    tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Changes"],
+    toolPath: "tools/fraction-change-lesson/index.html?v=quantity-bars-1",
+    teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
+  },
+  {
+    slug: "fraction-groups-lesson", title: "Fractional Groups and Equal Sharing: Bar Model Lesson", category: "Numbers", level: "Upper primary / early secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
+    tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Groups"],
+    toolPath: "tools/fraction-groups-lesson/index.html?v=quantity-bars-1",
+    teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
+  },
+  {
+    slug: "fraction-problems-lesson", title: "Multi-step Fraction Problems: Bar Model Lesson", category: "Numbers", level: "Upper primary / early secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
+    tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Multi-step"],
+    toolPath: "tools/fraction-problems-lesson/index.html?v=quantity-bars-1",
+    teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
+  },
+  {
     slug: "fraction-product-lesson", title: "Multiplying Fractions: Models and Animated Procedure", category: "Numbers", level: "Upper primary / early secondary / ages 8–12",
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Explain repeated unit fractions and a fraction of a fraction, then animate numerator products, denominator products and simplification. Includes fresh practice and a replayable procedure explorer.",
@@ -3226,6 +3258,10 @@ const subjectToolGroups = {
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",
+    "fraction-quantity-lesson": "Fractions, Decimals and Percentages",
+    "fraction-change-lesson": "Fractions, Decimals and Percentages",
+    "fraction-groups-lesson": "Fractions, Decimals and Percentages",
+    "fraction-problems-lesson": "Fractions, Decimals and Percentages",
     "fraction-product-lesson": "Fractions, Decimals and Percentages",
     "fraction-division-lesson": "Fractions, Decimals and Percentages",
     "fraction-operations-lesson": "Fractions, Decimals and Percentages",
@@ -32241,6 +32277,7 @@ function renderReadyToTeachLessons() {
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
       ['½','Fractions · Five Lessons','Explore equal parts, naming, equivalence and ordering, then join and remove matching pieces to add and subtract fractions. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-equivalence-lesson">Lesson 3: Equivalent fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-comparison-lesson">Lesson 4: Comparing and ordering →</a><a class="resource-choice-secondary" href="#/classroom/fraction-operations-lesson">Lesson 5: Adding and subtracting →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
       ['× ÷','Fractions · Multiplication and Division','Explain the models, then animate the numerical procedures one move at a time. Includes grouping, area models, reciprocal motion, fresh practice and replay.','#/classroom/fraction-product-lesson','violet','<a class="resource-choice-action" href="#/classroom/fraction-product-lesson">Multiply fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-division-lesson">Divide fractions →</a>'],
+      ['▰','Fractions · Bar Model Problems','Use bars to reason through quantities, missing wholes, fractional changes, groups, equal sharing and multi-step real-world problems. Includes fresh questions with exact bar-model working.','#/classroom/fraction-quantity-lesson','teal','<a class="resource-choice-action" href="#/classroom/fraction-quantity-lesson">Quantities →</a><a class="resource-choice-secondary" href="#/classroom/fraction-change-lesson">Changes →</a><a class="resource-choice-secondary" href="#/classroom/fraction-groups-lesson">Groups →</a><a class="resource-choice-secondary" href="#/classroom/fraction-problems-lesson">Multi-step →</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
