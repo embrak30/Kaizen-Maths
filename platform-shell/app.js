@@ -1275,6 +1275,14 @@ const tools = [
     ]
   },
   {
+    slug: "fraction-operations-lesson", title: "Adding and Subtracting Fractions: Lesson 5", category: "Numbers", level: "Primary / ages 6–10",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Join and remove matching pieces, rename unlike fractions and extend beyond one whole. Uses Fraction Snap’s common-unit and finite-card model, with animated pieces, thinking questions and fresh practice.",
+    tags: ["fractions", "adding fractions", "subtracting fractions", "same denominator", "equivalent fractions", "common units", "Fraction Snap", "primary", "KS2", "ready-to-teach", "lesson"],
+    toolPath: "tools/fraction-operations-lesson/index.html?v=fractions-operations-1",
+    teacherNotes: ["Fifth fractions sequence, from same-denominator addition/subtraction to equivalent names and optional improper totals.", "A focused in-lesson board reuses Fraction Snap’s actual mathematical model and addition inventory. Subtraction follows matching finite-unit removal rules.", "Teacher guidance is separate. Fresh practice, hidden answers, Undo and Reset stay within the lesson; learners can explain and work on paper."]
+  },
+  {
     slug: "fraction-comparison-lesson", title: "Comparing and Ordering Fractions: Lesson 4", category: "Numbers", level: "Primary / ages 6–10",
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Align same-sized wholes, compare equal parts, use one half and common subdivisions, and order fractions. Includes animated bars, thinking questions and fresh practice.",
@@ -3202,6 +3210,7 @@ const subjectToolGroups = {
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",
+    "fraction-operations-lesson": "Fractions, Decimals and Percentages",
     "fraction-comparison-lesson": "Fractions, Decimals and Percentages",
     "fraction-equivalence-lesson": "Fractions, Decimals and Percentages",
     "fraction-building-lesson": "Fractions, Decimals and Percentages",
@@ -32212,7 +32221,7 @@ function renderExploreOverview() {
 function renderReadyToTeachLessons() {
   app.innerHTML = pageHeader("Ready-to-Teach Lessons", "Open a lesson, work through the examples together, and pause for practice on paper.") +
     `<section class="resource-overview" aria-label="Ready-to-teach lessons">${resourceChoiceCards([
-      ['½','Fractions · Four Lessons','Explore equal parts and the whole, build and name fractions, find equivalent names, then compare and order fractions. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-equivalence-lesson">Lesson 3: Equivalent fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-comparison-lesson">Lesson 4: Comparing and ordering →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
+      ['½','Fractions · Five Lessons','Explore equal parts, naming, equivalence and ordering, then join and remove matching pieces to add and subtract fractions. Animated bars, thinking questions and fresh practice for early primary learners.','#/classroom/fraction-whole-lesson','amber','<a class="resource-choice-action" href="#/classroom/fraction-whole-lesson">Lesson 1: Equal parts and the whole →</a><a class="resource-choice-secondary" href="#/classroom/fraction-building-lesson">Lesson 2: Naming and building →</a><a class="resource-choice-secondary" href="#/classroom/fraction-equivalence-lesson">Lesson 3: Equivalent fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-comparison-lesson">Lesson 4: Comparing and ordering →</a><a class="resource-choice-secondary" href="#/classroom/fraction-operations-lesson">Lesson 5: Adding and subtracting →</a><a class="resource-choice-secondary" href="#/classroom/fraction-snap">Explore Fraction Snap</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
