@@ -5,3 +5,5 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .value-on-colour text{fill:white!important}.value-on-colour line{stroke:white}
 .original-boundary{stroke:#172b49;stroke-width:3}.share-boundary{stroke:#6b2acb}.initial-draw .bar-outline{stroke:transparent}
+.quantity-model.multi-model{height:350px}.bar-reference{opacity:.8}.new-whole-copy{animation:move-bar-part .85s ease both}.multi-cut{transform-origin:0 308px;animation:cut-bar .6s ease both}#diagram-body .new-whole-copy,#diagram-body .multi-cut{animation:none}
+@media(max-width:800px){.quantity-model.multi-model{height:auto}}

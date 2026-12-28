@@ -8,8 +8,25 @@ test('selected quantity, reverse, change, group and multi-step answers are exact
  const measure=M.make('groups',{whole:M.R(5,2),piece:M.R(1,3),measure:true});near(measure.answer,15,2);assert.ok(measure.answerTex.includes('groups'));assert.ok(!measure.answerTex.includes(' m}'));
 });
 test('fresh problems conserve known fractions and whole quantities across all four lessons',()=>{
- for(const level of [8,9,10,11])for(let seed=0;seed<100;seed++){const set=M.practice('mixed',seed,level);assert.equal(JSON.stringify(set),JSON.stringify(M.practice('mixed',seed,level)));for(const p of set){const q=p.q;assert.ok(q.answer.n>=0);assert.equal(q.steps.length,6);if(q.type==='groups'){near(M.add(M.mul(q.piece,M.R(q.full)),q.left),q.whole.n,q.whole.d);assert.ok(M.sub(q.piece,q.left).n>0);assert.ok(q.full<=17);}if(q.type.includes('remainder')){near(M.mul(q.whole,M.R(q.n-q.a,q.n)),q.afterFirst.n,q.afterFirst.d);near(M.mul(q.afterFirst,M.R(q.d-q.b,q.d)),q.final.n,q.final.d);}if(q.type==='reverse')near(M.mul(q.whole,M.R(q.a,q.n)),q.given.n,q.given.d);for(const s of q.steps)if(s.tex)assert.doesNotThrow(()=>w.katex.renderToString(s.tex,{throwOnError:true}));assert.doesNotThrow(()=>M.promptHtml(q));assert.doesNotThrow(()=>w.katex.renderToString(q.answerTex,{throwOnError:true}));for(let step=1;step<=6;step++){const svg=B.draw(q,step);assert.ok(!/NaN|undefined/.test(svg));assert.ok(svg.includes('fraction-bar'));}}}
+ for(const level of [8,9,10,11])for(let seed=0;seed<100;seed++){const set=M.practice('mixed',seed,level);assert.equal(JSON.stringify(set),JSON.stringify(M.practice('mixed',seed,level)));for(const p of set){const q=p.q;assert.ok(q.answer.n>=0);assert.equal(q.steps.length,['remainder','reverse-remainder','of-share'].includes(q.type)?8:6);if(q.type==='groups'){near(M.add(M.mul(q.piece,M.R(q.full)),q.left),q.whole.n,q.whole.d);assert.ok(M.sub(q.piece,q.left).n>0);assert.ok(q.full<=17);}if(q.type.includes('remainder')){near(M.mul(q.whole,M.R(q.n-q.a,q.n)),q.afterFirst.n,q.afterFirst.d);near(M.mul(q.afterFirst,M.R(q.d-q.b,q.d)),q.final.n,q.final.d);}if(q.type==='reverse')near(M.mul(q.whole,M.R(q.a,q.n)),q.given.n,q.given.d);for(const s of q.steps)if(s.tex)assert.doesNotThrow(()=>w.katex.renderToString(s.tex,{throwOnError:true}));assert.doesNotThrow(()=>M.promptHtml(q));assert.doesNotThrow(()=>w.katex.renderToString(q.answerTex,{throwOnError:true}));for(let step=1;step<=q.steps.length;step++){const svg=B.draw(q,step);assert.ok(!/NaN|undefined/.test(svg));assert.ok(svg.includes('fraction-bar'));}}}
 });
 test('selected lesson sequences remain question first and use bars for all worked problems',()=>{
- for(const level of [8,9,10,11]){const v={...w,document:{body:{dataset:{lesson:String(level)}}}};v.window=v;vm.createContext(v);vm.runInContext(fs.readFileSync('tools/fraction-quantity-lesson/lesson.js','utf8'),v);let reveal=0;const slides=v.KaizenFractionLesson.build({S:(name,title,lead,steps,content,note)=>({name,title,lead,steps,content,note}),P:(t,b)=>t+b,G:(a,b)=>a+b,Q:s=>s,R:(n,s)=>s,math:t=>w.katex.renderToString(t,{throwOnError:true}),activity:(name,mode)=>({name,mode,steps:0,content:()=>''}),revealCount:()=>reveal});assert.ok(slides.length>=8);for(const s of slides){if(!s.q)continue;reveal=0;assert.ok(s.content().includes('The problem'));assert.ok(!s.content().includes('<svg'));for(reveal=1;reveal<=6;reveal++){const html=s.content();assert.ok(html.includes('fraction-bar'));assert.ok(!/NaN|undefined/.test(html));}}}
+ for(const level of [8,9,10,11]){const v={...w,document:{body:{dataset:{lesson:String(level)}}}};v.window=v;vm.createContext(v);vm.runInContext(fs.readFileSync('tools/fraction-quantity-lesson/lesson.js','utf8'),v);let reveal=0;const slides=v.KaizenFractionLesson.build({S:(name,title,lead,steps,content,note)=>({name,title,lead,steps,content,note}),P:(t,b)=>t+b,G:(a,b)=>a+b,Q:s=>s,R:(n,s)=>s,math:t=>w.katex.renderToString(t,{throwOnError:true}),activity:(name,mode)=>({name,mode,steps:0,content:()=>''}),revealCount:()=>reveal});assert.ok(slides.length>=8);for(const s of slides){if(!s.q)continue;reveal=0;assert.ok(s.content().includes('The problem'));assert.ok(!s.content().includes('<svg'));for(reveal=1;reveal<=s.steps;reveal++){const html=s.content();assert.ok(html.includes('fraction-bar'));assert.ok(!/NaN|undefined/.test(html));}}}
+});
+test('multi-step problems draw a separate proportional bar before partitioning and calculating',()=>{
+ for(const [type,transition,divide,options] of [
+  ['remainder',4,5,{whole:M.R(48),a:1,n:4,b:1,d:3}],
+  ['reverse-remainder',5,6,{given:M.R(24),a:1,n:4,b:1,d:3}],
+  ['of-share',5,6,{whole:M.R(30),a:2,n:5,d:3}]
+ ]){
+  const q=M.make(type,options),before=B.draw(q,transition-1),drawn=B.draw(q,transition),partitioned=B.draw(q,divide);
+  assert.ok(!before.includes('data-stage-bar="second"'));
+  assert.ok(drawn.includes('data-stage-bar="first"')&&drawn.includes('data-stage-bar="second"'));
+  assert.ok(drawn.includes('data-copied-quantity="true"'));
+  assert.ok(!/<line[^>]*y1="308"/.test(drawn),'new bar must start undivided');
+  assert.ok(/<line[^>]*y1="308"/.test(partitioned),'next reveal partitions the new bar');
+  const copy=drawn.match(/<rect[^>]*width="([^"]+)"[^>]*data-copied-quantity/);
+  assert.ok(copy);assert.equal(Number(copy[1]),560*(type==='of-share'?q.a:q.n-q.a)/q.n);
+  assert.equal(q.steps.length,8);assert.ok(q.stageTitles[transition]);
+ }
 });

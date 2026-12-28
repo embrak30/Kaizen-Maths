@@ -15,7 +15,7 @@ These complement the five introductory fractions lessons and the multiplication/
 
 ## Problem first, bar throughout, formal logic at the end
 
-Every selected problem has six controlled model reveals after its written opening:
+Single-stage problems have six controlled model reveals after their written opening:
 
 1. Draw the whole bar and label what it represents.
 2. Divide it into appropriate equal parts.
@@ -23,6 +23,8 @@ Every selected problem has six controlled model reveals after its written openin
 4. Use the known amount to establish a unit value or preceding quantity.
 5. Rebuild the wanted amount, new total, original whole, group count or final remainder.
 6. Summarise the reasoning with a formal calculation and contextual interpretation.
+
+Multi-step problems use eight reveals. The first calculation is completed before a dedicated reveal draws a separate bar for the intermediate quantity. Only the following reveal divides this new bar, before the next calculation. The first bar stays visible as a reference. Remainder problems use the remainder as the new whole; sharing problems use the selected amount; reverse problems draw a separate original whole after reconstructing the later quantity.
 
 The context remains visible while the bar is developed. The working panel retains the current and preceding mathematical lines, with Back available for earlier steps. Teacher guidance is in separate notes. Students explain, sketch and work on paper; no online answer collection is added.
 

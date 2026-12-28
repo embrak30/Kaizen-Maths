@@ -9,6 +9,7 @@ function brace(x,len,y,label,lower=false){return '<path d="M'+x+' '+(y+(lower?-8
 function draw(q,step){let body='',count=q.partsCount||q.n,extent=count;
  const change=['increase','decrease','reverse-increase','reverse-decrease'].includes(q.type),multi=['remainder','reverse-remainder','of-share'].includes(q.type);
  if(q.type==='groups')return groups(q,step);
+ if(multi)return multiBars(q,step);
  if(change){extent=q.up?q.n+q.a:q.n;count=extent;}
  const s=W/extent,baseCount=change?(q.reverse&&q.up?q.n+q.a:q.n):count,wholeLabel=(q.type==='reverse'||q.type==='known'||q.type==='reverse-remainder'||change&&q.reverse)&&!(step>=5&&q.type!=='known')?'?':q.whole;
  body+=rect(X,Y,baseCount*s,'white');
@@ -16,17 +17,16 @@ function draw(q,step){let body='',count=q.partsCount||q.n,extent=count;
  if(change&&q.reverse&&q.up)body=rect(X,Y,(q.n+q.a)*s,'white')+brace(X,(q.n+q.a)*s,73,value(X+(q.n+q.a)*s/2,44,q.given,q.unit));
  if(step>=3){
   if(change){for(let i=0;i<baseCount;i++)body+=rect(X+i*s,Y,s,(q.up?(q.reverse?i>=q.n:i<q.a):i>=q.n-q.a)?'#bd4200':'#174ddb');}
-  else if(multi){for(let i=0;i<count;i++){let color='#174ddb';if(q.type==='of-share')color=i<q.target?'#174ddb':'#e9edf4';else if(i<q.firstCells)color='#bd4200';else if(step>=(q.reverse?3:4)&&i<q.firstCells+q.secondCells)color='#6b2acb';body+=rect(X+i*s,Y,s,color);}}
+
   else for(let i=0;i<count;i++)body+=rect(X+i*s,Y,s,i<q.target?'#174ddb':'white');
  }
  if(change&&step>=5){
   if(q.up){body+=rect(X,Y,q.n*s,'#174ddb');for(let i=0;i<q.a;i++)body+=rect(X+(q.n+i)*s,Y,s,'#bd4200',!q.reverse&&step===5?'copied-part':'',!q.reverse?'--dx:'+(-q.n*s)+'px;--dy:0px':'');}
   else if(q.reverse){body+=rect(X,Y,(q.n-q.a)*s,'#174ddb')+rect(X+(q.n-q.a)*s,Y,q.a*s,'#bd4200','restored-part');}else{body+=rect(X,Y,(q.n-q.a)*s,'#174ddb');body+=rect(X+(q.n-q.a)*s,Y,q.a*s,'white');for(let i=q.n-q.a;i<q.n;i++)body+=rect(X+i*s,270,s,'#bd4200',step===5?'removed-part':'','--dx:0px;--dy:-170px');body+=text(X+(q.n-q.a/2)*s,355,'Removed parts',18);}
  }
- if(step>=2){const nCuts=multi&&step<(q.reverse?3:4)?q.n:baseCount;for(let i=1;i<nCuts;i++){const x=X+i*(multi&&step<(q.reverse?3:4)?W/q.n:s);body+='<line class="partition bar-cut'+(step===2||multi&&step===(q.reverse?3:4)?' animated-cut':'')+'" x1="'+x+'" x2="'+x+'" y1="100" y2="164"/>';}
+ if(step>=2){const nCuts=baseCount;for(let i=1;i<nCuts;i++){const x=X+i*s;body+='<line class="partition bar-cut'+(step===2?' animated-cut':'')+'" x1="'+x+'" x2="'+x+'" y1="100" y2="164"/>';}
   if(change&&q.up&&step>=5)for(let i=q.n;i<count;i++)body+='<line class="partition" x1="'+(X+i*s)+'" x2="'+(X+i*s)+'" y1="100" y2="164"/>';
  }
- if(multi&&step>=(q.reverse?3:4))for(let j=1;j<q.n;j++)body+='<line class="partition original-boundary" x1="'+(X+j*W/q.n)+'" x2="'+(X+j*W/q.n)+'" y1="100" y2="164"/>';
  body+='<rect class="bar-outline" x="50" y="100" width="'+(baseCount*s)+'" height="64" fill="none"/>';
  if(change&&q.up&&step>=5)body+='<rect class="bar-outline" x="'+(X+q.n*s)+'" y="100" width="'+(q.a*s)+'" height="64" fill="none"/>';
  if(step===3&&!multi){const labels=change?baseCount:count;for(let i=0;i<labels;i++)body+=text(X+(i+.5)*s,141,'?',24,'middle',change||i<q.target?'white':'#172b49');}
@@ -34,19 +34,52 @@ function draw(q,step){let body='',count=q.partsCount||q.n,extent=count;
  if(step>=4&&!multi&&baseCount>8&&q.unitValue.d>1)body+=text(50,366,'Each small part:',18,'start')+value(260,357,q.unitValue,q.unit);
  if(!change&&!multi){const known=q.type==='reverse'||q.type==='known';if(known&&step>=3)body+=brace(X,(q.type==='known'?q.knownCount:q.a)*s,205,value(X+(q.type==='known'?q.knownCount:q.a)*s/2,236,q.given,q.unit),true);if(step>=5){const len=(q.type==='reverse'?count:q.target)*s;body+=brace(X,len,280,value(X+len/2,310,q.answer,q.unit),true);}}
  if(change){if(q.reverse&&!q.up&&step>=3)body+=brace(X,(q.n-q.a)*s,205,value(X+(q.n-q.a)*s/2,236,q.given,q.unit),true);if(step>=5){const n=q.reverse?q.n:q.factor;body+=brace(X,n*s,q.reverse&&!q.up?280:205,value(X+n*s/2,q.reverse&&!q.up?311:236,q.answer,q.unit),true);}}
- if(multi){
-  if(q.type==='of-share'){if(step>=3)body+=brace(X,q.target*s,205,step>=4?value(X+q.target*s/2,236,q.selected,q.unit):text(X+q.target*s/2,236,'Selected for sharing',19),true);if(step>=5){for(let j=1;j<q.d;j++)body+='<line class="partition share-boundary" x1="'+(X+j*q.shareCells*s)+'" x2="'+(X+j*q.shareCells*s)+'" y1="94" y2="172"/>';body+=text(330,306,'Each person receives',20)+value(330,340,q.answer,q.unit);}}
-  else{
-   const start=X+q.firstCells*s,remLen=(count-q.firstCells)*s;
-   if(step>=3)body+=brace(start,remLen,205,q.reverse?(step>=4?value(start+remLen/2,236,q.afterFirst,q.unit):text(start+remLen/2,236,'Remainder becomes the new whole',17)):value(start+remLen/2,236,q.afterFirst,q.unit),true);
-   if(step>=(q.reverse?3:4))for(let j=1;j<q.d;j++)body+='<line class="partition share-boundary" x1="'+(start+j*(q.n-q.a)*s)+'" x2="'+(start+j*(q.n-q.a)*s)+'" y1="94" y2="172"/>';
-   if(q.reverse&&step>=3)body+=brace(X+(q.firstCells+q.secondCells)*s,q.leftCells*s,280,value(X+(q.firstCells+q.secondCells+q.leftCells/2)*s,310,q.given,q.unit),true);
-   if(!q.reverse&&step>=5)body+=brace(X+(q.firstCells+q.secondCells)*s,q.leftCells*s,280,value(X+(q.firstCells+q.secondCells+q.leftCells/2)*s,310,q.final,q.unit),true);
-   
-  }
- }
+
  if(step===1)body+='<path class="draw-whole" d="M50 100H'+(X+baseCount*s)+'V164H50Z"/>';
  return '<svg class="fraction-bar quantity-model'+(step===1?' initial-draw':'')+'" viewBox="0 0 700 390" role="img" aria-label="Bar model with equal units and labelled known and unknown quantities">'+body+'</svg>';
+}
+function multiBars(q,step){
+ const firstY=84,secondY=308,h=44,remW=W*(q.n-q.a)/q.n,selW=W*q.a/q.n,reverse=q.type==='reverse-remainder',sharing=q.type==='of-share',transition=sharing||reverse?5:4;
+ const firstWidth=reverse?remW:W,secondWidth=sharing?selW:reverse?W:remW,firstCount=reverse?q.d:q.n;
+ const box=(x,y,w,fill,attrs='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+attrs+'/>';
+ const cut=(x,y,cls='')=>'<line class="partition '+cls+'" x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="'+(y+h)+'" style="transform-origin:0 '+y+'px"/>';
+ let top=text(X,26,reverse?'1. Whole before the second use':'1. Original whole',21,'start');
+ top+=brace(X,firstWidth,66,reverse&&step<4?text(X+firstWidth/2,44,'Unknown amount',22):value(X+firstWidth/2,35,reverse?q.afterFirst:q.whole,q.unit));
+ top+=box(X,firstY,firstWidth,'white');
+ if(step>=3){const used=reverse?q.b/q.d:q.a/q.n,usedW=firstWidth*used;
+  if(sharing)top+=box(X,firstY,selW,'#174ddb')+box(X+selW,firstY,W-selW,'#e9edf4');
+  else top+=box(X,firstY,usedW,reverse?'#6b2acb':'#bd4200')+box(X+usedW,firstY,firstWidth-usedW,'#174ddb');
+ }
+ if(step>=2)for(let i=1;i<firstCount;i++)top+=cut(X+i*firstWidth/firstCount,firstY,step===2?'multi-cut':'');
+ top+=box(X,firstY,firstWidth,'none','class="bar-outline" data-stage-bar="first"');
+ const knownStep=sharing?4:reverse?3:3;
+ if(step>=knownStep){const span=sharing?selW:reverse?firstWidth*(q.d-q.b)/q.d:remW,start=sharing?X:reverse?X+firstWidth*q.b/q.d:X+W*q.a/q.n;
+  top+=brace(start,span,147,value(start+span/2,177,sharing?q.selected:reverse?q.given:q.afterFirst,q.unit),true);
+ }
+ let body='<g class="'+(step>=transition?'bar-reference':'')+'" data-reference-for="second">'+top+'</g>';
+ if(step>=transition){
+  body+=text(X,228,sharing?'2. New whole: amount to share':reverse?'2. New bar: original whole':'2. New whole: the remainder',21,'start');
+  const known=reverse?step>=7:null;
+  body+=brace(X,secondWidth,292,reverse&&!known?text(X+secondWidth/2,270,'Unknown original amount',22):value(X+secondWidth/2,258,reverse?q.whole:sharing?q.selected:q.afterFirst,q.unit));
+  body+=box(X,secondY,secondWidth,'white');
+  const sourceX=sharing?X:reverse?X:X+W*q.a/q.n,targetX=reverse?X+W*q.a/q.n:X,copyW=reverse?remW:secondWidth;
+  const copyClass=step===transition?'new-whole-copy':'';
+  body+=box(targetX,secondY,copyW,'#174ddb','class="'+copyClass+'" data-copied-quantity="true" style="--dx:'+(sourceX-targetX)+'px;--dy:'+(firstY-secondY)+'px"');
+  if(reverse)body+=box(X,secondY,W*q.a/q.n,'#e9edf4');
+  const divideStep=sharing||reverse?6:5,calcStep=sharing||reverse?7:6;
+  if(step>=divideStep){const n=reverse?q.n:q.d,part=secondWidth/n;
+   if(!reverse&&!sharing)body+=box(X,secondY,q.b*part,'#6b2acb')+box(X+q.b*part,secondY,(n-q.b)*part,'#174ddb');
+   if(reverse)body+=box(X,secondY,q.a*part,'#bd4200')+box(X+q.a*part,secondY,(q.n-q.a)*part,'#174ddb');
+   for(let i=1;i<n;i++)body+=cut(X+i*part,secondY,step===divideStep?'multi-cut':'');
+   if(step<calcStep)for(let i=0;i<n;i++)body+=text(X+(i+.5)*part,secondY+29,'?',24,'middle','white');
+   if(step>=calcStep){const one=reverse?M.div(q.afterFirst,M.R(q.n-q.a)):sharing?q.answer:M.div(q.afterFirst,M.R(q.d));for(let i=0;i<n;i++)body+=insideValue(X+(i+.5)*part,secondY+15,one,true);}
+  }
+  body+=box(X,secondY,secondWidth,'none','class="bar-outline" data-stage-bar="second"');
+  if(reverse&&step>=5){const len=W*(q.n-q.a)/q.n;body+=brace(X+W*q.a/q.n,len,375,value(X+W*q.a/q.n+len/2,403,q.afterFirst,q.unit),true);}
+  if(sharing&&step>=7)body+=text(X,405,'Each share:',19,'start')+value(260,404,q.answer,q.unit);
+  if(!sharing&&!reverse&&step>=7){const used=secondWidth*q.b/q.d,len=secondWidth-used;body+=brace(X+used,len,375,value(X+used+len/2,403,q.final,q.unit),true);}
+ }
+ return '<svg class="fraction-bar quantity-model multi-model" viewBox="0 0 700 460" role="img" aria-label="First calculation on a reference bar, then a separate bar representing the next whole">'+body+'</svg>';
 }
 function groups(q,step){const unit=W/q.available,gw=q.groupSize*unit;let out=rect(X,Y,W,'#eaf0fb')+brace(X,W,73,value(330,44,q.whole,q.unit));
  if(step>=2)for(let i=1;i<q.available;i++)out+='<line class="partition fine-cut" x1="'+(X+i*unit)+'" x2="'+(X+i*unit)+'" y1="100" y2="164"/>';
