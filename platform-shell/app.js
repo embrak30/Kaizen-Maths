@@ -1279,7 +1279,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Join and remove matching pieces, rename unlike fractions and extend beyond one whole. Uses Fraction Snap’s common-unit and finite-card model, with animated pieces, thinking questions and fresh practice.",
     tags: ["fractions", "adding fractions", "subtracting fractions", "same denominator", "equivalent fractions", "common units", "Fraction Snap", "primary", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-operations-lesson/index.html?v=fractions-operations-1",
+    toolPath: "tools/fraction-operations-lesson/index.html?v=fractions-question-first-1",
     teacherNotes: ["Fifth fractions sequence, from same-denominator addition/subtraction to equivalent names and optional improper totals.", "A focused in-lesson board reuses Fraction Snap’s actual mathematical model and addition inventory. Subtraction follows matching finite-unit removal rules.", "Teacher guidance is separate. Fresh practice, hidden answers, Undo and Reset stay within the lesson; learners can explain and work on paper."]
   },
   {
@@ -1287,7 +1287,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Align same-sized wholes, compare equal parts, use one half and common subdivisions, and order fractions. Includes animated bars, thinking questions and fresh practice.",
     tags: ["fractions", "comparing fractions", "ordering fractions", "unit fractions", "benchmarks", "half", "common denominators", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-comparison-lesson/index.html?v=fractions-comparison-1",
+    toolPath: "tools/fraction-comparison-lesson/index.html?v=fractions-question-first-1",
     teacherNotes: ["Fourth fractions lesson: compare equal denominators, unit fractions, benchmarks, unlike denominators and ordered sets.", "The live explorer aligns complete bars without resizing the wholes; optional halfway and common-part guides preserve the shaded amounts.", "Teacher guidance is separate. Fresh practice, original sets and hidden answers stay in the lesson; pupils explain or draw on paper."]
   },
   {
@@ -1295,7 +1295,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Keep the shaded amount fixed while splitting and regrouping equal parts. Animated bars, thinking questions and fresh naming, missing-number and equivalence practice.",
     tags: ["fractions", "equivalent fractions", "equal amounts", "same whole", "renaming", "numerator", "denominator", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-equivalence-lesson/index.html?v=fractions-equivalence-1",
+    toolPath: "tools/fraction-equivalence-lesson/index.html?v=fractions-question-first-1",
     teacherNotes: ["Third fractions lesson, following equal parts and naming/building. Delivery guidance stays separate from student-facing questions.", "The shaded region does not resize during subdivision or regrouping; both displayed wholes use the same scale.", "Includes fresh comparison, missing-number and grouping questions, visual counterexamples and a written/oral reflection. No online submission is required."]
   },
   {
@@ -1303,7 +1303,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Build fractions from equal unit pieces, connect numerator and denominator to the bar, complete a whole and explain common naming mistakes. Animated builder and fresh practice stay in the lesson.",
     tags: ["fractions", "unit fractions", "numerator", "denominator", "building fractions", "halves", "thirds", "quarters", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-building-lesson/index.html?v=fractions-building-1",
+    toolPath: "tools/fraction-building-lesson/index.html?v=fractions-question-first-1",
     teacherNotes: ["Second fractions lesson after Equal Parts and the Whole. Teaching guidance is separate from the projected student questions.", "Add or remove equal tiles, play or pause the animation and reveal notation separately. Fresh naming, construction, missing-part and misconception questions are included.", "Keep the whole and unit-piece size fixed while building. Pupils can draw, explain orally or work on paper; no online submission is required."]
   },
   {
@@ -1311,7 +1311,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "A student-facing fractions lesson with animated whole bars, movable cuts, equal-piece overlays, halves, thirds and quarters, reasoning questions and fresh practice.",
     tags: ["fractions", "equal parts", "whole", "halves", "thirds", "quarters", "primary", "KS1", "KS2", "ready-to-teach", "lesson", "visual manipulative"],
-    toolPath: "tools/fraction-whole-lesson/index.html?v=fractions-lesson-1",
+    toolPath: "tools/fraction-whole-lesson/index.html?v=fractions-question-first-1",
     teacherNotes: ["Project the student-facing questions; pacing, misconceptions and suggested prompts are in the separate Teacher notes.", "Move a cut and overlay the pieces without stretching them, then split whole bars, shade parts and reveal the fraction.", "Fresh questions, original sets and individual answer reveals stay inside the lesson. Pupils explain, draw or work on paper."]
   },
   {

@@ -12,3 +12,11 @@ body{background:#eaf0f7}.lesson-shell{background:#eaf0f7}.topbar{background:#172
 @media(min-width:801px) and (max-height:850px){#equal-picture .fraction-bar{height:130px}#equal-picture .overlay-pieces,#equal-picture .comparison-space{height:81.25px}}
 @media(max-width:800px){#equal-picture .fraction-bar,#equal-picture .overlay-pieces{height:auto}#equal-picture .comparison-space{height:auto;aspect-ratio:600/125}}
 .overlay-pieces text{font-size:17px}
+/* Read the mathematical question before introducing its model. Space stays reserved. */
+.question-introduction{max-width:1000px;margin:12px auto;padding:30px;text-align:center;min-height:290px}.question-introduction .math-line{font-size:52px;margin:20px 0}.question-introduction .problem-prompt{font-size:27px;line-height:1.45;max-width:850px;margin:20px auto}.model-unpartitioned .partition,.model-unpartitioned .common-cut,.model-unpartitioned .subdivision,.question-model-unpartitioned .partition{visibility:hidden!important}.question-model-hidden{visibility:hidden!important}.model-toggle{min-height:44px;margin-right:8px}.question-card .model-toggle{font-size:16px;padding:9px 12px}.question-card .question-response{min-width:0}.question-card .question-fraction .math-line{font-size:29px}.question-card .math-line .katex-display{margin:.1em 0}
+@media(max-width:800px){.question-introduction{padding:20px 12px;min-height:250px}.question-introduction .math-line{font-size:36px}.question-introduction .problem-prompt{font-size:23px}}
+#stage .question-introduction .math-line{font-size:52px}
+@media(max-width:800px){#stage .question-introduction .math-line{font-size:36px}}
+#stage .question-introduction .math-line{max-width:100%;overflow-x:auto}.question-only-expression{grid-column:1;grid-row:2;align-self:center;text-align:center;min-width:0}#stage .question-only-expression .math-line{font-size:42px;max-width:100%;overflow-x:auto}.question-only-expression[hidden],.question-fraction[hidden]{display:none!important}
+@media(max-width:800px){#stage .question-only-expression .math-line{font-size:36px}}
+.unit-parts-hidden .partition{visibility:hidden!important}
