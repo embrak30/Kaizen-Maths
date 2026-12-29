@@ -14,3 +14,7 @@ body[data-route="ready-to-teach"] #app{padding:20px 24px}.lesson-library{max-wid
 @media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:58px;padding:5px}.lesson-topic-tile[aria-pressed="true"]{padding:4px}}
 
 @media(min-width:761px) and (max-width:900px){.lesson-library-detail{padding:12px}.lesson-detail-heading{margin-bottom:8px}.lesson-detail-description{font-size:12px;line-height:1.35;margin-bottom:10px}.lesson-series-tabs{margin-bottom:8px;padding-bottom:6px}.lesson-series-tabs button{min-height:32px}.lesson-library-links a{min-height:44px;padding:7px 0}.lesson-library-detail-note{margin-top:8px;padding-top:8px}}
+/* Keep thirteen topic groups visible alongside the selected lesson list. */
+@media(min-width:1151px){.lesson-topic-tile{min-height:82px}}
+@media(min-width:901px) and (max-width:1150px){.lesson-library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lesson-topic-tile{min-height:72px}.lesson-topic-copy strong{font-size:12px}}
+@media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:50px}.lesson-topic-copy strong{font-size:12px}}

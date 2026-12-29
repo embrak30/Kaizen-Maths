@@ -10,6 +10,8 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **P04 implementation update, 29 December 2026:** Five local pilot lessons now cover reading clocks, elapsed time, dollars/change, measuring tools and multi-step applications. They reuse the playground clock/money drawings and Measuring Tools Explorer diagrams, with slow reveals and fresh practice. See [implementation notes](time-money-measure-lessons.md). The current catalogue has 209 entries and 55 lessons across 13 topic groups. Not yet deployed.
+
 > **P03 implementation update, 29 December 2026:** Multiplication and division now has five local lessons covering equal groups, arrays, sharing/grouping, connected facts/remainders and multi-step bar-model problems. See [the implementation notes](multiplication-division-lessons.md). The current catalogue has 204 entries and 50 lessons across 12 topic groups. Planning-snapshot counts below are retained.
 
 ## 1. Agreed lesson experience
@@ -93,15 +95,15 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P04 — Time, money and practical measurement
 
-**Learners:** Grades 1–4. **Status:** New. **Priority:** 2.
+**Learners:** Primary, with upper-primary extensions; adapt the entry point. **Status:** Local pilot implemented. **Priority:** 2.
 
 **Starting knowledge:** Count and compare quantities; recognise basic units.
 
-**Proposed lesson order:** 1. Read clocks → 2. elapsed time → 3. money and change → 4. length mass and capacity.
+**Implemented lesson order:** 1. Reading clocks → 2. elapsed time and schedules → 3. dollars, cents and change → 4. reading measuring tools (length, mass, liquid volume and angles) → 5. multi-step time, money and measurement.
 
 **Current supporting tools:** [Primary Maths: Number, Time, Money and Shape](https://www.kaizenmaths.com/#/classroom/elementary-maths-playground), [Primary Maths Manipulatives](https://www.kaizenmaths.com/#/classroom/elementary-manipulatives), [Measuring Length, Angles, Mass and Volume](https://www.kaizenmaths.com/#/classroom/measurement-explorer), [Unit Conversions and Compound Measures](https://www.kaizenmaths.com/#/classroom/conversions-teaching), [Primary Maths Reference Charts](https://www.kaizenmaths.com/#/classroom/anchor-charts).
 
-**Gap / authoring requirement:** Split into a second unit if clock learning needs more time; set currency deliberately and check instrument scales.
+**Remaining review:** Classroom and curriculum review; offer extra clock practice if needed. These are generic dollar teaching tokens and simulated instruments, not replicas of a particular currency or a replacement for practical measuring. No claim of full curriculum coverage.
 
 #### P05 — Shape properties and mathematical language
 

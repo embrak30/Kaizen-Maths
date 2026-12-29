@@ -343,6 +343,7 @@
     </section>
   </main>
 
+  <script src="../_shared/primary-time-money.js?v=time-money-measure-1"></script>
   <script>
     let currentMode = "bonds";
     let currentTask = null;
@@ -615,11 +616,7 @@
       const displayHour = hour === 0 ? 12 : hour;
       return `${displayHour}:${pad2(minute)}`;
     }
-    function renderClock(hour, minute) {
-      const ticks=Array.from({length:60},(_,i)=>`<line x1="200" y1="${i%5===0?26:32}" x2="200" y2="42" transform="rotate(${i*6} 200 200)" stroke="#8aa0b4" stroke-width="${i%5===0?4:2}"/>`).join('');
-      const numbers=Array.from({length:12},(_,i)=>{const n=i+1,angle=n*Math.PI/6;return `<text x="${200+143*Math.sin(angle)}" y="${200-143*Math.cos(angle)}" text-anchor="middle" dominant-baseline="central" font-size="27" font-weight="800" fill="#173454">${n}</text>`;}).join('');
-      return `<svg class="clock-face" viewBox="0 0 400 400" role="img" aria-label="Analogue clock"><circle cx="200" cy="200" r="190" fill="#f8fbfd" stroke="#173454" stroke-width="9"/>${ticks}${numbers}<line x1="200" y1="200" x2="200" y2="103" transform="rotate(${hour%12*30+minute*.5} 200 200)" stroke="#173454" stroke-width="10" stroke-linecap="round"/><line x1="200" y1="200" x2="200" y2="66" transform="rotate(${minute*6} 200 200)" stroke="var(--teal)" stroke-width="7" stroke-linecap="round"/><circle cx="200" cy="200" r="9" fill="#df554a"/></svg>`;
-    }
+    function renderClock(hour, minute) { return window.KaizenPrimaryTimeMoney.clock(hour,minute); }
     function genClock() {
       const type = activityType();
       let minutes = [0, 30];
@@ -654,9 +651,7 @@
       return `${currencyCode()==='GBP'?'£':'$'}${(amount/100).toFixed(amount%100?2:0)}`;
     }
     function moneyValues(){const c=currency();return [...c.coin.map(value=>({value,label:formatMoney(value),className:'coin'+(value<10?' silver':'')})),...c.note.map(value=>({value,label:formatMoney(value),className:'note'+(value===c.note.at(-1)?' blue':'')}))];}
-    function renderMoney(items) {
-      return `<div class="money-board" aria-label="${currency().name} teaching money">${items.map(item=>`<div class="money-slot"><span class="${item.className}"><small>${currencyCode()}</small><strong>${item.label}</strong></span></div>`).join('')}</div>`;
-    }
+    function renderMoney(items) { return window.KaizenPrimaryTimeMoney.moneyHTML(items,{code:currencyCode(),name:currency().name}); }
     function makeMoneyAmount(target) {
       const usable=moneyValues().filter(x=>x.className.includes('coin')).sort((a,b)=>b.value-a.value);let remaining=target;const items=[];
       for(const coin of usable)while(remaining>=coin.value){items.push(coin);remaining-=coin.value;}

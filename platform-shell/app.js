@@ -37,6 +37,47 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "clock-reading-lesson", title: "Reading clocks: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Read hour and minute hands, quarter hours and individual minute intervals with an adjustable clock.",
+    tags: ["time", "clock", "elapsed time", "money", "dollars", "cents", "measurement", "ruler", "protractor", "mass", "capacity", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/clock-reading-lesson/index.html?v=time-money-measure-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "A new model carries intermediate results with their own units. Exact cents and whole-minute arithmetic."]
+  },
+  {
+    slug: "elapsed-time-lesson", title: "Elapsed time and schedules: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Use forward and backward time-line jumps to calculate durations, finishing times and overnight intervals.",
+    tags: ["time", "clock", "elapsed time", "money", "dollars", "cents", "measurement", "ruler", "protractor", "mass", "capacity", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/elapsed-time-lesson/index.html?v=time-money-measure-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "A new model carries intermediate results with their own units. Exact cents and whole-minute arithmetic."]
+  },
+  {
+    slug: "dollars-change-lesson", title: "Dollars, cents and change: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Count dollar teaching money, combine costs and find change with exact-cent calculations and fresh practice.",
+    tags: ["time", "clock", "elapsed time", "money", "dollars", "cents", "measurement", "ruler", "protractor", "mass", "capacity", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/dollars-change-lesson/index.html?v=time-money-measure-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "A new model carries intermediate results with their own units. Exact cents and whole-minute arithmetic."]
+  },
+  {
+    slug: "measuring-tools-lesson", title: "Reading measuring tools: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Align a ruler, read mass and liquid scales, and select a protractor scale with close-up diagrams.",
+    tags: ["time", "clock", "elapsed time", "money", "dollars", "cents", "measurement", "ruler", "protractor", "mass", "capacity", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/measuring-tools-lesson/index.html?v=time-money-measure-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "A new model carries intermediate results with their own units. Exact cents and whole-minute arithmetic."]
+  },
+  {
+    slug: "time-money-measure-problems-lesson", title: "Multi-step time, money and measurement: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Connect schedules, shopping, recipes and ribbon cutting with a new model and labelled units at each stage.",
+    tags: ["time", "clock", "elapsed time", "money", "dollars", "cents", "measurement", "ruler", "protractor", "mass", "capacity", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/time-money-measure-problems-lesson/index.html?v=time-money-measure-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "A new model carries intermediate results with their own units. Exact cents and whole-minute arithmetic."]
+  },
+
+  {
     slug: "multiplication-groups-lesson", title: "Equal groups and multiplication: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
     type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
     description: "Build equal groups one at a time, count in equal jumps and connect multiplication to bars, with fresh practice.",
@@ -3439,6 +3480,11 @@ const subjectToolGroups = {
     "four-operations": "Number Fluency and Operations",
     "missing-number-boxes": "Number Fluency and Operations",
     "order-of-operations": "Number Fluency and Operations",
+    "clock-reading-lesson": "Ratio, Proportion and Units",
+    "elapsed-time-lesson": "Ratio, Proportion and Units",
+    "dollars-change-lesson": "Ratio, Proportion and Units",
+    "measuring-tools-lesson": "Ratio, Proportion and Units",
+    "time-money-measure-problems-lesson": "Ratio, Proportion and Units",
     "multiplication-groups-lesson": "Number Fluency and Operations",
     "multiplication-arrays-lesson": "Number Fluency and Operations",
     "division-sharing-grouping-lesson": "Number Fluency and Operations",

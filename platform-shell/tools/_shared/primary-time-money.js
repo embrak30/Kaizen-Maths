@@ -1,0 +1,14 @@
+/* Shared primary clock and labelled teaching-money drawings. */
+(function(root){
+'use strict';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function angles(hour,minute){return {hour:(hour%12)*30+minute*.5,minute:minute*6};}
+function clock(hour,minute,{minuteLabels=false,highlight=false,numberSize=27,hourColour='#173454',minuteColour='var(--teal)'}={}){const a=angles(hour,minute),ticks=Array.from({length:60},(_,i)=>`<line x1="200" y1="${i%5===0?26:32}" x2="200" y2="42" transform="rotate(${i*6} 200 200)" stroke="#8aa0b4" stroke-width="${i%5===0?4:2}"/>`).join(''),numbers=Array.from({length:12},(_,i)=>{const n=i+1,r=n*Math.PI/6;return `<text x="${200+143*Math.sin(r)}" y="${200-143*Math.cos(r)}" text-anchor="middle" dominant-baseline="central" font-size="${numberSize}" font-weight="800" fill="#173454">${n}</text>`;}).join('');
+ const labels=minuteLabels?Array.from({length:12},(_,i)=>{const r=i*Math.PI/6;return `<text x="${200+216*Math.sin(r)}" y="${200-216*Math.cos(r)}" text-anchor="middle" dominant-baseline="central" font-size="22" fill="#a74716">${i*5}</text>`;}).join(''):'';
+ const r=minute*Math.PI/30,mark=highlight?`<circle cx="${200+174*Math.sin(r)}" cy="${200-174*Math.cos(r)}" r="8" fill="none" stroke="#d55e18" stroke-width="4"/>`:'';
+ return `<svg class="clock-face" viewBox="${minuteLabels?'-30 -30 460 460':'0 0 400 400'}" role="img" aria-label="Analogue clock"><circle cx="200" cy="200" r="190" fill="#f8fbfd" stroke="#173454" stroke-width="9"/>${ticks}${numbers}${labels}<line class="hour-hand" x1="200" y1="200" x2="200" y2="103" transform="rotate(${a.hour} 200 200)" stroke="${hourColour}" stroke-width="10" stroke-linecap="round"/><line class="minute-hand" x1="200" y1="200" x2="200" y2="66" transform="rotate(${a.minute} 200 200)" stroke="${minuteColour}" stroke-width="7" stroke-linecap="round"/><circle cx="200" cy="200" r="9" fill="#df554a"/>${mark}</svg>`;}
+function moneyHTML(items,{code='USD',name='Dollar'}={}){return `<div class="money-board" aria-label="${esc(name)} teaching money">${items.map(item=>`<div class="money-slot"><span class="${esc(item.className)}">${code?'<small>'+esc(code)+'</small>':''}<strong>${esc(item.label)}</strong></span></div>`).join('')}</div>`;}
+function dollars(cents){if(!Number.isSafeInteger(cents)||cents<0)throw Error('Use non-negative integer cents');return '$'+Math.floor(cents/100)+'.'+String(cents%100).padStart(2,'0');}
+function dollarItems(cents){dollars(cents);const items=[];for(const value of [2000,1000,500,100,25,10,5,1])while(cents>=value){items.push({value,label:value<100?value+'¢':'$'+value/100,className:value<100?'coin'+(value<=10?' silver':''):'note'});cents-=value;}return items;}
+root.KaizenPrimaryTimeMoney={clock,angles,moneyHTML,dollars,dollarItems};
+})(window);
