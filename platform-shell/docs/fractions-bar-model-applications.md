@@ -55,3 +55,11 @@ App registration, Numbers grouping and the four-link lesson-hub entry are in `ap
 Tests: `tests/fraction-quantity-lessons.test.cjs` covers exact selected answers, generated quantities, reverse relationships, group remainder conservation, quotient units, mathematical typesetting and question-first worked stages. Browser checks cover every selected reveal, fresh/original sets, hidden answers, exact-problem dialogs, desktop overflow and mobile/tablet widths.
 
 Saved locally. Publication uses the usual deployment workflow.
+
+## Context pictures
+
+The four applied-fraction sequences now use compact, varied-colour object illustrations where the context is concrete: liquid/juice quantities, rice portions, ribbon lengths, plant growth, sticker collections and flour supplies. Pictures stay beside the written question through each reveal and in the exact-problem working dialog. The original bar models, separate second bars, exact answers and slow reveal plans are preserved.
+
+Fresh practice attaches pictures only after giving the problem an explicit matching material context. The same seeded quantities and calculations are retained. Class counts, generic prices, cards and abstract explanations remain picture-free where the available pictures would be misleading. The introductory conceptual fraction lessons retain their existing mathematical representations.
+
+Shared layout and locally bundled illustrations are in `tools/_shared/lesson-pictures/`; provenance and full generation prompts are in its `assets/README.md`. `tools/fraction-quantity-lesson/pictures.js` supplies the fresh-question context mapping, without changing the shared arithmetic generator or other lesson units. Teacher notes explain that the stated quantities and bars, rather than the picture's apparent counts or dimensions, supply the mathematical data.

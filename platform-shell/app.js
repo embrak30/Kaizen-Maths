@@ -1279,7 +1279,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Quantities"],
-    toolPath: "tools/fraction-quantity-lesson/index.html?v=quantity-bars-3",
+    toolPath: "tools/fraction-quantity-lesson/index.html?v=fraction-pictures-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1287,7 +1287,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Changes"],
-    toolPath: "tools/fraction-change-lesson/index.html?v=quantity-bars-3",
+    toolPath: "tools/fraction-change-lesson/index.html?v=fraction-pictures-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1295,7 +1295,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Groups"],
-    toolPath: "tools/fraction-groups-lesson/index.html?v=quantity-bars-3",
+    toolPath: "tools/fraction-groups-lesson/index.html?v=fraction-pictures-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1303,7 +1303,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Multi-step"],
-    toolPath: "tools/fraction-problems-lesson/index.html?v=quantity-bars-3",
+    toolPath: "tools/fraction-problems-lesson/index.html?v=fraction-pictures-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1335,7 +1335,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/ratio-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1343,7 +1343,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-problems-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/ratio-problems-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1351,7 +1351,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/proportion-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/proportion-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1359,7 +1359,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/decimal-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
@@ -1367,7 +1367,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-product-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/decimal-product-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
@@ -1375,7 +1375,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-division-lesson/index.html?v=context-pictures-1",
+    toolPath: "tools/decimal-division-lesson/index.html?v=context-pictures-2",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
