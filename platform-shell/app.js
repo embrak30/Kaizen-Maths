@@ -1331,6 +1331,30 @@ const tools = [
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
+    slug: "ratio-lesson", title: "Ratio and Sharing: Bar Model Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
+    tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
+    toolPath: "tools/ratio-lesson/index.html?v=ratio-lessons-1",
+    teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
+  },
+  {
+    slug: "ratio-problems-lesson", title: "Ratio: Missing Amounts and Changes: Bar Model Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
+    tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
+    toolPath: "tools/ratio-problems-lesson/index.html?v=ratio-lessons-1",
+    teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
+  },
+  {
+    slug: "proportion-lesson", title: "Direct and Inverse Proportion: Bar Model Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
+    tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
+    toolPath: "tools/proportion-lesson/index.html?v=ratio-lessons-1",
+    teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
+  },
+  {
     slug: "fraction-product-lesson", title: "Multiplying Fractions: Models and Animated Procedure", category: "Numbers", level: "Upper primary / early secondary / ages 8–12",
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Explain repeated unit fractions and a fraction of a fraction, then animate numerator products, denominator products and simplification. Includes fresh practice and a replayable procedure explorer.",
@@ -3289,6 +3313,10 @@ const subjectToolGroups = {
     "percentage-lesson": "Fractions, Decimals and Percentages",
     "percentage-change-lesson": "Fractions, Decimals and Percentages",
     "percentage-problems-lesson": "Fractions, Decimals and Percentages",
+    "ratio-lesson": "Ratio, Proportion and Units",
+    "ratio-problems-lesson": "Ratio, Proportion and Units",
+    "proportion-lesson": "Ratio, Proportion and Units",
+
 
     "fraction-product-lesson": "Fractions, Decimals and Percentages",
     "fraction-division-lesson": "Fractions, Decimals and Percentages",
@@ -32307,6 +32335,7 @@ function renderReadyToTeachLessons() {
       ['× ÷','Fractions · Multiplication and Division','Explain the models, then animate the numerical procedures one move at a time. Includes grouping, area models, reciprocal motion, fresh practice and replay.','#/classroom/fraction-product-lesson','violet','<a class="resource-choice-action" href="#/classroom/fraction-product-lesson">Multiply fractions →</a><a class="resource-choice-secondary" href="#/classroom/fraction-division-lesson">Divide fractions →</a>'],
       ['▰','Fractions · Bar Model Problems','Use bars to reason through quantities, missing wholes, fractional changes, groups, equal sharing and multi-step real-world problems. Includes fresh questions with exact bar-model working.','#/classroom/fraction-quantity-lesson','teal','<a class="resource-choice-action" href="#/classroom/fraction-quantity-lesson">Quantities →</a><a class="resource-choice-secondary" href="#/classroom/fraction-change-lesson">Changes →</a><a class="resource-choice-secondary" href="#/classroom/fraction-groups-lesson">Groups →</a><a class="resource-choice-secondary" href="#/classroom/fraction-problems-lesson">Multi-step →</a>'],
       ['%','Percentages · Bar Model Lessons','Identify 100%, find percentages and original amounts, then work through changes and multi-step problems with separate bars. Includes fresh practice and slow animated working.','#/classroom/percentage-lesson','blue','<a class="resource-choice-action" href="#/classroom/percentage-lesson">Quantities →</a><a class="resource-choice-secondary" href="#/classroom/percentage-change-lesson">Changes →</a><a class="resource-choice-secondary" href="#/classroom/percentage-problems-lesson">Multi-step →</a>'],
+      [':','Ratio and Proportion · Bar Model Lessons','Build equal ratio units, share totals, use known shares and differences, then explore changes and direct or inverse proportion. Includes slow reveals and fresh practice.','#/classroom/ratio-lesson','teal','<a class="resource-choice-action" href="#/classroom/ratio-lesson">Ratio →</a><a class="resource-choice-secondary" href="#/classroom/ratio-problems-lesson">Missing amounts →</a><a class="resource-choice-secondary" href="#/classroom/proportion-lesson">Proportion →</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],
