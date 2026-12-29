@@ -337,6 +337,7 @@ function update(){
   document.getElementById('progress-bar').style.width=((state.slide+1)/slides.length*100)+'%';
   try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{}
 
+ window.KaizenLessonPractice.bind(stage,{getProblems:slides[state.slide].getProblems});
  window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});
 }
 function render(){

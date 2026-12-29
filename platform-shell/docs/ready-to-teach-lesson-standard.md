@@ -49,3 +49,10 @@ Presentation instructions and commentary stay in Teacher notes. Student-facing m
 ## Required common opening and ending
 
 Start every lesson with **Getting Started**: four topic-related prerequisite questions, compactly displayed, with individually hidden answers. Finish with the distinct **Thinking About Thinking** page: nine unlabelled coloured circles in a diamond, drawn freshly from the existing 42-question reflection bank, revealing a question and the controllable five-minute timer when chosen. Use the shared normalisation in `tools/_shared/lesson-bookends.js`; retain mathematical teaching stages and avoid duplicating a replaced starter. New lesson routes need their own four-question prerequisite set.
+
+
+## Practice contract (29 December 2026)
+
+Every implemented lesson must include an independent practice stage, in-lesson fresh questions, restoration of the selected set, separately hidden final answers and a worked solution with Next step, Back a step, Reset working and Complete solution. Use the shared `tools/_shared/lesson-practice.js` controls, while retaining the topic’s own mathematical generator, diagrams and explanations. Reset working whenever a solution opens; do not reveal later results prematurely. Keep the question available and preserve units across multi-step models. Existing native manipulative animations can remain alongside the common worked solution.
+
+The complete catalogue is covered by `tests/lesson-practice-consistency.test.cjs`. See [the practice consistency audit](lesson-practice-consistency-audit.md) for all 55 routes and their practice counts.
