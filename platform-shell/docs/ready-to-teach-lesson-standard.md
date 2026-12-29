@@ -28,18 +28,20 @@ Use a calm outer frame, white mathematical workspace and strong, readable mathem
 
 Use no more than five lessons in a unit. Retain the existing tools, access controls and worksheet workflow. Verify generated mathematics, hidden answers, fresh/selected-set controls, saved progress, keyboard navigation, desktop layout and mobile behaviour. Keep lesson-specific styles separate from shared base styles to prevent unintended changes to other lessons.
 
-## Student-facing thinking routines
+## Teacher-owned discussion and original thought
 
-All ready-to-teach lessons use the shared `tools/_shared/thinking-routines.js` support. Keep the projected screen directed to students. A discussion question should ask students what they notice, what strategy they would use, what they want to check, or how they can justify a claim. Do not display instructions such as “ask pupils”, teaching commentary, or prompts about managing the reveal.
+Thinking routines are optional facilitation choices in **Teacher notes**, not a visible sequence or script for students. The teacher decides whether, when and how to use one. No routine label, phase control or supplementary discussion question appears automatically on the projected lesson.
 
-Use these routines deliberately:
+Prioritise these learning opportunities:
 
-- **See, Think, Wonder** for an opening question, diagram, representation or new relationship. Students identify information, suggest a connection and raise a question.
-- **Think, Pair, Share** for worked-example decisions and practice. Students form an idea, compare explanations with a partner and prepare a justified contribution.
-- **Turn and Talk** for contrasting approaches, misconceptions, checks and reflection. Students explain a method and discuss evidence for agreement or disagreement.
+- Connect to prior knowledge before offering a procedure.
+- Allow an individual attempt or original conjecture before comparing methods.
+- Invite different representations, approaches, counterexamples and student-generated questions.
+- Compare explanations without requiring agreement or replacing an original approach with the modelled one.
+- Reflect on changes in thinking and questions worth pursuing.
 
-The routine appears in the existing question space. Its phase buttons show one student question at a time; the routine title opens a student-facing dialogue with all questions and the choice of another routine. Slides without a question panel use a compact discussion button. The underlying problem, diagram, mathematical reveals, hidden answers and fresh-practice controls are preserved. Discussion does not advance the mathematical reveal or collect pupil responses.
+**See, Think, Wonder**, **Think, Pair, Share** and **Turn and Talk** remain possible structures in Teacher notes. Suggestions are subject-specific and vary by purpose. Choose one useful question, use your own, or skip discussion when independent practice is more valuable. Do not run every routine at every reveal.
 
-Keep facilitation guidance in **Teacher notes**. The shared support moves projected presentation commentary there and retains mathematical working on the main screen. Source methods should continue to store teaching advice in the slide's `note` field. Add explicit `[data-teacher-only]` to future guidance that must never appear on the projected screen. Questions for students belong in a student prompt, not in teacher commentary.
+Teacher notes provides a **Show question** button for each suggestion and a field for the teacher's own question. Showing one closes the notes and projects only that question. Closing the question returns to the lesson without reopening the notes. No pupil responses are collected or saved. The original mathematical questions, animations, hidden answers, practice and lesson progression remain unchanged.
 
-The six lesson engines call the shared presenter after updating reveal visibility; the fraction, ratio and decimal exact-problem dialogs do the same. Routines stay available across original and fresh questions, and keyboard arrows inside their phase controls do not advance the lesson. No new registration, analytics, permissions or data storage is introduced.
+Presentation instructions and commentary stay in Teacher notes. Student-facing mathematical questions remain in their normal position. The six lesson engines and the fraction, ratio and decimal exact-problem dialogs call `tools/_shared/thinking-routines.js` after updating their displays. Future teaching guidance belongs in the slide's `note` field, or an explicit `[data-teacher-only]` element that is moved into the notes.
