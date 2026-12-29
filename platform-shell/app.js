@@ -37,6 +37,47 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "shape-sorting-lesson", title: "Recognising and sorting flat shapes: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Rotate and classify flat shapes using properties, with rule-based sorting and fresh practice.",
+    tags: ["shapes", "properties", "polygon", "regular", "sides", "vertices", "right angles", "solids", "faces", "edges", "sorting", "rotation", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/shape-sorting-lesson/index.html?v=shape-series-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "Inclusive shape definitions; equal sides and angles tested separately; flat and curved surfaces distinguished."]
+  },
+  {
+    slug: "shape-sides-vertices-lesson", title: "Sides, vertices and right angles: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Trace sides and vertices, test right angles and recognise squares as a special kind of rectangle.",
+    tags: ["shapes", "properties", "polygon", "regular", "sides", "vertices", "right angles", "solids", "faces", "edges", "sorting", "rotation", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/shape-sides-vertices-lesson/index.html?v=shape-series-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "Inclusive shape definitions; equal sides and angles tested separately; flat and curved surfaces distinguished."]
+  },
+  {
+    slug: "regular-polygons-lesson", title: "Regular and irregular polygons: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Test equal sides and equal angles separately, then sort regular and irregular polygons.",
+    tags: ["shapes", "properties", "polygon", "regular", "sides", "vertices", "right angles", "solids", "faces", "edges", "sorting", "rotation", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/regular-polygons-lesson/index.html?v=shape-series-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "Inclusive shape definitions; equal sides and angles tested separately; flat and curved surfaces distinguished."]
+  },
+  {
+    slug: "solids-properties-lesson", title: "Faces, edges and vertices of solids: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Rotate solids in three dimensions and distinguish flat faces, curved surfaces, straight edges and circular edges.",
+    tags: ["shapes", "properties", "polygon", "regular", "sides", "vertices", "right angles", "solids", "faces", "edges", "sorting", "rotation", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/solids-properties-lesson/index.html?v=shape-series-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "Inclusive shape definitions; equal sides and angles tested separately; flat and curved surfaces distinguished."]
+  },
+  {
+    slug: "shape-reasoning-lesson", title: "Explaining and testing shape claims: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Use definitions, examples and counterexamples to explain always, sometimes and never claims about shapes.",
+    tags: ["shapes", "properties", "polygon", "regular", "sides", "vertices", "right angles", "solids", "faces", "edges", "sorting", "rotation", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/shape-reasoning-lesson/index.html?v=shape-series-1",
+    teacherNotes: ["Student-facing questions, slow reveals, fresh practice and separate teacher guidance.", "Inclusive shape definitions; equal sides and angles tested separately; flat and curved surfaces distinguished."]
+  },
+
+  {
     slug: "clock-reading-lesson", title: "Reading clocks: Time, Money and Measurement Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
     type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
     description: "Read hour and minute hands, quarter hours and individual minute intervals with an adjustable clock.",
@@ -3536,6 +3577,11 @@ const subjectToolGroups = {
     "number-bases-number-sets": "Powers, Standard Form and Bases"
   },
   Geometry: {
+    "shape-sorting-lesson": "Angles and Shape Geometry",
+    "shape-sides-vertices-lesson": "Angles and Shape Geometry",
+    "regular-polygons-lesson": "Angles and Shape Geometry",
+    "solids-properties-lesson": "Angles and Shape Geometry",
+    "shape-reasoning-lesson": "Angles and Shape Geometry",
     "area-rectangles": "Area, Perimeter and Circles",
     "area-rearrangement": "Area, Perimeter and Circles",
     "area-triangles": "Area, Perimeter and Circles",

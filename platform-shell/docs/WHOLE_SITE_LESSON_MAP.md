@@ -10,6 +10,8 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **P05 implementation update, 29 December 2026:** Five local pilot lessons now cover recognising/sorting shapes, sides/vertices/right angles, regularity, solids and shape reasoning. They reuse Odd One Out coordinates and Nets Explorer polyhedra, with rotating diagrams, accessible sorting, fresh practice and worked explanations. See [implementation notes](shape-properties-lessons.md). The catalogue now has 214 entries and 60 lessons across 14 topic groups. Not yet deployed.
+
 > **P04 implementation update, 29 December 2026:** Five local pilot lessons now cover reading clocks, elapsed time, dollars/change, measuring tools and multi-step applications. They reuse the playground clock/money drawings and Measuring Tools Explorer diagrams, with slow reveals and fresh practice. See [implementation notes](time-money-measure-lessons.md). The current catalogue has 209 entries and 55 lessons across 13 topic groups. Not yet deployed.
 
 > **P03 implementation update, 29 December 2026:** Multiplication and division now has five local lessons covering equal groups, arrays, sharing/grouping, connected facts/remainders and multi-step bar-model problems. See [the implementation notes](multiplication-division-lessons.md). The current catalogue has 204 entries and 50 lessons across 12 topic groups. Planning-snapshot counts below are retained.
@@ -107,7 +109,7 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P05 — Shape properties and mathematical language
 
-**Learners:** Grades 1–4. **Status:** New. **Priority:** 2.
+**Learners:** Grades 1–4. **Status:** Local pilot implemented. **Priority:** 2.
 
 **Starting knowledge:** Describe and compare visible features.
 
@@ -116,6 +118,9 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 **Current supporting tools:** [Shapes, Solids and Algebra: Explanation Boards](https://www.kaizenmaths.com/#/classroom/concept-explainer), [Primary Maths: Number, Time, Money and Shape](https://www.kaizenmaths.com/#/classroom/elementary-maths-playground), [Odd One Out — OOO](https://www.kaizenmaths.com/#/classroom/odd-one-out), [Primary Maths Reference Charts](https://www.kaizenmaths.com/#/classroom/anchor-charts).
 
 **Gap / authoring requirement:** Do not imply rounded rectangles or use orientation as a defining property; add exact-shape tasks.
+
+
+**Local implementation:** Five lessons: recognising/sorting flat shapes; sides, vertices and right angles; regular/irregular polygons; solid properties; explaining and testing shape claims. Trial access and existing source tools are retained.
 
 #### P06 — Primary multi-step problem solving
 

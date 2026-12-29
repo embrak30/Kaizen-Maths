@@ -1,6 +1,6 @@
 # Whole-site lesson practice consistency audit
 
-29 December 2026. Scope: all 55 implemented lessons in Ready-to-Teach Lessons, across 13 topic groups. Changes are local; deployment is separate. Planned series and standalone generators are not counted as implemented lessons.
+29 December 2026. Scope: the original 55 implemented lessons in Ready-to-Teach Lessons, across 13 topic groups. Changes are local; deployment is separate. Planned series and standalone generators are not counted as implemented lessons.
 
 ## Findings and changes
 
@@ -83,3 +83,7 @@ Each row has in-lesson practice, fresh questions, original-set restoration, sepa
 `tests/lesson-practice-consistency.test.cjs` checks coverage of every catalogue route and all ten lesson engines, step generation across fresh seeds, object conservation, exact fraction rendering and preservation of authored quantity explanations. Existing topic-model tests continue to validate the underlying generators independently.
 
 Validation completed: 115 automated checks pass. Browser checks pass for all 55 lessons, 167 practice sections, 483 selected worked solutions, and a fresh-set worked solution in each practice section. They exercise opening/resetting solutions with hidden steps, next/back, complete solution, mathematical rendering, fresh data and original-set restoration. Representative foundational, multi-step and exam solutions are additionally inspected at desktop and mobile widths. Longer solutions automatically bring the newly revealed step into view inside the pop-out; reset returns to the question. A curriculum/classroom review is still useful; these checks establish implementation consistency, not a curriculum certification.
+
+## Shape-series extension
+
+Five shape-properties lessons now use the same practice contract: two four-question sections per lesson, new/original questions, independent answers, model-step controls and the common worked-solution controller. The current total is 60 lessons, 177 practice sections and 523 selected questions. The original 55-lesson checks above remain the prior audit snapshot. New geometry, sorting and browser checks are recorded in [the shape-series notes](shape-properties-lessons.md).

@@ -55,4 +55,4 @@ Start every lesson with **Getting Started**: four topic-related prerequisite que
 
 Every implemented lesson must include an independent practice stage, in-lesson fresh questions, restoration of the selected set, separately hidden final answers and a worked solution with Next step, Back a step, Reset working and Complete solution. Use the shared `tools/_shared/lesson-practice.js` controls, while retaining the topic’s own mathematical generator, diagrams and explanations. Reset working whenever a solution opens; do not reveal later results prematurely. Keep the question available and preserve units across multi-step models. Existing native manipulative animations can remain alongside the common worked solution.
 
-The complete catalogue is covered by `tests/lesson-practice-consistency.test.cjs`. See [the practice consistency audit](lesson-practice-consistency-audit.md) for all 55 routes and their practice counts.
+The complete catalogue is covered by `tests/lesson-practice-consistency.test.cjs`. See [the practice consistency audit](lesson-practice-consistency-audit.md) for the original 55 routes and subsequent series updates and their practice counts.
