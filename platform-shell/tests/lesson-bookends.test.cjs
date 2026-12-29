@@ -13,3 +13,7 @@ test('nine distinct hidden reflection choices come from the existing 42-question
 test('all lesson wrappers load the bookends and prompt bank before their engines',()=>{
  let count=0;for(const dir of fs.readdirSync('tools').filter(n=>n.endsWith('lesson'))){const file='tools/'+dir+'/index.html';if(!fs.existsSync(file))continue;const html=fs.readFileSync(file,'utf8');if(!html.includes('ready-lesson-support.js'))continue;count++;assert.ok(html.includes('exit-ticket-prompts.js'));assert.ok(html.includes('lesson-bookends.js'));}assert.equal(count,36);
 });
+test('every opening includes two learning goals, a date and a controllable five-minute timer',()=>{
+ for(const slug of Object.keys(B.starters)){assert.equal(B.objectives[slug].length,2);const html=B.gettingStarted(slug).content();assert.ok(html.includes('starter-date'));assert.ok(html.includes('Our learning'));assert.ok(html.includes('id="starter-timer"'));assert.ok(html.includes('Start timer'));assert.ok(html.includes('5:00'));}
+ assert.equal(B.formatDate(new Date(2026,11,29,12)), 'Tuesday, 29 December 2026');
+});

@@ -22,6 +22,21 @@
     stopTimer=()=>{};
     stage.classList.toggle('lesson-bookend',!!stage.querySelector('.getting-started-grid,#lesson-reflection'));
     stage.querySelectorAll('[data-starter-answer]').forEach(button=>button.onclick=()=>{const answer=stage.querySelector('#'+button.getAttribute('aria-controls')),show=answer.hidden;answer.hidden=!show;button.setAttribute('aria-expanded',String(show));button.textContent=show?'Hide answer':'Show answer';});
+    const starterClock=stage.querySelector('#starter-timer');
+    if(starterClock){
+      let seconds=300, interval=null, deadline=0;
+      const button=stage.querySelector('#starter-pause');
+      const display=()=>{starterClock.textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');};
+      const halt=()=>{if(interval!==null)root.clearInterval(interval);interval=null;};
+      stopTimer=halt;
+      button.onclick=()=>{
+        if(interval!==null){seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));halt();display();button.textContent='Resume timer';return;}
+        if(seconds===0)seconds=300;
+        deadline=Date.now()+seconds*1000;button.textContent='Pause timer';
+        interval=root.setInterval(()=>{seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));display();if(!seconds){halt();button.textContent='Start timer';}},250);
+      };
+      stage.querySelector('#starter-reset').onclick=()=>{halt();seconds=300;display();button.textContent='Start timer';};
+    }
     const board=stage.querySelector('.reflection-board');
     if(!board)return;
     const writing=stage.querySelector('.reflection-writing');
@@ -82,6 +97,7 @@
       dialog.showModal();
     };
     root.addEventListener('pagehide',()=>stopTimer());
+    root.addEventListener('pageshow',event=>{if(event.persisted)restart();});
   }
   root.KaizenLessonSupport=Object.freeze({reflectionSlide,bind,install,sampleNine});
 })(window);
