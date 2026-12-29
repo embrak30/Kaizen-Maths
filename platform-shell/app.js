@@ -37,6 +37,47 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "problem-representing-lesson", title: "Represent the situation: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Identify known and unknown quantities, then represent parts, differences, groups and fractional references with bars.",
+    tags: ["problem solving", "multi-step", "bar models", "whole numbers", "fractions", "money", "measurement", "reverse", "error analysis", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/problem-representing-lesson/index.html?v=primary-problems-1",
+    teacherNotes: ["Question-first reasoning with a new model for each calculation, fresh practice and separate teacher guidance.", "Intermediate results retain their units. Work backwards, check forwards and interpret remainders in context."]
+  },
+  {
+    slug: "problem-connecting-lesson", title: "Choose and connect calculations: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Connect several calculations using a new model and labelled intermediate results at each stage.",
+    tags: ["problem solving", "multi-step", "bar models", "whole numbers", "fractions", "money", "measurement", "reverse", "error analysis", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/problem-connecting-lesson/index.html?v=primary-problems-1",
+    teacherNotes: ["Question-first reasoning with a new model for each calculation, fresh practice and separate teacher guidance.", "Intermediate results retain their units. Work backwards, check forwards and interpret remainders in context."]
+  },
+  {
+    slug: "problem-working-backwards-lesson", title: "Work backwards: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Recover starting amounts, numbers of boxes and original wholes by undoing changes and checking forwards.",
+    tags: ["problem solving", "multi-step", "bar models", "whole numbers", "fractions", "money", "measurement", "reverse", "error analysis", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/problem-working-backwards-lesson/index.html?v=primary-problems-1",
+    teacherNotes: ["Question-first reasoning with a new model for each calculation, fresh practice and separate teacher guidance.", "Intermediate results retain their units. Work backwards, check forwards and interpret remainders in context."]
+  },
+  {
+    slug: "problem-error-repair-lesson", title: "Spot and repair an error: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Examine proposed working and repair errors involving relationships, reference wholes, units and remainders.",
+    tags: ["problem solving", "multi-step", "bar models", "whole numbers", "fractions", "money", "measurement", "reverse", "error analysis", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/problem-error-repair-lesson/index.html?v=primary-problems-1",
+    teacherNotes: ["Question-first reasoning with a new model for each calculation, fresh practice and separate teacher guidance.", "Intermediate results retain their units. Work backwards, check forwards and interpret remainders in context."]
+  },
+  {
+    slug: "problem-mixed-challenges-lesson", title: "Independent mixed challenges: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Plan and solve varied primary problems involving money, fractions, measures, time, sharing and comparisons.",
+    tags: ["problem solving", "multi-step", "bar models", "whole numbers", "fractions", "money", "measurement", "reverse", "error analysis", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/problem-mixed-challenges-lesson/index.html?v=primary-problems-1",
+    teacherNotes: ["Question-first reasoning with a new model for each calculation, fresh practice and separate teacher guidance.", "Intermediate results retain their units. Work backwards, check forwards and interpret remainders in context."]
+  },
+
+  {
     slug: "shape-sorting-lesson", title: "Recognising and sorting flat shapes: Shape Properties Lesson", category: "Geometry", level: "Primary / foundations to upper-primary reasoning",
     type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
     description: "Rotate and classify flat shapes using properties, with rule-based sorting and fresh practice.",
@@ -3518,6 +3559,11 @@ const algebraGroupOrder = [
 
 const subjectToolGroups = {
   Numbers: {
+    "problem-representing-lesson": "Number Fluency and Operations",
+    "problem-connecting-lesson": "Number Fluency and Operations",
+    "problem-working-backwards-lesson": "Number Fluency and Operations",
+    "problem-error-repair-lesson": "Number Fluency and Operations",
+    "problem-mixed-challenges-lesson": "Number Fluency and Operations",
     "four-operations": "Number Fluency and Operations",
     "missing-number-boxes": "Number Fluency and Operations",
     "order-of-operations": "Number Fluency and Operations",

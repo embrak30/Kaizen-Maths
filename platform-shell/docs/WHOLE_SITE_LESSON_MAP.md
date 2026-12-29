@@ -10,6 +10,8 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **P06 implementation update, 29 December 2026:** Five local pilot lessons now develop representing situations, connecting calculations, working backwards, repairing errors and independent mixed challenges. Every calculation has a new nine-reveal bar model, with units retained, fresh practice and worked explanations. See [implementation notes](primary-problem-solving-lessons.md). The catalogue now has 219 entries and 65 lessons across 15 topic groups. Not yet deployed.
+
 > **P05 implementation update, 29 December 2026:** Five local pilot lessons now cover recognising/sorting shapes, sides/vertices/right angles, regularity, solids and shape reasoning. They reuse Odd One Out coordinates and Nets Explorer polyhedra, with rotating diagrams, accessible sorting, fresh practice and worked explanations. See [implementation notes](shape-properties-lessons.md). The catalogue now has 214 entries and 60 lessons across 14 topic groups. Not yet deployed.
 
 > **P04 implementation update, 29 December 2026:** Five local pilot lessons now cover reading clocks, elapsed time, dollars/change, measuring tools and multi-step applications. They reuse the playground clock/money drawings and Measuring Tools Explorer diagrams, with slow reveals and fresh practice. See [implementation notes](time-money-measure-lessons.md). The current catalogue has 209 entries and 55 lessons across 13 topic groups. Not yet deployed.
@@ -61,7 +63,7 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P01 — Counting, comparing and place value
 
-**Learners:** Grades 1–3. **Status:** New. **Priority:** 1.
+**Learners:** Grades 1–3. **Status:** Local pilot implemented. **Priority:** 1.
 
 **Starting knowledge:** Match objects one-to-one; recognise small quantities.
 
@@ -73,7 +75,7 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P02 — Addition and subtraction
 
-**Learners:** Grades 1–3. **Status:** New. **Priority:** 1.
+**Learners:** Grades 1–3. **Status:** Local pilot implemented. **Priority:** 1.
 
 **Starting knowledge:** Count reliably; recognise that the last count gives the total.
 
@@ -85,7 +87,7 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P03 — Multiplication and division foundations
 
-**Learners:** Grades 2–5. **Status:** New. **Priority:** 1.
+**Learners:** Grades 2–5. **Status:** Local pilot implemented. **Priority:** 1.
 
 **Starting knowledge:** Equal groups, counting on and basic addition.
 
@@ -124,15 +126,17 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### P06 — Primary multi-step problem solving
 
-**Learners:** Grades 4–6. **Status:** New. **Priority:** 2.
+**Learners:** Grades 4–6. **Status:** Local pilot implemented. **Priority:** 2.
 
 **Starting knowledge:** Four operations, fractions of amounts and reading simple measures.
 
-**Proposed lesson order:** 1. Represent the situation → 2. choose operations → 3. work backwards → 4. spot and repair an error → 5. mixed problems.
+**Implemented lesson order:** 1. Represent the situation → 2. choose operations → 3. work backwards → 4. spot and repair an error → 5. mixed problems.
 
 **Current supporting tools:** [Primary Problem Solving](https://www.kaizenmaths.com/#/classroom/pep-practice), [Addition, Subtraction, Multiplication and Division](https://www.kaizenmaths.com/#/classroom/four-operations), [Fractions, Percentages and Ratio: Bar Models](https://www.kaizenmaths.com/#/classroom/bar-models).
 
-**Gap / authoring requirement:** Existing question/bar-support modes need a lesson-level progression; check context variety and full strand coverage separately.
+**Local implementation:** Five lessons reuse the existing exact additive/multiplicative arithmetic, bar drawing and shared practice controls. Fifteen reviewed problem structures cover parts/comparison, money, fractions, measures, reverse scenarios, units and remainder interpretation. The standalone generators remain unchanged.
+
+**Remaining review:** Classroom review and full curriculum-strand coverage should be checked separately. This pilot is a problem-solving progression, not a curriculum certification.
 
 
 ### Number and proportion

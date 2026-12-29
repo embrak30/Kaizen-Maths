@@ -18,3 +18,5 @@ body[data-route="ready-to-teach"] #app{padding:20px 24px}.lesson-library{max-wid
 @media(min-width:1151px){.lesson-topic-tile{min-height:82px}}
 @media(min-width:901px) and (max-width:1150px){.lesson-library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lesson-topic-tile{min-height:72px}.lesson-topic-copy strong{font-size:12px}}
 @media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:50px}.lesson-topic-copy strong{font-size:12px}}
+/* Fifteen topic choices remain visible in tablet-width workspaces. */
+@media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:44px}.lesson-topic-copy>span{display:none}}

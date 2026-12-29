@@ -87,3 +87,7 @@ Validation completed: 115 automated checks pass. Browser checks pass for all 55 
 ## Shape-series extension
 
 Five shape-properties lessons now use the same practice contract: two four-question sections per lesson, new/original questions, independent answers, model-step controls and the common worked-solution controller. The current total is 60 lessons, 177 practice sections and 523 selected questions. The original 55-lesson checks above remain the prior audit snapshot. New geometry, sorting and browser checks are recorded in [the shape-series notes](shape-properties-lessons.md).
+
+## Primary problem-solving extension
+
+Five primary multi-step lessons add ten four-question practice sections, with fresh/original sets, independent answers, nine-step models and the shared worked-solution controller. Current catalogue: 65 lessons, 187 practice sections and 563 selected questions. Changing a stage creates a new whole and retains prior results with their own units. Reverse-story checks and remainder interpretations are explicit. See [the implementation notes](primary-problem-solving-lessons.md).
