@@ -761,6 +761,7 @@
     </section>
   </main>
 
+  <script src="../_shared/primary-manipulative-model.js?v=counting-series-1"></script>
   <script>
     const modes = [
       ["baseTen", "Base-Ten Blocks"],
@@ -900,29 +901,19 @@
       const ones = value % 10;
       boardTitle.textContent = "Base-Ten Blocks";
       setBoardAnswer(value + " = " + hundreds + " hundreds, " + tens + " tens, " + ones + " ones");
-      visual.innerHTML =
-        '<div class="base-layout">' +
-        '<section class="base-column"><h3>' + (state.labels ? "Hundreds" : "&nbsp;") + '</h3><div class="hundreds-grid">' + repeated(hundreds, flat) + '</div></section>' +
-        '<section class="base-column"><h3>' + (state.labels ? "Tens" : "&nbsp;") + '</h3><div class="tens-grid">' + repeated(tens, rod) + '</div></section>' +
-        '<section class="base-column"><h3>' + (state.labels ? "Ones" : "&nbsp;") + '</h3><div class="ones-grid">' + repeated(ones, unit) + '</div></section>' +
-        '</div>';
+      visual.innerHTML = window.KaizenPrimaryManipulatives.baseTenHTML(value,{labels:state.labels});
     }
 
     function renderTenFrame() {
-      const count = values.tenValue;
-      const colour = values.tenColour;
       boardTitle.textContent = "Ten Frames";
-      setBoardAnswer(count + " shown in ten frames");
-      const frame = (start) => '<div class="ten-frame">' + repeated(10, (i) => '<div class="ten-cell">' + (start + i < count ? counter(colour) : "") + '</div>') + '</div>';
-      visual.innerHTML = '<div class="ten-frame-wrap">' + frame(0) + frame(10) + '</div>';
+      setBoardAnswer(values.tenValue + " shown in ten frames");
+      visual.innerHTML = window.KaizenPrimaryManipulatives.tenFramesHTML(values.tenValue,values.tenColour);
     }
 
     function renderCounters() {
-      const count = values.counterValue;
-      const colour = values.counterColour;
       boardTitle.textContent = "Counters";
-      setBoardAnswer(count + " counters");
-      visual.innerHTML = '<div class="loose-counter-board">' + repeated(count, () => counter(colour)) + '</div>';
+      setBoardAnswer(values.counterValue + " counters");
+      visual.innerHTML = window.KaizenPrimaryManipulatives.countersHTML(values.counterValue,values.counterColour);
     }
 
     function renderArrays() {

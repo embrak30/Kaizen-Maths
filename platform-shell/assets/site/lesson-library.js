@@ -3,6 +3,7 @@
 'use strict';
 const lesson=(slug,title)=>({slug,title}),group=(id,title,description,lessons)=>({id,title,description,lessons});
 const topics=[
+ {id:'counting',name:'Counting & place value',category:'Number',level:'Primary · Grades 1–3',art:'counting',colour:'#963d9e',keywords:'count objects collections compare more fewer equal zero ten frames base ten tens ones primary',groups:[group('counting','Lessons','Count, compare, make ten and build place value with shared primary manipulatives.',[lesson('counting-collections-lesson','Counting collections'),lesson('comparing-quantities-lesson','Comparing quantities'),lesson('making-ten-lesson','Making ten'),lesson('tens-ones-lesson','Tens and ones')])]},
  {id:'fractions',name:'Fractions',category:'Number',level:'Primary → secondary',art:'fraction',colour:'#7c3ca8',keywords:'equal parts whole naming equivalent ordering fraction snap reciprocal quantities sharing remainder mixed numbers',groups:[
  group('foundations','Foundations','Build understanding with equal parts, animated bars and thinking questions.',[lesson('fraction-whole-lesson','Equal parts and the whole'),lesson('fraction-building-lesson','Naming and building fractions'),lesson('fraction-equivalence-lesson','Equivalent fractions'),lesson('fraction-comparison-lesson','Comparing and ordering'),lesson('fraction-operations-lesson','Adding and subtracting')]),
  group('operations','Multiply & divide','Connect visual models with each step of multiplication and division.',[lesson('fraction-product-lesson','Multiplying fractions'),lesson('fraction-division-lesson','Dividing fractions')]),
@@ -22,6 +23,7 @@ function matches(text,q){const words=normal(q).split(' ').filter(Boolean),haysta
 function searchable(t){return [t.name,t.category,t.keywords,...t.groups.flatMap(g=>[g.title,g.description,...g.lessons.map(l=>l.title)])].join(' ');}
 function filtered(category=state.category,query=state.query){return topics.filter(t=>(category==='All topics'||t.category===category)&&matches(searchable(t),query));}
 function art(name){const wrap=body=>'<svg viewBox="0 0 90 60" aria-hidden="true" focusable="false">'+body+'</svg>';const line='stroke="currentColor" stroke-width="2.5" fill="none"';
+ if(name==='counting')return wrap('<g fill="currentColor"><circle cx="18" cy="20" r="7"/><circle cx="38" cy="20" r="7"/><circle cx="58" cy="20" r="7"/><circle cx="18" cy="40" r="7"/><circle cx="38" cy="40" r="7"/></g><text x="70" y="47" font-size="22" fill="currentColor">5</text>');
  if(name==='fraction')return wrap('<rect x="8" y="17" width="72" height="28" rx="0" fill="currentColor" opacity=".1"/><path d="M8 17H80V45H8ZM26 17V45M44 17V45M62 17V45" '+line+'/><path d="M8 17H44V45H8Z" fill="currentColor" opacity=".55"/>');
  if(name==='percent')return wrap('<path d="M15 12H57L78 30 57 48H15Z" fill="currentColor" opacity=".12"/><text x="43" y="41" text-anchor="middle" font-size="36" fill="currentColor">%</text>');
  if(name==='ratio')return wrap('<path d="M10 19H55V31H10ZM10 37H77V49H10Z" '+line+'/><path d="M32 19V31M32 37V49M55 37V49" '+line+'/>');

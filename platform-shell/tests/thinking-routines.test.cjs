@@ -7,16 +7,16 @@ test('routine choices reflect observation, practice and comparison stages',()=>{
  assert.equal(api.defaultMode({name:'Example',title:'Find the amount',steps:8},3),'pair');
 });
 test('all routine prompts address students directly and encourage reasons',()=>{
- for(const topic of ['fraction','percentage','ratio','decimal','pythagoras','angle','trig','binomial','equations'])for(const mode of ['see','pair','talk']){
+ for(const topic of ['counting','fraction','percentage','ratio','decimal','pythagoras','angle','trig','binomial','equations'])for(const mode of ['see','pair','talk']){
  const qs=api.questions(mode,topic);assert.equal(qs.length,mode==='talk'?2:3);for(const q of qs){assert.ok(q.endsWith('?'));assert.ok(!/teacher|pupils|ask students|before revealing/i.test(q));}
  }
  assert.ok(api.questions('see','percentage')[0].includes('fractions you know'));
  assert.ok(api.questions('see','decimal')[1].includes('values'));
  assert.ok(api.questions('pair','fraction')[2].includes('partner'));
 });
-test('all ready-to-teach pages include discussion support and all six engines update it',()=>{
- const path=require('node:path'),dirs=fs.readdirSync('tools').filter(n=>n.endsWith('lesson'));let count=0;for(const dir of dirs){const file=path.join('tools',dir,'index.html');if(!fs.existsSync(file))continue;const html=fs.readFileSync(file,'utf8');if(!html.includes('ready-lesson-support.js'))continue;count++;assert.ok(html.includes('thinking-routines.js'));assert.ok(html.includes('thinking-routines.css'));assert.ok(html.includes('id="teacher-notes"'));}assert.equal(count,36);
- for(const dir of ['fraction-whole-lesson','simultaneous-equations-lesson','pythagoras-lesson','binomial-expansion-lesson','angle-facts-lesson','sohcahtoa-lesson'])assert.ok(fs.readFileSync('tools/'+dir+'/lesson.js','utf8').includes('KaizenLessonDiscussion?.present'));
+test('all ready-to-teach pages include discussion support and all seven engines update it',()=>{
+ const path=require('node:path'),dirs=fs.readdirSync('tools').filter(n=>n.endsWith('lesson'));let count=0;for(const dir of dirs){const file=path.join('tools',dir,'index.html');if(!fs.existsSync(file))continue;const html=fs.readFileSync(file,'utf8');if(!html.includes('ready-lesson-support.js'))continue;count++;assert.ok(html.includes('thinking-routines.js'));assert.ok(html.includes('thinking-routines.css'));assert.ok(html.includes('id="teacher-notes"'));}assert.equal(count,40);
+ for(const dir of ['fraction-whole-lesson','simultaneous-equations-lesson','pythagoras-lesson','binomial-expansion-lesson','angle-facts-lesson','sohcahtoa-lesson','counting-collections-lesson'])assert.ok(fs.readFileSync('tools/'+dir+'/lesson.js','utf8').includes('KaizenLessonDiscussion?.present'));
 });
 
 test('teacher guidance protects prior knowledge, independent attempts and different ideas',()=>{

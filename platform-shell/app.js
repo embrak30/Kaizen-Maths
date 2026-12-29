@@ -37,6 +37,38 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "counting-collections-lesson", title: "Counting collections: Counting and Place Value Lesson", category: "Numbers", level: "Early primary / Grades 1–3",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Count each counter once, preserve the total when rearranging, explore zero and one more, then try fresh questions.",
+    tags: ["counting", "place value", "primary", "tens", "ones", "ready-to-teach", "lesson", "visual manipulative"],
+    toolPath: "tools/counting-collections-lesson/index.html?v=counting-series-1",
+    teacherNotes: ["Use the student-facing questions, slow reveals and in-lesson manipulatives. Guidance remains in Teacher notes.", "Fresh questions, original sets and separate model/answer reveals stay inside the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "comparing-quantities-lesson", title: "Comparing quantities: Counting and Place Value Lesson", category: "Numbers", level: "Early primary / Grades 1–3",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Compare collections by matching, distinguish amount from spacing, and explore more, fewer and equal with fresh practice.",
+    tags: ["counting", "place value", "primary", "tens", "ones", "ready-to-teach", "lesson", "visual manipulative"],
+    toolPath: "tools/comparing-quantities-lesson/index.html?v=counting-series-1",
+    teacherNotes: ["Use the student-facing questions, slow reveals and in-lesson manipulatives. Guidance remains in Teacher notes.", "Fresh questions, original sets and separate model/answer reveals stay inside the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "making-ten-lesson", title: "Making ten: Counting and Place Value Lesson", category: "Numbers", level: "Early primary / Grades 1–3",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Fill ten frames, connect complementary parts and teen numbers, and use making ten as an addition strategy.",
+    tags: ["counting", "place value", "primary", "tens", "ones", "ready-to-teach", "lesson", "visual manipulative"],
+    toolPath: "tools/making-ten-lesson/index.html?v=counting-series-1",
+    teacherNotes: ["Use the student-facing questions, slow reveals and in-lesson manipulatives. Guidance remains in Teacher notes.", "Fresh questions, original sets and separate model/answer reveals stay inside the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "tens-ones-lesson", title: "Tens and ones: Counting and Place Value Lesson", category: "Numbers", level: "Early primary / Grades 1–3",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Exchange ten ones for one ten, read two-digit numbers, explore zero placeholders and regroup across a ten.",
+    tags: ["counting", "place value", "primary", "tens", "ones", "ready-to-teach", "lesson", "visual manipulative"],
+    toolPath: "tools/tens-ones-lesson/index.html?v=counting-series-1",
+    teacherNotes: ["Use the student-facing questions, slow reveals and in-lesson manipulatives. Guidance remains in Teacher notes.", "Fresh questions, original sets and separate model/answer reveals stay inside the lesson. Students work on paper or explain orally."]
+  },
+  {
     slug: "substitution",
     title: "Algebraic Substitution",
     category: "Algebra",
@@ -2896,7 +2928,7 @@ const tools = [
     status: "Imported",
     description: "A board-ready manipulative tray for primary and elementary maths, including base-ten blocks, ten frames, counters, arrays, fraction bars, number lines, place value charts, and clock faces.",
     tags: ["classroom", "primary", "elementary", "manipulatives", "base ten", "ten frames", "counters", "arrays", "fractions", "number line", "place value", "clock"],
-    toolPath: "tools/elementary-manipulatives/index.html?v=tool-names-20261214",
+    toolPath: "tools/elementary-manipulatives/index.html?v=counting-series-1",
     imported: true,
     teacherNotes: [
       "Designed as a visual modelling tool for younger learners rather than a question generator.",
@@ -3327,6 +3359,10 @@ const subjectToolGroups = {
     "four-operations": "Number Fluency and Operations",
     "missing-number-boxes": "Number Fluency and Operations",
     "order-of-operations": "Number Fluency and Operations",
+    "counting-collections-lesson": "Number Fluency and Operations",
+    "comparing-quantities-lesson": "Number Fluency and Operations",
+    "making-ten-lesson": "Number Fluency and Operations",
+    "tens-ones-lesson": "Number Fluency and Operations",
     "decimals-practice-lab": "Number Fluency and Operations",
     "integer-operations": "Number Fluency and Operations",
     "hcf-lcm": "Number Fluency and Operations",

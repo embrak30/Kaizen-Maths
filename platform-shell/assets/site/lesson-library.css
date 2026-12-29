@@ -6,3 +6,5 @@ body[data-route="ready-to-teach"] #app{padding:20px 24px}.lesson-library{max-wid
 .lesson-library-search>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.lesson-detail-description{min-height:0}.lesson-library-links a{min-height:47px}
 @media(min-width:761px) and (max-width:1150px){.lesson-topic-tile{min-height:82px}}
 @media(max-width:760px){.lesson-library-links a{min-height:56px}}
+/* Ten topic choices remain visible beside the lesson list on classroom desktops. */
+@media(min-width:1151px){.lesson-topic-tile{min-height:96px;padding:10px;display:flex;align-items:center;gap:8px}.lesson-topic-tile[aria-pressed="true"]{padding:9px}.lesson-topic-tile>.lesson-topic-art{width:38px;height:34px;flex-shrink:0;margin:0}.lesson-topic-copy{min-width:0}.lesson-topic-copy strong{font-size:13px;overflow-wrap:anywhere}}
