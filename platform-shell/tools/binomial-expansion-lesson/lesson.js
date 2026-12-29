@@ -126,6 +126,8 @@ function update(){
  document.getElementById('reveal-status').textContent=slide.steps?state.reveal+' / '+slide.steps+' reveals':'';
  document.getElementById('progress-bar').style.width=((state.slide+1)/slides.length*100)+'%';
  try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{}
+
+ window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});
 }
 function solution(problem){return description(problem)+problem.steps.map(s=>'<section class="solution-step"><p>'+escapeHtml(s.text)+(s.mark?' <strong class="mark-tag">'+s.mark+'</strong>':'')+'</p>'+M(problemFormula(problem,s.tex))+'</section>').join('')+'<div class="final-answer">'+checked(problem.answer)+'</div>'+(problem.marks?'<p class="mark-disclaimer">'+problem.marks+' marks · Illustrative Kaizen allocation; not an official Edexcel scheme.</p>':'');}
 function render(){

@@ -995,7 +995,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=pythagoras-colours-1",
+    toolPath: "tools/pythagoras-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
@@ -1014,7 +1014,7 @@ const tools = [
     status: "Imported",
     description: "Lesson 2 of the Pythagoras unit: connected triangles, two-stage space diagonals and three-stage cable problems, with generated starters, practice and an exit ticket.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "3D", "connected triangles", "exit ticket"],
-    toolPath: "tools/pythagoras-applications-lesson/index.html?v=pythagoras-colours-1",
+    toolPath: "tools/pythagoras-applications-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "Use Lesson 1 first if pupils need support with missing sides, squaring or square roots.",
@@ -1279,7 +1279,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Quantities"],
-    toolPath: "tools/fraction-quantity-lesson/index.html?v=fraction-pictures-1",
+    toolPath: "tools/fraction-quantity-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1287,7 +1287,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Changes"],
-    toolPath: "tools/fraction-change-lesson/index.html?v=fraction-pictures-1",
+    toolPath: "tools/fraction-change-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1295,7 +1295,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Groups"],
-    toolPath: "tools/fraction-groups-lesson/index.html?v=fraction-pictures-1",
+    toolPath: "tools/fraction-groups-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1303,7 +1303,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Real-world fraction problems explained through a bar: problem first, draw, divide, mark known parts, find a unit and rebuild the answer. Includes fresh questions and exact step-by-step bar working.",
     tags: ["fractions", "bar models", "fraction of a quantity", "reverse fractions", "increases", "decreases", "sharing", "fractional groups", "word problems", "ready-to-teach", "Multi-step"],
-    toolPath: "tools/fraction-problems-lesson/index.html?v=fraction-pictures-1",
+    toolPath: "tools/fraction-problems-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of four linked applied-fractions sequences; teacher guidance stays separate from student-facing work.", "The bar supplies the reasoning before the formal calculation. Fresh practice opens the exact problem's animated bar working without leaving the lesson.", "Keep original/new/remainder wholes and quotient units explicit. Students explain and work on paper; no automated grading is added."]
   },
   {
@@ -1311,7 +1311,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-lesson/index.html?v=percentage-pictures-1",
+    toolPath: "tools/percentage-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1319,7 +1319,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-change-lesson/index.html?v=percentage-pictures-1",
+    toolPath: "tools/percentage-change-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1327,7 +1327,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-problems-lesson/index.html?v=percentage-pictures-1",
+    toolPath: "tools/percentage-problems-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1335,7 +1335,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/ratio-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1343,7 +1343,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-problems-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/ratio-problems-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1351,7 +1351,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/proportion-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/proportion-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1359,7 +1359,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/decimal-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
@@ -1367,7 +1367,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-product-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/decimal-product-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
@@ -1375,7 +1375,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
     tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
-    toolPath: "tools/decimal-division-lesson/index.html?v=context-pictures-2",
+    toolPath: "tools/decimal-division-lesson/index.html?v=student-routines-1",
     teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
@@ -1383,7 +1383,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Explain repeated unit fractions and a fraction of a fraction, then animate numerator products, denominator products and simplification. Includes fresh practice and a replayable procedure explorer.",
     tags: ["fractions", "multiplying fractions", "fraction of a fraction", "area model", "animated procedure", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-product-lesson/index.html?v=fractions-product-1",
+    toolPath: "tools/fraction-product-lesson/index.html?v=student-routines-1",
     teacherNotes: ["A linked two-lesson extension after the five introductory fractions lessons. Teacher guidance remains separate from student-facing work.", "The written problem comes first; conceptual models precede animated numerical procedures. Back and Replay revisit each numerical move.", "Includes original and fresh questions. Pupils explain and work on paper; no online grading or submission is added."]
   },
   {
@@ -1391,7 +1391,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Explain sharing and divisor-sized groups, then animate only the divisor turning over, multiplication of both products and simplification. Includes fresh practice and numerical replay.",
     tags: ["fractions", "dividing fractions", "reciprocal", "grouping", "sharing", "animated procedure", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-division-lesson/index.html?v=fractions-product-1",
+    toolPath: "tools/fraction-division-lesson/index.html?v=student-routines-1",
     teacherNotes: ["A linked two-lesson extension after the five introductory fractions lessons. Teacher guidance remains separate from student-facing work.", "The written problem comes first; conceptual models precede animated numerical procedures. Back and Replay revisit each numerical move.", "Includes original and fresh questions. Pupils explain and work on paper; no online grading or submission is added."]
   },
   {
@@ -1399,7 +1399,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Join and remove matching pieces, rename unlike fractions and extend beyond one whole. Uses Fraction Snap’s common-unit and finite-card model, with animated pieces, thinking questions and fresh practice.",
     tags: ["fractions", "adding fractions", "subtracting fractions", "same denominator", "equivalent fractions", "common units", "Fraction Snap", "primary", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-operations-lesson/index.html?v=fractions-question-first-1",
+    toolPath: "tools/fraction-operations-lesson/index.html?v=student-routines-1",
     teacherNotes: ["Fifth fractions sequence, from same-denominator addition/subtraction to equivalent names and optional improper totals.", "A focused in-lesson board reuses Fraction Snap’s actual mathematical model and addition inventory. Subtraction follows matching finite-unit removal rules.", "Teacher guidance is separate. Fresh practice, hidden answers, Undo and Reset stay within the lesson; learners can explain and work on paper."]
   },
   {
@@ -1407,7 +1407,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Align same-sized wholes, compare equal parts, use one half and common subdivisions, and order fractions. Includes animated bars, thinking questions and fresh practice.",
     tags: ["fractions", "comparing fractions", "ordering fractions", "unit fractions", "benchmarks", "half", "common denominators", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-comparison-lesson/index.html?v=fractions-question-first-1",
+    toolPath: "tools/fraction-comparison-lesson/index.html?v=student-routines-1",
     teacherNotes: ["Fourth fractions lesson: compare equal denominators, unit fractions, benchmarks, unlike denominators and ordered sets.", "The live explorer aligns complete bars without resizing the wholes; optional halfway and common-part guides preserve the shaded amounts.", "Teacher guidance is separate. Fresh practice, original sets and hidden answers stay in the lesson; pupils explain or draw on paper."]
   },
   {
@@ -1415,7 +1415,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Keep the shaded amount fixed while splitting and regrouping equal parts. Animated bars, thinking questions and fresh naming, missing-number and equivalence practice.",
     tags: ["fractions", "equivalent fractions", "equal amounts", "same whole", "renaming", "numerator", "denominator", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-equivalence-lesson/index.html?v=fractions-question-first-1",
+    toolPath: "tools/fraction-equivalence-lesson/index.html?v=student-routines-1",
     teacherNotes: ["Third fractions lesson, following equal parts and naming/building. Delivery guidance stays separate from student-facing questions.", "The shaded region does not resize during subdivision or regrouping; both displayed wholes use the same scale.", "Includes fresh comparison, missing-number and grouping questions, visual counterexamples and a written/oral reflection. No online submission is required."]
   },
   {
@@ -1423,7 +1423,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Build fractions from equal unit pieces, connect numerator and denominator to the bar, complete a whole and explain common naming mistakes. Animated builder and fresh practice stay in the lesson.",
     tags: ["fractions", "unit fractions", "numerator", "denominator", "building fractions", "halves", "thirds", "quarters", "primary", "KS1", "KS2", "ready-to-teach", "lesson"],
-    toolPath: "tools/fraction-building-lesson/index.html?v=fractions-question-first-1",
+    toolPath: "tools/fraction-building-lesson/index.html?v=student-routines-1",
     teacherNotes: ["Second fractions lesson after Equal Parts and the Whole. Teaching guidance is separate from the projected student questions.", "Add or remove equal tiles, play or pause the animation and reveal notation separately. Fresh naming, construction, missing-part and misconception questions are included.", "Keep the whole and unit-piece size fixed while building. Pupils can draw, explain orally or work on paper; no online submission is required."]
   },
   {
@@ -1431,7 +1431,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "A student-facing fractions lesson with animated whole bars, movable cuts, equal-piece overlays, halves, thirds and quarters, reasoning questions and fresh practice.",
     tags: ["fractions", "equal parts", "whole", "halves", "thirds", "quarters", "primary", "KS1", "KS2", "ready-to-teach", "lesson", "visual manipulative"],
-    toolPath: "tools/fraction-whole-lesson/index.html?v=fractions-question-first-1",
+    toolPath: "tools/fraction-whole-lesson/index.html?v=student-routines-1",
     teacherNotes: ["Project the student-facing questions; pacing, misconceptions and suggested prompts are in the separate Teacher notes.", "Move a cut and overlay the pieces without stretching them, then split whole bars, shade parts and reveal the fraction.", "Fresh questions, original sets and individual answer reveals stay inside the lesson. Pupils explain, draw or work on paper."]
   },
   {
@@ -1439,7 +1439,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Use similar right triangles to understand ratios, then find numerator/denominator unknowns, inverse-function angles and exact values.",
     tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "SOHCAHTOA", "right triangles", "sine", "cosine", "tangent", "inverse trigonometry", "exact values"],
-    toolPath: "tools/sohcahtoa-lesson/index.html?v=trig-lessons-1", imported: true,
+    toolPath: "tools/sohcahtoa-lesson/index.html?v=student-routines-1", imported: true,
     teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
   },
   {
@@ -1447,7 +1447,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Match side–angle pairs, find missing sides, calculate triangle area and check zero, one or two possible sine-rule triangles.",
     tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "sine rule", "triangle area", "ambiguous case", "SSA", "opposite pairs"],
-    toolPath: "tools/sine-rule-lesson/index.html?v=trig-lessons-1", imported: true,
+    toolPath: "tools/sine-rule-lesson/index.html?v=student-routines-1", imported: true,
     teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
   },
   {
@@ -1455,7 +1455,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Find sides from SAS and angles from SSS, connect Pythagoras to the cosine rule, and solve multi-stage area and perimeter questions.",
     tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "cosine rule", "SAS", "SSS", "triangle area", "perimeter", "mixed methods"],
-    toolPath: "tools/cosine-rule-lesson/index.html?v=trig-lessons-1", imported: true,
+    toolPath: "tools/cosine-rule-lesson/index.html?v=student-routines-1", imported: true,
     teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
   },
   {
@@ -1463,7 +1463,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Use horizontal reference lines, observer-height offsets and connected observation triangles, including a two-station height problem.",
     tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "elevation", "depression", "eye height", "horizontal distance", "observations", "two stations"],
-    toolPath: "tools/elevation-depression-lesson/index.html?v=trig-lessons-1", imported: true,
+    toolPath: "tools/elevation-depression-lesson/index.html?v=student-routines-1", imported: true,
     teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
   },
   {
@@ -1471,7 +1471,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported",
     description: "Rotate and unfold the relevant cuboid triangle, use exact base diagonals, and attempt original mixed exam-style questions with worked solutions.",
     tags: ["trigonometry", "geometry", "ready-to-teach", "lesson", "3D trigonometry", "cuboid", "projection", "angle with a plane", "space diagonal", "exam practice"],
-    toolPath: "tools/spatial-trigonometry-lesson/index.html?v=trig-lessons-1", imported: true,
+    toolPath: "tools/spatial-trigonometry-lesson/index.html?v=student-routines-1", imported: true,
     teacherNotes: ["One of five linked trigonometry lesson sequences: prerequisites, concepts, explicit modelling, independent practice and reflective exit tickets.", "Fresh questions, selected examples, full worked solutions and illustrative exam marking stay in the lesson. Students work on paper.", "Use degree mode and carry full precision between stages. The diagram view enlarges the currently active problem without revealing its answer."]
   },
   {
@@ -1575,7 +1575,7 @@ const tools = [
     status: "Imported",
     description: "Explore angle turns, protractor scales, straight lines, full turns and opposite angles, then practise numerical and algebraic angle facts.",
     tags: ["angles", "geometry", "ready-to-teach", "lesson", "angle facts", "turns", "protractor", "straight line", "angles at a point", "vertically opposite"],
-    toolPath: "tools/angle-facts-lesson/index.html?v=angle-lessons-1",
+    toolPath: "tools/angle-facts-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
   },
@@ -1589,7 +1589,7 @@ const tools = [
     status: "Imported",
     description: "Rearrange triangle corners onto a straight line, then use equal sides, exterior angles, quadrilateral totals, algebra and connected triangles.",
     tags: ["angles", "geometry", "ready-to-teach", "lesson", "triangles", "quadrilaterals", "isosceles", "equilateral", "exterior angles", "bisectors", "algebra"],
-    toolPath: "tools/triangle-angles-lesson/index.html?v=angle-lessons-1",
+    toolPath: "tools/triangle-angles-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
   },
@@ -1603,7 +1603,7 @@ const tools = [
     status: "Imported",
     description: "Test the parallel condition, recognise corresponding, alternate and co-interior pairs, then solve rotated diagrams, three-line questions and algebra.",
     tags: ["angles", "geometry", "ready-to-teach", "lesson", "parallel lines", "transversal", "corresponding", "alternate", "co-interior", "co-exterior", "algebra"],
-    toolPath: "tools/parallel-angles-lesson/index.html?v=angle-lessons-1",
+    toolPath: "tools/parallel-angles-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
   },
@@ -1617,7 +1617,7 @@ const tools = [
     status: "Imported",
     description: "Build triangle fans and exterior turns, then find regular angles, side counts, irregular-polygon angles and algebraic parameters.",
     tags: ["angles", "geometry", "ready-to-teach", "lesson", "polygons", "interior angles", "exterior angles", "regular polygons", "irregular polygons", "algebra"],
-    toolPath: "tools/polygon-angles-lesson/index.html?v=angle-lessons-1",
+    toolPath: "tools/polygon-angles-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
   },
@@ -1631,7 +1631,7 @@ const tools = [
     status: "Imported",
     description: "Explore angles on the same arc, learn the core circle theorems and progress to reflex central angles, algebra and original mixed exam-style problems.",
     tags: ["angles", "geometry", "ready-to-teach", "lesson", "circle theorems", "tangent", "cyclic", "same segment", "alternate segment", "reflex", "angle chase", "exam practice"],
-    toolPath: "tools/circle-angles-lesson/index.html?v=angle-lessons-1",
+    toolPath: "tools/circle-angles-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: ["One of five linked lesson sequences, from core angle facts through GCSE Higher angle reasoning.", "The existing geometry engines supply the diagrams and worked angle chases. Fresh practice stays inside the lesson; selected examples can be restored.", "Students work on paper. Use the lesson map, notebook key ideas and reflective Exit Ticket Choice Board. Exam marks are illustrative Kaizen allocations."]
   },
@@ -2413,7 +2413,7 @@ const tools = [
     status: "Imported",
     description: "Use repeated choices and an interactive Pascal triangle to build full expansions, including scaled terms and negative signs.",
     tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
-    toolPath: "tools/binomial-expansion-lesson/index.html?v=binomial-lessons-1",
+    toolPath: "tools/binomial-expansion-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
@@ -2431,7 +2431,7 @@ const tools = [
     status: "Imported",
     description: "Use combinations and general terms to find coefficients, numbered terms, constant terms and unknown parameters.",
     tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
-    toolPath: "tools/binomial-combinations-lesson/index.html?v=binomial-lessons-1",
+    toolPath: "tools/binomial-combinations-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
@@ -2449,7 +2449,7 @@ const tools = [
     status: "Imported",
     description: "Explore rational indices, validity and approximation, then attempt original Edexcel-style product, parameter and rational-function questions with illustrative marking.",
     tags: ["algebra", "binomial expansion", "Pascal triangle", "combinations", "nCr", "general term", "ready-to-teach", "lesson", "Edexcel"],
-    toolPath: "tools/binomial-exam-lesson/index.html?v=binomial-lessons-1",
+    toolPath: "tools/binomial-exam-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "One of three linked lessons: prerequisites, concept exploration, explicit worked examples, independent practice and reflective exit tickets.",
@@ -2631,7 +2631,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach lesson on shared solutions and elimination, with prerequisite checks, animated vertical working, a graph, paper practice and independent answer reveals.",
     tags: ["algebra", "simultaneous equations", "ready-to-teach", "lesson", "elimination", "prerequisites", "worked examples"],
-    toolPath: "tools/simultaneous-equations-lesson/index.html?v=simultaneous-structure-1",
+    toolPath: "tools/simultaneous-equations-lesson/index.html?v=student-routines-1",
     imported: true,
     teacherNotes: [
       "A complete elimination pilot with contextual modelling, scaling and exam-style marking. Use Next to reveal a step before moving to the next stage.",
