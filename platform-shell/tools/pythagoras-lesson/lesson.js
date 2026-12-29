@@ -315,11 +315,13 @@ if(lessonMode==='applications'){
 
 slides.push(window.KaizenLessonSupport.reflectionSlide());
 
+window.KaizenLessonBookends.normalize(slides);
 let state={slide:0,reveal:0};
 try{
   const saved=JSON.parse(localStorage.getItem(storageKey));
   if(saved && Number.isInteger(saved.slide) && saved.slide>=0 && saved.slide<slides.length && Number.isInteger(saved.reveal) && saved.reveal>=0 && saved.reveal<=slides[saved.slide].steps)state=saved;
 }catch{}
+state={slide:0,reveal:0};
 const stage=document.getElementById('stage');
 function update(){
   const slide=slides[state.slide];

@@ -20,7 +20,9 @@ function decision(name,title,phase,lead,question,choices,reasons,correct){return
 const sections=['Start with what you know','Establish the concept','Model the method','Work towards independence','Check and reflect'];
 const slides=window.KaizenAngleLessonData.build(lessonNumber,{slide,panel,reveal,math,prompt,worked,activity,decision});
 const reflection=window.KaizenLessonSupport.reflectionSlide();reflection.phase=4;slides.push(reflection);
+window.KaizenLessonBookends.normalize(slides);
 let state={slide:0,reveal:0};try{const saved=JSON.parse(localStorage.getItem(storageKey));if(saved&&Number.isInteger(saved.slide)&&saved.slide>=0&&saved.slide<slides.length&&Number.isInteger(saved.reveal)&&saved.reveal>=0&&saved.reveal<=slides[saved.slide].steps)state=saved;}catch{}
+state={slide:0,reveal:0};
 const stage=document.getElementById('stage');
 function update(){stage.querySelectorAll('[data-step]').forEach(node=>node.classList.toggle('shown',Number(node.dataset.step)<=state.reveal));const s=slides[state.slide];document.getElementById('previous').disabled=state.slide===0&&state.reveal===0;document.getElementById('next').disabled=state.slide===slides.length-1&&state.reveal===s.steps;document.getElementById('next').textContent=state.reveal<s.steps?'Reveal next step →':state.slide===slides.length-1?'Lesson complete ✓':'Next →';document.getElementById('position').textContent=(state.slide+1)+' / '+slides.length+' · '+s.name;document.getElementById('reveal-status').textContent=s.steps?state.reveal+' / '+s.steps+' reveals':'';document.getElementById('progress-bar').style.width=((state.slide+1)/slides.length*100)+'%';try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{}
  window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});

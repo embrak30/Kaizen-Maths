@@ -45,3 +45,7 @@ Prioritise these learning opportunities:
 Teacher notes provides a **Show question** button for each suggestion and a field for the teacher's own question. Showing one closes the notes and projects only that question. Closing the question returns to the lesson without reopening the notes. No pupil responses are collected or saved. The original mathematical questions, animations, hidden answers, practice and lesson progression remain unchanged.
 
 Presentation instructions and commentary stay in Teacher notes. Student-facing mathematical questions remain in their normal position. The six lesson engines and the fraction, ratio and decimal exact-problem dialogs call `tools/_shared/thinking-routines.js` after updating their displays. Future teaching guidance belongs in the slide's `note` field, or an explicit `[data-teacher-only]` element that is moved into the notes.
+
+## Required common opening and ending
+
+Start every lesson with **Getting Started**: four topic-related prerequisite questions, compactly displayed, with individually hidden answers. Finish with the distinct **Thinking About Thinking** page: nine unlabelled coloured circles in a diamond, drawn freshly from the existing 42-question reflection bank, revealing a question and the controllable five-minute timer when chosen. Use the shared normalisation in `tools/_shared/lesson-bookends.js`; retain mathematical teaching stages and avoid duplicating a replaced starter. New lesson routes need their own four-question prerequisite set.

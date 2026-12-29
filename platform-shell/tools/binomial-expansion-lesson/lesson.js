@@ -114,7 +114,9 @@ if(lessonNumber===1){
  ];
 }
 const reflection=window.KaizenLessonSupport.reflectionSlide();reflection.phase=4;slides.push(reflection);
+window.KaizenLessonBookends.normalize(slides);
 let state={slide:0,reveal:0};try{const saved=JSON.parse(localStorage.getItem(storageKey));if(saved&&Number.isInteger(saved.slide)&&saved.slide>=0&&saved.slide<slides.length&&Number.isInteger(saved.reveal)&&saved.reveal>=0&&saved.reveal<=slides[saved.slide].steps)state=saved;}catch{}
+state={slide:0,reveal:0};
 const stage=document.getElementById('stage');
 function update(){
  stage.querySelectorAll('[data-step]').forEach(node=>node.classList.toggle('shown',Number(node.dataset.step)<=state.reveal));

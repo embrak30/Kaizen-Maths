@@ -216,14 +216,16 @@ const lessonSections=[
  {start:15,end:29,label:'4 · Work towards independence'},
  {start:29,end:slides.length,label:'5 · Check and reflect'}
 ];
-function sectionFor(index){return lessonSections.find(section=>index>=section.start&&index<section.end);}
+function sectionFor(index){const item=slides[index];if(item.bookend==='start')return {label:'Getting Started'};if(item.bookend==='finish')return {label:'Thinking About Thinking'};const original=item.originalIndex??index;return lessonSections.find(section=>original>=section.start&&original<section.end)||lessonSections[0];}
 
+window.KaizenLessonBookends.normalize(slides);
 let state = {slide:0,reveal:0};
 try {
   const stored = JSON.parse(localStorage.getItem(storageKey));
   if (stored && Number.isInteger(stored.slide) && stored.slide>=0 && stored.slide<slides.length && Number.isInteger(stored.reveal) && stored.reveal>=0 && stored.reveal<=slides[stored.slide].steps) state=stored;
 } catch {}
 function save() { try {localStorage.setItem(storageKey,JSON.stringify(state));} catch {} }
+state={slide:0,reveal:0};
 const stage = document.getElementById('stage');
 function updateReveals(){
   stage.querySelectorAll('[data-step]').forEach(el=>el.classList.toggle('shown',Number(el.dataset.step)<=state.reveal));
@@ -257,7 +259,7 @@ function render(){
   window.KaizenLessonSupport.bind(stage);
   document.getElementById('note-title').textContent=slide.name;
   document.getElementById('note-body').textContent=slide.note;
-  document.getElementById('outline-links').innerHTML=slides.map((s,i)=>(lessonSections.some(section=>section.start===i)?'<h3 class="outline-section">'+sectionFor(i).label+'</h3>':'')+'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');
+  document.getElementById('outline-links').innerHTML=slides.map((s,i)=>((i===0||sectionFor(i).label!==sectionFor(i-1).label)?'<h3 class="outline-section">'+sectionFor(i).label+'</h3>':'')+'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');
   document.querySelectorAll('[data-slide]').forEach(b=>b.onclick=()=>{state={slide:Number(b.dataset.slide),reveal:0};render();document.getElementById('lesson-outline').close();});
   stage.querySelectorAll('.answer-toggle,.working-toggle').forEach(button=>button.onclick=()=>{
     if(button.classList.contains('working-toggle')){
