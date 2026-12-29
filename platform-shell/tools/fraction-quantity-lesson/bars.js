@@ -37,7 +37,7 @@ function draw(q,step){const visual=q.frames&&q.frames[step-1];if(visual){q={...q
  if(change){if(q.reverse&&!q.up&&step>=3)body+=brace(X,(q.n-q.a)*s,205,value(X+(q.n-q.a)*s/2,236,q.given,q.unit),true);if(step>=5){const n=q.reverse?q.n:q.factor;body+=brace(X,n*s,q.reverse&&!q.up?280:205,value(X+n*s/2,q.reverse&&!q.up?311:236,q.answer,q.unit),true);}}
 
  if(q._visual&&q._visual.phase==='fit')for(let i=0;i<baseCount;i++)body+=rect(X+i*s,Y,s,'none','fit-unit','animation-delay:'+i*.12+'s');
- if(q._visual&&['reference','fit'].includes(q._visual.phase)){const ref=q.type==='known'?q.knownCount:q.type==='reverse'?q.a:q.target;body+=brace(X,ref*s,280,text(X+ref*s/2,310,q._visual.phase==='fit'?ref+' of '+baseCount+' equal parts':'Reference fraction',19),true);}
+ if(q._visual&&['reference','fit'].includes(q._visual.phase)){const ref=q.type==='known'?q.knownCount:q.type==='reverse'?q.a:q.target;body+=brace(X,ref*s,280,text(X+ref*s/2,310,q._visual.phase==='fit'?ref+' of '+baseCount+' equal parts':q.percent!=null?'Reference percentage':'Reference fraction',19),true);}
  if(step===1)body+='<path class="draw-whole" d="M50 100H'+(X+baseCount*s)+'V164H50Z"/>';
  return '<svg class="fraction-bar quantity-model'+(step===1?' initial-draw':'')+'" viewBox="0 0 700 390" role="img" aria-label="Bar model with equal units and labelled known and unknown quantities">'+body+'</svg>';
 }
@@ -64,7 +64,7 @@ function multiBars(q,step){
   if(phase==='questions')for(let i=0;i<firstCount;i++)top+=text(X+(i+.5)*part,firstY+29,'?',24,'middle',i<(reverse?q.b:q.a)?'white':step>=3?'white':'#172b49');
   if(phase==='unit')top+=insideValue(X+((reverse?q.b:0)+.5)*part,firstY+15,reverse?M.div(q.given,M.R(q.d-q.b)):M.div(q.whole,M.R(q.n)),true);
   if(phase==='fit')for(let i=0;i<firstCount;i++)top+=box(X+i*part,firstY,part,'none','class="fit-unit" style="animation-delay:'+i*.12+'s"');
-  if(phase==='reference'||phase==='fit'){const start=reverse?X+firstWidth*q.b/q.d:X,len=reverse?firstWidth*(q.d-q.b)/q.d:selW;top+=box(start,firstY,len,'none','class="reference-outline"');top+=text(330,216,phase==='fit'?(reverse?q.d-q.b:q.a)+' of '+firstCount+' equal parts':'Reference fraction',20);}
+  if(phase==='reference'||phase==='fit'){const start=reverse?X+firstWidth*q.b/q.d:X,len=reverse?firstWidth*(q.d-q.b)/q.d:selW;top+=box(start,firstY,len,'none','class="reference-outline"');top+=text(330,216,phase==='fit'?(reverse?q.d-q.b:q.a)+' of '+firstCount+' equal parts':q.percent!=null?'Reference percentage':'Reference fraction',20);}
  }
  let body='<g class="'+(step>=transition?'bar-reference':'')+'" data-reference-for="second">'+top+'</g>';
  if(step>=transition){
@@ -85,7 +85,7 @@ function multiBars(q,step){
    if(step>=calcStep){const one=reverse?M.div(q.afterFirst,M.R(q.n-q.a)):sharing?q.answer:M.div(q.afterFirst,M.R(q.d));for(let i=0;i<(q._visual&&q._visual.phase==='unit'?1:n);i++)body+=insideValue(X+(i+.5)*part,secondY+15,one,true);}
   }
   if(q._visual&&q._visual.phase==='fit'){const n=reverse?q.n:q.d;for(let i=0;i<n;i++)body+=box(X+i*secondWidth/n,secondY,secondWidth/n,'none','class="fit-unit" style="animation-delay:'+i*.12+'s"');}
-  if(q._visual&&['reference','fit'].includes(q._visual.phase)){const part=secondWidth/(reverse?q.n:q.d),start=reverse?X+q.a*part:X,len=(reverse?q.n-q.a:sharing?1:q.b)*part;body+=box(start,secondY,len,'none','class="reference-outline"');body+=text(330,448,q._visual.phase==='fit'?(reverse?q.n-q.a:sharing?1:q.b)+' of '+(reverse?q.n:q.d)+' equal parts':'Reference fraction',19);}
+  if(q._visual&&['reference','fit'].includes(q._visual.phase)){const part=secondWidth/(reverse?q.n:q.d),start=reverse?X+q.a*part:X,len=(reverse?q.n-q.a:sharing?1:q.b)*part;body+=box(start,secondY,len,'none','class="reference-outline"');body+=text(330,448,q._visual.phase==='fit'?(reverse?q.n-q.a:sharing?1:q.b)+' of '+(reverse?q.n:q.d)+' equal parts':q.percent!=null?'Reference percentage':'Reference fraction',19);}
   body+=box(X,secondY,secondWidth,'none','class="bar-outline" data-stage-bar="second"');
   if(reverse&&step>=5){const len=W*(q.n-q.a)/q.n;body+=brace(X+W*q.a/q.n,len,375,value(X+W*q.a/q.n+len/2,403,q.afterFirst,q.unit),true);}
   if(sharing&&step>=7)body+=text(X,405,'Each share:',19,'start')+value(260,404,q.answer,q.unit);
