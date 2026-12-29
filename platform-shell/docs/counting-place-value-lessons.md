@@ -30,3 +30,9 @@ Addition/subtraction, broader hundreds/thousands work, digit ordering beyond two
 - Unit checks cover all base-ten values 0–999, frame counts 0–20, seeded practice arithmetic/variation across four modes, KaTeX validity at every authored reveal and shared renderer use.
 - Browser checks exercise every lesson stage, hidden answers, model/solution reveals, selected/fresh restoration, teacher notes, reload/restart, reflection, 390/820px widths and the original tray’s three delegated modes.
 - Desktop content reserves reveal space. Mobile allows vertical scrolling rather than clipping teaching content. Production deployment and a classroom teacher review remain separate steps.
+
+## Maths-formatting audit — 29 December 2026
+
+Checked all four lessons, including every authored reveal, all four starter sets, selected practice, sampled fresh-practice text (1,000 seeds per mode) and the adjustable-model displays. The previously corrected exchange remains `10 ones = 1 ten`; no additional broken mathematics formatting was found. New regression checks compare the complete set of authored equations against their intended notation and reject unintended JavaScript control characters, stray commands and replacement characters. KaTeX’s source annotations are intentionally excluded from visible-text checks.
+
+Local Chrome checks passed for all 39 lesson pages/stages and their reveals, with no desktop overflow, raw commands or KaTeX errors. The exchange was visually inspected at desktop and mobile widths. All 21 relevant unit tests passed. This audit does not certify production deployment or every possible future generated set.

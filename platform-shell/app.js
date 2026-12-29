@@ -37,6 +37,86 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "multiplication-groups-lesson", title: "Equal groups and multiplication: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Build equal groups one at a time, count in equal jumps and connect multiplication to bars, with fresh practice.",
+    tags: ["multiplication", "division", "arrays", "equal groups", "sharing", "grouping", "remainders", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/multiplication-groups-lesson/index.html?v=multiplicative-lessons-2",
+    teacherNotes: ["Student-facing questions, slow reveals and in-lesson fresh practice. Teacher guidance remains separate.", "Distinguish the total, number of groups and amount per group. Intermediate results retain their own units in a new model.", "Worked solutions, inverse checks, remainder interpretation and original-set restoration stay in the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "multiplication-arrays-lesson", title: "Arrays and connected products: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Explore rows, columns, turned arrays and split arrays with the same counters and fresh generated problems.",
+    tags: ["multiplication", "division", "arrays", "equal groups", "sharing", "grouping", "remainders", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/multiplication-arrays-lesson/index.html?v=multiplicative-lessons-2",
+    teacherNotes: ["Student-facing questions, slow reveals and in-lesson fresh practice. Teacher guidance remains separate.", "Distinguish the total, number of groups and amount per group. Intermediate results retain their own units in a new model.", "Worked solutions, inverse checks, remainder interpretation and original-set restoration stay in the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "division-sharing-grouping-lesson", title: "Sharing and grouping: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Distribute objects one at a time, form known-size groups, and connect both meanings of division to bars and fresh practice.",
+    tags: ["multiplication", "division", "arrays", "equal groups", "sharing", "grouping", "remainders", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/division-sharing-grouping-lesson/index.html?v=multiplicative-lessons-2",
+    teacherNotes: ["Student-facing questions, slow reveals and in-lesson fresh practice. Teacher guidance remains separate.", "Distinguish the total, number of groups and amount per group. Intermediate results retain their own units in a new model.", "Worked solutions, inverse checks, remainder interpretation and original-set restoration stay in the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "multiplication-division-facts-lesson", title: "Connected facts and remainders: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Connect multiplication and division facts, interpret remainders, and decide when complete groups or an extra vehicle are needed.",
+    tags: ["multiplication", "division", "arrays", "equal groups", "sharing", "grouping", "remainders", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/multiplication-division-facts-lesson/index.html?v=multiplicative-lessons-2",
+    teacherNotes: ["Student-facing questions, slow reveals and in-lesson fresh practice. Teacher guidance remains separate.", "Distinguish the total, number of groups and amount per group. Intermediate results retain their own units in a new model.", "Worked solutions, inverse checks, remainder interpretation and original-set restoration stay in the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "multiplication-division-problems-lesson", title: "Multi-step multiplication and division: Multiplication and Division Lesson", category: "Numbers", level: "Primary / equal groups to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Solve original multi-step multiplication and division problems using a new model after each calculation, with intermediate units, reverse problems and remainder reasoning.",
+    tags: ["multiplication", "division", "arrays", "equal groups", "sharing", "grouping", "remainders", "bar models", "primary", "ready-to-teach", "lesson"],
+    toolPath: "tools/multiplication-division-problems-lesson/index.html?v=multiplicative-lessons-2",
+    teacherNotes: ["Student-facing questions, slow reveals and in-lesson fresh practice. Teacher guidance remains separate.", "Distinguish the total, number of groups and amount per group. Intermediate results retain their own units in a new model.", "Worked solutions, inverse checks, remainder interpretation and original-set restoration stay in the lesson. Students work on paper or explain orally."]
+  },
+  {
+    slug: "addition-joining-lesson", title: "Joining and counting on: Addition and Subtraction Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Join collections, count on one object at a time and connect counters to an addition bar, with fresh practice.",
+    tags: ["addition", "subtraction", "primary", "bar models", "missing amounts", "regrouping", "ready-to-teach", "lesson"],
+    toolPath: "tools/addition-joining-lesson/index.html?v=additive-lessons-2",
+    teacherNotes: ["Project the student-facing questions; teacher guidance stays in Teacher notes.", "The whole, parts, known values, unknowns and calculation are revealed separately. Multi-step problems use a fresh bar after each result.", "Fresh questions, selected sets, model steps and full worked solutions remain inside the lesson. Students respond on paper or orally."]
+  },
+  {
+    slug: "subtraction-taking-away-lesson", title: "Taking away and counting back: Addition and Subtraction Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Take objects away one at a time, count back and connect remaining and removed parts using bars and inverse checks.",
+    tags: ["addition", "subtraction", "primary", "bar models", "missing amounts", "regrouping", "ready-to-teach", "lesson"],
+    toolPath: "tools/subtraction-taking-away-lesson/index.html?v=additive-lessons-2",
+    teacherNotes: ["Project the student-facing questions; teacher guidance stays in Teacher notes.", "The whole, parts, known values, unknowns and calculation are revealed separately. Multi-step problems use a fresh bar after each result.", "Fresh questions, selected sets, model steps and full worked solutions remain inside the lesson. Students respond on paper or orally."]
+  },
+  {
+    slug: "addition-subtraction-missing-lesson", title: "Differences and missing amounts: Addition and Subtraction Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Use part-whole and comparison bars to find a difference, a missing part or an unknown start, with fresh practice.",
+    tags: ["addition", "subtraction", "primary", "bar models", "missing amounts", "regrouping", "ready-to-teach", "lesson"],
+    toolPath: "tools/addition-subtraction-missing-lesson/index.html?v=additive-lessons-2",
+    teacherNotes: ["Project the student-facing questions; teacher guidance stays in Teacher notes.", "The whole, parts, known values, unknowns and calculation are revealed separately. Multi-step problems use a fresh bar after each result.", "Fresh questions, selected sets, model steps and full worked solutions remain inside the lesson. Students respond on paper or orally."]
+  },
+  {
+    slug: "addition-subtraction-regrouping-lesson", title: "Exchanging tens and ones: Addition and Subtraction Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Explain two-digit addition and subtraction with slow exchanges of tens and ones, vertical calculations and fresh practice.",
+    tags: ["addition", "subtraction", "primary", "bar models", "missing amounts", "regrouping", "ready-to-teach", "lesson"],
+    toolPath: "tools/addition-subtraction-regrouping-lesson/index.html?v=additive-lessons-2",
+    teacherNotes: ["Project the student-facing questions; teacher guidance stays in Teacher notes.", "The whole, parts, known values, unknowns and calculation are revealed separately. Multi-step problems use a fresh bar after each result.", "Fresh questions, selected sets, model steps and full worked solutions remain inside the lesson. Students respond on paper or orally."]
+  },
+  {
+    slug: "addition-subtraction-problems-lesson", title: "Multi-step bar-model problems: Addition and Subtraction Lesson", category: "Numbers", level: "Primary / foundations to upper-primary challenge",
+    type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
+    description: "Solve varied multi-step additive problems with a new bar after each calculation, including reverse changes, transfers and comparison chains.",
+    tags: ["addition", "subtraction", "primary", "bar models", "missing amounts", "regrouping", "ready-to-teach", "lesson"],
+    toolPath: "tools/addition-subtraction-problems-lesson/index.html?v=additive-lessons-2",
+    teacherNotes: ["Project the student-facing questions; teacher guidance stays in Teacher notes.", "The whole, parts, known values, unknowns and calculation are revealed separately. Multi-step problems use a fresh bar after each result.", "Fresh questions, selected sets, model steps and full worked solutions remain inside the lesson. Students respond on paper or orally."]
+  },
+  {
     slug: "counting-collections-lesson", title: "Counting collections: Counting and Place Value Lesson", category: "Numbers", level: "Early primary / Grades 1–3",
     type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
     description: "Count each counter once, preserve the total when rearranging, explore zero and one more, then try fresh questions.",
@@ -3359,6 +3439,16 @@ const subjectToolGroups = {
     "four-operations": "Number Fluency and Operations",
     "missing-number-boxes": "Number Fluency and Operations",
     "order-of-operations": "Number Fluency and Operations",
+    "multiplication-groups-lesson": "Number Fluency and Operations",
+    "multiplication-arrays-lesson": "Number Fluency and Operations",
+    "division-sharing-grouping-lesson": "Number Fluency and Operations",
+    "multiplication-division-facts-lesson": "Number Fluency and Operations",
+    "multiplication-division-problems-lesson": "Number Fluency and Operations",
+    "addition-joining-lesson": "Number Fluency and Operations",
+    "subtraction-taking-away-lesson": "Number Fluency and Operations",
+    "addition-subtraction-missing-lesson": "Number Fluency and Operations",
+    "addition-subtraction-regrouping-lesson": "Number Fluency and Operations",
+    "addition-subtraction-problems-lesson": "Number Fluency and Operations",
     "counting-collections-lesson": "Number Fluency and Operations",
     "comparing-quantities-lesson": "Number Fluency and Operations",
     "making-ten-lesson": "Number Fluency and Operations",

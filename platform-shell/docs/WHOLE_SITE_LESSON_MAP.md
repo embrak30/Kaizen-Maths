@@ -8,6 +8,10 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **Implementation update, 29 December 2026:** P01 now has four locally implemented lessons: Counting collections, Comparing quantities, Making ten, and Tens and ones. See [the implementation notes](counting-place-value-lessons.md). The registry counts below remain the planning-audit snapshot; the current catalogue has 194 entries and 40 lessons. Other proposed series remain unbuilt.
 
+> **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
+
+> **P03 implementation update, 29 December 2026:** Multiplication and division now has five local lessons covering equal groups, arrays, sharing/grouping, connected facts/remainders and multi-step bar-model problems. See [the implementation notes](multiplication-division-lessons.md). The current catalogue has 204 entries and 50 lessons across 12 topic groups. Planning-snapshot counts below are retained.
+
 ## 1. Agreed lesson experience
 
 Every proposed lesson follows this common experience, with subject-specific mathematics rather than a repeated script:

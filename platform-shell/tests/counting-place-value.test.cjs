@@ -7,3 +7,19 @@ test('every teaching slide has its own guidance and valid mathematical reveals',
 test('lessons and the original tray use the same manipulative model',()=>{const tray=fs.readFileSync('tools/elementary-manipulatives/index.html','utf8');for(const fn of ['baseTenHTML','tenFramesHTML','countersHTML'])assert.ok(tray.includes('KaizenPrimaryManipulatives.'+fn));for(const slug of C.routes){const html=fs.readFileSync('tools/'+slug+'/index.html','utf8');assert.ok(html.includes('primary-manipulative-model.js'));assert.ok(html.includes('tool-access-guard.js'));assert.ok(html.includes('lesson-bookends.js'));}});
 test('regrouping preserves all unit squares and selects exactly ten',()=>{for(let n=10;n<=19;n++)for(let phase=1;phase<=5;phase++){const html=M.groupingHTML(n,phase);assert.equal((html.match(/class="unit"/g)||[]).length,n);assert.equal((html.match(/selected-ten/g)||[]).length,phase>=2?10:0);assert.equal((html.match(/joined-ten/g)||[]).length,phase>=4?10:0);}});
 test('exchange notation preserves text commands instead of JavaScript tab escapes',()=>{let step=2;const maths=[];const slides=C.build(4,{math:t=>{maths.push(t);return t;},box:(t,b)=>t+b,columns:(a,b)=>a+b,reveal:(n,h)=>h,read:()=>step});slides.find(s=>s.name==='Across a ten').content();assert.ok(maths.includes(String.raw`10\text{ ones}=1\text{ ten}`));assert.ok(maths.every(t=>!/[\t\r\n]/.test(t)));const katex=require('../assets/vendor/katex/katex.min.js');const html=katex.renderToString(maths.find(t=>t.includes('ones')),{throwOnError:true});assert.ok(!html.includes('extones'));});
+test('all authored equations preserve their intended notation at every reveal',()=>{
+ const katex=require('../assets/vendor/katex/katex.min.js');
+ const expected=[['7','7+1=8','0'],['5=5','8>5','5<8'],['7+3=10','4+6=10','6+4=10','10+3=13','8+2=10'],['14=10+4','20+3=23','23<32','40=40+0',String.raw`10\text{ ones}=1\text{ ten}`,'19+1=20']];
+ for(let level=1;level<=4;level++){
+  let step=0;const actual=new Set();
+  const slides=C.build(level,{math:tex=>{assert.ok(!/[\u0000-\u001f\u007f\ufffd]/.test(tex),'Unintended escape/control character in '+JSON.stringify(tex));actual.add(tex);return katex.renderToString(tex,{displayMode:true,throwOnError:true,strict:'error'});},box:(t,b)=>t+b,columns:(a,b)=>a+b,reveal:(n,h)=>h,read:()=>step});
+  for(const s of slides)if(s.content)for(step=0;step<=s.steps;step++){const html=s.content();assert.ok(!/katex-error|extones|extten|\\(?:text|frac)\{|\ufffd/.test(html.replace(/<annotation\b[^>]*>[\s\S]*?<\/annotation>/g,'')),'Malformed equation in '+s.name);}
+  assert.deepEqual([...actual].sort(),expected[level-1].sort());
+ }
+});
+test('counting starters and sampled fresh practice have no stray markup or broken encoding',()=>{
+ const b={window:null,katex:require('../assets/vendor/katex/katex.min.js')};b.window=b;vm.createContext(b);vm.runInContext(fs.readFileSync('tools/_shared/lesson-bookends.js','utf8'),b);
+ const clean=value=>assert.ok(!/[\u0000-\u001f\u007f\ufffd]|\\(?:text|frac|times)|extones|extten|[<>]/.test(value),JSON.stringify(value));
+ for(const slug of C.routes){for(const q of b.KaizenLessonBookends.starters[slug]){clean(q.question);clean(q.answer);}const html=b.KaizenLessonBookends.gettingStarted(slug).content();assert.ok(!/katex-error|extones|extten|\ufffd/.test(html));}
+ for(const mode of ['count','compare','ten','place'])for(let seed=0;seed<1000;seed++)for(const p of M.practice(mode,seed))for(const field of ['prompt','answer','working'])clean(p[field]);
+});
