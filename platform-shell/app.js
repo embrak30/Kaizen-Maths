@@ -1311,7 +1311,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-lesson/index.html?v=percentage-lessons-1",
+    toolPath: "tools/percentage-lesson/index.html?v=percentage-pictures-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1319,7 +1319,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-change-lesson/index.html?v=percentage-lessons-1",
+    toolPath: "tools/percentage-change-lesson/index.html?v=percentage-pictures-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1327,7 +1327,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first percentage lessons with animated bars, slow click-through reveals, fresh practice and exact worked solutions. Identify 100% before finding a percentage, a changed amount or an original whole.",
     tags: ["percentages", "bar models", "percentage of a quantity", "reverse percentages", "percentage increase", "percentage decrease", "multi-step", "ready-to-teach"],
-    toolPath: "tools/percentage-problems-lesson/index.html?v=percentage-lessons-1",
+    toolPath: "tools/percentage-problems-lesson/index.html?v=percentage-pictures-1",
     teacherNotes: ["One of three linked percentage lessons. Teacher guidance is separate from the projected student view.", "Reveal the whole, partitions, reference, unknowns and unit value separately. Multi-step problems use a new bar for the new whole.", "Fresh questions include exact animated working. Students work on paper; no automated grading is added."]
   },
   {
@@ -1335,7 +1335,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-lesson/index.html?v=ratio-lessons-1",
+    toolPath: "tools/ratio-lesson/index.html?v=context-pictures-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1343,7 +1343,7 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/ratio-problems-lesson/index.html?v=ratio-lessons-1",
+    toolPath: "tools/ratio-problems-lesson/index.html?v=context-pictures-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
   },
   {
@@ -1351,8 +1351,32 @@ const tools = [
     type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
     description: "Question-first ratio and proportion lessons with equal-unit bars, slow click-through reveals, thinking questions and fresh practice with exact worked solutions.",
     tags: ["ratio", "proportion", "bar models", "sharing in a ratio", "known difference", "direct proportion", "inverse proportion", "ready-to-teach"],
-    toolPath: "tools/proportion-lesson/index.html?v=ratio-lessons-1",
+    toolPath: "tools/proportion-lesson/index.html?v=context-pictures-1",
     teacherNotes: ["One of three linked ratio and proportion lessons. Teacher guidance is separate from the projected student view.", "Identify the known span before finding one unit. Reveal each step separately; fresh problems include exact animated working.", "Students explain and work on paper. Direct and inverse models include their constant-rate assumptions; no automated grading is added."]
+  },
+  {
+    slug: "decimal-lesson", title: "Decimal Addition and Subtraction: Place-value Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
+    tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
+    toolPath: "tools/decimal-lesson/index.html?v=context-pictures-1",
+    teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
+  },
+  {
+    slug: "decimal-product-lesson", title: "Decimal Multiplication: Place-value Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
+    tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
+    toolPath: "tools/decimal-product-lesson/index.html?v=context-pictures-1",
+    teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
+  },
+  {
+    slug: "decimal-division-lesson", title: "Decimal Division: Place-value Lesson", category: "Numbers", level: "Upper primary / secondary",
+    type: "Interactive Explainer", access: "Trial", status: "Imported", imported: true,
+    description: "Question-first decimal lessons with place-value charts, slow exchanges, partial products and equivalent division. Includes thinking questions and fresh practice with exact step-by-step working.",
+    tags: ["decimals", "place value", "addition", "subtraction", "multiplication", "division", "regrouping", "long division", "ready-to-teach"],
+    toolPath: "tools/decimal-division-lesson/index.html?v=context-pictures-1",
+    teacherNotes: ["One of three linked decimal calculation lessons. Teacher guidance is separate from the projected student view.", "Reveal place-value alignment, each exchange, partial product or division action separately. Fresh problems include exact animated working.", "Students explain and work on paper. Division examples have terminating decimal answers; no automated grading is added."]
   },
   {
     slug: "fraction-product-lesson", title: "Multiplying Fractions: Models and Animated Procedure", category: "Numbers", level: "Upper primary / early secondary / ages 8–12",
@@ -3316,6 +3340,10 @@ const subjectToolGroups = {
     "ratio-lesson": "Ratio, Proportion and Units",
     "ratio-problems-lesson": "Ratio, Proportion and Units",
     "proportion-lesson": "Ratio, Proportion and Units",
+    "decimal-lesson": "Fractions, Decimals and Percentages",
+    "decimal-product-lesson": "Fractions, Decimals and Percentages",
+    "decimal-division-lesson": "Fractions, Decimals and Percentages",
+
 
 
     "fraction-product-lesson": "Fractions, Decimals and Percentages",
@@ -32336,6 +32364,7 @@ function renderReadyToTeachLessons() {
       ['▰','Fractions · Bar Model Problems','Use bars to reason through quantities, missing wholes, fractional changes, groups, equal sharing and multi-step real-world problems. Includes fresh questions with exact bar-model working.','#/classroom/fraction-quantity-lesson','teal','<a class="resource-choice-action" href="#/classroom/fraction-quantity-lesson">Quantities →</a><a class="resource-choice-secondary" href="#/classroom/fraction-change-lesson">Changes →</a><a class="resource-choice-secondary" href="#/classroom/fraction-groups-lesson">Groups →</a><a class="resource-choice-secondary" href="#/classroom/fraction-problems-lesson">Multi-step →</a>'],
       ['%','Percentages · Bar Model Lessons','Identify 100%, find percentages and original amounts, then work through changes and multi-step problems with separate bars. Includes fresh practice and slow animated working.','#/classroom/percentage-lesson','blue','<a class="resource-choice-action" href="#/classroom/percentage-lesson">Quantities →</a><a class="resource-choice-secondary" href="#/classroom/percentage-change-lesson">Changes →</a><a class="resource-choice-secondary" href="#/classroom/percentage-problems-lesson">Multi-step →</a>'],
       [':','Ratio and Proportion · Bar Model Lessons','Build equal ratio units, share totals, use known shares and differences, then explore changes and direct or inverse proportion. Includes slow reveals and fresh practice.','#/classroom/ratio-lesson','teal','<a class="resource-choice-action" href="#/classroom/ratio-lesson">Ratio →</a><a class="resource-choice-secondary" href="#/classroom/ratio-problems-lesson">Missing amounts →</a><a class="resource-choice-secondary" href="#/classroom/proportion-lesson">Proportion →</a>'],
+      ['0.1','Decimals · Place-value Lessons','Align place values, exchange units, build partial products and divide with a clear reason for every step. Thinking questions and fresh worked practice.','#/classroom/decimal-lesson','blue','<a class="resource-choice-action" href="#/classroom/decimal-lesson">Add &amp; subtract →</a><a class="resource-choice-secondary" href="#/classroom/decimal-product-lesson">Multiply →</a><a class="resource-choice-secondary" href="#/classroom/decimal-division-lesson">Divide →</a>'],
       ['=','Simultaneous Equations · Lesson 1','Find a shared solution. Add or subtract equations, reveal the working vertically and check both values. Grade 10 / GCSE Higher · Elimination method.','#/classroom/simultaneous-equations-lesson','violet','<a class="resource-choice-action" href="#/classroom/simultaneous-equations-lesson">Teach this lesson →</a><a class="resource-choice-secondary" href="#/classroom/simultaneous-equations">More questions in the practice tool</a>'],
       ['△','Pythagoras’ Theorem · Two Lessons','Begin with the core method, then develop connected triangles and three-stage applications. Both lessons include generated starters and practice, followed by reflective exit tickets.','#/classroom/pythagoras-lesson','teal','<a class="resource-choice-action" href="#/classroom/pythagoras-lesson">Lesson 1: Core method →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-applications-lesson">Lesson 2: Connected problems →</a><a class="resource-choice-secondary" href="#/classroom/pythagoras-proof">Explore the animated proof</a>'],
       ['(a+b)ⁿ','Binomial Expansion · Three Lessons','Build expansions with Pascal’s triangle, use combinations and general terms, then explore rational indices and original Edexcel-style exam practice.','#/classroom/binomial-expansion-lesson','amber','<a class="resource-choice-action" href="#/classroom/binomial-expansion-lesson">Lesson 1: Pascal’s triangle →</a><a class="resource-choice-secondary" href="#/classroom/binomial-combinations-lesson">Lesson 2: Combinations and terms →</a><a class="resource-choice-secondary" href="#/classroom/binomial-exam-lesson">Lesson 3: Series and exam practice →</a><a class="resource-choice-secondary" href="#/classroom/binomial-expansion">Open the practice generator</a>'],

@@ -19,3 +19,11 @@ test('fresh percentage problems are reproducible, varied and render at every rev
 test('each percentage lesson includes selected teaching, fresh activities and separate guidance',()=>{
  for(const level of [1,2,3]){const v={...w,document:{body:{dataset:{lesson:String(level)}}},KaizenQuantityView:{view:(q,step)=>step?w.KaizenQuantityBars.draw(q,step):M.promptHtml(q)}};v.window=v;vm.createContext(v);vm.runInContext(fs.readFileSync('tools/percentage-lesson/lesson.js','utf8'),v);let reveal=0;const slides=v.KaizenFractionLesson.build({S:(name,title,lead,steps,content,note)=>({name,title,lead,steps,content,note}),P:(t,b)=>t+b,G:(a,b)=>a+b,Q:s=>s,R:(n,s)=>reveal>=n?s:'',math:t=>w.katex.renderToString(t,{throwOnError:true}),activity:(name,mode)=>({name,mode}),revealCount:()=>reveal});assert.equal(slides.length,8);assert.ok(slides.filter(s=>s.mode).length>=3);for(const s of slides.filter(s=>s.content)){reveal=0;assert.ok(!s.content().includes('<svg'));for(reveal=1;reveal<=s.steps;reveal++)assert.ok(!/NaN|undefined/.test(s.content()));assert.ok(s.note);}}
 });
+test('product pictures show only known prices and remain locally bundled',()=>{
+ vm.runInContext(fs.readFileSync('tools/percentage-lesson/pictures.js','utf8'),w);const P=w.KaizenPercentagePictures;
+ for(const name of Object.keys(P.products)){assert.ok(fs.statSync('tools/percentage-lesson/assets/'+name+'.jpg').size<100000);}
+ const reverse=M.make('reverse-decrease',{given:M.R(64),a:1,n:5,unit:'$',product:'backpack'}),rh=P.markup(reverse,'Question');assert.ok(rh.includes('Sale price:'));assert.ok(rh.includes('64'));assert.ok(!rh.includes('>80<'));assert.equal(P.knownPrice(reverse).value.n,64);assert.ok(rh.includes('20% off'));
+ const successive=M.make('remainder',{whole:M.R(120),a:1,n:4,b:1,d:5,unit:'$',product:'coat'}),sh=P.markup(successive,'Question');assert.ok(sh.includes('Original price:'));assert.ok(sh.includes('25% off'));assert.ok(sh.includes('then 20% off'));assert.ok(!sh.includes('>72<'));
+ const products=new Set();for(let seed=0;seed<60;seed++)for(const p of M.practice('mixed',seed,2)){if(!p.q.product)continue;products.add(p.q.product);assert.ok(p.prompt.includes('percentage-product'));assert.ok(p.prompt.includes(p.q.product));assert.ok(!p.prompt.includes('<div'));}
+ assert.equal(products.size,3);
+});

@@ -28,3 +28,11 @@ Fresh practice generates three reproducible problems with varied rates, quantiti
 `tests/percentage-lessons.test.cjs` checks selected exact answers, 210 deterministic mixed sets, every generated reveal's renderability and all three lesson structures. Shared fraction-quantity regression tests continue to apply. Browser checks cover all reveal layouts, hidden models/answers, generated-problem working, fresh/original controls, labels within SVG canvases and mobile widths.
 
 These are local application changes; deployment is separate.
+
+## Product-picture pilot
+
+Shopping examples in Changes and Multi-step now include matching, locally bundled backpack, coat and trainer illustrations. The selected backpack discount, reverse sale price and successive coat discounts keep their original numerical answers. The picture remains beside the question in later reveals and in the exact-problem working dialog. Relevant monetary fresh questions use the same products and matching wording; budgets, physical quantities and equal-sharing contexts do not receive unrelated product pictures.
+
+All price and discount labels are live KaTeX/HTML. Reverse examples show only the known changed/sale price, not the hidden original. Pictures have descriptive alt text, reserved dimensions, a compact desktop treatment and responsive narrow-screen layouts. No external image service or tracking request is introduced. Image sources, saved filenames and the complete generation prompts are documented in `tools/percentage-lesson/assets/README.md`.
+
+The percentage wrappers retain their semantic unit number separately from the shared lesson shell's internal level, preventing fraction-specific question formatting from appearing in percentage practice.

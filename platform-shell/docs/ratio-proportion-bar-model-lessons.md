@@ -32,3 +32,9 @@ Original and fresh practice contain three problems with independently hidden mod
 The new model, renderer, lesson sequences, working dialog and scoped styles live in `tools/ratio-lesson/`. The other two directories contain linked page wrappers. The unit reuses the established lesson shell and exact rational utilities, without changing existing generators, worksheet exports, database schemas or subscriptions.
 
 `tests/ratio-lessons.test.cjs` covers selected answers, 300 seeded mixed sets, invariants, generated mathematics, every model reveal and question-first lesson structures. Browser checks cover each selected reveal, canvas label bounds, hidden answers/models, exact-problem dialogs, fresh/original controls, and desktop/mobile layouts. Deployment is separate from these local changes.
+
+## Context pictures
+
+Selected ribbon-difference, notebook-price, recipe-scaling and pump examples now have compact context illustrations. Fresh notebook and inverse-proportion pump questions use matching pictures; unrelated budget-sharing and abstract ratio examples stay picture-free. The same picture remains beside the question during the slow reveals and in the exact-problem working dialog. Pictures do not encode task-specific counts, lengths or ratios: quantitative reasoning stays in the live text and bar model.
+
+Shared rendering and responsive styles live in `tools/_shared/lesson-pictures/`. Locally bundled assets, provenance and complete generation prompts are documented in its `assets/README.md`. Reserved image dimensions prevent loading from moving the question. No external image service, new access rule or change to arithmetic is introduced.
