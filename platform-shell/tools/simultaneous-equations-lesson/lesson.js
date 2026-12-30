@@ -251,7 +251,7 @@ function updateReveals(){
   save();
 
  window.KaizenLessonPractice.bind(stage,{getProblems:slides[state.slide].getProblems});
- window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});
+ window.KaizenLessonConcepts?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});
 }
 function render(){
   const slide=slides[state.slide];

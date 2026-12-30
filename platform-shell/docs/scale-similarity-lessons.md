@@ -37,3 +37,8 @@ This pilot covers directed positive scale factors, reductions, plan-unit convers
 Regression checks cover valid selected/fresh mathematics, determinism, preserved angles and side ratios, weighted tile/block totals, stage geometry, reverse calculations, mixed-measure units and hidden-data safeguards. Browser checks cover every lesson reveal, every explorer choice, selected practice, solution controls, fresh/original sets, notes, auto-play, restart, reflection and responsive widths. Separate checks cover genuine scale animation, manual choices, turning, reduced motion, measurement-label overlap/clipping and the compact library.
 
 Validation result: 60 regression checks passed across the new and preceding lesson contracts. All forty selected worked solutions passed browser checks. Lesson-flow, explorer choices, animation/reduced-motion, generated label placement and desktop/mobile checks passed. The catalogue's 80 lesson links remain accessible; changes have not been deployed.
+
+
+## Concept introduction pilot — 30 December 2026
+
+All five lessons now keep Getting Started first, then add a question-first visual comparison, a precise projected definition and keywords, followed by examples/non-examples with separate reasoning reveals. A Keywords header button revisits the definitions throughout the lesson. Existing visual manipulatives, slow mathematical reveals, fresh practice and worked solutions remain. Teaching guidance is confined to Teacher Notes. The implementation is opt-in through `tools/_shared/geometry-lesson-concepts.js` and `.css`; see `docs/lesson-introductions-review.md` for scope and validation. Local changes only; not deployed.

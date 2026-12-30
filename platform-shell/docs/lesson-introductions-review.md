@@ -1,6 +1,6 @@
 # Lesson introductions and classroom layout review
 
-30 December 2026. Scope: the 85 currently catalogued ready-to-teach lessons across 19 topic groups. This review distinguishes implemented layout repairs from a proposed teaching-template change. No new introduction or vocabulary stage has been rolled out.
+30 December 2026. Scope: the 85 currently catalogued ready-to-teach lessons across 19 topic groups. This review distinguishes implemented layout repairs from a proposed teaching-template change. The approved introduction and vocabulary structure is now implemented locally across all 85 lessons. The original Similarity/Transformations pilot and historical findings are recorded below; see `docs/lesson-concepts-rollout.md` for the subsequent 75-lesson rollout.
 
 ## Findings from the existing lesson structure
 
@@ -30,7 +30,7 @@ Changes apply to fifteen area/perimeter, volume/surface-area and scale/similarit
 - The reusable local-only browser check is `scripts/check-classroom-lesson-layout.cjs`. Supply `KAIZEN_PLAYWRIGHT_MODULE` if Playwright is outside normal module resolution; optionally set `KAIZEN_BROWSER_PATH`, `KAIZEN_LAYOUT_WIDTH`, `KAIZEN_LAYOUT_HEIGHT` and `KAIZEN_LAYOUT_REPORT`.
 - These are local code repairs, not a production deployment. The checks cover the sampled lesson states and generated model cases, not every possible random question on every device.
 
-## Proposed common teaching sequence — not implemented
+## Agreed teaching sequence — pilot implementation
 
 Keep the agreed Getting Started and Thinking About Thinking pages. Within the main lesson use:
 
@@ -110,8 +110,24 @@ Suggested core measurement wording:
 | Angles | vertex, interior/exterior, parallel, transversal, tangent; relevant named angle facts |
 | Trigonometry | opposite/adjacent relative to the chosen angle, hypotenuse, ratio, elevation/depression |
 
-## Recommended implementation sequence
+## Original pilot recommendation — subsequently completed
 
 Agree the introduction on Similarity and Transformations first, using their existing manipulatives. Then apply the reviewed pattern to the remaining series in small batches, preserving good existing concept introductions and adding only what is missing. Check mathematical wording, age suitability, non-examples, teacher-note separation and projection layout before marking each lesson reviewed.
 
-The pilot is a recommendation at this stage. No new introduction sequence, keyword panel or shared glossary has been installed by this repair.
+The approved ten-lesson pilot is now implemented locally, as recorded below. A rollout to the remaining lessons still requires review.
+
+
+## Approved Similarity and Transformations pilot
+
+Implemented locally on 30 December 2026 after approval. Each of the ten lessons retains Getting Started first, then adds Explore and Define (question → visual comparison → precise definition → keywords) and Examples and Non-examples (one explanation per reveal). Existing selected examples, adjustable/animated manipulatives, fresh/original practice, worked solutions, teacher notes and Thinking About Thinking remain in place.
+
+A student-facing Keywords button replaces the repeated topic label in the header, avoiding an extra navigation item. It opens the current lesson’s definitions at any stage. The corresponding vocabulary also appears in the main introduction. Pacing and discussion guidance are confined to the existing Teacher Notes dialog. Negative enlargement uses a signed displacement factor; similarity uses the positive length ratio. The combined-transformation comparison illustrates one pair whose order matters, without claiming that no transformations commute.
+
+Implementation: `tools/_shared/geometry-lesson-concepts.js` and `.css`, opted into the two lesson players and their ten HTML entry points. This shared pilot does not modify the global bookend normaliser or the other lesson engines.
+
+Validation: 46 focused automated checks pass, including the unchanged similarity/transformation models, practice and bookends. `scripts/check-geometry-lesson-concepts.cjs` checks all ten lessons’ 70 introduction reveal states, Keywords, teacher notes, navigation and restart/reload at desktop, tablet and mobile sizes. Desktop and tablet introductions fit the stage; narrow mobile screens stack vertically. No production deployment is included.
+
+
+## Whole-site rollout completed locally
+
+After approval, the remaining 75 lessons received topic-specific question-first introductions, precise definitions, three-to-five-term vocabulary references and examples/non-examples. Existing bookends, authored models, animations, mathematical methods, fresh practice and solutions are retained. The implementation and validation record is in `docs/lesson-concepts-rollout.md`. The earlier statements about a remaining rollout describe the pilot stage; all 85 catalogued lessons are now covered locally. No production deployment is included.
