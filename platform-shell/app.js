@@ -37,6 +37,41 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "translation-lesson", title: "Translation and column vectors: Transformations Lesson", category: "Geometry", level: "KS3 to GCSE",
+    type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
+    tags: ["transformation", "translation", "column vector", "coordinates", "inverse", "lesson", "ready-to-teach"],
+    description: "Animated grid mappings, slow vertex reveals, adjustable transformations, fresh practice and worked solutions.",
+    toolPath: "tools/translation-lesson/index.html?v=transform-series-1",
+  },
+  {
+    slug: "reflection-lesson", title: "Reflection and mirror lines: Transformations Lesson", category: "Geometry", level: "KS3 to GCSE",
+    type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
+    tags: ["transformation", "reflection", "mirror line", "symmetry", "coordinates", "lesson", "ready-to-teach"],
+    description: "Animated grid mappings, slow vertex reveals, adjustable transformations, fresh practice and worked solutions.",
+    toolPath: "tools/reflection-lesson/index.html?v=transform-series-1",
+  },
+  {
+    slug: "rotation-lesson", title: "Rotation about a centre: Transformations Lesson", category: "Geometry", level: "KS3 to GCSE",
+    type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
+    tags: ["transformation", "rotation", "centre", "clockwise", "anticlockwise", "coordinates", "lesson", "ready-to-teach"],
+    description: "Animated grid mappings, slow vertex reveals, adjustable transformations, fresh practice and worked solutions.",
+    toolPath: "tools/rotation-lesson/index.html?v=transform-series-1",
+  },
+  {
+    slug: "enlargement-lesson", title: "Enlargement about a centre: Transformations Lesson", category: "Geometry", level: "KS3 to GCSE",
+    type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
+    tags: ["transformation", "enlargement", "scale factor", "reduction", "negative", "centre", "coordinates", "lesson", "ready-to-teach"],
+    description: "Animated grid mappings, slow vertex reveals, adjustable transformations, fresh practice and worked solutions.",
+    toolPath: "tools/enlargement-lesson/index.html?v=transform-series-1",
+  },
+  {
+    slug: "combined-transformations-lesson", title: "Combined transformations and order: Transformations Lesson", category: "Geometry", level: "KS3 to GCSE",
+    type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
+    tags: ["transformation", "combined", "order", "inverse", "coordinates", "lesson", "ready-to-teach"],
+    description: "Animated grid mappings, slow vertex reveals, adjustable transformations, fresh practice and worked solutions.",
+    toolPath: "tools/combined-transformations-lesson/index.html?v=transform-series-1",
+  },
+  {
     slug: "scale-drawings-lesson", title: "Scale drawings and units: Scale and Similarity Lesson", category: "Geometry", level: "Upper primary to GCSE",
     type: "Interactive Explainer", imported: true, access: "Trial", status: "Pilot",
     tags: ["scale", "similarity", "length", "area", "volume", "scale factors", "lesson", "ready-to-teach"],
@@ -3723,6 +3758,11 @@ const subjectToolGroups = {
     "number-bases-number-sets": "Powers, Standard Form and Bases"
   },
   Geometry: {
+    "translation-lesson": "Coordinate Geometry",
+    "reflection-lesson": "Coordinate Geometry",
+    "rotation-lesson": "Coordinate Geometry",
+    "enlargement-lesson": "Coordinate Geometry",
+    "combined-transformations-lesson": "Coordinate Geometry",
     "scale-drawings-lesson": "Vectors and Similarity",
     "similar-lengths-lesson": "Vectors and Similarity",
     "similar-area-lesson": "Vectors and Similarity",

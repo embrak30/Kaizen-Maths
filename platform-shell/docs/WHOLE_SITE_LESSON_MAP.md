@@ -10,6 +10,8 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **G07 implementation update, 30 December 2026:** Five local transformation lessons cover translation, reflection, rotation, enlargement and ordered/inverse sequences, with parameter controls, enlarged grids and worked practice. The catalogue now has 239 tools and 85 lessons across 19 topics. See [implementation notes](transformation-lessons.md). Not yet deployed.
+
 > **G06 implementation update, 30 December 2026:** Five local scale/similarity lessons develop matching lengths, squared/cubed factors, reverse roots and mixed applications, with adjustable manipulatives and worked practice. The catalogue now has 234 tools and 80 lessons across 18 topics. See [implementation notes](scale-similarity-lessons.md). Not yet deployed.
 
 > **G05 implementation update, 30 December 2026:** Five local volume/surface-area lessons reuse the Nets Explorer hinge model, with dimensioned 3D diagrams, opening nets, fresh practice and worked solutions. The catalogue now has 229 tools and 75 lessons across 17 topics. See [implementation notes](volume-surface-area-lessons.md). Not yet deployed.
@@ -531,15 +533,15 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### G07 — Transformations
 
-**Learners:** KS3 / GCSE. **Status:** New. **Priority:** 2.
+**Learners:** KS3 / GCSE. **Status:** Five local pilot lessons (not deployed). **Priority:** 2.
 
 **Starting knowledge:** Coordinates, symmetry and scale factors.
 
-**Proposed lesson order:** 1. Translation → 2. reflection → 3. rotation → 4. enlargement → 5. combined transformations.
+**Implemented pilot order:** 1. Translation → 2. reflection → 3. rotation → 4. enlargement → 5. combined transformations.
 
 **Current supporting tools:** [Transformations](https://www.kaizenmaths.com/#/classroom/transformations), [Graphs, Transformations and Calculus: Animated Displays](https://www.kaizenmaths.com/#/classroom/dynamic-classroom-displays), [Board Displays and Blank Diagrams](https://www.kaizenmaths.com/#/classroom/classroom-displays).
 
-**Gap / authoring requirement:** Animate mappings and invariant properties; keep centres/vectors hidden when identifying them is the task.
+**Implementation:** Slow vertex maps, genuine rigid slide/turn animation, signed enlargement rays, independent fresh practice and hidden-parameter identification are now included. See [the teaching-unit and implementation guide](transformation-lessons.md). Oblique general mirrors, arbitrary-angle exam tasks and matrices are outside this pilot.
 
 #### G08 — Measuring, constructions and loci
 

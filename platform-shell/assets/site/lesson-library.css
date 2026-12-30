@@ -28,3 +28,5 @@ body[data-route="ready-to-teach"] #app{padding:20px 24px}.lesson-library{max-wid
 @media(min-width:901px){.lesson-topic-copy>span{display:none}.lesson-topic-tile{min-height:60px}.lesson-topic-copy strong{font-size:12px;line-height:1.2}.lesson-library-heading{margin-bottom:14px}.lesson-library-toolbar{margin-bottom:12px}}
 /* Seventeen topic cards keep their 44 px targets within the tablet overview. */
 @media(min-width:761px) and (max-width:900px){.lesson-library-grid{row-gap:2px}}
+/* Nineteen topics retain usable targets without adding a tablet scrolling row. */
+@media(min-width:761px) and (max-width:900px){.lesson-library-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.lesson-topic-tile{min-height:52px;padding:5px}.lesson-topic-tile[aria-pressed="true"]{padding:4px}.lesson-topic-copy strong{font-size:11px;line-height:1.2;overflow-wrap:anywhere}}

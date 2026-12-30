@@ -103,3 +103,7 @@ Five local lessons add ten practice sections and forty selected questions. Curre
 ## Scale and similarity extension
 
 Five local lessons add ten practice sections and forty selected questions. Current catalogue: 80 lessons, 18 topic groups and fifteen engines; 217 practice sections and 683 selected questions. Existing scale/angle calculations, area tiles and volume blocks are reused inside the shared solution workflow. Reverse questions retain hidden-length safeguards. See [implementation notes](scale-similarity-lessons.md).
+
+## Transformations extension
+
+Five local lessons add ten practice sections and forty selected questions. Current catalogue: 85 lessons, 19 topic groups and sixteen engines; 227 practice sections and 723 selected questions. One worked step is projected at a time; the common complete-solution workflow retains every construction, coordinate map and summary. Description tasks hide unknown parameters until they are found. See [implementation notes](transformation-lessons.md).
