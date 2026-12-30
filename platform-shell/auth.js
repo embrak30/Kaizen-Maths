@@ -210,8 +210,8 @@
     if (!user) return;
     ensureProfile(user)
       .then((profile) => {
-        state.profile = profile;
         if (state.session?.user?.id === user.id) {
+          state.profile = profile;
           setAccountUi("signed-in", user);
           window.dispatchEvent(new CustomEvent("kaizen-auth-change", { detail: { session: state.session, profile: state.profile } }));
         }
@@ -310,11 +310,12 @@
 
     const client = await withTimeout(loadSupabase(), 6000, "Supabase client timed out");
     const { data } = await withTimeout(client.auth.getSession(), 6000, "Supabase session check timed out");
+    const sameUser = Boolean(data.session?.user?.id && state.session?.user?.id === data.session.user.id);
     state.ready = true;
     state.session = data.session;
 
     if (state.session?.user) {
-      state.profile = null;
+      if (!sameUser) state.profile = null;
       setAccountUi("signed-in", state.session.user);
       syncProfileInBackground(state.session.user);
     } else {
@@ -352,6 +353,23 @@
     setAccountUi("signed-out");
   }
 
+  // Token refreshes and same-user sign-in broadcasts must not reset lesson access.
+  function handleAuthStateChange(_event, session) {
+    const sameUser = Boolean(session?.user?.id && state.session?.user?.id === session.user.id);
+    state.ready = true;
+    state.session = session;
+    if (session?.user) {
+      if (!sameUser) state.profile = null;
+      setAccountUi("signed-in", session.user);
+      syncProfileInBackground(session.user);
+    } else {
+      state.profile = null;
+      syncSchoolContext(null);
+      setAccountUi("signed-out");
+    }
+    window.dispatchEvent(new CustomEvent("kaizen-auth-change", { detail: { session, profile: state.profile } }));
+  }
+
   async function initAuth() {
     setAccountUi("loading");
     window.setTimeout(() => {
@@ -371,20 +389,7 @@
 
     try {
       const client = await withTimeout(loadSupabase(), 6000, "Supabase client timed out");
-      client.auth.onAuthStateChange(async (_event, session) => {
-        state.ready = true;
-        state.session = session;
-        if (session?.user) {
-          state.profile = null;
-          setAccountUi("signed-in", session.user);
-          syncProfileInBackground(session.user);
-        } else {
-          state.profile = null;
-          syncSchoolContext(null);
-          setAccountUi("signed-out");
-        }
-        window.dispatchEvent(new CustomEvent("kaizen-auth-change", { detail: { session, profile: state.profile } }));
-      });
+      client.auth.onAuthStateChange(handleAuthStateChange);
       await refreshSession();
     } catch (error) {
       console.warn("Kaizen auth unavailable:", error.message);

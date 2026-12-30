@@ -17,3 +17,5 @@
 @media(max-width:850px){.course-practice .course-question,.course-practice .course-working{max-height:none}.practice-footer .practice-answer{max-width:100%}}
 .course-graph text{font:13px Georgia,serif;fill:#253d52;paint-order:stroke;stroke:white;stroke-width:3px}[data-lesson=iteration] .course-practice .course-work{min-height:200px}[data-lesson=iteration] .course-practice .course-working-row{min-height:70px}
 .practice-footer .practice-answer .katex-display{margin:0}.practice-footer .practice-answer .katex{font-size:1em}[data-lesson=iteration] .course-working .course-answer{font-size:20px}[data-lesson=iteration] .course-working .katex-display{margin:.1em 0}[data-lesson=iteration] .course-practice .course-working-row{min-height:60px}[data-lesson=iteration] .course-practice .course-work{min-height:180px}
+/* Keep the inverse-operation model inside the fixed classroom stage. */
+@media(min-width:851px){[data-lesson=inverse-equations] .algebra-visual,[data-lesson=inverse-equations] .algebra-visual-space{height:240px}}

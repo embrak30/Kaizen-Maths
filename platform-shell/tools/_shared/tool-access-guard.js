@@ -207,6 +207,19 @@
   async function loadSupabaseClient() {
     const config = window.KAIZEN_AUTH_CONFIG || {};
     if (!config.supabaseUrl || !config.supabaseAnonKey) return null;
+    // Nested lesson generators keep their normal permission checks, using the
+    // host's client rather than creating another session broadcaster per frame.
+    try {
+      const host = window.top;
+      if (host !== window && host.location.origin === window.location.origin &&
+          host.KAIZEN_AUTH_CONFIG?.supabaseUrl === config.supabaseUrl &&
+          typeof host.KaizenAuth?.getClient === "function") {
+        return await withTimeout(host.KaizenAuth.getClient(), 6000, "Host sign-in check timed out");
+      }
+    } catch (error) {
+      // Cross-origin frames cannot share a client; use the independent check below.
+      if (error?.name !== "SecurityError") throw error;
+    }
     const mod = await withTimeout(import(SUPABASE_CDN), 6000, "Supabase client timed out");
     return mod.createClient(config.supabaseUrl, config.supabaseAnonKey, {
       auth: {
