@@ -2,6 +2,30 @@
 (function(root){'use strict';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function math(tex){if(/[\u0000-\u001f]/.test(tex))throw Error('Control character in practice mathematics');return '<div class="consistent-math">'+root.katex.renderToString(tex,{displayMode:true,throwOnError:true,strict:'error'})+'</div>';}
+/* Opt-in classroom layout: preserve authored mathematics while stacking long comparisons/sums. */
+function stepLayout(tex){
+ let brace=0,env=0,round=0,start=0;const parts=[];
+ for(let i=0;i<tex.length;i++){
+  const begin=tex.slice(i).match(/^\\begin\{[^}]+\}/),end=tex.slice(i).match(/^\\end\{[^}]+\}/);
+  if(begin){env++;i+=begin[0].length-1;continue;}if(end){env--;i+=end[0].length-1;continue;}
+  if(tex[i]==='\\'&&(tex[i+1]==='{'||tex[i+1]==='}')){i++;continue;}
+  if(tex[i]==='{')brace++;if(tex[i]==='}')brace--;if(tex[i]==='(')round++;if(tex[i]===')')round--;
+  if(!brace&&!env&&!round&&!tex.includes('\\left')&&tex.startsWith('\\qquad',i)&&!/[A-Za-z]/.test(tex[i+6]||'')){parts.push(tex.slice(start,i).trim());start=i+6;i+=5;}
+ }
+ if(parts.length){parts.push(tex.slice(start).trim());if(parts.every(Boolean))return '\\begin{gathered}'+parts.join('\\\\')+'\\end{gathered}';}
+ const reference=tex.match(/^(1\\text\{ cm on plan\})=(\d+\\text\{ cm in reality\})$/);if(reference)return '\\begin{aligned}&'+reference[1]+'\\\\&='+reference[2]+'\\end{aligned}';
+ const equation=tex.match(/^([0-9.+]+)=([0-9.]+(?:\\text\{[^}]*\}(?:\^[23])?)?)$/);
+ if(equation){const terms=equation[1].split('+');if((terms.length>4||terms.length===4&&tex.length>20)&&terms.every(t=>/^\d+(?:\.\d+)?$/.test(t))){const rows=[],chunk=terms.length===4?2:4;for(let i=0;i<terms.length;i+=chunk)rows.push((i?'{}+':'')+terms.slice(i,i+chunk).join('+'));rows.push('='+equation[2]);return '\\begin{aligned}&'+rows.join('\\\\&')+'\\end{aligned}';}}
+ return tex;
+}
+function stepMath(tex){const layout=stepLayout(tex);return math(layout).replace('class="consistent-math"','class="consistent-math classroom-step-math'+(layout!==tex?' is-stacked':'')+'"');}
+/* Opt-in geometry fit for classroom engines with fixed controls and a measured stage. */
+let fitTarget=null,fitListening=false;
+function fitStage(stage){
+ fitTarget=stage;const displays=Array.from(stage.querySelectorAll('.area-display'));displays.forEach(n=>n.style.removeProperty('height'));
+ if(root.innerWidth>850)for(let pass=0;pass<3;pass++){const excess=stage.scrollHeight-stage.clientHeight;if(excess<=1)break;let changed=false;for(const n of displays){const current=n.getBoundingClientRect().height,next=Math.max(170,current-excess-2);if(next<current-1){n.style.height=next+'px';changed=true;}}if(!changed)break;}
+ if(!fitListening){fitListening=true;let queued=false;const resize=()=>{if(queued)return;queued=true;root.requestAnimationFrame(()=>{queued=false;if(fitTarget?.isConnected)fitStage(fitTarget);});};root.addEventListener('resize',resize);root.document.fonts?.addEventListener('loadingdone',resize);}
+}
 const text=s=>'<p>'+esc(s)+'</p>',frac=(a,b)=>'\\frac{'+a+'}{'+b+'}',gcd=(a,b)=>b?gcd(b,a%b):a;
 function fractionSteps(p,{picture}={}){
  const q=p.q,steps=[];const add=(s,tex)=>steps.push(text(s)+(tex?math(tex):''));
@@ -107,5 +131,5 @@ function bind(stage,{getProblems,build,primary=false}={}){
   else if(b&&wrapped.get(b)!==b.onclick){const native=b.onclick;b.onclick=e=>{native.call(b,e);enhance(document.querySelector('#practice-solution[open]'));};wrapped.set(b,b.onclick);b.textContent='Worked solution'+(b.textContent.includes('marks')?' & marks':'');b.setAttribute('aria-haspopup','dialog');}
  });
 }
-root.KaizenLessonPractice={bind,open,enhance,fractionSteps,countingSteps,math,esc};
+root.KaizenLessonPractice={bind,open,enhance,fractionSteps,countingSteps,math,stepLayout,stepMath,fitStage,esc};
 })(window);

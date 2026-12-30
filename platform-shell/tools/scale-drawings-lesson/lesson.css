@@ -2,3 +2,15 @@
 @media(max-width:600px){.unit-tabs{flex-wrap:wrap}.unit-tabs a{flex:1 1 28%;padding:8px 5px;min-width:0}.area-workspace{gap:10px}.working-row .katex{font-size:1.15em}.consistent-math{max-width:100%;overflow-x:auto}}
 
 .area-display{display:block;min-height:0;height:300px}.area-display>.similarity-diagram{height:100%;max-height:100%;min-height:0}.shape-practice .area-display,.shape-explorer .area-display{height:215px}.solid-controls{display:flex;justify-content:center;gap:7px;min-height:38px;margin-top:3px}.solid-controls button{font-size:14px;padding:6px 9px;min-height:38px}.shape-practice .short-answer{min-height:32px}.similarity-diagram text{font:22px Georgia,'Times New Roman',serif;fill:#203449}.similarity-diagram .shape-caption{font:700 19px Arial,sans-serif}.consistent-complete>.similarity-diagram{height:300px}.consistent-solution-body .area-display>.similarity-diagram{height:100%;max-height:100%}.shape-practice .story-question,.shape-explorer .story-question{min-height:64px}.working-row .katex{font-size:1.3em}@media(max-width:850px){.area-display,.shape-practice .area-display,.shape-explorer .area-display{height:280px}}
+
+/* Keep the SVG viewport inside its measured box, including comparison pairs. */
+.area-display{display:block;min-height:0}.area-display>.area-diagram{display:block;height:100%;max-height:100%;min-height:0}.area-pair,.area-pair>div{min-height:0}.area-pair>div{grid-template-rows:24px minmax(0,1fr)}.area-pair .area-diagram{height:100%;max-height:100%;min-height:0}
+/* One authored step per reveal; comparisons and long sums use vertical rows. */
+.working-row{min-width:0}.working-row .classroom-step-math{max-width:100%;min-width:0}.working-row .classroom-step-math .katex-display{margin:.25em 0}.working-row .classroom-step-math.is-stacked{font-size:21px}.working-row .classroom-step-math.is-stacked .katex{font-size:1.15em}
+@media(max-width:850px){.slow-explanation,.shape-practice .slow-explanation,.shape-explorer .slow-explanation{height:auto;min-height:160px;overflow:visible}.working-row{margin-bottom:0}}
+
+/* Keep the independently hidden answer alongside controls on wider screens. */
+.practice-footer .short-answer{flex:1 1 220px;min-width:0;max-width:none;min-height:42px}
+
+/* These five compact unit tabs fit a single row on a 1024 px classroom laptop. */
+@media(min-width:1000px) and (max-width:1050px){.topbar{flex-wrap:nowrap}.unit-tabs{order:0;width:auto}.unit-tabs a{flex:0 1 auto;white-space:nowrap}}
