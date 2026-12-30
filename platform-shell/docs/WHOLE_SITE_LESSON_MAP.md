@@ -10,6 +10,10 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **G06 implementation update, 30 December 2026:** Five local scale/similarity lessons develop matching lengths, squared/cubed factors, reverse roots and mixed applications, with adjustable manipulatives and worked practice. The catalogue now has 234 tools and 80 lessons across 18 topics. See [implementation notes](scale-similarity-lessons.md). Not yet deployed.
+
+> **G05 implementation update, 30 December 2026:** Five local volume/surface-area lessons reuse the Nets Explorer hinge model, with dimensioned 3D diagrams, opening nets, fresh practice and worked solutions. The catalogue now has 229 tools and 75 lessons across 17 topics. See [implementation notes](volume-surface-area-lessons.md). Not yet deployed.
+
 > **G04 implementation update, 29 December 2026:** Five local area/perimeter lessons add covering, boundary, missing lengths, rigid area rearrangements, compound shapes and practical applications. The catalogue now has 224 tools and 70 lessons across 16 topic groups. See [implementation notes](area-perimeter-lessons.md). Not yet deployed.
 
 > **P06 implementation update, 29 December 2026:** Five local pilot lessons now develop representing situations, connecting calculations, working backwards, repairing errors and independent mixed challenges. Every calculation has a new nine-reveal bar model, with units retained, fresh practice and worked explanations. See [implementation notes](primary-problem-solving-lessons.md). The catalogue now has 219 entries and 65 lessons across 15 topic groups. Not yet deployed.
@@ -499,27 +503,31 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### G05 — Nets, surface area and volume
 
-**Learners:** Upper primary / GCSE. **Status:** New. **Priority:** 2.
+**Learners:** Upper primary / GCSE. **Status:** Five local pilot lessons (not deployed). **Priority:** 2.
 
 **Starting knowledge:** G04, unit conversion and identifying faces/cross-sections.
 
-**Proposed lesson order:** 1. Faces and nets → 2. prisms → 3. cylinders and cones → 4. pyramids and spheres → 5. composite/reverse problems.
+**Implemented lesson order:** 1. Unit cubes/cuboids → 2. prisms and capacity → 3. surface area through nets → 4. cylinders → 5. pyramids, cones and spheres.
 
 **Current supporting tools:** [Solid to Net: Folding and Surface Area](https://www.kaizenmaths.com/#/classroom/nets-explorer), [Prisms: Volume and Surface Area](https://www.kaizenmaths.com/#/classroom/volume-surface-area-prisms), [Cylinders and Cones: Volume and Surface Area](https://www.kaizenmaths.com/#/classroom/cylinders-cones-volume-surface-area), [Spheres: Volume and Surface Area](https://www.kaizenmaths.com/#/classroom/pyramids-spheres-volume-surface-area), [Shapes, Solids and Algebra: Explanation Boards](https://www.kaizenmaths.com/#/classroom/concept-explainer).
 
 **Gap / authoring requirement:** Check actual pyramid question coverage: title mentions pyramids but description emphasises spheres; curved surfaces are not polyhedral nets.
 
+**Local implementation, 30 December 2026:** Unit cubes/cuboids → prisms/capacity → surface area through nets → cylinders → pyramids/cones/spheres. See [implementation notes](volume-surface-area-lessons.md). Existing tool links above are retained; broader composite-solid and scaling lessons remain outside this pilot.
+
 #### G06 — Scale, similarity and congruence
 
-**Learners:** KS3 / GCSE Higher. **Status:** New. **Priority:** 2.
+**Learners:** KS3 / GCSE Higher. **Status:** Five local scale/similarity pilot lessons (not deployed). **Priority:** 2.
 
 **Starting knowledge:** Scale multiplication, correspondence and area/volume basics.
 
-**Proposed lesson order:** 1. Correspondence and scale → 2. similar triangles → 3. length/area factors → 4. volume factors → 5. congruence and justification.
+**Implemented pilot order:** 1. Scale drawings and units → 2. corresponding lengths and similarity → 3. area factors → 4. volume factors → 5. mixed applications. A factor of one is related to congruence; formal congruence tests remain future work.
 
 **Current supporting tools:** [Similarity: Length, Area and Volume](https://www.kaizenmaths.com/#/classroom/similarity-explorer), [Scale Drawings and Similar Shapes](https://www.kaizenmaths.com/#/classroom/scale-drawing-similar-shapes), [Geometric Proofs Explainer](https://www.kaizenmaths.com/#/classroom/formal-geometric-proof).
 
 **Gap / authoring requirement:** Congruence is supported in proof content, not established as a dedicated fresh-practice bank; include non-similar stretch counterexamples.
+
+**Local implementation, 30 December 2026:** See [the lesson and teaching-unit guide](scale-similarity-lessons.md). The existing manipulative supplies scaling, area tiles and volume blocks. Coordinate centres, negative factors and formal congruence tests are outside this pilot.
 
 #### G07 — Transformations
 

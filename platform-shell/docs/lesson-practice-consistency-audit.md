@@ -95,3 +95,11 @@ Five primary multi-step lessons add ten four-question practice sections, with fr
 ## Area and perimeter extension
 
 Five local area/perimeter lessons add ten practice sections and forty selected questions. The catalogue now contains 70 lessons, 16 topic groups and thirteen lesson engines. Across the catalogue there are 197 practice sections and 603 selected questions. The new engine uses the same solution controller and retains its own geometry, authored steps and equations. See [implementation notes](area-perimeter-lessons.md).
+
+## Volume and surface area extension
+
+Five local lessons add ten practice sections and forty selected questions. Current catalogue: 75 lessons, 17 topic groups and fourteen engines; 207 practice sections and 643 selected questions. The shared worked-solution controller retains every authored 3D/net reveal, equation and answer. See [implementation notes](volume-surface-area-lessons.md).
+
+## Scale and similarity extension
+
+Five local lessons add ten practice sections and forty selected questions. Current catalogue: 80 lessons, 18 topic groups and fifteen engines; 217 practice sections and 683 selected questions. Existing scale/angle calculations, area tiles and volume blocks are reused inside the shared solution workflow. Reverse questions retain hidden-length safeguards. See [implementation notes](scale-similarity-lessons.md).
