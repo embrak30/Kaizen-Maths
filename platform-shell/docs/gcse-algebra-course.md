@@ -4,7 +4,7 @@ Implemented locally, 30 December 2026. **Not deployed.** Find it under Ready-to-
 
 ## Structure
 
-Nine units contain four course lessons each. Thirty-five routes are new; the existing simultaneous-equations elimination lesson supplies the remaining lesson. The catalogue retains that existing lesson in its original topic, and the course map links it without creating a duplicate tool. The new algebra topic uses a compact unit selector rather than nine rows of tabs.
+The original nine units contain four course lessons each. The expanded Quadratics pathway adds ten routes in three further short catalogue units. There are now 46 course lessons: 45 new routes and the existing simultaneous-equations elimination lesson. A focused 18-lesson Quadratics pathway links the relevant lessons in four teaching parts, each containing at most five lessons. The catalogue retains that existing lesson in its original topic, and the course map links it without creating a duplicate tool. The new algebra topic uses a compact unit selector rather than nine rows of tabs.
 
 | Unit | Lessons |
 | --- | --- |
@@ -18,7 +18,7 @@ Nine units contain four course lessons each. Thirty-five routes are new; the exi
 | Algebraic fractions | Simplification; products/quotients; sums/differences; fractional equations |
 | Connected problems | Existing linear systems; line/quadratic intersections; iteration; forming contextual equations |
 
-Foundation → Higher labels indicate intended progression and support teacher choice. This is an initial generic GCSE teaching sequence, not a claim of exhaustive coverage or formal endorsement by an examination board. Completing-the-square generation currently uses monic integer-coefficient teaching families; the broader course covers non-monic factorisation/formula work separately. The reciprocal/cubic lesson defines both families and practises reciprocal outputs and restrictions; it is not a full graph-transformations unit. Some lessons intentionally combine related ideas and can take more than one teaching session.
+Foundation → Higher labels indicate intended progression and support teacher choice. This is an initial generic GCSE teaching sequence, not a claim of exhaustive coverage or formal endorsement by an examination board. The detailed Quadratics pathway now includes monic, fractional and positive non-monic completed-square forms, a formula derivation, error analysis and contextual equations. See `docs/quadratics-teaching-pathway.md` for the sequence and boundaries. The reciprocal/cubic lesson defines both families and practises reciprocal outputs and restrictions; it is not a full graph-transformations unit. Some lessons intentionally combine related ideas and can take more than one teaching session.
 
 ## Lesson experience
 
@@ -28,7 +28,7 @@ Early symbolic structures have canonical x-tile, distribution/area and balance m
 
 ## Generator reuse and access
 
-`source.js` loads the existing same-origin source tool and uses its **existing `KaizenWorksheet.generate` API**, including its portable diagram/working normalisation. The source must confirm its existing access guard as allowed before generation begins. No trust bypass or permission exception was added. A temporary seeded random function is restored in `finally`; the worksheet adapter restores the source level/type. Original practice is retained and a fresh set must differ from the current set; each set avoids duplicate question/answer pairs.
+`source.js` loads the existing same-origin source tool and uses its **existing `KaizenWorksheet.generate` API**, including its portable diagram/working normalisation. For the other algebra lessons, the source must confirm its existing access guard as allowed before generation begins. The fifteen enhanced quadratic lessons use a shared, purpose-built teaching model for both selected examples and fresh practice so the visual frames and algebra agree. No trust bypass or permission exception was added. A temporary seeded random function is restored in `finally`; the worksheet adapter restores the source level/type. Original practice is retained and a fresh set must differ from the current set; each set avoids duplicate question/answer pairs.
 
 Source tools: Simplification, Substitution, Bracket Expansion, Common-Factor/Advanced Factorisation, Quadratic Factorisation, Linear Equations, Changing the Subject, Inequalities, Quadratic Equations, Sequences, Functions, Straight Lines and Algebraic Fractions. These original tool implementations remain unchanged.
 
@@ -38,7 +38,7 @@ No database, payment, subscription, school licence or pupil progress schema chan
 
 ## Validation
 
-Automated checks cover course structure, entry points, strict typesetting, deterministic custom questions, identities, system solutions, inequality intervals, unrounded iteration and contextual answers. The existing lesson, practice, bookend and discussion tests also run against the expanded 120-entry catalogue.
+Automated checks cover course structure, entry points, strict typesetting, deterministic custom questions, identities, system solutions, inequality intervals, unrounded iteration and contextual answers. The existing lesson, practice, bookend and discussion tests also run against the expanded 130-entry catalogue.
 
 `scripts/check-algebra-course.cjs` runs local-only browser checks with an explicitly fake authorised session. It checks all new routes, mathematical reveal states, original/fresh practice, solution controls, keywords and restart. Desktop, mobile and projector checks identified and resolved long contextual text and iteration spacing. Focused projector rechecks cover final pool/layout refinements.
 

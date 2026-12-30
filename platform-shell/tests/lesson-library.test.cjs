@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const w={};w.window=w;vm.createContext(w);vm.runInContext(fs.readFileSync('assets/site/lesson-library.js','utf8'),w);const library=w.KaizenLessonLibrary;
 test('compact catalogue retains every ready-to-teach lesson under twenty topics',()=>{
- assert.equal(library.topics.length,20);const lessons=library.topics.flatMap(t=>t.groups.flatMap(g=>g.lessons));assert.equal(lessons.length,120);assert.equal(new Set(lessons.map(l=>l.slug)).size,120);const app=fs.readFileSync('app.js','utf8');for(const l of lessons){assert.ok(fs.existsSync('tools/'+l.slug+'/index.html'));assert.ok(app.includes('slug: "'+l.slug+'"'));}
+ assert.equal(library.topics.length,20);const lessons=library.topics.flatMap(t=>t.groups.flatMap(g=>g.lessons));assert.equal(lessons.length,130);assert.equal(new Set(lessons.map(l=>l.slug)).size,130);const app=fs.readFileSync('app.js','utf8');for(const l of lessons){assert.ok(fs.existsSync('tools/'+l.slug+'/index.html'));assert.ok(app.includes('slug: "'+l.slug+'"'));}
  const fractions=library.topics.find(t=>t.id==='fractions');assert.deepEqual(Array.from(fractions.groups,g=>g.lessons.length),[5,2,4]);
 });
 test('categories and search find actual lesson content',()=>{

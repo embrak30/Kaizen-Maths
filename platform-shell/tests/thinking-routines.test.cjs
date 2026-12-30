@@ -15,7 +15,7 @@ test('all routine prompts address students directly and encourage reasons',()=>{
  assert.ok(api.questions('pair','fraction')[2].includes('partner'));
 });
 test('all ready-to-teach pages include discussion support and all seventeen engines update it',()=>{
- const path=require('node:path'),dirs=fs.readdirSync('tools').filter(n=>n.endsWith('lesson'));let count=0;for(const dir of dirs){const file=path.join('tools',dir,'index.html');if(!fs.existsSync(file))continue;const html=fs.readFileSync(file,'utf8');if(!html.includes('ready-lesson-support.js'))continue;count++;assert.ok(html.includes('thinking-routines.js'));assert.ok(html.includes('thinking-routines.css'));assert.ok(html.includes('id="teacher-notes"'));}assert.equal(count,120);
+ const path=require('node:path'),dirs=fs.readdirSync('tools').filter(n=>n.endsWith('lesson'));let count=0;for(const dir of dirs){const file=path.join('tools',dir,'index.html');if(!fs.existsSync(file))continue;const html=fs.readFileSync(file,'utf8');if(!html.includes('ready-lesson-support.js'))continue;count++;assert.ok(html.includes('thinking-routines.js'));assert.ok(html.includes('thinking-routines.css'));assert.ok(html.includes('id="teacher-notes"'));}assert.equal(count,130);
  for(const dir of ['fraction-whole-lesson','simultaneous-equations-lesson','pythagoras-lesson','binomial-expansion-lesson','angle-facts-lesson','sohcahtoa-lesson','counting-collections-lesson','addition-joining-lesson','multiplication-groups-lesson','clock-reading-lesson','shape-sorting-lesson','problem-representing-lesson','area-boundary-lesson','volume-cubes-lesson','scale-drawings-lesson','translation-lesson','algebra-course'])assert.ok(fs.readFileSync('tools/'+dir+'/lesson.js','utf8').includes('KaizenLessonDiscussion?.present'));
 });
 
