@@ -31189,6 +31189,9 @@ function bindToolFrame(tool, options = {}) {
   function fitFrameToClassroom() {
     if (!stage.classList.contains("classroom")) return;
     withFrameDocument((doc) => {
+      // Algebra lessons already fill their iframe with a viewport-sized lesson shell.
+      // Legacy fitting changes that viewport's body dimensions after every reveal.
+      if (tool.slug.startsWith("algebra-") && doc.querySelector(".lesson-shell")) return;
       installClassroomFitStyles(doc);
       doc.documentElement.classList.add("kaizen-classroom-fit");
 
