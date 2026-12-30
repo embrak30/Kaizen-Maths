@@ -91,3 +91,7 @@ Five shape-properties lessons now use the same practice contract: two four-quest
 ## Primary problem-solving extension
 
 Five primary multi-step lessons add ten four-question practice sections, with fresh/original sets, independent answers, nine-step models and the shared worked-solution controller. Current catalogue: 65 lessons, 187 practice sections and 563 selected questions. Changing a stage creates a new whole and retains prior results with their own units. Reverse-story checks and remainder interpretations are explicit. See [the implementation notes](primary-problem-solving-lessons.md).
+
+## Area and perimeter extension
+
+Five local area/perimeter lessons add ten practice sections and forty selected questions. The catalogue now contains 70 lessons, 16 topic groups and thirteen lesson engines. Across the catalogue there are 197 practice sections and 603 selected questions. The new engine uses the same solution controller and retains its own geometry, authored steps and equations. See [implementation notes](area-perimeter-lessons.md).

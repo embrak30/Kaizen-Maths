@@ -37,6 +37,36 @@ function titleWithSite(pageTitle) {
 
 const tools = [
   {
+    slug: "area-boundary-lesson", title: "Covering and boundary: Area and Perimeter Lesson", category: "Geometry", level: "Primary to early secondary",
+    type: "Interactive Explainer", imported: true, tags: ["area", "perimeter", "rearrangement", "compound shapes", "lesson", "ready-to-teach"],
+    description: "Animated covering, boundary and rearrangement with slow reveals, fresh practice and worked solutions.", access: "Trial", status: "Pilot",
+    toolPath: "tools/area-boundary-lesson/index.html?v=area-series-1",
+  },
+  {
+    slug: "area-rectangles-lesson", title: "Rectangles and missing lengths: Area and Perimeter Lesson", category: "Geometry", level: "Primary to early secondary",
+    type: "Interactive Explainer", imported: true, tags: ["area", "perimeter", "rearrangement", "compound shapes", "lesson", "ready-to-teach"],
+    description: "Animated covering, boundary and rearrangement with slow reveals, fresh practice and worked solutions.", access: "Trial", status: "Pilot",
+    toolPath: "tools/area-rectangles-lesson/index.html?v=area-series-1",
+  },
+  {
+    slug: "area-triangles-parallelograms-lesson", title: "Triangles and parallelograms: Area and Perimeter Lesson", category: "Geometry", level: "Primary to early secondary",
+    type: "Interactive Explainer", imported: true, tags: ["area", "perimeter", "rearrangement", "compound shapes", "lesson", "ready-to-teach"],
+    description: "Animated covering, boundary and rearrangement with slow reveals, fresh practice and worked solutions.", access: "Trial", status: "Pilot",
+    toolPath: "tools/area-triangles-parallelograms-lesson/index.html?v=area-series-1",
+  },
+  {
+    slug: "area-compound-shapes-lesson", title: "Compound shapes: Area and Perimeter Lesson", category: "Geometry", level: "Primary to early secondary",
+    type: "Interactive Explainer", imported: true, tags: ["area", "perimeter", "rearrangement", "compound shapes", "lesson", "ready-to-teach"],
+    description: "Animated covering, boundary and rearrangement with slow reveals, fresh practice and worked solutions.", access: "Trial", status: "Pilot",
+    toolPath: "tools/area-compound-shapes-lesson/index.html?v=area-series-1",
+  },
+  {
+    slug: "area-applied-problems-lesson", title: "Applied area and perimeter: Area and Perimeter Lesson", category: "Geometry", level: "Primary to early secondary",
+    type: "Interactive Explainer", imported: true, tags: ["area", "perimeter", "rearrangement", "compound shapes", "lesson", "ready-to-teach"],
+    description: "Animated covering, boundary and rearrangement with slow reveals, fresh practice and worked solutions.", access: "Trial", status: "Pilot",
+    toolPath: "tools/area-applied-problems-lesson/index.html?v=area-series-1",
+  },
+  {
     slug: "problem-representing-lesson", title: "Represent the situation: Primary Problem Solving Lesson", category: "Numbers", level: "Upper primary / Grades 4–6",
     type: "Interactive Explainer", access: "Trial", status: "Pilot", imported: true,
     description: "Identify known and unknown quantities, then represent parts, differences, groups and fractional references with bars.",
@@ -3623,6 +3653,11 @@ const subjectToolGroups = {
     "number-bases-number-sets": "Powers, Standard Form and Bases"
   },
   Geometry: {
+    "area-boundary-lesson": "Area, Perimeter and Circles",
+    "area-rectangles-lesson": "Area, Perimeter and Circles",
+    "area-triangles-parallelograms-lesson": "Area, Perimeter and Circles",
+    "area-compound-shapes-lesson": "Area, Perimeter and Circles",
+    "area-applied-problems-lesson": "Area, Perimeter and Circles",
     "shape-sorting-lesson": "Angles and Shape Geometry",
     "shape-sides-vertices-lesson": "Angles and Shape Geometry",
     "regular-polygons-lesson": "Angles and Shape Geometry",

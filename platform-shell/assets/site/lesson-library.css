@@ -20,3 +20,9 @@ body[data-route="ready-to-teach"] #app{padding:20px 24px}.lesson-library{max-wid
 @media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:50px}.lesson-topic-copy strong{font-size:12px}}
 /* Fifteen topic choices remain visible in tablet-width workspaces. */
 @media(min-width:761px) and (max-width:900px){.lesson-topic-tile{min-height:44px}.lesson-topic-copy>span{display:none}}
+
+/* Sixteen topics fit beside the lesson list without extending the desktop page. */
+@media(min-width:1151px){.lesson-topic-tile{min-height:66px;padding:8px}.lesson-topic-tile[aria-pressed="true"]{padding:7px}.lesson-topic-art{width:32px;height:30px}}
+@media(min-width:901px) and (max-width:1150px){.lesson-topic-tile{min-height:58px;padding:6px}.lesson-topic-tile[aria-pressed="true"]{padding:5px}.lesson-topic-copy>span{display:none}}
+
+@media(min-width:901px){.lesson-topic-copy>span{display:none}.lesson-topic-tile{min-height:60px}.lesson-topic-copy strong{font-size:12px;line-height:1.2}.lesson-library-heading{margin-bottom:14px}.lesson-library-toolbar{margin-bottom:12px}}

@@ -10,6 +10,8 @@ The practical recommendation is to review the nine existing topic groups first, 
 
 > **P02 implementation update, 29 December 2026:** Addition and subtraction now has five local lessons, extending the planned joining/taking-away/missing-part sequence with explicit tens-and-ones exchanges and multi-step bar modelling. See [the implementation notes](addition-subtraction-lessons.md). The current catalogue has 199 entries and 45 lessons. Planning-snapshot counts below are retained.
 
+> **G04 implementation update, 29 December 2026:** Five local area/perimeter lessons add covering, boundary, missing lengths, rigid area rearrangements, compound shapes and practical applications. The catalogue now has 224 tools and 70 lessons across 16 topic groups. See [implementation notes](area-perimeter-lessons.md). Not yet deployed.
+
 > **P06 implementation update, 29 December 2026:** Five local pilot lessons now develop representing situations, connecting calculations, working backwards, repairing errors and independent mixed challenges. Every calculation has a new nine-reveal bar model, with units retained, fresh practice and worked explanations. See [implementation notes](primary-problem-solving-lessons.md). The catalogue now has 219 entries and 65 lessons across 15 topic groups. Not yet deployed.
 
 > **P05 implementation update, 29 December 2026:** Five local pilot lessons now cover recognising/sorting shapes, sides/vertices/right angles, regularity, solids and shape reasoning. They reuse Odd One Out coordinates and Nets Explorer polyhedra, with rotating diagrams, accessible sorting, fresh practice and worked explanations. See [implementation notes](shape-properties-lessons.md). The catalogue now has 214 entries and 60 lessons across 14 topic groups. Not yet deployed.
@@ -485,15 +487,15 @@ These total 36 lessons across nine topic groups. Fractions are deliberately spli
 
 #### G04 — Perimeter and area by rearrangement
 
-**Learners:** Upper primary / GCSE. **Status:** New. **Priority:** 1.
+**Learners:** Upper primary / GCSE. **Status:** Five local pilot lessons (not deployed). **Priority:** 1.
 
 **Starting knowledge:** Length units, multiplication, division and fraction/decimal calculations.
 
-**Proposed lesson order:** 1. Rectangle and compound perimeter → 2. triangle and parallelogram area → 3. circles → 4. sectors and reverse problems.
+**Implemented lesson order:** 1. Covering and boundary → 2. rectangles and missing lengths → 3. triangles and parallelograms → 4. compound shapes → 5. applied area/perimeter. See [implementation notes](area-perimeter-lessons.md). Circles and sectors remain separate tools and future lesson work.
 
 **Current supporting tools:** [Area and Perimeter of Rectangles](https://www.kaizenmaths.com/#/classroom/area-rectangles), [Area by Rearrangement](https://www.kaizenmaths.com/#/classroom/area-rearrangement), [Area and Perimeter of Triangles](https://www.kaizenmaths.com/#/classroom/area-triangles), [Area and Circumference of Circles](https://www.kaizenmaths.com/#/classroom/circles-area-circumference), [Sectors, Arc Length and Area](https://www.kaizenmaths.com/#/classroom/sectors-arc-length).
 
-**Gap / authoring requirement:** Parallelogram explainer exists, but an independent parallelogram/trapezium practice bank is not established; audit before promising coverage.
+**Gap / authoring requirement:** Parallelogram area practice is now included. Trapezia, circles/sectors, fractional/decimal dimensions and surface-area/volume lessons are outside this five-lesson unit.
 
 #### G05 — Nets, surface area and volume
 
