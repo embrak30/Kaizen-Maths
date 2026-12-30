@@ -59,3 +59,5 @@ body{background:#edf1f7;color:#172b49}
  .vertical-working{font-size:20px;max-width:100%;overflow-x:auto}
  .panel>math,.labelled-row math{max-width:100%;overflow-x:auto}
 }
+.cumulative-elimination{--math-font:'Comic Sans MS','Chalkboard SE',Arial,sans-serif}.cumulative-elimination .vertical-working{font-size:23px;margin:5px 0}.cumulative-elimination .labelled-equations{font-size:22px;margin:4px 0}.complete-elimination{float:right;position:relative;z-index:1;font-size:14px;padding:7px 10px;min-height:36px}.cumulative-elimination .math-text,.cumulative-elimination p{font-family:'Comic Sans MS','Chalkboard SE',Arial,sans-serif}
+@media(min-width:851px){#stage:has(.cumulative-elimination)>h1{font-size:34px;margin-bottom:8px}#stage:has(.cumulative-elimination)>.lead{font-size:20px;margin-bottom:10px}.cumulative-elimination .vertical-working{font-size:22px}}

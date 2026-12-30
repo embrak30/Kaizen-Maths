@@ -67,10 +67,11 @@ const methodQuestions = {
  'Both scaled: complete solution': ['What is 3x when x = 3?', 'Which operation isolates 2y?', 'What is y, and do both original equations hold?'],
  'Fractional solutions': ['What equation results when the originals are added?', 'What is the exact value of x?', 'Where can you substitute that exact value?', 'How can you find y and check the pair?']
 };
-function methodStage({name,title,lead,original,rows,pointers,note}) {
-  const questions=methodQuestions[name];
-  return {name,title,lead,steps:pointers.length, note, content:()=>'<div class="grid">'+
-    panel('Equations (1) and (2)',labelledEquations(original)+verticalRows(rows))+
+function methodStage(config) {
+  const {name,title,lead,original,rows,pointers,note}=config;
+  const questions=config.questions||methodQuestions[name],hasSetup=rows.filter(row=>!row.step).length>=2,workingRows=rows.map((row,i)=>hasSetup&&i<2&&!row.step?{...row,label:row.label||'('+(i+1)+')'}:row);
+  return {name,title,lead,steps:pointers.length,note,algebraMethod:config,content:()=>'<button class="complete-elimination" type="button">Show complete working</button><div class="grid cumulative-elimination">'+
+    panel('Equations (1) and (2)',(hasSetup?'':labelledEquations(original))+verticalRows(workingRows))+
     panel('Explain the next step',pointers.map((pointer,i)=>'<div class="method-pointer" data-pointer="'+(i+1)+'"><p class="steps-label">REASONING FOR STEP '+(i+1)+'</p>'+callout(pointer)+'</div>').join('')+
     questions.map((question,i)=>'<div class="prediction" data-prediction="'+i+'"><p class="steps-label">BEFORE REVEALING STEP '+(i+1)+'</p><p>'+escapeHtml(question)+'</p><button class="hint-toggle" aria-expanded="false">Need a hint?</button><p class="hint" hidden>Look at the corresponding columns and the last equation you have established. Explain an operation that keeps the two sides equal.</p></div>').join('')+
     '<p class="key-pointer">Write or discuss your next step before checking it against the reveal.</p>','purple')+'</div>'};
@@ -208,6 +209,18 @@ const slides = [
  {name:'Review and next steps',title:'Review the elimination procedure',lead:'Choose a question you can now solve independently and explain each step.',steps:0,note:'Later lessons can develop substitution as a separate method, linear–quadratic equations and further modelling. Those lessons are not part of this pilot.',
  content:()=>'<div class="grid">'+panel('A complete procedure','<ol class="procedure"><li>Label the equations and line up corresponding terms.</li><li>Make the coefficients of y equal in magnitude if necessary.</li><li>Add or subtract both complete equations to eliminate y.</li><li>Solve for x, substitute to find y, then check both originals.</li></ol>')+panel('Use your work to decide','<p class="lead">I can choose the operation and explain why y cancels.</p><p class="lead">I can show enough working for method marks.</p><p class="lead">I can find both unknowns and check my result.</p><a target="_top" href="../../#/classroom/simultaneous-equations">Further practice in the question generator ↗</a>','purple')+'</div>'}
 ];
+// Keep elimination, back-substitution and checks on the same problem page.
+slides.forEach((slide,i)=>slide.originalIndex=i);
+const combinedExamples=new Map(),removedExamples=new Set();
+for(const slide of slides){if(!slide.algebraMethod)continue;const config=slide.algebraMethod,key=JSON.stringify(config.original);if(!combinedExamples.has(key)){combinedExamples.set(key,[slide]);}else combinedExamples.get(key).push(slide);}
+for(const group of combinedExamples.values()){
+ if(group.length<2)continue;
+ const first=group[0],config={...first.algebraMethod,title:'Solve and check both equations',rows:[],pointers:[],questions:[],note:group.map(s=>s.note).join(' ')};
+ for(const slide of group){const offset=config.pointers.length,item=slide.algebraMethod;config.rows.push(...item.rows.map(row=>({...row,...(row.step?{step:row.step+offset}:{})})));config.pointers.push(...item.pointers);config.questions.push(...(item.questions||methodQuestions[item.name]));if(slide!==first)removedExamples.add(slide);}
+ for(const check of practiceModel.fromRows(config.original).steps.filter(step=>step.checked)){const parts=check.math.split(' = ');config.pointers.push(check.text);config.questions.push('Does this pair satisfy the original equation?');config.rows.push({step:config.pointers.length,cells:[parts[0],'','=',parts.slice(1).join(' = ')]});}
+ Object.assign(first,methodStage(config));
+}
+for(let i=slides.length-1;i>=0;i--)if(removedExamples.has(slides[i])||slides[i].name==='Addition: check both')slides.splice(i,1);
 slides.push(window.KaizenLessonSupport.reflectionSlide());
 const lessonSections=[
  {start:0,end:3,label:'1 · Start with what you know'},
@@ -258,6 +271,7 @@ function render(){
   stage.innerHTML='<p class="eyebrow">'+sectionFor(state.slide).label+'<span class="term-legend"><span class="term-x">x · first unknown</span><span class="term-y">y · second unknown</span></span></p><h1 id="slide-title" tabindex="-1">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
   stage.scrollTop=0;
   window.KaizenLessonSupport.bind(stage);
+  stage.querySelector('.complete-elimination')?.addEventListener('click',()=>{state.reveal=slide.steps;render();});
   document.getElementById('note-title').textContent=slide.name;
   document.getElementById('note-body').textContent=slide.note;
   document.getElementById('outline-links').innerHTML=slides.map((s,i)=>((i===0||sectionFor(i).label!==sectionFor(i-1).label)?'<h3 class="outline-section">'+sectionFor(i).label+'</h3>':'')+'<button data-slide="'+i+'"'+(i===state.slide?' aria-current="step"':'')+'>'+String(i+1).padStart(2,'0')+' · '+s.name+'</button>').join('');

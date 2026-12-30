@@ -11,5 +11,6 @@ test('viewport-based Algebra lessons are not resized again on classroom interact
  const w={KaizenLessonBookends:{starters:{},objectives:{}},KaizenLessonConceptContent:{data:{}}};w.window=w;vm.createContext(w);for(const name of ['data','quadratics-model','quadratics-pathway'])vm.runInContext(fs.readFileSync('tools/algebra-course/'+name+'.js','utf8'),w);
  for(const lesson of w.KaizenAlgebraCourse.lessons.filter(d=>d.slug.startsWith('algebra-'))){const f=fixture(lesson.slug);for(let i=0;i<20;i++)f.run();assert.equal(f.writes,0,lesson.slug);assert.equal(f.installations,0,lesson.slug);}
 });
+test('the simultaneous lesson also keeps its native classroom layout',()=>{const f=fixture('simultaneous-equations-lesson');f.run();assert.equal(f.writes,0);assert.equal(f.installations,0);});
 test('legacy generators still receive the existing classroom fit',()=>{for(const [slug,native] of [['quadratic-equations',false],['algebra-generators',false]]){const f=fixture(slug,native);f.run();assert.equal(f.installations,1);assert.ok(f.doc.body.style.transform.startsWith('scale('));}});
 test('normal workspace view does not apply classroom fitting',()=>{const f=fixture('algebra-perfect-squares-lesson',true,false);f.run();assert.equal(f.writes,0);});
