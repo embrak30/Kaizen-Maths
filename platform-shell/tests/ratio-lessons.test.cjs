@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const w={katex:require('../assets/vendor/katex/katex.min.js')};w.window=w;vm.createContext(w);for(const file of ['fraction-whole-lesson/model.js','fraction-snap/model.js','fraction-quantity-lesson/model.js','ratio-lesson/model.js','ratio-lesson/bars.js'])vm.runInContext(fs.readFileSync('tools/'+file,'utf8'),w);const M=w.KaizenRatioModel,B=w.KaizenRatioBars,near=(v,n,d=1)=>assert.equal(v.n*d,n*v.d);
+const w={katex:require('../assets/vendor/katex/katex.min.js')};w.window=w;vm.createContext(w);for(const file of ['_shared/lesson-practice.js','fraction-whole-lesson/model.js','fraction-snap/model.js','fraction-quantity-lesson/model.js','ratio-lesson/model.js','ratio-lesson/bars.js'])vm.runInContext(fs.readFileSync('tools/'+file,'utf8'),w);const M=w.KaizenRatioModel,B=w.KaizenRatioBars,near=(v,n,d=1)=>assert.equal(v.n*d,n*v.d);
 test('selected ratio and proportion answers use the correct reference span',()=>{
  let q=M.make('share',{weights:[2,3],given:M.R(40)});near(q.amounts[0],16);near(q.amounts[1],24);
  q=M.make('known',{weights:[2,3],given:M.R(18)});near(q.amounts[1],27);near(q.whole,45);

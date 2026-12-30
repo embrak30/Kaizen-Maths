@@ -264,17 +264,7 @@ if(lessonMode==='applications'){
   const joined=window.KaizenPythagoras.generate('linked_triangles',{seed:29});
   const room=window.KaizenPythagoras.generate('cuboid_diagonal',{seed:41});
   const hidden=window.KaizenPythagoras.generate('cuboid_hidden_width',{seed:73});
-  const phases=(name,titles,problem,ends,contexts)=>ends.map((end,i)=>{
-    const start=i?ends[i-1]:0;
-    return worked({
-      name:name+' · '+(i+1),
-      title:titles[i],
-      lead:i===0?'Write a plan before revealing the calculations.':contexts[i],
-      problem:{...problem,colourPhase:start,steps:problem.steps.slice(start,end)},
-      showFinal:end===problem.steps.length,
-      note:'One connected question spans these stages. Retain the intermediate result on paper. Use exact squared values wherever possible and round only the final answer.'
-    });
-  });
+  const phases=(name,titles,problem,ends,contexts)=>[worked({name,title:titles[0],lead:problem.question||'Plan the connected triangles, then work through the complete problem.',problem:{...problem,colourBreaks:ends},showFinal:true,note:'Keep every calculation on this page. Identify each right triangle and preserve exact intermediate values. The diagram and full mathematical working come from the existing Pythagoras generator.'})];
   slides=[
     {name:'Lesson 2 objectives',title:'Pythagoras in connected problems',lead:'Decide which triangle to use first, carry an intermediate result into another triangle and answer the original question.',steps:0,note:'Suggested time: 60–90 minutes. Students should already be able to find a hypotenuse and a shorter side. Return to Lesson 1 if the starter exposes difficulty with squaring, roots or rearrangement.',
       content:()=>'<div class="grid">'+panel('What changes in this lesson','<p class="lead">Some required lengths are not given directly.</p><p class="lead">An answer from one triangle becomes information for the next.</p>')+panel('Plan before calculating','<ol class="procedure"><li>Mark the right angles.</li><li>Name the intermediate length.</li><li>Find that length before using the next triangle.</li><li>Keep exact values until the final rounding.</li></ol>','purple')+'</div>'},
@@ -343,7 +333,7 @@ function update(){
 function render(){
   const slide=slides[state.slide];
   stage.innerHTML='<p class="eyebrow">PYTHAGORAS’ THEOREM · RIGHT-ANGLED TRIANGLES</p><h1 id="slide-title">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
-  window.KaizenPythagorasColours.apply(stage,slide.problem);
+  const colourPhase=slide.problem?.colourBreaks?.filter(end=>end<state.reveal).at(-1)||0;window.KaizenPythagorasColours.apply(stage,slide.problem?.colourBreaks?{...slide.problem,colourPhase}:slide.problem);
   stage.querySelectorAll('[data-source-question]').forEach(card=>window.KaizenPythagorasColours.apply(card,slide.getProblems?.()[Number(card.dataset.sourceQuestion)]));
   if(stage.querySelector('[data-side-role]'))stage.querySelector('.eyebrow').insertAdjacentHTML('beforeend','<span class="side-legend"><span data-side-role="leg-a">Shorter side</span><span data-side-role="leg-b">Shorter side</span><span data-side-role="hypotenuse">Hypotenuse</span></span>');
   stage.scrollTop=0;

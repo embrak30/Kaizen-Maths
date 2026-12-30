@@ -49,6 +49,7 @@ function present(stage,options){const {slide,slideIndex=0,reveal=0,isDialog=fals
  // Retain original mathematical questions and remove any earlier routine interface.
  stage.querySelectorAll('.thinking-title,.thinking-phases,.thinking-cue').forEach(n=>n.remove());stage.querySelectorAll('.thinking-routine').forEach(n=>{n.classList.remove('thinking-routine','thinking-compact','thinking-docked');n.removeAttribute('data-thinking-routine');});document.getElementById('lesson-discussion')?.remove();
  const key=(root.location?.pathname||'lesson')+':'+slideIndex+':'+slide.name;writeNotes(record,slide,slideIndex,key,topic());
+ root.KaizenLessonPractice?.presentCumulative(stage,options);
  if(isDialog){const dialog=stage.closest('dialog');if(dialog&&!dialog.dataset.discussionClose){dialog.dataset.discussionClose='bound';dialog.addEventListener('close',()=>{if(lastMain)present(lastMain.stage,lastMain.options);});}}
 }
 root.KaizenLessonDiscussion={present,questions,defaultMode,opportunity};
