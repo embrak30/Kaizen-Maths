@@ -7,3 +7,16 @@
 
 .working-row.final-working .consistent-math{font-size:20px}.working-row.final-working .katex-display{margin:.2em 0}
 @media(max-width:850px){.grid-controls button,.grid-controls label{min-height:44px}}
+
+/* Keep coordinate diagrams large enough to count the unit squares. */
+#stage .area-workspace{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}#stage .area-display{min-height:300px!important}#stage .area-display>.transformation-diagram{width:100%;height:100%;overflow:hidden}#stage .story-question{min-height:0;font-size:21px;line-height:1.25;margin:5px 0 8px}#stage .story-question .consistent-math,#zoom-question .consistent-math{display:inline-block;font-size:21px;vertical-align:middle;overflow:visible}#stage .story-question .katex-display,#zoom-question .katex-display{margin:0 .2em}#stage .area-reasoning .transformation-actions{flex-shrink:0;gap:5px;margin-top:6px}#stage .area-reasoning .transformation-actions button{font-size:13px;padding:5px 7px;min-height:34px}#stage .area-reasoning .short-answer{min-height:24px;font-size:15px}#stage .area-reasoning .short-answer .consistent-math{display:inline-block;vertical-align:middle;font-size:18px}#stage .area-reasoning .short-answer .katex-display{margin:0}.transformation-diagram .square-count{font:700 11px Arial,sans-serif;stroke:none}.transformation-diagram .grid-key{font-size:13px}#stage .grid-controls{min-height:32px;margin:0}#stage .grid-controls button{min-height:30px;padding:4px 8px}@media(max-width:850px){#stage .area-workspace{grid-template-columns:1fr}#stage .area-display{height:370px!important;min-height:330px!important}}
+
+@media(prefers-reduced-motion:no-preference){.translation-count{animation:count-square-in .18s ease both;animation-delay:var(--count-delay,0s)}@keyframes count-square-in{from{opacity:0}to{opacity:1}}}
+
+.translation-vector{display:inline-block;vertical-align:middle;margin:0 .2em}.translation-vector .katex{font-size:1.05em}.transformation-actions .translation-vector{font-size:17px}
+
+.transformation-actions{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:6px}.transformation-actions .short-answer{flex-basis:100%}
+@media(min-width:1000px){#stage.shape-practice{position:relative}#stage.shape-practice>.practice-toolbar{position:absolute;top:38px;right:20px;width:calc(100% - 290px);margin:0;justify-content:space-between}#stage.shape-practice>h1{margin-bottom:12px}}
+.cumulative-solution-dialog .cumulative-scene .area-display:has(>.transformation-diagram){height:340px!important;min-height:0}.cumulative-solution-dialog .cumulative-scene .area-display>.transformation-diagram{height:100%!important;max-height:100%!important}
+
+.transformation-diagram .square-count{font-size:13px}.transformation-diagram .grid-number{font-size:16px}
