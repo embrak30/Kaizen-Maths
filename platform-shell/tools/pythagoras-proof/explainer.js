@@ -11,6 +11,9 @@ function element(tag,attrs={},text){const el=document.createElementNS(SVG,tag);O
 function draw(){
 const g=geometry,svg=$('diagram'),scale=Math.min(800/(g.H+2*g.V),540/(2*g.H+g.V)),xmin=-g.V,xmax=g.H+g.V,ymin=-g.H,ymax=g.H+g.V,ox=450-(xmin+xmax)*scale/2,oy=325+(ymin+ymax)*scale/2;
 const point=([x,y])=>[ox+x*scale,oy-y*scale],points=poly=>poly.map(q=>point(q).join(',')).join(' '),poly=(pts,attrs={})=>svg.append(element('polygon',{points:points(pts),...attrs}));
+// Show the opening triangle clearly; keep one fixed view for the complete construction and all piece movement.
+if(new URLSearchParams(location.search).get('lessonEmbed')==='1'&&mode==='dissection'&&stage===0){const u=point([0,0]),v=point([g.H,g.V]),w=Math.max(450,Math.abs(v[0]-u[0])+100),h=Math.max(340,Math.abs(v[1]-u[1])+100);svg.setAttribute('viewBox',[(u[0]+v[0]-w)/2,(u[1]+v[1]-h)/2,w,h].join(' '));}else svg.setAttribute('viewBox','0 0 900 650');
+
 const line=(from,to,attrs={})=>{const x=point(from),y=point(to);svg.append(element('line',{x1:x[0],y1:x[1],x2:y[0],y2:y[1],...attrs}));};
 const text=(q,str,color='#eaf3ff',size=25,offset=[0,0])=>{const pt=point(q);svg.append(element('text',{x:pt[0]+offset[0],y:pt[1]+offset[1],fill:color,'font-size':size,'font-weight':700,style:`paint-order:stroke;stroke:${color==='#101d2c'?'none':'#101d2c'};stroke-width:5px;stroke-linejoin:round`},str));};
 svg.replaceChildren();svg.setAttribute('aria-label',`Right triangle with legs a = ${fmt(a)}, b = ${fmt(b)}. ${stages[stage][1]||stages[stage][0]}.`);
@@ -61,6 +64,8 @@ $('method').onchange=()=>{
   $('leg-a').title=$('leg-b').title=mode==='dissection'?'Change either leg length':'Choose a whole-number triple above. Custom lengths are available in Dissection proof.';
   stage=0;p=1;stageButtons();$('status').textContent=reset?'Switched to 3–4–5 for whole-unit squares.':'';draw();
 };
+const requestedMethod=new URLSearchParams(location.search).get('method');if(['count','frame','dissection'].includes(requestedMethod))$('method').value=requestedMethod;
+window.KaizenLessonExplorerBridge=Object.freeze({pause:()=>{stop();draw();}});
 $('method').onchange();
 $('guide-open').onclick=()=>{stop();draw();$('guide').showModal();};$('guide-close').onclick=()=>$('guide').close();document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();draw();}});window.addEventListener('pagehide',stop);draw();
 })();

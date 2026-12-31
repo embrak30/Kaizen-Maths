@@ -328,7 +328,7 @@ function update(){
   try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{}
 
  window.KaizenLessonPractice.bind(stage,{getProblems:slides[state.slide].getProblems});
- window.KaizenLessonConcepts?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});
+ window.KaizenLessonConcepts?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});window.KaizenLessonDiscussion?.present(stage,{slide:slides[state.slide],slideIndex:state.slide,reveal:state.reveal});window.KaizenLessonExplorers?.present(stage,{slide:slides[state.slide]});
 }
 function render(){
   const slide=slides[state.slide];

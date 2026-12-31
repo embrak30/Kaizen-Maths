@@ -863,7 +863,7 @@
       }
     }
   </style>
-</head>
+<link rel="stylesheet" href="../_shared/lesson-explorer-client.css?v=lesson-explorers-1"></head>
 <body>
   <button class="teacher-tab" type="button" onclick="toggleSidebar()">TEACHER NOTES</button>
   <div class="sidebar-overlay" onclick="closeSidebar()"></div>
@@ -1152,7 +1152,8 @@
       }
     ];
 
-    let currentModeId = modes[0].id;
+    const requestedMode = new URLSearchParams(location.search).get('mode');
+    let currentModeId = modes.some(mode => mode.id === requestedMode) ? requestedMode : modes[0].id;
     let currentExample = null;
     let currentStep = 0;
     let animationTimer = null;
@@ -1225,6 +1226,11 @@
       document.getElementById("symbolicLine").innerHTML = activeStep.symbolic;
       document.getElementById("talkLabel").textContent = activeStep.action;
       document.getElementById("talkText").innerHTML = activeStep.talk;
+      if (new URLSearchParams(location.search).get('lessonEmbed') === '1') {
+        let notes = document.getElementById('embedded-step-notes');
+        if (!notes) { notes = document.createElement('section'); notes.id = 'embedded-step-notes'; document.querySelector('.sidebar-content').prepend(notes); }
+        notes.innerHTML = '<h3>This demonstration step</h3><p>'+activeStep.talk+'</p>';
+      }
       if (animate) animateModel();
     }
 
@@ -1527,7 +1533,10 @@
       document.querySelector(".sidebar-overlay").classList.remove("active");
     }
 
+    window.KaizenLessonExplorerBridge = Object.freeze({pause: () => {
+      clearTimeout(animationTimer); document.getElementById('modelCard').classList.remove('animating');
+    }});
     render();
   </script>
-</body>
+<script src="../_shared/lesson-explorer-client.js?v=lesson-explorers-1"></script></body>
 </html>

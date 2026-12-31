@@ -43,9 +43,10 @@ function construction(type,n){
  return '<svg viewBox="0 0 440 300" role="img" aria-label="'+(iso?'Isosceles triangle with midpoint construction revealed during the proof':'Triangle with a parallel line constructed through its top vertex')+'"><g stroke="#285d7b" stroke-width="2.2" fill="none"><polygon points="'+base+'" fill="#edf6fa"/>'+extra.replace(/<text[\s\S]*?<\/text>/g,'')+'</g><g fill="#285d7b" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">'+texts+(extra.match(/<text[\s\S]*?<\/text>/g)||[]).join('')+'</g></svg>';
 }
 const lessons=definitions.map(d=>({id:d[0],title:d[1],kind:d[2],depends:d[3],q:['triangle-sum','isosceles-theorem'].includes(d[0])?custom(d[0]):window.KaizenProofModel.create(d[0])}));
-let lesson=lessons[0],step=0,timer=null,frame=null,shown=0;
+const requestedProof=new URLSearchParams(location.search).get('proof');
+let lesson=lessons.find(l=>l.id===requestedProof)||lessons[0],step=0,timer=null,frame=null,shown=0;
 const shape={x:280,y:130};
-$('proof-choice').innerHTML=lessons.map(l=>'<option value="'+l.id+'">'+esc(l.title)+'</option>').join('');
+$('proof-choice').innerHTML=lessons.map(l=>'<option value="'+l.id+'">'+esc(l.title)+'</option>').join('');$('proof-choice').value=lesson.id;
 const visualWords={
  'triangle-sum':['Draw a line parallel to the base.','Move the orange angle to the top.','Move the blue angle into the other gap.','The three colours fill a straight angle.','Change the triangle. The angles still fit.'],
  'isosceles-theorem':['Split the triangle down the middle.','The two outer sides are equal.','The base is split into equal lengths.','Fold one half towards the other.','The two halves fit exactly.','Their base angles match too.','Equal sides give equal base angles.'],
@@ -97,5 +98,6 @@ let dragging=false,dragBox=null;
 $('diagram').addEventListener('pointerdown',e=>{if(e.target.id!=='apex-handle')return;e.preventDefault();pause();dragging=true;dragBox=$('diagram').querySelector('svg').getBoundingClientRect();});
 window.addEventListener('pointermove',e=>{if(!dragging)return;const scale=Math.min(dragBox.width/600,dragBox.height/440),ox=dragBox.left+(dragBox.width-600*scale)/2,oy=dragBox.top+(dragBox.height-440*scale)/2;shape.x=Math.max(170,Math.min(420,(e.clientX-ox)/scale));shape.y=Math.max(95,Math.min(220,(e.clientY-oy)/scale));$('shape-x').value=shape.x;$('shape-height').value=340-shape.y;drawVisual(step);});window.addEventListener('pointerup',()=>dragging=false);window.addEventListener('pointercancel',()=>dragging=false);
 $('diagram').addEventListener('keydown',e=>{if(e.target.id!=='apex-handle'||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();e.stopPropagation();pause();shape.x=Math.max(170,Math.min(420,shape.x+(e.key==='ArrowLeft'?-5:e.key==='ArrowRight'?5:0)));shape.y=Math.max(95,Math.min(220,shape.y+(e.key==='ArrowUp'?-5:e.key==='ArrowDown'?5:0)));drawVisual(step);$('apex-handle').focus();});
+window.KaizenLessonExplorerBridge=Object.freeze({pause:()=>{pause();dragging=false;dragBox=null;}});
 document.addEventListener('keydown',e=>{if(/^(SELECT|BUTTON|INPUT|TEXTAREA|SUMMARY)$/.test(e.target.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();move(1);}if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}if(e.code==='Space'){e.preventDefault();play();}});document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});render();
 })();
