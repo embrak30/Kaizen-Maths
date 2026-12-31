@@ -8,3 +8,12 @@
 #five-full-working{width:min(1400px,96vw);height:94dvh;max-height:94dvh;padding:20px;border:2px solid #c9bfd8;border-radius:16px;box-sizing:border-box;color:#20324b}#five-full-working[open]{display:flex;flex-direction:column;gap:10px}#five-full-working::backdrop{background:#142238b8}#five-full-working>header{display:flex;align-items:center;justify-content:space-between;gap:18px}#five-full-working h2{font:700 24px system-ui;margin:0}.five-full-question{font-size:23px;max-height:110px;overflow:auto;flex-shrink:0}.five-full-question .katex-display{margin:0}.five-full-lines{min-height:0;flex:1;overflow:auto;position:relative}.five-full-lines .katex{font-size:1em!important}.five-full-lines .katex-display{margin:3px 0!important}.five-full-lines .katex-display>.katex{text-align:left}.five-full-answer{font-size:24px;border-top:1px solid #d5deeb;padding-top:8px;max-height:100px;overflow:auto}.five-full-answer .katex-display{margin:0}.five-full-question p{margin:0;font-size:20px}.five-full-lines math{font-size:1em!important}.five-full-lines .five-working-column{min-width:0}@media(max-width:850px){#five-full-working>header{align-items:flex-start;flex-direction:column}.five-full-lines{font-size:21px!important}.five-full-question{font-size:20px}.five-full-question .labelled-row{display:block}}
 .terms-row-math{max-height:none;padding-top:5px;padding-bottom:5px}
 .terms-row-math{padding-bottom:12px}
+/* Fraction answers share the row, rather than adding a second stack below it. */
+#stage[data-fraction-practice=true] .terms-row-math{display:flex;align-items:center;gap:12px;padding:7px 0;line-height:1.3;font-family:Georgia,'Cambria Math',serif}
+#stage[data-fraction-practice=true] .terms-row-math>.five-question-content{flex:none;white-space:nowrap}
+#stage[data-fraction-practice=true] .terms-row-answer{display:flex;align-items:center;flex:none;margin:0;padding-left:12px;border-left:2px solid #c4dfca;white-space:nowrap}
+#stage[data-fraction-practice=true] .terms-row-answer .katex-display{margin:0}
+#stage[data-fraction-practice=true] :is(.terms-working-prompt,.terms-working-lines) .frac{font-family:Georgia,'Cambria Math',serif}
+#stage[data-fraction-practice=true] .five-working-line{line-height:1.4;padding:3px 0}
+#five-full-working .frac{font-family:Georgia,'Cambria Math',serif}
+@media(max-width:850px){#stage[data-fraction-practice=true] .terms-practice-row{min-height:106px}#stage[data-fraction-practice=true] .terms-row-math{gap:8px}#stage[data-fraction-practice=true] .terms-row-answer{padding-left:8px}}
