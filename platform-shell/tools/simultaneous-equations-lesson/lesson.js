@@ -1,7 +1,7 @@
 'use strict';
 const storageKey = 'kaizen:simultaneous-lesson-1:v4';
 const practiceModel=window.KaizenSimultaneousLessonPractice;
-let practiceSeeds={};
+let practiceSeeds={};const fivePracticeState={};
 try{const saved=JSON.parse(localStorage.getItem(storageKey+':practice'));if(saved&&typeof saved==='object'&&!Array.isArray(saved))practiceSeeds=saved;}catch{}
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tokens(expression) {
@@ -97,10 +97,13 @@ function practiceQuestion(problem){
 }
 function practiceStage(name,lead,items,kind='matching',title='Independent practice: elimination') {
   const selected=items.map(item=>Array.isArray(item)?practiceModel.fromRows(item[0]):item);
-  function problems(){return Number.isInteger(practiceSeeds[name])?(kind==='starter'?practiceModel.starter(practiceSeeds[name]):practiceModel.generate(kind,practiceSeeds[name],selected.length)):selected;}
-  return {name,title,lead,steps:0,getProblems:problems,note:'Students write on paper before opening answers. Use fresh questions for another attempt, or return to the selected set. Worked solutions show elimination, back-substitution and checks in both original equations.',
-    content:()=>'<div class="practice-toolbar"><p>Work on paper. Explain each operation.</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice"'+(Number.isInteger(practiceSeeds[name])?'':' disabled')+'>Return to selected set</button></div><div class="practice-grid lesson-practice '+(kind==='starter'?'starter-set':'')+'">'+problems().map((problem,i)=>'<section class="question-card" data-question="'+i+'"><h2>Question '+(i+1)+'</h2><div class="practice-question">'+practiceQuestion(problem)+'</div><button class="answer-toggle" aria-expanded="false">Show answer</button><div class="answer reveal">'+equations(problem.answer)+'</div><button class="working-toggle">Show working</button></section>').join('')+'</div>'};
+  const originals=[...selected];if(kind!=='starter'){const extra=practiceModel.generate(kind,20261231,20);for(const q of extra){if(originals.length>=5)break;if(!originals.some(x=>JSON.stringify(x.original)===JSON.stringify(q.original)))originals.push(q);}}
+  function problems(){return Number.isInteger(practiceSeeds[name])?(kind==='starter'?practiceModel.starter(practiceSeeds[name]):practiceModel.generate(kind,practiceSeeds[name],5)):originals;}
+  return {name,title,lead,steps:0,getProblems:problems,fivePractice:kind!=='starter',note:'Five questions stay visible. Students write on paper before revealing answers or working. Use the five-minute timer, generate fresh questions or return to the selected set. Each solution shows elimination, back-substitution and checks.',content:()=>{const qs=problems(),p=fivePracticeState[name]||(fivePracticeState[name]={index:0});p.fresh=Number.isInteger(practiceSeeds[name]);return window.KaizenFiveQuestionPractice.html({},p,qs,null,{question:practiceQuestion,answer:q=>equations(q.answer),working:fiveWorking});}};
 }
+
+function fiveWorking(q,r){const split=q.steps.length>9?Math.ceil(q.steps.length/2):q.steps.length,column=(start,end)=>'<div class="five-working-column">'+q.steps.slice(start,Math.min(end,r)).map(step=>'<div class="five-working-line">'+maths(step.math,true)+'</div>').join('')+'</div>';return '<div class="'+(q.steps.length>9?'five-working-columns':'five-working-single')+'">'+column(0,split)+(q.steps.length>9?column(split,q.steps.length):'')+'</div>';}
+function fitFiveWorking(q){const panel=stage.querySelector('.terms-working-lines');if(!panel||innerWidth<=850)return;const copy=document.createElement('div');copy.className='five-working-measure';copy.innerHTML=fiveWorking(q,q.steps.length);panel.appendChild(copy);let font=24;panel.style.fontSize=font+'px';while(font>14&&(copy.scrollHeight>panel.clientHeight||copy.scrollWidth>panel.clientWidth)){font--;panel.style.fontSize=font+'px';}copy.remove();}
 function workingHtml(problem){
   return practiceQuestion(problem)+problem.steps.map(step=>'<section class="practice-step'+(step.checked?' checked':'')+'"><p>'+escapeHtml(step.text)+'</p>'+maths(step.math,true)+'</section>').join('');
 }
@@ -268,6 +271,7 @@ function updateReveals(){
 }
 function render(){
   const slide=slides[state.slide];
+  stage.dataset.fivePractice=String(!!slide.fivePractice);
   stage.innerHTML='<p class="eyebrow">'+sectionFor(state.slide).label+'<span class="term-legend"><span class="term-x">x · first unknown</span><span class="term-y">y · second unknown</span></span></p><h1 id="slide-title" tabindex="-1">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
   stage.scrollTop=0;
   window.KaizenLessonSupport.bind(stage);
@@ -325,7 +329,9 @@ function render(){
     feedback.innerHTML='<p>'+escapeHtml(x)+' + ('+escapeHtml(y)+') = '+escapeHtml(Number(sum.toPrecision(10)))+' · '+(first?'Fits equation 1.':'Does not fit equation 1.')+'</p><p>'+escapeHtml(x)+' − ('+escapeHtml(y)+') = '+escapeHtml(Number(difference.toPrecision(10)))+' · '+(second?'Fits equation 2.':'Does not fit equation 2.')+'</p><strong>'+(first&&second?'Both fit! You found the shared solution.':'Keep looking for a pair that fits both.')+'</strong>';
   };
   updateReveals();
+  if(slide.fivePractice){const p=fivePracticeState[slide.name],qs=slide.getProblems();window.KaizenFiveQuestionPractice.bind(stage,p,qs,{render,fresh:()=>{let seed;do{seed=Math.floor(Math.random()*4294967296);practiceSeeds[slide.name]=seed;}while(JSON.stringify(slide.getProblems())===JSON.stringify(qs));try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}p.index=0;},original:()=>{delete practiceSeeds[slide.name];try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}p.index=0;}});fitFiveWorking(qs[p.index]);}else window.KaizenFiveQuestionPractice.bind(stage,null);
 }
+window.addEventListener('resize',()=>{const s=slides[state.slide];if(s?.fivePractice)fitFiveWorking(s.getProblems()[fivePracticeState[s.name].index]);});
 function next(){const slide=slides[state.slide];if(state.reveal<slide.steps)state.reveal++;else if(state.slide<slides.length-1){state.slide++;state.reveal=0;render();return;}updateReveals();}
 function previous(){if(state.reveal>0){state.reveal--;updateReveals();}else if(state.slide>0){state.slide--;state.reveal=slides[state.slide].steps;render();}}
 document.getElementById('next').onclick=next;
