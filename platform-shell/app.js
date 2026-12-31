@@ -24694,7 +24694,7 @@ function renderClassTasks() {
     ${pageHeader(
       "Pupil Module",
       "Create fixed online tasks or timed practice rooms for your school or tutor organisation.",
-      `<a class="button" href="#/angles-course">Angles course pilot</a><a class="button" href="#/worksheet-generator">Worksheet Builder</a>`
+      `<a class="button" href="#/angles-course">Angles course pilot</a><a class="button" href="#/alevel-algebra-course">A-level Algebra module</a><a class="button" href="#/worksheet-generator">Worksheet Builder</a>`
     )}
     <section class="class-task-workspace" data-class-task-workspace data-class-task-phase="${classTaskWorkspacePhase()}">
       ${classTaskPhaseTabsHtml()}
@@ -32679,8 +32679,9 @@ function updateRouteSeo(parts) {
       title: routeTitle("Pupil Module"),
       description: "Create controlled online Kaizen Maths pupil tasks for enabled school and tutor organisations, using join codes and alias-only pupil submissions."
     },
+    "alevel-algebra-course": { title: routeTitle("A-level Algebra and Functions"), description: "Algebraic foundations, paper practice and teacher checks." },
     "angles-course": { title: routeTitle("Angles course pilot"), description: "Core angle facts, paper practice and teacher check-ins." },
-    "pupil-course": { title: routeTitle("Your Angles course"), description: "Open your teacher-assigned paper-first Angles course." },
+    "pupil-course": { title: routeTitle("Your mathematics course"), description: "Open your teacher-assigned paper-first mathematics course." },
     "pupil": {
       title: routeTitle("Pupil Task"),
       description: "Join a Kaizen Maths pupil task using a teacher-provided code and alias."
@@ -32879,20 +32880,20 @@ function renderRoute() {
     renderClassTasks();
   } else if (parts[0] === "classroom-remote") {
     renderClassroomRemotePage(parts[1] || "");
-  } else if (parts[0] === "angles-course" || parts[0] === "pupil-course") {
+  } else if (parts[0] === "angles-course" || parts[0] === "alevel-algebra-course" || parts[0] === "pupil-course") {
     const mode = parts[0] === "pupil-course" ? "pupil" : parts[1] === "preview" ? "preview" : "teacher";
     if (mode === "teacher" && isAuthChecking()) {
       app.innerHTML = checkingAccessCallout("Checking course access");
       return;
     }
     if (mode === "teacher" && (!isSignedIn() || !hasPupilModuleAccess())) {
-      app.innerHTML = pageHeader("Angles course pilot", "Paper-first activities with teacher check-ins.", `<a class="button" href="#/angles-course/preview">Explore sample course</a><a class="button" href="#/class-tasks">Pupil Module access</a>`) + (!isSignedIn() ? signInCallout("Teacher sign-in required") : `<p class="panel">Class assignments require an enabled school or administrator account.</p>`);
+      app.innerHTML = pageHeader(parts[0] === "alevel-algebra-course" ? "A-level Algebra and Functions" : "Angles course pilot", "Paper-first activities with teacher check-ins.", `<a class="button" href="#/${parts[0]}/preview">Explore sample course</a><a class="button" href="#/class-tasks">Pupil Module access</a>`) + (!isSignedIn() ? signInCallout("Teacher sign-in required") : `<p class="panel">Class assignments require an enabled school or administrator account.</p>`);
       bindAuthActions();
       return;
     }
     app.innerHTML = '<div id="angles-course-root"></div>';
     window.KaizenAnglesPilot.mount(document.getElementById("angles-course-root"), {
-      mode, code: parts[1] || "", token: currentAccessToken,
+      mode, course: parts[0] === "alevel-algebra-course" ? window.KaizenALevelAlgebraCourse : null, code: parts[1] || "", token: currentAccessToken,
       groups: () => classTaskApi("list-groups", { auth: true })
     });
   } else if (parts[0] === "pupil") {
