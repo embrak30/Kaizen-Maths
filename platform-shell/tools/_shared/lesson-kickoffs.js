@@ -123,7 +123,7 @@ add('algebra-quadratic-systems','Where do this line and curve meet?','\\begin{al
 add('algebra-iteration','How could repeated calculations help locate a solution of this equation?','x^3-x-1=0','Each new estimate needs a stated rule and a check against the original equation.');
 add('algebra-forming-equations','A rectangle is 3 cm longer than it is wide and has perimeter 30 cm. What are its dimensions?','','Represent the related lengths using one unknown before forming the equation.');
 add('algebra-perfect-squares','What patterns appear when an expression is multiplied by itself?','(x+1)^2,\\qquad(x+2)^2,\\qquad(x+3)^2','Each square contains two matching cross-products.');
-add('algebra-quadratic-nonmonic','What two bracket factors could rebuild this expression?','6x^2+11x+3','Both the leading coefficient and the constant term constrain the possible factors.');
+add('algebra-quadratic-nonmonic','What two bracket factors could rebuild this expression?','30x^2+67x+35','Both the leading coefficient and the constant term constrain the possible factors.');
 add('algebra-quadratic-structure','Which value of k would make this expression a perfect square?','x^2+kx+25','The middle term must agree with the repeated bracket that gives the first and last terms.');
 add('algebra-square-gap','What must be added to make a perfect square?','x^2+8x+\\square','Split the linear term into two equal parts to identify the missing corner.');
 add('algebra-square-higher','How could this expression be written using one squared bracket?','2x^2+12x+7','First identify how the leading coefficient affects the square structure.');
