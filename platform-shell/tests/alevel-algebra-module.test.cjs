@@ -2,6 +2,11 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const model=require('../tools/_shared/alevel-algebra-model');
 const katex=require('../assets/vendor/katex/katex.min.js');
+// Both selected teaching examples and fresh sets must retain the intervening operations.
+for(const problem of [model.teaching.rational(),model.teaching.rational(2,4,3,true),model.teaching.laws(),model.teaching.equation(),model.teaching.parameter()]){
+ assert(problem.steps.length>=6,'Teaching examples need separate intermediate lines.');
+ for(const line of problem.steps)katex.renderToString(line.tex,{throwOnError:true,strict:'error'});
+}
 let checkedQuestions=0;
 for(let lesson=1;lesson<=3;lesson++)for(let seed=0;seed<200;seed++){
  const qs=model.practice(lesson,seed);assert.equal(qs.length,5);assert.deepEqual(qs,model.practice(lesson,seed));

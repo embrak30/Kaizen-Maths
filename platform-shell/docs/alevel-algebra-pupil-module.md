@@ -33,3 +33,9 @@ The previously supplied `20261231_alevel_pure_courses.sql` is retained as a hist
 ## Checks
 
 `node tests/alevel-algebra-module.test.cjs` validates 3,000 reproducible generated questions with strict KaTeX and independent checks of index values, surd sums and substitution solutions. Browser checks cover the catalogue links, lesson navigation, cumulative reveals, fresh practice, teacher notes, responsive layout and absence of pupil-course network requests.
+
+## Revised teaching progression: powers and fractional indices
+
+Lesson 1 now starts with a labelled base/index diagram and repeated multiplication. It revisits multiplication, division and power-of-a-power laws before deriving the zero index, half index and third index. A separate labelled fractional-index example identifies the denominator root and numerator power; the reciprocal meaning of a negative index is then justified using division.
+
+Selected examples explicitly evaluate positive and negative fractional powers, simplify algebraic indices with common denominators, solve a fractional-power equation and check its domain. Fresh practice and all three lessons share fuller worked solutions: roots, reciprocals, expansions, arithmetic and substitution checks appear on separate lines rather than compressed instructions. Working is cumulative in a fixed panel, with compact mathematical typography fitted to classroom screen size. Generic process ribbons have been removed. No pupil services or database changes accompany this revision.
