@@ -3089,6 +3089,93 @@ const tools = [
     ]
   },
   {
+    "slug": "alevel-domain-range-lesson",
+    "title": "Domain and Range: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Determine restricted quadratic ranges, root and denominator conditions, excluded outputs and composite domains.",
+    "tags": [
+        "algebra",
+        "functions",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "domain",
+        "range",
+        "composite",
+        "inverse",
+        "transformations"
+    ],
+    "toolPath": "tools/alevel-domain-range-lesson/index.html?v=functions-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Brief retrieval precedes original A-level exam-style reasoning and application.",
+        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
+    ]
+},
+  {
+    "slug": "alevel-composite-inverse-lesson",
+    "title": "Composite and Inverse Functions: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Compose in either order, solve composite equations and find inverses with justified branches, domains and ranges.",
+    "tags": [
+        "algebra",
+        "functions",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "domain",
+        "range",
+        "composite",
+        "inverse",
+        "transformations"
+    ],
+    "toolPath": "tools/alevel-composite-inverse-lesson/index.html?v=functions-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Brief retrieval precedes original A-level exam-style reasoning and application.",
+        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
+    ]
+},
+  {
+    "slug": "alevel-function-transformations-lesson",
+    "title": "Function Graph Transformations: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Use animated graphs and exact point mappings for combined transformations, parameter recovery, domains and order.",
+    "tags": [
+        "algebra",
+        "functions",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "domain",
+        "range",
+        "composite",
+        "inverse",
+        "transformations"
+    ],
+    "toolPath": "tools/alevel-function-transformations-lesson/index.html?v=functions-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Brief retrieval precedes original A-level exam-style reasoning and application.",
+        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
+    ]
+},
+  {
     "slug": "alevel-completing-square-lesson",
     "title": "Completing the Square and Quadratic Structure: A-level Lesson",
     "category": "Algebra",
