@@ -3089,6 +3089,265 @@ const tools = [
     ]
   },
 {
+    "slug": "alevel-exponential-functions-lesson",
+    "title": "Exponential functions and logarithmic inverses: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh practice problem with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "exponentials",
+        "logarithms",
+        "ready-to-teach",
+        "lesson",
+        "functions",
+        "inverse",
+        "domains"
+    ],
+    "toolPath": "tools/alevel-exponential-functions-lesson/index.html?v=exponentials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; paper-based practice, separate notes and illustrative marks.",
+        "Retain the original log domains and substituted-variable restrictions when checking solutions."
+    ]
+},
+{
+    "slug": "alevel-log-laws-lesson",
+    "title": "Log laws and logarithmic equations: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh practice problem with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "exponentials",
+        "logarithms",
+        "ready-to-teach",
+        "lesson",
+        "log laws",
+        "logarithmic equations"
+    ],
+    "toolPath": "tools/alevel-log-laws-lesson/index.html?v=exponentials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; paper-based practice, separate notes and illustrative marks.",
+        "Retain the original log domains and substituted-variable restrictions when checking solutions."
+    ]
+},
+{
+    "slug": "alevel-exponential-equations-lesson",
+    "title": "Solving exponential equations: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh practice problem with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "exponentials",
+        "logarithms",
+        "ready-to-teach",
+        "lesson",
+        "exponential equations",
+        "natural logs",
+        "substitution"
+    ],
+    "toolPath": "tools/alevel-exponential-equations-lesson/index.html?v=exponentials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; paper-based practice, separate notes and illustrative marks.",
+        "Retain the original log domains and substituted-variable restrictions when checking solutions."
+    ]
+},
+{
+    "slug": "alevel-log-models-lesson",
+    "title": "Logarithmic straight-line models: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh practice problem with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "exponentials",
+        "logarithms",
+        "ready-to-teach",
+        "lesson",
+        "linearisation",
+        "semi-log",
+        "log-log",
+        "power models"
+    ],
+    "toolPath": "tools/alevel-log-models-lesson/index.html?v=exponentials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; paper-based practice, separate notes and illustrative marks.",
+        "Retain the original log domains and substituted-variable restrictions when checking solutions."
+    ]
+},
+{
+    "slug": "alevel-growth-decay-lesson",
+    "title": "Growth, decay and proportional rates: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh practice problem with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "exponentials",
+        "logarithms",
+        "ready-to-teach",
+        "lesson",
+        "growth",
+        "decay",
+        "half-life",
+        "proportional rates"
+    ],
+    "toolPath": "tools/alevel-growth-decay-lesson/index.html?v=exponentials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; paper-based practice, separate notes and illustrative marks.",
+        "Retain the original log domains and substituted-variable restrictions when checking solutions."
+    ]
+},
+{
+    "slug": "alevel-radians-triangles-lesson",
+    "title": "Radians, exact values and triangle models: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style questions, fresh single-problem practice and cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "trigonometry",
+        "ready-to-teach",
+        "lesson",
+        "radians",
+        "sectors",
+        "sine rule",
+        "unit circle"
+    ],
+    "toolPath": "tools/alevel-radians-triangles-lesson/index.html?v=trig-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; separate notes, paper-based practice and illustrative marks.",
+        "Complete solutions remain visible. Fresh practice presents one question at a time."
+    ]
+},
+{
+    "slug": "alevel-trig-identities-lesson",
+    "title": "Trigonometric identities and equations: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style questions, fresh single-problem practice and cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "trigonometry",
+        "ready-to-teach",
+        "lesson",
+        "identities",
+        "equations",
+        "reciprocal functions"
+    ],
+    "toolPath": "tools/alevel-trig-identities-lesson/index.html?v=trig-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; separate notes, paper-based practice and illustrative marks.",
+        "Complete solutions remain visible. Fresh practice presents one question at a time."
+    ]
+},
+{
+    "slug": "alevel-compound-angles-lesson",
+    "title": "Compound and double-angle formulae: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style questions, fresh single-problem practice and cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "trigonometry",
+        "ready-to-teach",
+        "lesson",
+        "compound angles",
+        "double angles",
+        "proof"
+    ],
+    "toolPath": "tools/alevel-compound-angles-lesson/index.html?v=trig-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; separate notes, paper-based practice and illustrative marks.",
+        "Complete solutions remain visible. Fresh practice presents one question at a time."
+    ]
+},
+{
+    "slug": "alevel-trig-r-form-lesson",
+    "title": "R-form, ranges and periodic models: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style questions, fresh single-problem practice and cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "trigonometry",
+        "ready-to-teach",
+        "lesson",
+        "R-form",
+        "phase",
+        "amplitude",
+        "models"
+    ],
+    "toolPath": "tools/alevel-trig-r-form-lesson/index.html?v=trig-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; separate notes, paper-based practice and illustrative marks.",
+        "Complete solutions remain visible. Fresh practice presents one question at a time."
+    ]
+},
+{
+    "slug": "alevel-trig-exam-lesson",
+    "title": "Small angles and mixed exam practice: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style questions, fresh single-problem practice and cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "trigonometry",
+        "ready-to-teach",
+        "lesson",
+        "small angles",
+        "approximations",
+        "inverse sine",
+        "exam practice"
+    ],
+    "toolPath": "tools/alevel-trig-exam-lesson/index.html?v=trig-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection; separate notes, paper-based practice and illustrative marks.",
+        "Complete solutions remain visible. Fresh practice presents one question at a time."
+    ]
+},
+{
     "slug": "alevel-arithmetic-series-lesson",
     "title": "Arithmetic sequences and series: A-level Lesson",
     "category": "Algebra",
