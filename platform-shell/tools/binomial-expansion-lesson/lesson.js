@@ -36,7 +36,11 @@ const sections=['Start with what you know','Establish the concept','Model the me
 let practiceSeeds={};try{const saved=JSON.parse(localStorage.getItem(storageKey+':practice'));if(saved&&typeof saved==='object'&&!Array.isArray(saved))practiceSeeds=saved;}catch{}
 function activity(name,phase,lead,selected,mode='practice',title=name){
  function getProblems(){return Number.isInteger(practiceSeeds[name])?(mode==='starter'?model.starter(lessonNumber,practiceSeeds[name]):model.practice(lessonNumber,practiceSeeds[name],mode)):selected;}
- return {name,title,phase,lead,steps:0,getProblems,note:'Students write on paper before opening answers. Generate another set without leaving the lesson, or return to the selected set. In exam practice, marks are illustrative Kaizen allocations, not official Edexcel marking schemes.',content:()=>'<div class="practice-toolbar"><p>Work on paper; show the reasoning.</p><button id="fresh-practice">Generate fresh questions</button><button id="selected-practice"'+(Number.isInteger(practiceSeeds[name])?'':' disabled')+'>Return to selected set</button></div><div class="practice-grid '+(mode==='starter'?'starter-set':'')+'">'+getProblems().map((p,i)=>'<section class="question-card" data-question="'+i+'"><h2>Question '+(i+1)+'</h2><div class="practice-question">'+description(p)+'</div><button class="answer-toggle" aria-expanded="false" aria-controls="answer-'+i+'">Show answer</button><div id="answer-'+i+'" class="practice-answer" hidden>'+checked(p.answer)+'</div><button class="working-toggle" aria-haspopup="dialog">Show worked solution'+(p.marks?' & marks':'')+'</button></section>').join('')+'</div>'};
+ const guided=mode==='starter'?null:window.KaizenALevelGuidedPractice.create({getProblems,getSeed:()=>practiceSeeds[name],setSeed:value=>{if(value===null)delete practiceSeeds[name];else practiceSeeds[name]=value;},maxSeed:4294967295});
+ return {name,title,phase,lead:mode==='starter'?lead:'Work through one problem at a time. Keep exact values and show the reasoning.',steps:0,getProblems,guided,note:'Students work on paper. Guided practice displays one problem at a time with cumulative worked lines. Generate a fresh problem or restore an original example without leaving the lesson. Marks are illustrative Kaizen allocations.',content:()=>{
+  if(mode==='starter')return '<div class="practice-grid starter-set">'+getProblems().map((p,i)=>'<section class="question-card" data-question="'+i+'"><h2>Question '+(i+1)+'</h2>'+description(p)+'<button class="answer-toggle" aria-expanded="false" aria-controls="answer-'+i+'">Show answer</button><div id="answer-'+i+'" hidden>'+checked(p.answer)+'</div><button class="working-toggle">Show worked solution</button></section>').join('')+'</div>';
+  const p=guided.problem();return '<div class="guided-practice-toolbar"><button id="fresh-practice" class="primary">New practice problem</button><button id="selected-practice">Original example</button><button id="guided-reveal">Reveal next line</button><button id="guided-all">Show full working</button><button id="guided-hide">Hide working</button><button id="guided-answer">Show answer</button><details class="guided-practice-reference"><summary>Problem reference</summary><div class="guided-reference-fields"><label>Reopen a problem<input id="guided-reference" value="'+guided.reference()+'" autocomplete="off"></label><button id="guided-load">Reopen problem</button><p id="guided-reference-error" role="status"></p></div></details></div><div class="guided-practice"><section class="panel guided-question"><h2>Practice problem'+(p.marks?' · '+p.marks+' marks':'')+'</h2>'+description(p)+'</section><section class="panel guided-solution"><h2>Worked solution <span id="guided-progress" class="guided-working-status" aria-live="polite">'+guided.revealed+' of '+p.steps.length+' lines</span></h2><div class="guided-lines">'+p.steps.map((line,i)=>'<section class="guided-line" aria-hidden="'+(i>=guided.revealed)+'"><p>'+escapeHtml(line.text)+(line.mark?' <strong class="mark-tag">'+line.mark+'</strong>':'')+'</p>'+M(problemFormula(p,line.tex))+'</section>').join('')+'</div></section></div>';
+ }};
 }
 function worked(problem,name,title,phase=2){
  const slides=[];const chunk=problem.steps.length;
@@ -135,6 +139,7 @@ function update(){
 function solution(problem){return description(problem)+problem.steps.map(s=>'<section class="solution-step"><p>'+escapeHtml(s.text)+(s.mark?' <strong class="mark-tag">'+s.mark+'</strong>':'')+'</p>'+M(problemFormula(problem,s.tex))+'</section>').join('')+'<div class="final-answer">'+checked(problem.answer)+'</div>'+(problem.marks?'<p class="mark-disclaimer">'+problem.marks+' marks · Illustrative Kaizen allocation; not an official Edexcel scheme.</p>':'');}
 function render(){
  const slide=slides[state.slide];
+ stage.classList.toggle('guided-practice-stage',Boolean(slide.guided));
  stage.innerHTML='<p class="eyebrow">'+(slide.phase+1)+' · '+sections[slide.phase]+'<span class="term-legend"><span class="part-a">First bracket part</span><span class="part-b">Second bracket part</span><span class="combination">Coefficient factor</span></span></p><h1 id="slide-title">'+slide.title+'</h1><p class="lead">'+slide.lead+'</p>'+slide.content();
  stage.scrollTop=0;window.KaizenLessonSupport.bind(stage);
  document.getElementById('note-title').textContent=slide.name;document.getElementById('note-body').textContent=slide.note;
@@ -142,11 +147,28 @@ function render(){
  document.querySelectorAll('[data-slide]').forEach(button=>button.onclick=()=>{state={slide:Number(button.dataset.slide),reveal:0};render();document.getElementById('lesson-outline').close();});
  stage.querySelectorAll('.answer-toggle').forEach(button=>button.onclick=()=>{const answer=stage.querySelector('#'+button.getAttribute('aria-controls')),open=button.getAttribute('aria-expanded')!=='true';answer.hidden=!open;button.setAttribute('aria-expanded',String(open));button.textContent=open?'Hide answer':'Show answer';});
  stage.querySelectorAll('.working-toggle').forEach(button=>button.onclick=()=>{document.getElementById('practice-solution-body').innerHTML=solution(slide.getProblems()[Number(button.closest('[data-question]').dataset.question)]);document.getElementById('practice-solution').showModal();});
- const fresh=stage.querySelector('#fresh-practice');if(fresh)fresh.onclick=()=>{const before=JSON.stringify(slide.getProblems());let seed=Math.floor(Math.random()*4294967296);do{practiceSeeds[slide.name]=seed>>>0;seed++;}while(JSON.stringify(slide.getProblems())===before);savePractice();render();};
- const selected=stage.querySelector('#selected-practice');if(selected)selected.onclick=()=>{delete practiceSeeds[slide.name];savePractice();render();};
+ const guided=slide.guided;
+ function guidedWorking(){if(!guided)return;stage.querySelectorAll('.guided-line').forEach((line,i)=>line.setAttribute('aria-hidden',String(i>=guided.revealed)));stage.querySelector('#guided-progress').textContent=guided.revealed+' of '+guided.problem().steps.length+' lines';stage.querySelector('#guided-reveal').disabled=guided.revealed>=guided.problem().steps.length;}
+ stage.querySelector('#fresh-practice')?.addEventListener('click',()=>{guided.fresh();savePractice();render();});
+ stage.querySelector('#selected-practice')?.addEventListener('click',()=>{guided.original();savePractice();render();});
+ stage.querySelector('#guided-load')?.addEventListener('click',()=>{try{guided.load(stage.querySelector('#guided-reference').value);savePractice();render();}catch(e){stage.querySelector('#guided-reference-error').textContent=e.message;}});
+ stage.querySelector('#guided-reveal')?.addEventListener('click',()=>{guided.nextStep();guidedWorking();});
+ stage.querySelector('#guided-all')?.addEventListener('click',()=>{guided.showAll();guidedWorking();});
+ stage.querySelector('#guided-hide')?.addEventListener('click',()=>{guided.hide();guidedWorking();});
+ stage.querySelector('#guided-answer')?.addEventListener('click',()=>{document.getElementById('practice-solution-body').innerHTML=description(guided.problem())+checked(guided.problem().answer);document.getElementById('practice-solution').showModal();});
+ guidedWorking();
  const decision=stage.querySelector('.decision');if(decision){let choice=null;decision.querySelectorAll('[data-choice]').forEach(button=>button.onclick=()=>{choice=Number(button.dataset.choice);decision.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));stage.querySelector('#decision-feedback').textContent='';});stage.querySelector('#decision-check').onclick=()=>{stage.querySelector('#decision-feedback').textContent=choice===null?'Select an answer and explain your reasoning first.':decision.querySelector('[data-reason="'+choice+'"]').textContent;};}
- bindExplorers();update();
+ bindExplorers();update();fitGuidedPractice();
 }
+function fitGuidedPractice(){
+ const guided=slides[state.slide].guided;if(!guided)return;
+ let size=23;stage.style.setProperty('--working-math',size+'px');
+ if(window.innerWidth>800)for(let i=0;i<9;i++){
+  if(stage.scrollHeight<=stage.clientHeight+1&&![...stage.querySelectorAll('.guided-line .math-line')].some(n=>n.scrollWidth>n.clientWidth+2))break;
+  size=Math.max(16,size-1);stage.style.setProperty('--working-math',size+'px');
+ }
+}
+window.addEventListener('resize',fitGuidedPractice);document.fonts?.addEventListener('loadingdone',fitGuidedPractice);
 function savePractice(){try{localStorage.setItem(storageKey+':practice',JSON.stringify(practiceSeeds));}catch{}}
 function bindExplorers(){
  const depth=stage.querySelector('#pascal-depth');
@@ -173,7 +195,7 @@ function bindExplorers(){
 }
 function next(){const slide=slides[state.slide];if(state.reveal<slide.steps){state.reveal++;update();}else if(state.slide<slides.length-1){state={slide:state.slide+1,reveal:0};render();}}
 function previous(){if(state.reveal){state.reveal--;update();}else if(state.slide){state={slide:state.slide-1,reveal:slides[state.slide-1].steps};render();}}
-function restart(){state={slide:0,reveal:0};render();}
+function restart(){state={slide:0,reveal:0};slides.forEach(s=>s.guided?.hide());render();}
 document.getElementById('next').onclick=next;document.getElementById('previous').onclick=previous;
 document.getElementById('outline-button').onclick=()=>document.getElementById('lesson-outline').showModal();document.getElementById('notes-button').onclick=()=>document.getElementById('teacher-notes').showModal();
 document.getElementById('restart').onclick=()=>{restart();document.getElementById('lesson-outline').close();};

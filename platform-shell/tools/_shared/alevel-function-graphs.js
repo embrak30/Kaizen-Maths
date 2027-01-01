@@ -5,6 +5,7 @@ function draw(g){
  const W=480,H=260,left=34,right=462,top=12,bottom=232;
  let xmin=-6,xmax=8,ymin=-8,ymax=10;
  if(g.mode==='restricted'){const ys=[g.k,g.a*(g.L-g.h)**2+g.k,g.a*((g.U===null?g.L+1.5:g.U)-g.h)**2+g.k];xmin=Math.min(-1,g.h-3,g.L-1);xmax=Math.max(1,g.h+3,g.U===null?g.L+3:g.U+1);ymin=Math.floor(Math.min(0,...ys)/2)*2-2;ymax=Math.ceil(Math.max(0,...ys)/2)*2+2;}
+ if(g.P&&g.Q){xmin=Math.min(xmin,g.P[0]-1,g.Q[0]-1);xmax=Math.max(xmax,g.P[0]+1,g.Q[0]+1);ymin=Math.min(ymin,g.P[1]-2,g.Q[1]-2);ymax=Math.max(ymax,g.P[1]+2,g.Q[1]+2);}
  const px=x=>left+(x-xmin)/(xmax-xmin)*(right-left),py=y=>bottom-(y-ymin)/(ymax-ymin)*(bottom-top);
  const tick=span=>{const rough=span/6,p=10**Math.floor(Math.log10(rough));return [1,2,5,10].map(n=>n*p).find(n=>n>=rough);},xtick=tick(xmax-xmin),ytick=tick(ymax-ymin);
  const base=x=>g.family==='quadratic'?x*x:g.family==='reciprocal'?Math.abs(x)<.035?NaN:1/x:g.family==='sqrtReciprocal'?x<=0?NaN:1/Math.sqrt(x):g.family==='sqrt'?x<0?NaN:Math.sqrt(x):Math.abs(x);

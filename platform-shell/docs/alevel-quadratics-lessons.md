@@ -14,7 +14,7 @@ The A-level worksheet library also links to these lessons. Existing P2.3c, P2.3b
 
 ## Teaching structure
 
-Four retrieval questions, date/objectives and five-minute timer → one compact refresh → a mathematical kickoff → selected exam-style applications with slow cumulative working → five-question fresh practice → an argument to evaluate → Thinking About Thinking.
+Four retrieval questions, date/objectives and five-minute timer → one compact refresh → a mathematical kickoff → selected exam-style applications with slow cumulative working → single-problem guided practice → an argument to evaluate → Thinking About Thinking.
 
 Prior terminology is assumed. Detailed working remains on one page, with each earlier line retained. Teacher notes are separate. Questions and mark allocations are original Kaizen guidance, not official examination-board material. Every new opening starts at Getting Started.
 
@@ -27,3 +27,5 @@ The existing A-level player supports configurable topic metadata; the first thre
 Run `node tests/alevel-algebra-module.test.cjs` for the existing A-level foundations questions. Browser checks cover retrieval, all reveal stages, complete worked solutions, stable panels, fresh practice and mobile rendering. These tests do not constitute validation of every question in the original PDF bank or live deployment.
 
 No SQL is required. Deployment is separate from local implementation.
+
+Guided-practice update: all twelve A-level classroom lessons, including the three binomial lessons, display one practice problem at a time. New problem resets the working; Reveal next line, Show full working and Hide working preserve the same question and earlier revealed lines. Four-question retrieval starters remain unchanged. Internal generator banks retain their coverage; no worksheet or pupil-module behaviour changes.

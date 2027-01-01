@@ -45,3 +45,7 @@ Reviewed against [Pearson Edexcel 9MA0 Enhanced Content Guidance, section 4.1](h
 - Start, Back, Next, lesson map, notebook key ideas, teacher notes, full-screen control and the existing 42-prompt reflection board are retained.
 - `tests/binomial-model.test.cjs` verifies identities, generated coefficients/constant terms, exact rational recurrence, approximation subtotals, both parameter roots and marking totals.
 - Local Chrome checks cover every stage/reveal, fresh/selected-set controls, worked solutions, three explorers, mathematical rendering, reflection, desktop overflow and mobile widths. No external mathematics rendering service is needed; the lessons use the bundled KaTeX assets.
+
+## Single-problem guided practice
+
+All non-starter practice and exam activities display one problem at a time. New practice problem rotates through the available question types and creates fresh values; the original example and exact problem references can be restored. Reveal next line, Show full working and Hide working operate in the adjacent working panel, preserving earlier revealed lines. Four-question Getting Started retrieval pages remain unchanged. The shared state helper is `tools/_shared/alevel-guided-practice.js`; the standalone generators and worksheet exports are unchanged.

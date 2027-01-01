@@ -3113,7 +3113,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Brief retrieval precedes original A-level exam-style reasoning and application.",
-        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Guided practice shows one problem at a time, with fresh problems and cumulative vertical working inside the lesson.",
         "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
     ]
 },
@@ -3142,7 +3142,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Brief retrieval precedes original A-level exam-style reasoning and application.",
-        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Guided practice shows one problem at a time, with fresh problems and cumulative vertical working inside the lesson.",
         "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
     ]
 },
@@ -3171,7 +3171,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Brief retrieval precedes original A-level exam-style reasoning and application.",
-        "Detailed vertical working stays visible; five fresh questions and their solutions remain inside the lesson.",
+        "Guided practice shows one problem at a time, with fresh problems and cumulative vertical working inside the lesson.",
         "Teacher notes are separate; diagrams reveal with the algebra. Suggested marks are illustrative, not official examination board schemes."
     ]
 },
@@ -3196,7 +3196,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "A short retrieval opening leads to original A-level exam-style applications.",
-        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Guided practice shows one problem at a time; reveal individual worked lines or the full solution without leaving the lesson.",
         "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
     ]
 },
@@ -3221,7 +3221,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "A short retrieval opening leads to original A-level exam-style applications.",
-        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Guided practice shows one problem at a time; reveal individual worked lines or the full solution without leaving the lesson.",
         "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
     ]
 },
@@ -3246,7 +3246,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "A short retrieval opening leads to original A-level exam-style applications.",
-        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Guided practice shows one problem at a time; reveal individual worked lines or the full solution without leaving the lesson.",
         "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
     ]
 },
@@ -3272,7 +3272,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Teacher-led classroom lesson: Getting Started, objectives, kickoff, definitions, cumulative worked examples, fresh practice and reflection.",
-        "Generate five fresh questions in the lesson; show answers and complete vertical working without leaving it.",
+        "Generate one fresh practice problem at a time; reveal its answer and cumulative vertical working within the lesson.",
         "Students use paper. No pupil enrolment, assignment or progress tracking is required."
     ]
 },
@@ -3298,7 +3298,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Teacher-led classroom lesson: Getting Started, objectives, kickoff, definitions, cumulative worked examples, fresh practice and reflection.",
-        "Generate five fresh questions in the lesson; show answers and complete vertical working without leaving it.",
+        "Generate one fresh practice problem at a time; reveal its answer and cumulative vertical working within the lesson.",
         "Students use paper. No pupil enrolment, assignment or progress tracking is required."
     ]
 },
@@ -3324,7 +3324,7 @@ const tools = [
     "imported": true,
     "teacherNotes": [
         "Teacher-led classroom lesson: Getting Started, objectives, kickoff, definitions, cumulative worked examples, fresh practice and reflection.",
-        "Generate five fresh questions in the lesson; show answers and complete vertical working without leaving it.",
+        "Generate one fresh practice problem at a time; reveal its answer and cumulative vertical working within the lesson.",
         "Students use paper. No pupil enrolment, assignment or progress tracking is required."
     ]
 },

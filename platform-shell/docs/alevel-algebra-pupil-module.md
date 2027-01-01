@@ -17,7 +17,7 @@ These use the same classroom route, access settings and lesson catalogue as exis
 - Getting Started: four prerequisite questions, date, objectives and five-minute timer.
 - One question-first kickoff, followed by precise definitions and non-examples.
 - Selected teaching examples with slow cumulative vertical reveals. Earlier lines remain visible in reserved space.
-- Five-question practice with fresh questions, return to the selected examples and a reproducible set reference.
+- Single-problem guided practice with fresh problems, restoration of the original example and a reproducible problem reference.
 - Individual answers and complete vertical worked solutions in a separate dialog.
 - Error analysis, notebook key ideas and the existing nine-colour Thinking About Thinking reflection.
 - Teacher guidance in a separate notes dialog.
@@ -37,3 +37,5 @@ The previously supplied `20261231_alevel_pure_courses.sql` is retained as a hist
 ## A-level retrieval and challenge pacing
 
 The latest revision replaces the extended base/index and elementary-law teaching sequence with a short four-question retrieval starter and one compact refresh page in each of the three lessons. The next page poses an application challenge. Core questions cover combined multivariable index laws, disguised quadratics using fractional powers, conjugate sums, domain restrictions and extraneous roots in surd equations. The lesson map retains separate, cumulative worked examples and fresh practice with exact solutions and illustrative marks. Basic terminology is assumed; targeted reminders belong in teacher notes. The detailed vertical working and same-page solution boxes are retained.
+
+Guided-practice update: all twelve A-level classroom lessons, including the three binomial lessons, display one practice problem at a time. New problem resets the working; Reveal next line, Show full working and Hide working preserve the same question and earlier revealed lines. Four-question retrieval starters remain unchanged. Internal generator banks retain their coverage; no worksheet or pupil-module behaviour changes.
