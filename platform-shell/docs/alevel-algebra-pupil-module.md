@@ -1,47 +1,35 @@
-# A-level Pure: Algebra and Functions — first module
+# A-level Algebra and Functions — teacher-led lessons
 
-Implemented locally; not a deployment or confirmation of live Supabase activation.
+Scope corrected on 1 January 2027: this is a ready-to-teach classroom series, not a pupil course. The premature A-level pupil integration has been removed. The original Angles pupil-course API, renderer and styles have been restored; no database rollback or other production SQL has been performed.
 
-## Review routes
+## Open the lessons
 
-- `#/alevel-algebra-course/preview`: sample pupil/teacher views. In-memory records only; leaving/reloading resets them.
-- `#/alevel-algebra-course`: enabled-school/admin assignment and teacher paper-check workspace.
-- `#/pupil-course/<course-code>`: existing course/private-class-code join; API resolves the assigned course/version.
-- `tools/alevel-algebra-foundations-lesson/index.html?lesson=1` (or 2/3): standalone classroom lesson player.
-- Entry links: Pupil Module, A-level ready-made resource library and Ready-to-Teach Lessons.
+Ready-to-Teach Lessons → A-level Algebra and Functions → Algebraic foundations:
 
-Module 1 covers rational indices and algebraic powers; surds and rationalising denominators; connected exact-algebra exam practice. It is the beginning of Algebra and Functions, not the completed Pure course or a completed functions unit.
+1. `#/classroom/alevel-algebra-foundations-lesson` — Rational indices and algebraic powers.
+2. `#/classroom/alevel-surds-lesson` — Surds and rationalising denominators.
+3. `#/classroom/alevel-exact-algebra-lesson` — Exact algebra and connected exam practice.
 
-## Teaching and provenance
+These use the same classroom route, access settings and lesson catalogue as existing topics. Each opens the lesson directly, with links to all three lessons. The old A-level course bookmark redirects to lesson 1.
 
-Uses the existing Getting Started layout, four prerequisite questions, current date, objectives, five-minute timer, question-first kickoff, definitions and non-examples, cumulative vertical worked examples, five-question paper practice, error analysis, notebook key idea and existing random nine-colour Thinking About Thinking board. Teacher guidance is in a separate dialog; embedded pupil lessons hide that guidance. Reveals change visibility inside reserved working space, preserving earlier lines.
+## Lesson structure
 
-Existing P2.1/P2.2 Topic Practice and teacher PDFs remain unchanged and linked, along with the existing exponents-index-notation and surds-radicals tools. A shared, deterministic module model supplies additional curated examples and fresh five-question sets. This does not call the legacy generators or imply their unrestricted mixed modes are fully 9MA0-filtered. Mixed practice includes a fractional-power equation solved by substitution, restrictions, exact geometry and conjugates. All suggested marks are original Kaizen guidance, not official Pearson marking.
+- Getting Started: four prerequisite questions, date, objectives and five-minute timer.
+- One question-first kickoff, followed by precise definitions and non-examples.
+- Selected teaching examples with slow cumulative vertical reveals. Earlier lines remain visible in reserved space.
+- Five-question practice with fresh questions, return to the selected examples and a reproducible set reference.
+- Individual answers and complete vertical worked solutions in a separate dialog.
+- Error analysis, notebook key ideas and the existing nine-colour Thinking About Thinking reflection.
+- Teacher guidance in a separate notes dialog.
 
-The module player starts from Getting Started on each opening. In the pupil course, reopening the lesson dialog without changing the page retains the same lesson step; returning to the course does not change the selected question set. The pupil can follow the explanation, then work on paper below it. No uploads, automatic security judgements, or pass gates are introduced.
+Existing P2.1/P2.2 student PDFs and the exponents/surds tools remain linked. The shared lesson model provides curated examples and fresh practice. Suggested marks are Kaizen guidance, not an official Pearson scheme.
 
-## Persistence and teacher reviews
+No pupil join codes, enrolment, saved pupil records, teacher checking forms or calls to the pupil-course API are part of these lessons. Students simply work on paper while the teacher projects the lesson. Every new opening begins at Getting Started.
 
-`assets/courses/registry.js` allowlists the existing Angles pilot and new module. The existing API validates every activity against its assignment course/version and retains ownership, school enablement, active roster and private-code checks. Pupil fields are whitelisted separately from teacher judgements.
+## Database
 
-Fresh practice seeds are saved with activity progress; teacher reports reconstruct precisely the same set and worked solutions. Pupils write the lesson/set/Q number on paper. Choosing a different seed changes readiness to in-progress; the previous judgement/feedback remain labelled as applying to an earlier set. Such a judgement is not counted as secure for the current set. A review request with a stale set reference is rejected and must refresh. The current implementation checks this before the write; it is not a transactional lock against simultaneous changes in another browser. Server-side transactional concurrency is a future hardening item if concurrent multi-device reviewing is required.
+The previously supplied `20261231_alevel_pure_courses.sql` is retained as a historical setup file because it may already have been applied. It is not required for these classroom lessons. Existing course tables and records are left alone. No further SQL is needed for this change.
 
-Teacher statuses: not checked, checked, secure, more practice, revisit together; checked judgements require confirming paper was seen. A pupil can continue without waiting. The preview simulates this without touching real records.
+## Checks
 
-## Database activation (not performed)
-
-1. Confirm the existing school/pupil-module schema is installed (schools, classes and class members).
-2. Run `migrations/20261231_alevel_pure_courses.sql` in staging. This is now a complete setup: it creates missing course tables, or upgrades an existing Angles installation, in one transaction. The older Angles course migration is not required first. It preserves existing records, broadens course/activity constraints and adds current/reviewed practice references. If a prerequisite school/class table is absent, it stops with an explicit message before making changes.
-3. Deploy the API/client to a staging preview. Use disposable school/class/pupil records to verify creation, code join, save/rejoin, exact seed reconstruction, paper review, pupil/teacher field separation, cross-class denial, disabled/closed access and old Angles behaviour against real PostgREST.
-4. Verify that partial upserts preserve fields owned by the other role; mocked tests are not live database integration tests.
-5. Deploy the migration and application together only after staging verification. The updated API selects the new columns for both courses. On an old schema it shows an explicit database-update message; it must not be deployed alone ahead of its migration.
-
-No production SQL, credentials, payment or access configuration was changed. No new paid service is required. Existing hosting/database quotas still apply. School retention/deletion policies must include these course records as for the Angles pilot.
-
-Rollback application and schema as a coordinated change. Retain real pupil records; do not reapply Angles-only constraints while A-level rows exist.
-
-## Validation
-
-`node tests/alevel-algebra-module.test.cjs`: 3,000 seeded questions; strict KaTeX; independent numerical checks for fractional powers, surd sums and substitution roots; mocked API course membership, ownership, school enablement, field spoofing, saved set references, paper judgement requirements and Angles compatibility.
-
-Browser checks cover all three lesson players, cumulative working, fresh practice, preview paper-review flow, discovery links, Angles preview and mobile layout. This is not a claim that all questions in the original PDF bank have been newly validated.
+`node tests/alevel-algebra-module.test.cjs` validates 3,000 reproducible generated questions with strict KaTeX and independent checks of index values, surd sums and substitution solutions. Browser checks cover the catalogue links, lesson navigation, cumulative reveals, fresh practice, teacher notes, responsive layout and absence of pupil-course network requests.
