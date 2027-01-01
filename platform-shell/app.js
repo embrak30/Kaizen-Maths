@@ -3089,6 +3089,81 @@ const tools = [
     ]
   },
   {
+    "slug": "alevel-completing-square-lesson",
+    "title": "Completing the Square and Quadratic Structure: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Complete non-monic quadratics, solve exact equations, recover equations from turning points and analyse range.",
+    "tags": [
+        "algebra",
+        "quadratics",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "completing the square"
+    ],
+    "toolPath": "tools/alevel-completing-square-lesson/index.html?v=quadratics-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "A short retrieval opening leads to original A-level exam-style applications.",
+        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
+    ]
+},
+  {
+    "slug": "alevel-discriminants-lesson",
+    "title": "Discriminants, Parameters and Tangency: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Classify roots, solve discriminant conditions in a parameter and find tangent lines and contact points.",
+    "tags": [
+        "algebra",
+        "quadratics",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "discriminant"
+    ],
+    "toolPath": "tools/alevel-discriminants-lesson/index.html?v=quadratics-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "A short retrieval opening leads to original A-level exam-style applications.",
+        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
+    ]
+},
+  {
+    "slug": "alevel-quadratic-inequalities-lesson",
+    "title": "Quadratic and Rational Inequalities: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Use interval signs and endpoint rules in quadratic inequalities, rational inequalities and graph comparisons.",
+    "tags": [
+        "algebra",
+        "quadratics",
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "inequalities"
+    ],
+    "toolPath": "tools/alevel-quadratic-inequalities-lesson/index.html?v=quadratics-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "A short retrieval opening leads to original A-level exam-style applications.",
+        "Detailed vertical solutions remain visible as each new line is revealed; five fresh practice questions stay inside the lesson.",
+        "Teacher guidance is separate. Suggested marks are Kaizen guidance, not an official examination board scheme."
+    ]
+},
+  {
     "slug": "alevel-algebra-foundations-lesson",
     "title": "Rational Indices and Algebraic Powers: A-level Lesson 1",
     "category": "Algebra",
