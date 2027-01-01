@@ -1,0 +1,33 @@
+/* Reserve the complete working while keeping the classroom page within its frame. */
+@media (min-width: 1000px) and (max-height: 850px) {
+ .polynomial-unit #stage:not(.starter-stage):not(.guided-practice-stage) { padding: 14px 18px; }
+ .polynomial-unit .worked-layout > .panel { padding-top: 8px; padding-bottom: 8px; }
+ .polynomial-unit #stage:not(.starter-stage) h1 { font-size: 30px; margin: 5px 0 8px; }
+}
+.synthetic-tableau { margin: 24px 0 0; }
+.synthetic-tableau figcaption { font-size: 18px; line-height: 1.4; margin-bottom: 18px; }
+.synthetic-tableau table { width: 100%; table-layout: fixed; border-collapse: collapse; font: 30px Georgia, serif; text-align: center; }
+.synthetic-tableau thead th { font: 15px Arial, sans-serif; color: #4a576a; padding: 8px 0; }
+.synthetic-tableau td { height: 62px; padding: 4px; }
+.synthetic-tableau .sd-root { border-right: 3px solid #485669; color: #a33c0d; }
+.synthetic-tableau .sd-row-label { font: 13px Arial, sans-serif; text-align: left; }
+.synthetic-tableau .sd-total td { border-top: 3px solid #485669; }
+.synthetic-tableau .sd-product { color: #9b3b97; }
+.synthetic-tableau .sd-quotient { color: #225abb; }
+.synthetic-tableau .sd-remainder { color: #a43d0a; border-left: 2px dashed #c68b69; }
+.synthetic-tableau [aria-hidden=true] > span, .synthetic-tableau .sd-result[aria-hidden=true] { visibility: hidden; }
+.synthetic-tableau .sd-current > span { background: #ffe04d; border-radius: 6px; box-shadow: 0 0 0 5px #ffe04d; animation: sd-appear .3s ease-out; }
+.sd-key { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin: 12px 0; color: #225abb; }
+.sd-key span:last-child { color: #a43d0a; }
+.synthetic-tableau .sd-result { font-size: 16px; line-height: 1.4; min-height: 3em; }
+@keyframes sd-appear { from { opacity: .2; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .synthetic-tableau .sd-current > span { animation: none; } }
+@media (min-width: 801px) { .synthetic-stage .working .line { padding-top: 2px; padding-bottom: 2px; } }
+@media (max-width: 800px) { .synthetic-tableau table { font-size: 26px; } .synthetic-tableau td { height: 55px; } }
+
+@media (min-width: 801px) and (max-height: 850px) {
+ .synthetic-stage .synthetic-tableau { margin-top: 12px; }
+ .synthetic-stage .synthetic-tableau figcaption { margin-bottom: 8px; }
+ .synthetic-stage .synthetic-tableau td { height: 48px; }
+ .synthetic-stage .synthetic-tableau .sd-result { min-height: 0; margin-bottom: 0; }
+}

@@ -3088,6 +3088,78 @@ const tools = [
       "Worked steps show the recognition, extracted factor or pattern, and final complete factorised form."
     ]
   },
+{
+    "slug": "alevel-polynomial-division-lesson",
+    "title": "Polynomial Division and Factor Theorems: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, connected exam-style examples and one-problem guided practice with full vertical worked solutions.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "polynomial division",
+        "factor theorem",
+        "remainder theorem"
+    ],
+    "toolPath": "tools/alevel-polynomial-division-lesson/index.html?v=polynomials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Original Kaizen questions with illustrative marks. Teacher-led lessons; students work on paper.",
+        "Fresh guided practice shows one question at a time with cumulative reveals."
+    ]
+},
+{
+    "slug": "alevel-rational-algebra-lesson",
+    "title": "Rational Algebra and Equations: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, connected exam-style examples and one-problem guided practice with full vertical worked solutions.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "rational algebra",
+        "algebraic fractions",
+        "equations"
+    ],
+    "toolPath": "tools/alevel-rational-algebra-lesson/index.html?v=polynomials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Original Kaizen questions with illustrative marks. Teacher-led lessons; students work on paper.",
+        "Fresh guided practice shows one question at a time with cumulative reveals."
+    ]
+},
+{
+    "slug": "alevel-partial-fractions-lesson",
+    "title": "Partial Fractions: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, connected exam-style examples and one-problem guided practice with full vertical worked solutions.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "partial fractions",
+        "repeated factors",
+        "improper fractions"
+    ],
+    "toolPath": "tools/alevel-partial-fractions-lesson/index.html?v=polynomials-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Original Kaizen questions with illustrative marks. Teacher-led lessons; students work on paper.",
+        "Fresh guided practice shows one question at a time with cumulative reveals."
+    ]
+},
   {
     "slug": "alevel-domain-range-lesson",
     "title": "Domain and Range: A-level Lesson",
