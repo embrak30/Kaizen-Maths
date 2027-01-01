@@ -2,7 +2,7 @@
 'use strict';
 const model=window.KaizenALevelAlgebraModel,params=new URLSearchParams(location.search),lesson=Math.max(1,Math.min(3,Number(params.get('lesson'))||Number(document.body.dataset.lesson)||1)),L=model.lessons[lesson-1];
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const M=t=>'<div class="math-line">'+katex.renderToString(t,{displayMode:true,throwOnError:true})+'</div>';
+const M=t=>'<div class="math-line">'+katex.renderToString(t.replace(/\^\{(-?)(\d+)\/(\d+)\}/g,(_,sign,n,d)=>'^{'+sign+'\\frac{'+n+'}{'+d+'}}'),{displayMode:true,throwOnError:true})+'</div>';
 const describe=q=>'<p>'+esc(q.prompt)+'</p>'+M(q.tex);
 const lines=(q,shown=q.steps.length)=>'<div class="working '+(q.steps.length>6?'working-dense':'')+'">'+q.steps.map((s,i)=>'<section class="line" aria-hidden="'+(i>=shown)+'"><p>'+esc(s.text)+(s.mark?' <strong class="mark-tag">'+s.mark+'</strong>':'')+'</p>'+M(s.tex)+'</section>').join('')+'</div>';
 let slide=0,reveal=0,seed=null;
@@ -12,89 +12,34 @@ function starter(){return '<div class="starter-classroom"><aside class="starter-
 function worked(q){return '<div class="module-layout worked-layout"><section class="panel"><h2>Question</h2>'+describe(q)+'</section><section class="panel purple"><h2>Worked solution · '+q.marks+' marks</h2>'+lines(q,reveal)+'</section></div>';}
 function practice(){const qs=model.practice(lesson,seed);return '<p>Show each step on paper. Keep exact values and state any restrictions.</p><div class="practice-toolbar"><button id="fresh">Fresh questions</button><button id="selected">Selected questions</button><label>Set reference <input id="set-ref" inputmode="numeric" value="'+(seed??'')+'" placeholder="Selected"></label><button id="load-set">Open set</button><span>'+(seed===null?'Selected set':'Set '+seed)+'</span></div><div class="practice-grid">'+qs.map((q,i)=>'<section class="question-card"><h2>Question '+(i+1)+' · '+q.marks+' marks</h2>'+describe(q)+'<button data-answer="'+i+'" aria-haspopup="dialog">Show answer</button> <button data-work="'+i+'">Worked solution</button><div class="practice-answer" id="answer-'+i+'" hidden>'+M(q.answer)+'</div></section>').join('')+'</div>';}
 const reflection=window.KaizenLessonSupport.reflectionSlide();
-const standardSlides=[
- {title:'Getting Started',content:starter,note:'Use the four prerequisite questions diagnostically. Ask students to explain how they know; reteach only the prerequisite that is missing.'},
- {title:L.kickoff,content:()=>'<section class="kickoff"><p>What do you notice? Predict an exact result and explain your first step.</p>'+M(L.kickoffTex)+'</section>',note:'Keep the answer hidden. Collect contrasting suggestions, including an explanation of a plausible error. The question introduces the lesson, not a separate activity.'},
- {title:lesson===2?'Surds: definitions and examples':'Exact values and valid operations',content:()=>'<div class="concepts">'+L.terms.map(t=>'<section><h2>'+esc(t[0])+'</h2><p>'+esc(t[1])+'</p></section>').join('')+'</div><p class="key-line">'+esc(L.key)+'</p>'+M(lesson===1?'a^0=1\\;(a\\ne0),\\qquad 16^{-1/2}=\\frac14\\ne-4':lesson===2?'\\sqrt{9}=3,\\quad\\sqrt2+\\sqrt2=2\\sqrt2,\\quad\\sqrt{2+2}\\ne2\\sqrt2':'\\sqrt{x^2}=|x|,\\quad x\\ne0\\text{ before dividing by }x'),note:'Read the definitions precisely. In this module fractional powers of variables use positive bases. Distinguish √(x²) from x and a negative index from a negative value.'},
- {title:lesson===2?'Simplify surds step by step':'Find exact area and perimeter',steps:L.example.steps.length,content:()=>worked(L.example),note:'Reveal one vertical line at a time. Ask for the operation and its justification before each reveal. Earlier lines remain in place; no carrying between slides.'},
- {title:lesson===1?'A restriction changes the argument':lesson===2?'Rationalise without changing the value':'Connect the methods',steps:L.challenge.steps.length,content:()=>worked(L.challenge),note:'Use the complete selected example to move from fluency to connected reasoning. Marks are suggested Kaizen allocations. Discuss why a restriction is necessary before solving.'},
- {id:'practice',title:'Your turn · five questions',content:practice,note:'Allow independent paper work before answers. Each generated set has a reproducible reference; teachers can reopen the same questions using the set reference.'},
- {title:'Check the reasoning',content:()=>'<p>Is this argument complete? Identify the first invalid step and repair it.</p>'+M(lesson===1?'16^{-1/2}=-\\sqrt{16}=-4':lesson===2?'\\sqrt{9+16}=\\sqrt9+\\sqrt{16}=7':'\\sqrt{x^2}=x\\quad\\text{for every real }x')+'<div class="key-line">What example would convince someone that your correction is necessary?</div>',note:lesson===1?'The negative index means reciprocal; the correct answer is 1/4.':lesson===2?'The root of a sum cannot be split this way. √25 = 5, not 7.':'Use x = −2 as a counterexample. The valid statement is √(x²) = |x|.'},
- {title:'Thinking About Thinking',content:reflection.content,note:reflection.note}
+const recall=[
+ [['Index laws','a^ma^n=a^{m+n},\\quad\\frac{a^m}{a^n}=a^{m-n},\\quad(a^m)^n=a^{mn}'],['Fractional indices','a^{\\frac{m}{n}}=(\\sqrt[n]{a})^m'],['Negative indices','a^{-r}=\\frac1{a^r}']],
+ [['Simplify first','\\sqrt{k^2d}=k\\sqrt d\\quad(k>0)'],['Conjugates','(a+\\sqrt b)(a-\\sqrt b)=a^2-b'],['Check after squaring','\\sqrt{x^2}=|x|']],
+ [['Recognise repeated powers','x^{2/3}=(x^{1/3})^2'],['Preserve exact values','(a+b)(a-b)=a^2-b^2'],['Retain restrictions','\\sqrt{f(x)}=g(x)\\Rightarrow g(x)\\ge0']]
 ];
-function teachingPage(id,title,question,steps,note,extra=''){
- return {id,title,steps:steps.length,note,content:()=>'<div class="module-layout teaching-layout"><section class="panel"><h2>'+question+'</h2>'+extra+'</section><section class="panel"><h2>Build the reasoning</h2>'+lines({steps},reveal)+'</section></div>'};
-}
-const S=(text,tex)=>({text,tex});
-const powerParts='<figure class="power-parts"><svg viewBox="0 0 500 190" role="img" aria-label="Five cubed. The base is five and the index is three."><text x="210" y="150" class="base-number">5</text><text x="274" y="76" class="index-number">3</text><path d="M65 125 H186" class="base-leader"/><text x="65" y="110" class="base-label">base</text><path d="M318 48 H438" class="index-leader"/><text x="346" y="35" class="index-label">index</text></svg><figcaption>The base is repeated as a factor. The index counts the factors.</figcaption></figure>';
-const fractionalParts='<figure class="fractional-parts">'+M('16^{\\textcolor{#c25420}{\\frac{3}{4}}}')+'<dl><div><dt>Denominator: 4</dt><dd>Take the fourth root.</dd></div><div><dt>Numerator: 3</dt><dd>Raise that result to the third power.</dd></div></dl></figure>';
-const indicesIntroduction=[
- teachingPage('power-parts','Base, index and value','What does the 3 in five cubed mean?',[
- S('The base is 5. Write three factors of 5.','5^3=5\\times5\\times5'),
- S('Multiply the first two factors.','=25\\times5'),
- S('Evaluate the power.','=125'),
- S('The index counts factors, not an extra multiplier.','5^3\\ne5\\times3')
- ],'Ask which number is the base, which is the index, and which is the value. Check whether a student confuses five cubed with five times three.',powerParts),
- teachingPage('multiply-law','Multiplying powers with the same base','How many factors are there altogether?',[
- S('Write each power as repeated multiplication.','2^3\\times2^2=(2\\times2\\times2)(2\\times2)'),
- S('Count all the factors of the same base.','=2^{3+2}'),
- S('Add the indices.','=2^5=32'),
- S('Generalise the pattern.','a^m a^n=a^{m+n}')
- ],'Start with positive integer indices before generalising. Say explicitly that adding indices requires the same base.',M('2^3\\times2^2')+'<p>How would the argument change if the bases were different?</p>'),
- teachingPage('divide-law','Dividing powers with the same base','What remains when equal factors cancel?',[
- S('Expand the numerator and denominator.','\\frac{2^5}{2^2}=\\frac{2\\times2\\times2\\times2\\times2}{2\\times2}'),
- S('Cancel two equal non-zero factors.','=2\\times2\\times2'),
- S('Subtract the number of cancelled factors.','=2^{5-2}=2^3=8'),
- S('State the division law and its restriction.','\\frac{a^m}{a^n}=a^{m-n},\\quad a\\ne0')
- ],'The cancellation is division, not crossing out unequal terms in a sum. Ask why the base must be non-zero.',M('\\frac{2^5}{2^2}')),
- teachingPage('power-law','Raising a power to another power','Why do we multiply the indices?',[
- S('The outer index means three factors of the bracket.','(2^2)^3=2^2\\times2^2\\times2^2'),
- S('Apply the multiplication law.','=2^{2+2+2}'),
- S('There are three groups of two factors.','=2^{2\\times3}=2^6=64'),
- S('State the power-of-a-power law.','(a^m)^n=a^{mn}')
- ],'Distinguish a power of a power from a product of powers. The six factors justify multiplication of the two indices.',M('(2^2)^3')+'<p>Would adding the two indices count the factors correctly?</p>'),
- teachingPage('zero-index','Why a non-zero number to power zero is one','What is the same non-zero number divided by itself?',[
- S('Evaluate the quotient directly.','\\frac{5^3}{5^3}=1'),
- S('Apply the division law to the same quotient.','\\frac{5^3}{5^3}=5^{3-3}'),
- S('Calculate the index.','=5^0'),
- S('Both expressions have the same value.','5^0=1;\\quad a^0=1\\ (a\\ne0)')
- ],'Do not include zero as the base. Zero to power zero is outside this law.',M('\\frac{5^3}{5^3}')+'<p>Explain its value in two different ways.</p>'),
- teachingPage('half-index','What does a half index mean?','Which positive number multiplied by itself gives 9?',[
- S('Use the multiplication law with two half indices.','9^{1/2}\\times9^{1/2}=9^{1/2+1/2}'),
- S('Add the indices.','=9^1=9'),
- S('A positive number whose square is 9 is its square root.','9^{1/2}=\\sqrt9=3'),
- S('For a positive base, the half index means square root.','a^{1/2}=\\sqrt a,\\quad a>0')
- ],'Establish why the half index is a root from the same-base multiplication law. Nine to the half is the principal positive square root, not plus or minus three.',M('9^{1/2}\\times9^{1/2}')),
- teachingPage('third-index','What does a third index mean?','What happens when three one-third powers multiply?',[
- S('Add the three indices.','8^{1/3}8^{1/3}8^{1/3}=8^{1/3+1/3+1/3}'),
- S('Three thirds make one.','=8^1=8'),
- S('Find the number whose cube is 8.','2\\times2\\times2=8'),
- S('Interpret the fractional index.','8^{1/3}=\\sqrt[3]8=2')
- ],'Compare the half and third indices. Ask students to predict the meaning of one fourth before revealing the general rule.',M('8^{1/3}\\times8^{1/3}\\times8^{1/3}')),
- teachingPage('fraction-parts','Read both parts of a fractional index','Which operation does each part of the index describe?',[
- S('Use the power-of-a-power law backwards.','16^{3/4}=\\left(16^{1/4}\\right)^3'),
- S('The denominator names the root.','=\\left(\\sqrt[4]{16}\\right)^3'),
- S('The numerator names the power of the root.','a^{m/n}=\\left(\\sqrt[n]{a}\\right)^m'),
- S('Use positive bases in this lesson.','a>0,\\quad n\\in\\mathbb{Z}_{>0}')
- ],'The denominator chooses the root, not a division of the original base by four. The numerator is a power, not multiplication by three.',fractionalParts),
- teachingPage('negative-index','Why a negative index means a reciprocal','How else could we evaluate this quotient?',[
- S('Calculate the quotient using ordinary division.','\\frac{2^2}{2^3}=\\frac48=\\frac12'),
- S('Apply the division law.','\\frac{2^2}{2^3}=2^{2-3}=2^{-1}'),
- S('These are two names for the same value.','2^{-1}=\\frac12'),
- S('Generalise for a positive base.','a^{-r}=\\frac1{a^r},\\quad a>0'),
- S('The negative sign belongs to the index.','2^{-1}\\ne-2')
- ],'Use a quotient whose numerator has fewer factors. A negative index instructs us to take a reciprocal; it does not make a positive base negative.',M('\\frac{2^2}{2^3}'))
+const starterSlide={id:'starter',title:'Getting Started',content:starter,note:'A short retrieval check, not a reteaching sequence. Use the four questions to identify any gaps; move on promptly when students are fluent. Optional vocabulary reminders belong in teacher guidance.'};
+const refreshSlide={id:'refresh',title:'Quick refresh',content:()=>'<p class="refresh-lead">Recall the relationships you will need. State any restrictions.</p><div class="recall-grid">'+recall[lesson-1].map(([title,tex])=>'<section><h2>'+esc(title)+'</h2>'+M(tex)+'</section>').join('')+'</div><p class="refresh-condition">'+(lesson===1?'Use positive bases for fractional powers in this lesson.':lesson===2?'Conjugate factors used as denominators must be non-zero.':'Check every candidate in the original equation.')+'</p>',note:'Keep this to a brief recall. Ask for the law and its conditions, then proceed. Do not explain base, exponent or surd terminology from scratch unless the retrieval check shows a specific gap.'};
+const kickoffSlide={id:'kickoff',title:L.kickoff,content:()=>'<section class="kickoff">'+M(L.kickoffTex)+'<p>'+esc(lesson===1?'What repeated power could you replace with a single variable?':lesson===2?'Predict whether any surd terms will remain. Use the structure of the denominators to justify your prediction.':'What restriction must a solution satisfy before you square both sides?')+'</p></section>',note:'Collect a method and justification before the worked example. The challenge is intended to use existing knowledge; keep preparatory discussion short.'};
+function exampleSlide(id,title,problem,note){return{id,title,steps:problem.steps.length,content:()=>worked(problem),note};}
+const T=model.teaching;
+const examples=lesson===1?[
+ exampleSlide('negative-example','Evaluate an exact fractional power',L.example,'A brief bridge into the application questions. Retain the root, power and reciprocal lines; do not reteach basic arithmetic.'),
+ exampleSlide('combined-laws','Combine several index laws',T.multiLaws(),'Require the power to distribute to both factors. Show common denominators explicitly and end with positive indices.'),
+ exampleSlide('substitution-exam','Exam practice: a disguised quadratic',L.challenge,'Ask for a substitution before revealing. Require students to return to x and check both exact solutions.'),
+ exampleSlide('domain-exam','Exam practice: domain and reciprocal powers',T.parameter(5,3),'State the restriction before taking reciprocals. Reveal each algebraic operation on its own line.')
+]:lesson===2?[
+ exampleSlide('conjugate-example','Rationalise an exact expression',L.example,'Use one familiar example to reconnect the method, then move to the sum and equation. Keep the full expansion visible.'),
+ exampleSlide('conjugate-sum','Exam practice: a rational result from surds',T.conjugateSum(),'Ask why a rational answer is expected. Show the common denominator and both cancellations, rather than jumping to the result.'),
+ exampleSlide('surd-equation','Exam practice: reject an extraneous root',L.challenge,'The sign restriction is essential. Retain both quadratic candidates until the original equation is checked.')
+]:[
+ exampleSlide('mixed-indices','Exam practice: connected index laws',T.multiLaws(4,2),'Students choose the laws; the full vertical solution is available one line at a time.'),
+ exampleSlide('root-substitution','Exam practice: a square-root substitution',L.example,'Record the new variable and its restriction. Do not accept t values as final x values.'),
+ exampleSlide('root-check','Exam practice: which roots survive?',T.surdEquation(3,4),'Relate this example to the opening question. Squaring is not reversible without checking the sign condition.'),
+ exampleSlide('fractional-substitution','Exam practice: a fractional-power substitution',L.challenge,'Compare this substitution with the square-root substitution. Return to the original variable and check both answers.')
 ];
-
-const slides=lesson===1?[
- standardSlides[0],...indicesIntroduction,
- {id:'fractional-example',title:'Evaluate a fractional power',steps:L.example.steps.length,content:()=>worked(L.example),note:'Keep every intermediate line visible. Ask which operation the denominator specifies before applying the numerator power.'},
- {id:'negative-example',title:'Combine a negative and fractional index',steps:model.teaching.rational(2,4,3,true).steps.length,content:()=>worked(model.teaching.rational(2,4,3,true)),note:'First take the reciprocal, then the denominator root and numerator power. Keep the reciprocal visible on each relevant line.'},
- {id:'algebraic-laws',title:'Use index laws with fractional indices',steps:model.teaching.laws().steps.length,content:()=>worked(model.teaching.laws()),note:'Separate power-of-a-power, quotient and fraction arithmetic. Do not skip the common-denominator line.'},
- {id:'solve-power',title:'Solve an equation with a fractional index',steps:model.teaching.equation().steps.length,content:()=>worked(model.teaching.equation()),note:'Undo the cube before the square root. Substitute the solution into the original equation.'},
- {id:'restriction-example',title:'Solve a negative fractional power',steps:L.challenge.steps.length,content:()=>worked(L.challenge),note:'State the domain first. Reveal reciprocals, roots, squaring, addition and the check separately.'},
- ...standardSlides.slice(5)
-]:standardSlides;
+const practiceSlide={id:'practice',title:'Independent exam-style practice',content:practice,note:'Five questions progress from fluency to connected reasoning. Let students choose methods independently before showing the complete vertical solutions. Fresh questions stay in this lesson; allocations are illustrative Kaizen marks.'};
+const reasoningSlide={id:'reasoning',title:'Is the argument valid?',content:()=>'<p>'+esc(lesson===1?'A student makes this deduction. Is the last line a solution of the original equation?':lesson===2?'A student claims that squaring both sides always gives an equivalent equation. Explain what is missing.':'A student substitutes for a fractional power but gives the new variable as the final answer. Complete the argument.')+'</p>'+M(lesson===1?'x^{-1/2}=-2\\quad\\Rightarrow\\quad x=\\frac14':lesson===2?'\\sqrt{x+10}=x-2\\quad\\Rightarrow\\quad(x-6)(x+1)=0':'t=x^{1/3},\\quad(t-2)(t-5)=0')+'<p>Justify your conclusion using the original equation or the substitution.</p>',note:lesson===1?'For x > 0 the left side is positive, so there is no solution. Substitution of 1/4 gives 2, not −2.':lesson===2?'The original right side must be non-negative: x ≥ 2. Reject −1 and check 6 in the original equation.':"The roots are t = 2 or 5; return to x = t³ to obtain x = 8 or 125, then check."};
+const slides=[starterSlide,refreshSlide,kickoffSlide,...examples,practiceSlide,reasoningSlide,{id:'reflection',title:'Thinking About Thinking',content:reflection.content,note:reflection.note}];
 function fitWorking(){
  const working=stage.querySelector('.working');if(!working)return;
  let size=working.classList.contains('working-dense')?20:23;

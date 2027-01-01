@@ -18,3 +18,9 @@ body{background:#253650}.lesson-shell{max-width:1700px}#stage{border-top-color:#
 .working .line{transition:none}
 
 #practice-solution{padding:20px}#practice-solution>h2{margin:4px 0 12px}#practice-solution-body>.solution-full>p{margin:8px 0;font-size:16px}.solution-full .working .math-line{font-size:var(--working-math,20px)}.solution-full .working-dense .math-line{font-size:var(--working-math,18px)}
+
+/* Prior knowledge is recalled briefly; the main lesson is application and reasoning. */
+.recall-grid{display:grid;gap:14px}.recall-grid section{display:grid;grid-template-columns:minmax(170px,.65fr) minmax(0,1.5fr);gap:18px;align-items:center;border:1px solid #bfccde;border-left:5px solid #8346b5;border-radius:10px;padding:12px 18px}.recall-grid h2{font-size:21px;margin:0}.recall-grid .math-line{font-size:24px;margin:0}.refresh-lead{font-size:20px;margin:10px 0 18px}.refresh-condition{font-size:17px;margin-top:16px}.kickoff>p{font-size:22px;max-width:900px;margin:25px auto}.kickoff>.math-line{margin-top:30px}
+@media(max-width:800px){.recall-grid section{grid-template-columns:1fr;gap:6px;padding:12px}.recall-grid .math-line{font-size:21px}.kickoff>p{font-size:19px}}
+
+.worked-layout>.panel{padding-top:14px;padding-bottom:14px}
