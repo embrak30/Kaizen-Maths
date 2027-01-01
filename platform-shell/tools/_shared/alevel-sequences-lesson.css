@@ -1,0 +1,6 @@
+/* Compact projection frame; full solutions retain every revealed line. */
+@media (min-width: 1000px) and (max-height: 850px) {
+ .sequences-unit #stage:not(.guided-practice-stage) { padding: 14px 18px; }
+ .sequences-unit #stage h1 { font-size: 30px; margin: 5px 0 8px; }
+ .sequences-unit .worked-layout > .panel { padding-top: 10px; padding-bottom: 10px; }
+}

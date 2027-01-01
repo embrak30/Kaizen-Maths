@@ -3089,6 +3089,84 @@ const tools = [
     ]
   },
 {
+    "slug": "alevel-arithmetic-series-lesson",
+    "title": "Arithmetic sequences and series: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and fresh single-question practice with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "sequences",
+        "series",
+        "arithmetic",
+        "nth term",
+        "inverse sums"
+    ],
+    "toolPath": "tools/alevel-arithmetic-series-lesson/index.html?v=sequences-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson; students work on paper. No pupil-module integration.",
+        "Original Kaizen questions and illustrative marks; full vertical working remains visible."
+    ]
+},
+{
+    "slug": "alevel-geometric-series-lesson",
+    "title": "Geometric sequences and series: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and fresh single-question practice with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "sequences",
+        "series",
+        "geometric",
+        "infinite sums",
+        "convergence"
+    ],
+    "toolPath": "tools/alevel-geometric-series-lesson/index.html?v=sequences-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson; students work on paper. No pupil-module integration.",
+        "Original Kaizen questions and illustrative marks; full vertical working remains visible."
+    ]
+},
+{
+    "slug": "alevel-sigma-sequences-lesson",
+    "title": "Sigma notation and connected sequence problems: A-level Lesson",
+    "category": "Algebra",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and fresh single-question practice with cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "ready-to-teach",
+        "lesson",
+        "sequences",
+        "series",
+        "sigma notation",
+        "recurrence",
+        "thresholds"
+    ],
+    "toolPath": "tools/alevel-sigma-sequences-lesson/index.html?v=sequences-20270101",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson; students work on paper. No pupil-module integration.",
+        "Original Kaizen questions and illustrative marks; full vertical working remains visible."
+    ]
+},
+{
     "slug": "alevel-polynomial-division-lesson",
     "title": "Polynomial Division and Factor Theorems: A-level Lesson",
     "category": "Algebra",
