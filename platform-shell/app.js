@@ -1,6 +1,6 @@
 const SITE_NAME = "Kaizen Maths";
-const SITE_TITLE = "Maths Questions & Worksheets for Teachers | Kaizen Maths";
-const SITE_DESCRIPTION = "Exam-style maths questions, worksheets, starters and worked solutions for busy maths teachers. Explore free samples or try the teacher workspace for 30 days.";
+const SITE_TITLE = "Maths Lessons, Tools & Workbooks for Teachers | Kaizen Maths";
+const SITE_DESCRIPTION = "Ready-to-teach maths lessons, interactive tools, printable worksheets and workbooks. Explore free resources or try full teacher access for 30 days.";
 const CLASSROOM_STANDARD_VERSION = "classroom-usage-4";
 const MAKE_IT_COUNT_LOGO = "assets/brand/make-it-count-brighter-futures.png";
 
@@ -8217,11 +8217,11 @@ const homepageFeaturedVideo = {
 
 const defaultHomepageHeroContent = {
   eyebrow: "For busy maths teachers",
-  headline: "Maths teachers: exam-style questions, worksheets and starters for your next lesson.",
-  subheading: "Choose a topic, generate fresh questions and show each worked step. Print a worksheet or project the same maths for your class, without hunting across scattered sites.",
-  highlight_1: "Fresh questions by topic and level",
-  highlight_2: "Worked solutions for classroom explanation",
-  highlight_3: "Printable starters, exit tickets and worksheets",
+  headline: "Your next maths lesson starts here.",
+  subheading: "Open a ready-to-teach lesson with visual explanations, fresh practice and worked solutions. Create a worksheet or download a workbook when you need practice on paper.",
+  highlight_1: "Lessons to project and teach at your pace",
+  highlight_2: "Fresh questions with worked solutions",
+  highlight_3: "Worksheets and workbooks to print",
   gallery_label: "Inside Kaizen Maths",
   gallery_heading: "See the workspace in action"
 };
@@ -9083,7 +9083,18 @@ function writeJsonStorage(key, value) {
 function homepageHeroContent() {
   const content = {...defaultHomepageHeroContent, ...readJsonStorage(homepageContentStorageKey, {}), ...state.homepageContent};
   const previous = {"eyebrow": "Kaizen Maths + Make It Count", "headline": "Better mathematics teaching starts with the right resources and support.", "subheading": "Kaizen Maths provides practical mathematics resources for teachers. Through Make It Count, we are working to bring those resources together with online professional development and ongoing implementation support to schools that need them.", "highlight_1": "Practical classroom resources for everyday teaching", "highlight_2": "Online teacher development and sustained support", "highlight_3": "Funded partnerships for schools that need mathematics support"};
-  for (const [key,value] of Object.entries(previous)) if(content[key]===value) content[key]=defaultHomepageHeroContent[key];
+  const previousQuestionDefaults = {
+    headline: "Maths teachers: exam-style questions, worksheets and starters for your next lesson.",
+    subheading: "Choose a topic, generate fresh questions and show each worked step. Print a worksheet or project the same maths for your class, without hunting across scattered sites.",
+    highlight_1: "Fresh questions by topic and level",
+    highlight_2: "Worked solutions for classroom explanation",
+    highlight_3: "Printable starters, exit tickets and worksheets"
+  };
+  for (const defaults of [previous, previousQuestionDefaults]) {
+    for (const [key, value] of Object.entries(defaults)) {
+      if (content[key] === value) content[key] = defaultHomepageHeroContent[key];
+    }
+  }
   return content;
 }
 
@@ -14427,238 +14438,64 @@ function featuredFreeToolsHtml() {
 
 function renderHome() {
   const heroContent = homepageHeroContent();
-  const programme = programmeContent();
-  const heroScreenshots = homepageScreenshotList();
-  const missionCards = [
-    ["Kaizen Maths", "The practical resource", "A teacher-built mathematics workspace for questions, worked examples, worksheets, assessments, classroom displays, and pupil tasks."],
-    ["Make It Count", "The development initiative", "A proposed teacher development programme combining Kaizen Maths access with online training, coaching, mentoring, and sustained follow-up."],
-    ["Get involved", "Explore, enquire, or partner", "Teachers can explore the resource. Schools can express interest. Funders and partners can discuss support for programme delivery."]
+  const paths = [
+    { title: "Ready-to-teach lessons", label: "Teach from the screen", route: "#/ready-to-teach", link: "Find a lesson", colour: "violet", art: "lesson",
+      copy: "A lesson sequence already in place: Getting Started, visual explanations, practice and reflection. Reveal the working at your pace.", access: "30-day trial · Membership" },
+    { title: "Interactive maths tools", label: "Explain and practise", route: "#/teaching-tools", link: "Browse teaching tools", colour: "gold", art: "tools",
+      copy: "Choose a topic and generate fresh questions, or use a visual manipulative to show why the mathematics works.", access: "Free tools + trial and member tools" },
+    { title: "Worksheet Builder", label: "Make it your own", route: "#/worksheet-generator", link: "Build a worksheet", colour: "coral", art: "worksheet",
+      copy: "Choose topics and question types for your class. Print the questions, answers and worked solutions.", access: "30-day trial · Membership" },
+    { title: "Printable workbooks", label: "Pick up and print", route: "#/workbooks", link: "Choose a workbook", colour: "green", art: "workbook",
+      copy: "Topic practice in a structured workbook, with self-assessment checkouts and matching worked teacher solutions.", access: "Free PDF downloads" }
   ];
-  const workflowSteps = [
-    ["1", "Choose a topic", "Open the exact mathematics topic, level, or curriculum area you need."],
-    ["2", "Select questions", "Choose the question type, amount of practice, and whether pupils need worked support."],
-    ["3", "Generate the resource", "Create board practice, worked examples, worksheets, quizzes, or assessment-style sets."],
-    ["4", "Teach, print, or share", "Project it, annotate it, print it, or use it for homework, intervention, and follow-up."]
-  ];
-  const benefitCards = [
-    ["Save planning time", "Move from topic choice to usable classroom material quickly, without hunting across scattered sites."],
-    ["Support stronger explanations", "Use worked examples, revealable steps, diagrams, and classroom displays to model methods clearly."],
-    ["Create differentiated practice", "Generate fresh questions by topic, level, question type, and purpose for different groups."],
-    ["Strengthen intervention", "Use focused practice, pupil tasks, worksheets, and assessment evidence to revisit gaps."],
-    ["Build department consistency", "Build a shared resource structure your department can use for planning and intervention, while preserving teacher choice and professional judgement."],
-    ["Protect teacher wellbeing", "Reduce the repeated workload of searching, formatting, and rebuilding mathematics resources from scratch."]
-  ];
-  const audienceCards = [
-    ["For Teachers", "Prepare faster and teach with confidence.", "Use Kaizen Maths independently for lessons, worksheets, practice, homework, assessment, and classroom modelling."],
-    ["For Schools", "Support mathematics improvement with structure.", "Use Make It Count to connect the resource with online training, coaching, implementation support, and follow-up."],
-    ["For Partners", "Help practical support reach more classrooms.", "Discuss funding, sponsorship, pilot support, professional development delivery, or school partnerships."],
-    ["For Tutors", "Create targeted practice for every learner.", "Select exactly the topic and level a learner needs, then regenerate fresh practice for lessons or homework."]
-  ];
-  const comparisonRows = [
-    ["Searching multiple websites", "One structured resource with searchable topic generators, classroom display tools, and printable outputs."],
-    ["Giving software without support", "Make It Count connects the resource to teacher development, online coaching, and implementation routines."],
-    ["Manually building worksheets", "Generate clean worksheets and assessments from selected topics in minutes."],
-    ["Static textbook resources", "Fresh questions, worked examples, board projection, annotation, and assessment support."]
-  ];
-  const testimonials = testimonialDisplayList();
-
-  app.innerHTML = `
-    <section class="home-hero mission-home-hero">
-      <div class="home-hero-actions">
-        ${isSignedIn()
-          ? '<a class="button primary" href="#/kaizen-maths">Explore Kaizen Maths</a>'
-          : '<a class="button primary" href="#/free-tools">Explore Free Tools</a>'}
-        <a class="marketing-secondary-link" href="#/make-it-count">Discover Make It Count</a>
-      </div>
-      <div class="hero-copy">
+  app.innerHTML = `<div class="home-landing">
+    <section class="landing-hero" aria-labelledby="landingTitle">
+      <div class="landing-hero-copy">
         <span class="eyebrow">${escapeHtml(heroContent.eyebrow)}</span>
-        <h1>${escapeHtml(heroContent.headline)}</h1>
-        <p class="hero-lede">${escapeHtml(heroContent.subheading)}</p>
-        <div class="hero-win-list mission-win-list" aria-label="Kaizen Maths and Make It Count priorities">
-          <span>${escapeHtml(heroContent.highlight_1 || defaultHomepageHeroContent.highlight_1)}</span>
-          <span>${escapeHtml(heroContent.highlight_2 || defaultHomepageHeroContent.highlight_2)}</span>
-          <span>${escapeHtml(heroContent.highlight_3 || defaultHomepageHeroContent.highlight_3)}</span>
+        <h1 id="landingTitle">${escapeHtml(heroContent.headline)}</h1>
+        <p class="landing-lede">${escapeHtml(heroContent.subheading)}</p>
+        <div class="home-hero-actions landing-actions">
+          <a class="button primary" href="#/ready-to-teach">Explore the lessons <span aria-hidden="true">→</span></a>
+          <a class="button" href="#/free-tools">Explore Free Tools</a>
         </div>
-        ${homepageVideoPanelHtml()}
+        <p class="landing-access">Free tools and workbooks need no account. Lessons are included in the 30-day teacher trial.</p>
+        <a class="landing-text-link" href="${isSignedIn() ? '#/tools' : '#/upgrade'}">${isSignedIn() ? 'Go to your workspace' : 'Start your 30-day trial — no card needed'} <span aria-hidden="true">→</span></a>
       </div>
-      <div class="home-hero-side">
-        <div class="hero-media-stack">
-          ${homeInterfaceGalleryHtml(heroScreenshots, heroContent)}
-        </div>
-      </div>
-      <aside class="home-testimonial-panel home-testimonial-strip" aria-label="What teachers are saying">
-        <div class="home-testimonial-head">
-          <span class="eyebrow">What Teachers Are Saying</span>
-          <span class="testimonial-count">${testimonials.length} quote${testimonials.length === 1 ? "" : "s"}</span>
-        </div>
-        <!-- Editable from the Admin testimonials tab once live testimonials are available. -->
-        <div class="home-testimonial-carousel" id="homeTestimonialCarousel">
-          ${testimonials.map((item, index) => `
-            <article class="home-testimonial-slide ${index === 0 ? "active" : ""}" data-testimonial-slide>
-              ${item.photo ? `<img class="marketing-avatar" src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.person_name)}" loading="lazy">` : ""}
-              <p>&ldquo;${escapeHtml(item.quote)}&rdquo;</p>
-              <footer>
-                <strong>${escapeHtml(item.person_name || "Maths teacher")}</strong>
-                <span>${escapeHtml([item.role_label, item.organisation].filter(Boolean).join(" · ") || "Teacher feedback")}</span>
-              </footer>
-            </article>
-          `).join("")}
-        </div>
-        <div class="testimonial-dots" aria-hidden="true">
-          ${testimonials.map((_, index) => `<span class="${index === 0 ? "active" : ""}" data-testimonial-dot></span>`).join("")}
-        </div>
-      </aside>
+      <figure class="landing-lesson-preview">
+        <div class="landing-preview-heading"><span class="landing-live-dot" aria-hidden="true"></span>Inside a ready-to-teach lesson</div>
+        <a href="#/ready-to-teach" aria-label="Browse lessons like this Pythagoras example"><img src="assets/homepage-screenshots/pythagoras-lesson.png" width="1440" height="900" alt="Pythagoras lesson with a labelled triangle and colour-matched vertical working, revealed step by step" fetchpriority="high"></a>
+        <figcaption><strong>The explanation, practice and working, together.</strong><span>You choose when to reveal the next step.</span></figcaption>
+      </figure>
     </section>
-
-
+    <ul class="landing-reassurance" aria-label="Teaching resources">
+      <li>${escapeHtml(heroContent.highlight_1)}</li><li>${escapeHtml(heroContent.highlight_2)}</li><li>${escapeHtml(heroContent.highlight_3)}</li>
+    </ul>
+    <section class="landing-paths" aria-labelledby="landingPathsTitle">
+      <div class="landing-section-heading"><div><span class="eyebrow">However you like to teach</span><h2 id="landingPathsTitle">What do you need for your next class?</h2></div><a href="#/tools">Explore the workspace <span aria-hidden="true">→</span></a></div>
+      <div class="landing-path-grid">${paths.map(path => `<article class="landing-path landing-${path.colour}">
+        <div class="landing-path-art" aria-hidden="true">${homepagePathArt(path.art)}</div>
+        <span class="landing-path-label">${path.label}</span><h3>${path.title}</h3><p>${path.copy}</p>
+        <span class="landing-path-access">${path.access}</span><a href="${path.route}">${path.link} <span aria-hidden="true">→</span></a>
+      </article>`).join('')}</div>
+    </section>
     ${isSignedIn() ? "" : featuredFreeToolsHtml()}
-    <section class="home-workflow section-block" aria-labelledby="workflowTitle">
-      <div class="section-heading">
-        <span class="eyebrow">Kaizen Maths Resource</span>
-        <h2 id="workflowTitle">From topic to teaching resource in minutes</h2>
-      </div>
-      <div class="workflow-grid">
-        ${workflowSteps.map(([number, title, copy]) => `
-          <article class="workflow-step">
-            <span>${number}</span>
-            <h3>${title}</h3>
-            <p>${copy}</p>
-          </article>
-        `).join("")}
-      </div>
-    </section>
-
-
-    <section class="coverage-home-band" aria-labelledby="homeCoverageTitle">
-      <div>
-        <span class="eyebrow">Curriculum Coverage</span>
-        <h2 id="homeCoverageTitle">Mapped across UK KS2, UK KS3, GCSE, CSEC, CAPE, Oman GED, Common Core, A-Level, and Further Maths</h2>
-        <p>See current coverage for UK KS2, UK KS3, GCSE, CSEC, CAPE, Oman GED, Common Core, A-Level Pure, Further Maths, A-Level Statistics, and A-Level Mechanics, with future tagging routes for IGCSE and IB.</p>
-      </div>
-      <div class="coverage-home-counts" aria-label="Coverage counts">
-        ${curriculumMapAreas.map((area) => `<span><strong>${coverageToolsFor(area).length}</strong>${escapeHtml(area.title)}</span>`).join("")}
-      </div>
-      ${window.KaizenMarketing.proofHtml({adoption:window.KaizenMarketingProof?.adoption})}
-      <a class="button primary" href="#/coverage-map">View Coverage Map</a>
-    </section>
-
-    <section class="classroom-feature-band" aria-labelledby="classroomFeatureTitle">
-      <div>
-        <span class="eyebrow">Classroom View</span>
-        <h2 id="classroomFeatureTitle">Project questions and write directly over them</h2>
-        <p>Use Classroom View for live modelling, worked examples, checking misconceptions, and guided practice. Teachers can now annotate with pen, highlighter, eraser, undo, and clear controls while keeping the same question set on screen.</p>
-      </div>
-      <div class="classroom-feature-actions">
-        <a class="button primary" href="#/collections/classroom-tools">Explore Classroom Tools</a>
-        <a class="button" href="#/kaizen-university">Complete Certification</a>
-      </div>
-    </section>
-
-    <section class="home-benefits section-block" aria-labelledby="benefitsTitle">
-      <div class="section-heading">
-        <span class="eyebrow">Teacher Benefits</span>
-        <h2 id="benefitsTitle">Built for busy maths teachers</h2>
-      </div>
-      <div class="home-card-grid">
-        ${benefitCards.map(([title, copy]) => `
-          <article class="home-card">
-            <h3>${title}</h3>
-            <p>${copy}</p>
-          </article>
-        `).join("")}
-      </div>
-    </section>
-
-    <section class="mission-card-row section-block" aria-labelledby="missionOverviewTitle">
-      <div class="section-heading">
-        <span class="eyebrow">Resources and support</span>
-        <h2 id="missionOverviewTitle">Choose classroom resources or talk to us about teacher development</h2>
-      </div>
-      <div class="home-card-grid mission-overview-grid">
-        ${missionCards.map(([label, title, copy]) => `
-          <article class="home-card mission-home-card">
-            <span class="eyebrow">${label}</span>
-            <h3>${title}</h3>
-            <p>${copy}</p>
-          </article>
-        `).join("")}
-      </div>
-    </section>
-    <section class="mission-programme-band" aria-labelledby="makeItCountHomeTitle">
-      <div>
-        <span class="eyebrow">${escapeHtml(programme.home_programme_eyebrow)}</span>
-        <h2 id="makeItCountHomeTitle">${escapeHtml(programme.home_programme_heading)}</h2>
-        <p>${escapeHtml(programme.home_programme_copy)}</p>
-      </div>
-      ${programmeLogoHtml("make-it-count-logo-card home-make-it-count-logo", programme)}
-      <div class="button-row">
-        <a class="button primary" href="#/make-it-count">Read About The Initiative</a>
-        <a class="button" href="#/school-interest">School Interest</a>
-        <a class="button" href="#/partner-interest">Funding And Partners</a>
-      </div>
-    </section>
-    <section class="home-audiences section-block" aria-labelledby="audienceTitle">
-      <div class="section-heading">
-        <span class="eyebrow">Who It Supports</span>
-        <h2 id="audienceTitle">Practical routes for teachers, schools, tutors, and supporters</h2>
-      </div>
-      <div class="audience-grid">
-        ${audienceCards.map(([label, title, copy]) => `
-          <article class="audience-card">
-            <span class="eyebrow">${label}</span>
-            <h3>${title}</h3>
-            <p>${copy}</p>
-          </article>
-        `).join("")}
-      </div>
-    </section>
-
-    <section class="comparison-section section-block" aria-labelledby="comparisonTitle">
-      <div class="section-heading">
-        <span class="eyebrow">Why Kaizen Maths?</span>
-        <h2 id="comparisonTitle">Resources plus implementation support</h2>
-      </div>
-      <div class="comparison-table" role="table" aria-label="Why Kaizen Maths comparison">
-        <div class="comparison-row comparison-head" role="row">
-          <div role="columnheader">Instead of...</div>
-          <div role="columnheader">Kaizen Maths gives you...</div>
-        </div>
-        ${comparisonRows.map(([problem, solution]) => `
-          <div class="comparison-row" role="row">
-            <div role="cell">${problem}</div>
-            <div role="cell">${solution}</div>
-          </div>
-        `).join("")}
-      </div>
-    </section>
-
-    <section class="school-licence-band mission-partner-band" aria-labelledby="partnerHomeTitle">
-      <div>
-        <span class="eyebrow">Schools And Supporters</span>
-        <h2 id="partnerHomeTitle">Help practical mathematics support reach the classrooms that need it</h2>
-        <p>Schools can express interest in using Kaizen Maths or joining a future Make It Count programme. Funders, sponsors, and delivery partners can discuss how to support pilot development, online training, coaching, and school implementation.</p>
-      </div>
-      <div class="button-row">
-        <a class="button primary" href="#/school-interest">Express School Interest</a>
-        <a class="button" href="#/partners">Partner With Us</a>
-        <a class="button" href="#/research-informed">Research-Informed Design</a>
-      </div>
-    </section>
+    <section class="landing-school-strip" aria-labelledby="landingSchoolTitle"><div><span class="eyebrow">For your department or school</span><h2 id="landingSchoolTitle">Bring the resources into your teaching.</h2><p>Discuss school access, or explore the Make It Count teacher development initiative.</p></div><div><a href="#/for-schools">School access <span aria-hidden="true">→</span></a><a href="#/make-it-count">Make It Count <span aria-hidden="true">→</span></a></div></section>
+    <details class="landing-workspace-preview"><summary>See more of the workspace</summary>${homeInterfaceGalleryHtml(homepageScreenshotList(), heroContent)}</details>
     ${window.KaizenMarketing.faqHtml()}
     ${window.KaizenMarketing.proofHtml({founder:window.KaizenMarketingProof?.founder})}
-    <p class="marketing-scope">Built for adult maths teachers and tutors to prepare and explain mathematics. This is not a pupil self-study subscription or a replacement for your teaching judgement.</p>
-    <p class="marketing-comparisons"><a href="/pricing">See teacher and school prices</a> · <a href="/vs/drfrostmaths">Compare with Dr Frost Maths</a> · <a href="/vs/mathletics">Compare with Mathletics</a> · <a href="/our-story">Our story</a></p>
-    <section class="final-cta" aria-labelledby="finalCtaTitle">
-      <span class="eyebrow">Next Step</span>
-      <h2 id="finalCtaTitle">Find the maths for your next lesson.</h2>
-      <div class="button-row">
-        <a class="button primary" href="#/kaizen-maths">Explore Kaizen Maths</a>
-        <a class="marketing-secondary-link" href="/pricing">See prices and trial details</a>
-      </div>
-    </section>
-  `;
-  bindHomeTestimonials();
+    <footer class="landing-footer"><a href="/pricing">Prices and trial details</a><a href="#/coverage-map">Curriculum coverage</a><a href="/guides/make-a-worksheet">Worksheet guide</a><a href="/our-story">Our story</a><a href="#/trust">Trust &amp; privacy</a></footer>
+  </div>`;
   bindHomeScreenshotGallery();
+}
+
+function homepagePathArt(kind) {
+  const drawings = {
+    lesson: '<rect x="15" y="10" width="150" height="88" rx="6"/><path d="M38 75V30L96 75Z"/><path d="M38 65H48V75"/><path d="M111 32h34m-34 16h26m-26 16h34"/><path d="M72 98v12m-22 0h44"/>',
+    tools: '<circle cx="57" cy="61" r="34"/><path d="M57 61h34M57 61L73 31"/><path d="M73 61a16 16 0 0 0-9-14"/><rect x="108" y="24" width="20" height="20"/><rect x="132" y="24" width="20" height="20"/><rect x="108" y="48" width="20" height="20"/><rect x="132" y="48" width="20" height="20"/>',
+    worksheet: '<rect x="41" y="8" width="98" height="106" rx="5"/><path d="M59 28h62M77 49h43M77 72h43M77 95h43"/><path d="M58 48h7m-3-3v6M58 72h7M58 92l7 6m0-6-7 6"/>',
+    workbook: '<path d="M89 24Q58 7 18 19v81q40-12 71 5 31-17 71-5V19q-40-12-71 5Z"/><path d="M89 24v81M34 38q21-5 39 3M34 56q21-5 39 3M107 39h34M107 57h34M107 75h26"/>'
+  };
+  return `<svg viewBox="0 0 180 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${drawings[kind]}</svg>`;
 }
 
 function homeInterfaceGalleryHtml(screenshots = homepageScreenshotList(), heroContent = homepageHeroContent()) {

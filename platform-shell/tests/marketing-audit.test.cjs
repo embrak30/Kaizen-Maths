@@ -3,15 +3,29 @@ const root=path.resolve(__dirname,'..');const {JSDOM,VirtualConsole}=require(pro
 const M=require(root+'/assets/site/marketing.js'),proof=require(root+'/assets/site/marketing-proof.js');
 function app(hash='') {const dom=new JSDOM(fs.readFileSync(root+'/index.html','utf8'),{url:'https://kaizenmaths.com/'+hash,runScripts:'outside-only',virtualConsole:new VirtualConsole()});const w=dom.window;w.setTimeout=w.setInterval=w.requestAnimationFrame=()=>0;w.KaizenMarketing=M;w.KaizenMarketingProof=proof;w.KaizenPublicPages=require(root+'/assets/site/public-pages.js');for(const file of ['bar-modelling-data.js','bar-modelling.js'])vm.runInContext(fs.readFileSync(root+'/assets/courses/'+file,'utf8'),dom.getInternalVMContext());vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),dom.getInternalVMContext());return dom;}
 const home=app(),doc=home.window.document;
-assert.equal(doc.querySelectorAll('#app h1').length,1);assert.match(doc.querySelector('h1').textContent,/Maths teachers/);
-assert.equal(doc.querySelectorAll('.home-hero-actions .button.primary').length,1);assert.equal(doc.querySelectorAll('.home-hero-actions .button').length,1);assert(!doc.querySelector('.home-hero-actions [href="#/partners"]'));
+assert.equal(doc.querySelectorAll('#app h1').length,1);assert.match(doc.querySelector('h1').textContent,/Your next maths lesson/);
+assert.equal(doc.querySelectorAll('.home-hero-actions .button.primary').length,1);assert.equal(doc.querySelectorAll('.home-hero-actions .button').length,2);assert(!doc.querySelector('.home-hero-actions [href="#/partners"]'));
 assert.equal(doc.querySelectorAll('.sidebar .nav-list > a,.sidebar .nav-list > button').length,7);
 assert.equal(doc.querySelectorAll('.mobile-nav .nav-list > a,.mobile-nav .nav-list > button').length,7);
-const section=[...doc.querySelector('#app').children];assert(section.indexOf(doc.querySelector('.home-benefits'))<section.indexOf(doc.querySelector('.mission-programme-band')));
+assert.equal(doc.querySelectorAll('.landing-path').length,4);
+assert.deepEqual([...doc.querySelectorAll('.landing-path>a')].map(a=>a.getAttribute('href')),['#/ready-to-teach','#/teaching-tools','#/worksheet-generator','#/workbooks']);
+assert(doc.querySelector('.landing-lesson-preview img').getAttribute('src').endsWith('pythagoras-lesson.png'));
+assert(!doc.querySelector('.home-feature-video-placeholder,.home-benefits,.coverage-home-counts,.comparison-section'));
+assert(doc.querySelector('.landing-school-strip [href="#/make-it-count"]'));
+assert.equal(doc.querySelector('.landing-workspace-preview').open,false);
+assert(doc.querySelector('.landing-actions [href="#/free-tools"]'));
+assert(doc.querySelector('.landing-access').textContent.includes('no account'));
+// Historical defaults refresh, but genuinely customised admin copy survives.
+home.window.localStorage.setItem('kaizen:homepage-content',JSON.stringify({headline:'Maths teachers: exam-style questions, worksheets and starters for your next lesson.'}));home.window.renderHome();assert.match(doc.querySelector('h1').textContent,/Your next maths lesson/);
+home.window.localStorage.setItem('kaizen:homepage-content',JSON.stringify({headline:'Custom department heading'}));home.window.renderHome();assert.equal(doc.querySelector('h1').textContent,'Custom department heading');home.window.localStorage.removeItem('kaizen:homepage-content');home.window.renderHome();
+// Samples only use the authoritative free-access list, not the lesson promotion.
+home.window.eval('state.accessLoaded=true');home.window.renderHome();
+const samples=[...doc.querySelectorAll('.free-tools-section .free-tool-card')];assert(samples.length>=4&&samples.length<=6);assert(samples.every(n=>n.querySelector('a').getAttribute('href').includes('from=free-tools')));
+assert(!samples.some(n=>n.textContent.includes('Antiderivatives')));
 assert.equal(doc.querySelectorAll('.marketing-faq details').length,6);assert(doc.querySelector('.marketing-founder').textContent.includes('Dr Megel Barker'));assert(!doc.querySelector('.marketing-adoption,.marketing-mention'));assert(!doc.querySelector('.marketing-founder img'));assert(M.proofHtml(proof).includes('Dr Megel Barker'));
 assert(doc.querySelector('.marketing-output a').href.endsWith('.pdf'));
 // Test actual legacy routes, their handlers and the relocated workspace directory.
-home.window.location.hash='#/tools';home.window.renderRoute();assert(doc.querySelector('.resource-choice-grid [href="#/worksheet-generator"]'));assert(!doc.querySelector('.workspace-directory'));assert.equal(doc.querySelectorAll('.tool-index-group').length,0);home.window.location.hash='#/teaching-tools';home.window.renderRoute();assert.equal(doc.querySelectorAll('.tool-index-group').length,7);
+home.window.location.hash='#/tools';home.window.renderRoute();assert(doc.querySelector('.resource-choice-grid [href="#/worksheet-generator"]'));assert(!doc.querySelector('.workspace-directory'));assert.equal(doc.querySelectorAll('.tool-index-group').length,0);home.window.location.hash='#/teaching-tools';home.window.renderRoute();assert.equal(doc.querySelectorAll('.tool-index-group').length,8);
 home.window.location.hash='#/upgrade';home.window.renderRoute();assert.equal(doc.querySelectorAll('[data-checkout-plan]').length,2);assert(doc.querySelector('#manageBilling')===null);assert(doc.querySelector('.marketing-table-wrap'));assert(doc.querySelector('.upgrade-page').textContent.includes('£9.99/month'));
 home.window.KaizenAuth={state:{session:{user:{id:'test-user',email:'test@example.invalid'}},profile:{role:'pro'}}};home.window.renderRoute();assert(doc.querySelector('#manageBilling'));assert.equal(doc.querySelectorAll('[data-checkout-plan]').length,2);
 home.window.KaizenAuth.state.profile={role:'trial',trial_ends_at:'2000-01-01T00:00:00Z'};assert.equal(home.window.currentUserRole(),'free');
