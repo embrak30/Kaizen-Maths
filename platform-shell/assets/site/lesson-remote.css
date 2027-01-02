@@ -1,0 +1,33 @@
+/* Phone and tablet controls, isolated from projected lesson styling. */
+.lesson-remote { min-width:0; }
+.lesson-remote header h3 { font-size:1.3rem; line-height:1.25; margin:10px 0; }
+.lesson-remote header p,.lesson-remote-feedback,.lesson-remote-reference { color:#596579; font-size:.85rem; line-height:1.5; }
+.lesson-remote-navigation { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:16px 0; }
+.lesson-remote .button { min-height:48px; padding:10px 12px; white-space:normal; }
+.lesson-remote-navigation [data-remote-command="lesson-reveal"] { background:#5147b8; color:#fff; }
+.lesson-remote .button:disabled { opacity:.5; cursor:default; }
+.lesson-remote-map { display:grid; gap:7px; font-weight:650; font-size:.9rem; }
+.lesson-remote-map select { width:100%; min-width:0; max-width:100%; min-height:46px; border:1px solid #d9dfe9; border-radius:8px; font:inherit; padding:8px; background:white; }
+.lesson-remote-question,.lesson-remote-practice,.lesson-remote-questions>section,.lesson-remote-working,.lesson-remote-timer,.lesson-remote-notes { padding:15px; margin:15px 0; border:1px solid #dfe2ed; border-radius:10px; background:#fff; }
+.lesson-remote h4 { font-size:.95rem; margin:0 0 10px; }
+.lesson-remote p { line-height:1.6; overflow-wrap:anywhere; }
+.lesson-remote-practice article { border-top:1px solid #e6e8ef; padding-top:16px; margin-top:16px; }
+.lesson-remote-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.lesson-remote-working>div { border-bottom:1px solid #eee; padding:6px 0; }
+.lesson-remote-math { overflow-x:auto; max-width:100%; font-size:.9rem; }
+.lesson-remote-timer { display:flex; align-items:center; flex-wrap:wrap; gap:10px; }
+.lesson-remote-timer>span { flex-basis:100%; }
+.lesson-remote-notes { background:#f6f3ff; }
+.lesson-remote-notes summary { cursor:pointer; font-weight:700; min-height:32px; }
+.lesson-remote-notes p { white-space:pre-line; }
+.lesson-remote :focus-visible { outline:3px solid #a56710; outline-offset:3px; }
+/* Once paired, the phone is a teaching remote rather than a second workspace. */
+body[data-route="classroom-remote"]:has(.lesson-remote) .app-shell { grid-template-columns:minmax(0,1fr); }
+body[data-route="classroom-remote"]:has(.lesson-remote) :is(.sidebar,.topbar,.remote-page-header,.classroom-remote-intro) { display:none; }
+body[data-route="classroom-remote"]:has(.lesson-remote) #app { max-width:760px; width:100%; margin:auto; padding:12px; }
+body[data-route="classroom-remote"]:has(.lesson-remote) .classroom-remote-page { grid-template-columns:minmax(0,1fr); max-width:100%; }
+body[data-route="classroom-remote"]:has(.lesson-remote) .classroom-remote-control-card { background:#f9f9fd; padding:16px; }
+.lesson-remote-brand { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:0 0 20px; }
+.lesson-remote-brand a { min-height:44px; display:inline-flex; align-items:center; }
+.lesson-remote p { font-weight:400; }
+.lesson-remote-navigation { position:sticky; top:0; z-index:5; background:#f9f9fd; padding:8px 0; }

@@ -84,5 +84,37 @@ document.querySelector('#outline-button').onclick=()=>document.querySelector('#l
 document.querySelector('#full-screen').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen?.();else document.documentElement.requestFullscreen?.().catch(()=>{});};document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 document.querySelector('#source-tool').href='../../#/classroom/'+L.tool;document.querySelector('#source-pack').href='../../assets/alevel-maths/edexcel-9ma0/'+L.pack+'-student.pdf';
 window.addEventListener('resize',()=>{fitWorking();fitSolutionDialog();});document.fonts?.ready.then(fitWorking);document.fonts?.addEventListener('loadingdone',()=>{fitWorking();fitSolutionDialog();});
+// Only pages that load the bridge participate in the Connect pilot.
+window.KaizenLessonConnect?.register({
+ getState:()=>{
+  const current=slides[slide],isPractice=current.id==='practice',q=isPractice?guided.problem():null;
+  // Examples are kept by the model; the player renders them without a second generator.
+  const example=L.examples?.find(e=>e.id===current.id)?.problem;
+  const problem=isPractice?q:example,count=isPractice?guided.revealed:reveal;
+  return {lessonId:'alevel-integration-basics-lesson',title:L.title,slideIndex:slide,slideTitle:current.title,slideCount:slides.length,
+   revealed:count,revealCount:isPractice?guided.problem().steps.length:(current.steps||0),
+   map:slides.map((s,index)=>({index,title:s.title})),notes:window.KaizenLessonConnect.visibleText(document.querySelector('#teacher-notes')),
+   pageText:window.KaizenLessonConnect.visibleText(stage),practiceKey:isPractice?guided.reference():'',
+   question:problem?{prompt:problem.prompt,tex:problem.displayTex||problem.tex}:null,
+   practice:isPractice?[{index:0,question:guided.problem().prompt,tex:guided.problem().displayTex||guided.problem().tex}]:[],
+   working:problem?problem.steps.slice(0,count).map(s=>({text:s.text,tex:s.tex})):[],
+   canFresh:isPractice,canOriginal:isPractice};
+ },
+ run:(action,payload)=>{
+  const current=slides[slide],isPractice=current.id==='practice';
+  const press=selector=>{const b=document.querySelector(selector);if(!b||b.disabled)return false;b.click();return true;};
+  if(action==='lesson-start'){slide=0;reveal=0;guided.hide();render();return true;}
+  if(action==='lesson-goto'){const n=payload.slideIndex;if(!Number.isInteger(n)||n<0||n>=slides.length)return false;slide=n;reveal=0;render();return true;}
+  if(action==='lesson-next'){if(slide>=slides.length-1)return false;slide++;reveal=0;render();return true;}
+  if(action==='lesson-reveal'){if(isPractice)return press('#practice-reveal');if(reveal>=(current.steps||0))return false;return press('#next');}
+  if(action==='lesson-back'){if(isPractice&&guided.revealed>0){const count=guided.revealed-1;guided.hide();for(let i=0;i<count;i++)guided.nextStep();render();return true;}return press('#previous');}
+  if(action==='lesson-show-all'){if(isPractice)return press('#practice-all');reveal=current.steps||0;render();return true;}
+  if(action==='lesson-hide-working'){if(isPractice)return press('#practice-hide');reveal=0;render();return true;}
+  if(action==='lesson-fresh')return isPractice&&press('#fresh');
+  if(action==='lesson-original')return isPractice&&press('#selected');
+  if(action==='lesson-practice-answer')return isPractice&&press('[data-answer]');
+  return false;
+ }
+});
 window.KaizenLessonSupport.install({restart:()=>{slide=0;reveal=0;guided.hide();render();},keyIdeas:()=>({title:L.title,html:'<p>'+esc(L.key)+'</p>'})});render();
 })();

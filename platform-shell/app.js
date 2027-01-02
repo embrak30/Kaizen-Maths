@@ -1680,7 +1680,7 @@ const tools = [
     status: "Imported",
     description: "A ready-to-teach sequence using the Pythagoras tool’s diagrams and worked solutions, with animated tiles, prediction questions, selected examples and fresh generated practice.",
     tags: ["pythagoras", "pythagorean theorem", "ready-to-teach", "lesson", "hypotenuse", "square roots"],
-    toolPath: "tools/pythagoras-lesson/index.html?v=lesson-bookends-1",
+    toolPath: "tools/pythagoras-lesson/index.html?v=connect-pilot-20270103",
     imported: true,
     teacherNotes: [
       "Begin with prerequisites and the diagonal of a garden, then explore the square-area relationship with moving unit tiles.",
@@ -3107,7 +3107,7 @@ const tools = [
         "trig identities",
         "initial condition"
     ],
-    "toolPath": "tools/alevel-integration-basics-lesson/index.html?v=integration-20270102",
+    "toolPath": "tools/alevel-integration-basics-lesson/index.html?v=connect-pilot-20270103",
     "imported": true,
     "teacherNotes": [
         "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
@@ -6712,7 +6712,10 @@ function renderClassroomRemoteStatus(session, message = "", options = {}) {
   const ended = expired || session?.status === "ended" || session?.status === "expired";
   const displayState = session?.display_state && typeof session.display_state === "object" ? session.display_state : {};
   const displaySignature = JSON.stringify({
-    updatedAt: displayState.updated_at || "",
+    updatedAt: displayState.lesson ? "" : displayState.updated_at || "",
+    lesson: displayState.lesson ? {...displayState.lesson, timer: displayState.lesson.timer ? {running:displayState.lesson.timer.running} : null} : null,
+    lessonReceipt: displayState.lessonReceipt || null,
+    lessonPending: window.KaizenLessonRemoteUI?.pending(session) || false,
     level: displayState.level || "",
     type: displayState.type || "",
     levelTitle: displayState.levelTitle || "",
@@ -6733,6 +6736,8 @@ function renderClassroomRemoteStatus(session, message = "", options = {}) {
     && !message
     && !options.forceRender
   ) {
+    const clock=target.querySelector('[data-lesson-timer-value]');
+    if(clock&&displayState.lesson?.timer)clock.textContent=displayState.lesson.timer.text;
     return;
   }
   const heading = connected
@@ -6749,6 +6754,15 @@ function renderClassroomRemoteStatus(session, message = "", options = {}) {
   target.dataset.remoteConnected = connected ? "true" : "false";
   target.dataset.sessionId = session?.id || "";
   target.dataset.displaySignature = displaySignature;
+  if(connected && displayState.lesson && window.KaizenLessonRemoteUI){
+    const notesOpen=target.querySelector('.lesson-remote-notes')?.open;
+    target.innerHTML=`<span class="eyebrow">${paused?'Remote reconnecting':'Remote connected'}</span>
+      ${message?`<p class="lesson-remote-error" role="status">${escapeHtml(message)}</p>`:''}
+      ${window.KaizenLessonRemoteUI.html(session)}
+      <button class="button danger" type="button" data-remote-command="disconnect">Disconnect</button>`;
+    if(notesOpen)target.querySelector('.lesson-remote-notes').open=true;
+    return;
+  }
   target.innerHTML = `
     <span class="eyebrow">Remote Status</span>
     <h2>${escapeHtml(heading)}</h2>
@@ -6854,6 +6868,21 @@ async function bindClassroomRemoteController(pairingCode) {
   let currentSession = null;
   let isSending = false;
 
+  async function sendLessonControl(action,payload,control){
+    const session=state.classroomRemoteControllerSession||currentSession;
+    const lesson=session?.display_state?.lesson;
+    if(isSending||!lesson||window.KaizenLessonRemoteUI?.pending(session))return;
+    isSending=true;if(control)control.disabled=true;
+    try{
+      currentSession=await sendClassroomRemoteCommand(session,action,{
+        ...payload,lessonTarget:{instanceId:lesson.instanceId,revision:lesson.revision}
+      });
+      state.classroomRemoteControllerSession=currentSession;
+      renderClassroomRemoteStatus(currentSession,'',{forceRender:true});
+    }catch(error){renderClassroomRemoteStatus(currentSession,`Could not send lesson control: ${error.message}`,{forceRender:true});}
+    finally{isSending=false;}
+  }
+
   async function refreshRemoteSession({ quiet = false, forceRender = false } = {}) {
     try {
       let session = await loadClassroomRemoteSession(code);
@@ -6896,6 +6925,10 @@ async function bindClassroomRemoteController(pairingCode) {
     const control = event.target.closest?.("[data-remote-command]");
     if (!control || isSending) return;
     const action = control.dataset.remoteCommand;
+    if(action.startsWith('lesson-')){
+      await sendLessonControl(action,{questionIndex:Number(control.dataset.questionIndex)},control);
+      return;
+    }
     isSending = true;
     control.disabled = true;
     try {
@@ -6916,6 +6949,8 @@ async function bindClassroomRemoteController(pairingCode) {
   });
 
   document.getElementById("classroomRemoteControllerStatus")?.addEventListener("change", async (event) => {
+    const lessonSelect=event.target.closest?.('[data-remote-lesson-page]');
+    if(lessonSelect){await sendLessonControl('lesson-goto',{slideIndex:Number(lessonSelect.value)},lessonSelect);return;}
     const levelSelect = event.target.closest?.("[data-remote-activity-level]");
     const typeSelect = event.target.closest?.("[data-remote-activity-type]");
     if ((!levelSelect && !typeSelect) || isSending) return;
@@ -31988,6 +32023,7 @@ function bindToolFrame(tool, options = {}) {
         scheduleClassroomFit();
         scheduleClassroomRemoteDisplayState();
       };
+      doc.addEventListener("kaizen:lesson-state",()=>scheduleClassroomRemoteDisplayState(true));
       doc.addEventListener("click", handleFrameInteraction, true);
       doc.addEventListener("change", handleFrameInteraction, true);
       doc.addEventListener("input", handleFrameInteraction, true);
@@ -32548,6 +32584,13 @@ function bindToolFrame(tool, options = {}) {
   let classroomRemoteLastDisplayStateSignature = "";
   let classroomRemoteLastDisplayStateAt = 0;
   let classroomRemoteDisplayStateSchemaMissing = false;
+  let classroomRemoteLessonReceipt = null;
+  let classroomRemotePublishing = false;
+  let classroomRemotePublishAgain = false;
+
+  function lessonRemoteApi(){
+    try{return frame?.contentWindow?.KaizenLessonRemote||null;}catch{return null;}
+  }
 
   function classroomRemoteAnnotationSnapshotKey() {
     return `kaizen:classroom-remote:annotations:${tool.slug || "tool"}`;
@@ -32668,6 +32711,13 @@ function bindToolFrame(tool, options = {}) {
       updated_at: new Date().toISOString()
     };
     withFrameDocument((doc) => {
+      const lesson=lessonRemoteApi()?.getState();
+      if(lesson){
+        baseState.version=2;baseState.displayMode='lesson';baseState.lesson=lesson;
+        baseState.lessonReceipt=classroomRemoteLessonReceipt;
+        baseState.primaryQuestion=lesson.question?.prompt||lesson.slideTitle;
+        return;
+      }
       const apiState = frame?.contentWindow?.KaizenWorksheet?.getState?.() || {};
       const levels = (apiState.levels || []).map((level) => ({
         id: String(level.id ?? ""),
@@ -32711,10 +32761,13 @@ function bindToolFrame(tool, options = {}) {
   async function publishClassroomRemoteDisplayState({ force = false } = {}) {
     if (!classroomRemoteSession?.id || classroomRemoteDisplayStateSchemaMissing) return;
     if (["ended", "expired"].includes(classroomRemoteSession.status) || classroomRemoteIsExpired(classroomRemoteSession)) return;
+    if(classroomRemotePublishing){classroomRemotePublishAgain=true;return;}
     const now = Date.now();
     if (!force && now - classroomRemoteLastDisplayStateAt < classroomRemoteDisplayStateMinMs) return;
     const displayState = collectClassroomRemoteDisplayState();
     const signature = JSON.stringify({
+      lesson:displayState.lesson||null,
+      lessonReceipt:displayState.lessonReceipt||null,
       level: displayState.level,
       type: displayState.type,
       displayMode: displayState.displayMode,
@@ -32728,6 +32781,7 @@ function bindToolFrame(tool, options = {}) {
     if (!force && signature === classroomRemoteLastDisplayStateSignature) return;
     classroomRemoteLastDisplayStateSignature = signature;
     classroomRemoteLastDisplayStateAt = now;
+    classroomRemotePublishing=true;
     try {
       classroomRemoteSession = await updateClassroomRemoteSession(classroomRemoteSession.id, {
         display_state: displayState,
@@ -32740,6 +32794,10 @@ function bindToolFrame(tool, options = {}) {
       } else {
         console.warn("Kaizen classroom remote display state unavailable:", error.message);
       }
+      classroomRemoteLastDisplayStateSignature='';
+    }finally{
+      classroomRemotePublishing=false;
+      if(classroomRemotePublishAgain){classroomRemotePublishAgain=false;scheduleClassroomRemoteDisplayState(true);}
     }
   }
 
@@ -32890,6 +32948,14 @@ function bindToolFrame(tool, options = {}) {
   function applyClassroomRemoteCommand(command) {
     const action = command?.action;
     if (!action) return;
+    if(action.startsWith('lesson-')){
+      let result;
+      try{result=lessonRemoteApi()?.command(action,command,command.lessonTarget)||{ok:false,message:'This lesson does not support Connect.'};}
+      catch{result={ok:false,message:'The lesson control could not be applied. Please refresh the remote.'};}
+      classroomRemoteLessonReceipt={id:command.id,ok:result.ok,message:result.message};
+      clearAnnotations();scheduleClassroomFit();scheduleAnnotationResize();
+      return;
+    }
     if (action === "disconnect") {
       endClassroomRemoteDisplaySession({ quiet: true });
       return;
@@ -32951,6 +33017,7 @@ function bindToolFrame(tool, options = {}) {
     const activeSession = session || classroomRemoteSession;
     const expired = classroomRemoteIsExpired(activeSession);
     const inactive = !activeSession || expired || ["ended", "expired"].includes(activeSession.status);
+    lessonRemoteApi()?.setConnected(!inactive && activeSession.status==='connected');
     if (inactive) {
       remoteStatusChip.hidden = true;
       remoteStatusChip.textContent = "Remote off";
@@ -33061,13 +33128,16 @@ function bindToolFrame(tool, options = {}) {
       let commandApplied = false;
       if (commandSeq > classroomRemoteLastSeq) {
         classroomRemoteLastSeq = commandSeq;
-        applyClassroomRemoteCommand(session.last_command || {});
-        commandApplied = true;
+        if(session.status==='connected'&&!classroomRemoteIsExpired(session)){
+          applyClassroomRemoteCommand(session.last_command || {});
+          commandApplied = true;
+        }
       }
       classroomRemoteSession = session;
       renderClassroomRemotePanel(session);
       if (!["ended", "expired"].includes(session.status) && !classroomRemoteIsExpired(session)) {
-        scheduleClassroomRemoteDisplayState(commandApplied);
+        if(lessonRemoteApi())await publishClassroomRemoteDisplayState({force:commandApplied});
+        else scheduleClassroomRemoteDisplayState(commandApplied);
       }
       if (["ended", "expired"].includes(session.status) || classroomRemoteIsExpired(session)) {
         stopClassroomRemoteDisplayPolling();

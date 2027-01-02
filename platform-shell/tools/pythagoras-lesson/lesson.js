@@ -436,3 +436,36 @@ window.KaizenLessonSupport.install({
     };
   }
 });
+
+// Connect pilot: use the same state, diagrams, generators and buttons as local teaching.
+window.KaizenLessonConnect?.register({
+  getState:()=>{
+    const current=slides[state.slide],problems=current.getProblems?.()||[];
+    return {lessonId:'pythagoras-lesson',title:'Pythagoras’ theorem',slideIndex:state.slide,slideTitle:current.title,
+      slideCount:slides.length,revealed:state.reveal,revealCount:current.steps||0,
+      map:slides.map((s,index)=>({index,title:s.name})),
+      notes:window.KaizenLessonConnect.visibleText(document.getElementById('teacher-notes')),
+      pageText:window.KaizenLessonConnect.visibleText(stage),
+      practiceKey:problems.length?current.name+':'+(practiceSeeds[current.name]??'selected'):'',
+      question:current.problem?{prompt:current.problem.question||current.lead}:null,
+      practice:problems.map((q,index)=>({index,canOpenWorking:true,question:q.question||q.prompt||'Question '+(index+1),answerShowing:stage.querySelectorAll('.answer-toggle')[index]?.getAttribute('aria-expanded')==='true'})),
+      canFresh:!!stage.querySelector('#fresh-practice'),canOriginal:!!stage.querySelector('#selected-practice'),
+      working:current.problem?current.problem.steps.slice(0,state.reveal).map(text=>({text})):[]};
+  },
+  run:(action,payload)=>{
+    if(action==='lesson-reveal'){if(state.reveal>=slides[state.slide].steps)return false;next();return true;}
+    if(action==='lesson-back'){if(!state.slide&&!state.reveal)return false;previous();return true;}
+    if(action==='lesson-next'){if(state.slide>=slides.length-1)return false;state={slide:state.slide+1,reveal:0};render();return true;}
+    if(action==='lesson-start'){state={slide:0,reveal:0};render();return true;}
+    if(action==='lesson-goto'){const n=payload.slideIndex;if(!Number.isInteger(n)||n<0||n>=slides.length)return false;state={slide:n,reveal:0};render();return true;}
+    if(action==='lesson-show-all'||action==='lesson-hide-working'){state.reveal=action==='lesson-show-all'?slides[state.slide].steps:0;update();return true;}
+    const selectors={'lesson-fresh':'#fresh-practice','lesson-original':'#selected-practice'};
+    if(selectors[action]){const b=stage.querySelector(selectors[action]);if(!b)return false;b.click();return true;}
+    if(action==='lesson-practice-open'||action==='lesson-practice-answer'){
+      const index=payload.questionIndex;if(!Number.isInteger(index)||index<0)return false;
+      const card=stage.querySelectorAll('.question-card')[index],b=card?.querySelector(action==='lesson-practice-open'?'.working-toggle':'.answer-toggle');
+      if(!b)return false;b.click();return true;
+    }
+    return false;
+  }
+});
