@@ -3089,6 +3089,136 @@ const tools = [
     ]
   },
 {
+    "slug": "alevel-integration-basics-lesson",
+    "title": "Antiderivatives and standard integrals: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh integration question with complete cumulative working.",
+    "tags": [
+        "A-level",
+        "integration",
+        "ready-to-teach",
+        "lesson",
+        "antiderivative",
+        "powers",
+        "trig identities",
+        "initial condition"
+    ],
+    "toolPath": "tools/alevel-integration-basics-lesson/index.html?v=integration-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
+        "Keep constants and domains for indefinite results; show upper-minus-lower substitutions and changed limits explicitly."
+    ]
+},
+{
+    "slug": "alevel-definite-area-lesson",
+    "title": "Definite integrals, area and limits of sums: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh integration question with complete cumulative working.",
+    "tags": [
+        "A-level",
+        "integration",
+        "ready-to-teach",
+        "lesson",
+        "definite integrals",
+        "signed area",
+        "parametric area",
+        "Riemann sums"
+    ],
+    "toolPath": "tools/alevel-definite-area-lesson/index.html?v=integration-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
+        "Keep constants and domains for indefinite results; show upper-minus-lower substitutions and changed limits explicitly."
+    ]
+},
+{
+    "slug": "alevel-integration-substitution-lesson",
+    "title": "Integration by substitution: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh integration question with complete cumulative working.",
+    "tags": [
+        "A-level",
+        "integration",
+        "ready-to-teach",
+        "lesson",
+        "substitution",
+        "logarithmic integrals",
+        "changed limits"
+    ],
+    "toolPath": "tools/alevel-integration-substitution-lesson/index.html?v=integration-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
+        "Keep constants and domains for indefinite results; show upper-minus-lower substitutions and changed limits explicitly."
+    ]
+},
+{
+    "slug": "alevel-parts-fractions-lesson",
+    "title": "Integration by parts and partial fractions: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh integration question with complete cumulative working.",
+    "tags": [
+        "A-level",
+        "integration",
+        "ready-to-teach",
+        "lesson",
+        "parts",
+        "repeated parts",
+        "partial fractions",
+        "rational integrals"
+    ],
+    "toolPath": "tools/alevel-parts-fractions-lesson/index.html?v=integration-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
+        "Keep constants and domains for indefinite results; show upper-minus-lower substitutions and changed limits explicitly."
+    ]
+},
+{
+    "slug": "alevel-integration-models-lesson",
+    "title": "Separable equations and accumulation models: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick refresh, original exam-style examples and one fresh integration question with complete cumulative working.",
+    "tags": [
+        "A-level",
+        "integration",
+        "ready-to-teach",
+        "lesson",
+        "separation",
+        "differential equations",
+        "cooling",
+        "displacement",
+        "distance"
+    ],
+    "toolPath": "tools/alevel-integration-models-lesson/index.html?v=integration-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led projection, paper-based work and separate guidance; marks are illustrative.",
+        "Keep constants and domains for indefinite results; show upper-minus-lower substitutions and changed limits explicitly."
+    ]
+},
+{
     "slug": "alevel-derivative-power-lesson",
     "title": "Derivative meaning and power rules: A-level Lesson",
     "category": "Calculus",
