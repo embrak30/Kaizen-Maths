@@ -3089,6 +3089,135 @@ const tools = [
     ]
   },
 {
+    "slug": "alevel-derivative-power-lesson",
+    "title": "Derivative meaning and power rules: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and one fresh practice question with complete cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "differentiation",
+        "ready-to-teach",
+        "lesson",
+        "first principles",
+        "power rule",
+        "tangents",
+        "normals"
+    ],
+    "toolPath": "tools/alevel-derivative-power-lesson/index.html?v=differentiation-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson, paper-based work and separate guidance. Marks are illustrative.",
+        "Product and quotient derivatives end in simplified factored forms; implicit and parametric methods retain every chain factor."
+    ]
+},
+{
+    "slug": "alevel-differentiation-chain-lesson",
+    "title": "Chain rule and standard-function derivatives: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and one fresh practice question with complete cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "differentiation",
+        "ready-to-teach",
+        "lesson",
+        "chain rule",
+        "trig derivatives",
+        "exponential",
+        "logarithm"
+    ],
+    "toolPath": "tools/alevel-differentiation-chain-lesson/index.html?v=differentiation-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson, paper-based work and separate guidance. Marks are illustrative.",
+        "Product and quotient derivatives end in simplified factored forms; implicit and parametric methods retain every chain factor."
+    ]
+},
+{
+    "slug": "alevel-differentiation-methods-lesson",
+    "title": "Product, quotient, implicit and parametric methods: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and one fresh practice question with complete cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "differentiation",
+        "ready-to-teach",
+        "lesson",
+        "product rule",
+        "quotient rule",
+        "implicit",
+        "parametric"
+    ],
+    "toolPath": "tools/alevel-differentiation-methods-lesson/index.html?v=differentiation-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson, paper-based work and separate guidance. Marks are illustrative.",
+        "Product and quotient derivatives end in simplified factored forms; implicit and parametric methods retain every chain factor."
+    ]
+},
+{
+    "slug": "alevel-stationary-optimisation-lesson",
+    "title": "Stationary points, curve behaviour and optimisation: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and one fresh practice question with complete cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "differentiation",
+        "ready-to-teach",
+        "lesson",
+        "stationary points",
+        "concavity",
+        "inflection",
+        "optimisation"
+    ],
+    "toolPath": "tools/alevel-stationary-optimisation-lesson/index.html?v=differentiation-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson, paper-based work and separate guidance. Marks are illustrative.",
+        "Product and quotient derivatives end in simplified factored forms; implicit and parametric methods retain every chain factor."
+    ]
+},
+{
+    "slug": "alevel-connected-rates-lesson",
+    "title": "Connected rates, inverses and differential models: A-level Lesson",
+    "category": "Calculus",
+    "level": "AS / A-Level",
+    "type": "Interactive Explainer",
+    "access": "Trial",
+    "status": "Imported",
+    "description": "Quick retrieval, original exam-style examples and one fresh practice question with complete cumulative vertical working.",
+    "tags": [
+        "A-level",
+        "differentiation",
+        "ready-to-teach",
+        "lesson",
+        "connected rates",
+        "inverse derivatives",
+        "differential equations"
+    ],
+    "toolPath": "tools/alevel-connected-rates-lesson/index.html?v=differentiation-20270102",
+    "imported": true,
+    "teacherNotes": [
+        "Teacher-led classroom lesson, paper-based work and separate guidance. Marks are illustrative.",
+        "Product and quotient derivatives end in simplified factored forms; implicit and parametric methods retain every chain factor."
+    ]
+},
+{
     "slug": "alevel-exponential-functions-lesson",
     "title": "Exponential functions and logarithmic inverses: A-level Lesson",
     "category": "Algebra",
